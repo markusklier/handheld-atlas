@@ -20,6 +20,30 @@
       "reports": [
         {
           "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/cf4567a3-f2f7-4dae-a978-2cbb8fe1d6a5",
+          "device": "Xiaomi 13",
+          "emulator": "Eden",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "",
+          "votes": 0,
+          "date": "2026-11-26",
+          "settings": {
+            "Emulator Version": "afead83",
+            "Driver Version": "N/A",
+            "Limit Speed": "True",
+            "Accuracy Level": "Normal",
+            "Resolution": "1",
+            "Disk shader cache": "True",
+            "VSync Mode": "FIFO (On)",
+            "Anti-aliasing method": "None",
+            "Anisotropic filtering": "Default",
+            "Window adapting filter": "Bilinear"
+          }
+        },
+        {
+          "source": "EmuReady",
           "url": "https://www.emuready.com/listings/8b25c2aa-c532-4cb7-9a41-c57b3d4ce9cb",
           "device": "AYN Odin 2",
           "emulator": "Eden",
