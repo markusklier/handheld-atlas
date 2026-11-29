@@ -2,6 +2,268 @@
   "entries": [
     {
       "date": "2026-11-29",
+      "type": "route-updated",
+      "game": "the-3rd-birthday",
+      "text": "3 Community-Berichte von EmuReady für The 3rd Birthday (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "route-updated",
+      "game": "test-drive-unlimited-2",
+      "text": "2 Community-Berichte von EmuReady für Test Drive Unlimited 2 (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "release",
+      "text": "mafia2-re v0.1.4 veröffentlicht.",
+      "project": "mafia2-re",
+      "games": [
+        "mafia-ii"
+      ],
+      "url": "https://github.com/VinTeRuS/mafia2-re/releases/tag/v0.1.4"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "release",
+      "text": "AW Recompiled v0.1.10 veröffentlicht.",
+      "project": "aw-recomp",
+      "games": [
+        "call-of-duty-advanced-warfare"
+      ],
+      "url": "https://github.com/yassinsolim/aw-recomp/releases/tag/v0.1.10"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "release",
+      "text": "ShulkDS v1.0.5 veröffentlicht.",
+      "project": "shulkds",
+      "games": [
+        "minecraft"
+      ],
+      "url": "https://github.com/NaiSenshin/ShulkDS/releases/tag/v1.0.5"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "release",
+      "text": "Spirit Tracks Recomp v0.4.0 veröffentlicht.",
+      "project": "spirit-tracks-recomp",
+      "games": [
+        "the-legend-of-zelda-spirit-tracks"
+      ],
+      "url": "https://github.com/dguillot-gh/spirit-tracks-recomp/releases/tag/v0.4.0"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "release",
+      "text": "Schoolbag v0.3.0-test.26 (Vorabversion) veröffentlicht.",
+      "project": "schoolbag",
+      "games": [
+        "the-binding-of-isaac-rebirth"
+      ],
+      "url": "https://github.com/seandettmann/schoolbag/releases/tag/v0.3.0-test.26"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "release",
+      "text": "WhiteRecomp v0.0.21 veröffentlicht.",
+      "project": "whiterecomp",
+      "games": [
+        "final-fantasy-xiii"
+      ],
+      "url": "https://github.com/ps4star/WhiteRecomp/releases/tag/v0.0.21"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "release",
+      "text": "CoD4 Recompiled v0.1.10 veröffentlicht.",
+      "project": "cod4-recomp",
+      "games": [
+        "call-of-duty-4-modern-warfare"
+      ],
+      "url": "https://github.com/yassinsolim/cod4-recomp/releases/tag/v0.1.10"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "release",
+      "text": "FightNight3OGX v84.1.0 veröffentlicht.",
+      "project": "fightnight3ogx",
+      "games": [
+        "fight-night-round-3"
+      ],
+      "url": "https://github.com/Oxide-Shift/FightNight3OGX/releases/tag/v84.1.0"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "release",
+      "text": "Dark Souls II: SotFS Android (Recomp) v0.6.0 veröffentlicht.",
+      "project": "ds2-sotfs-recomp",
+      "games": [
+        "dark-souls-ii"
+      ],
+      "url": "https://github.com/Lazaer-YZY/ds2-sotfs-recomp/releases/tag/v0.6.0"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "release",
+      "text": "MW3 Recompiled v0.1.15 veröffentlicht.",
+      "project": "mw3-recomp",
+      "games": [
+        "call-of-duty-modern-warfare-3"
+      ],
+      "url": "https://github.com/yassinsolim/mw3-recomp/releases/tag/v0.1.15"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "release",
+      "text": "MW2 Recompiled v0.1.15 veröffentlicht.",
+      "project": "mw2-recomp",
+      "games": [
+        "call-of-duty-modern-warfare-2"
+      ],
+      "url": "https://github.com/yassinsolim/mw2-recomp/releases/tag/v0.1.15"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "release",
+      "text": "ss-delta v0.6.1 veröffentlicht.",
+      "project": "ss-delta",
+      "games": [
+        "soul-sacrifice-delta"
+      ],
+      "url": "https://github.com/vita-recomps/ss-delta/releases/tag/v0.6.1"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "release",
+      "text": "TWW HD Recompiled – Android v0.9.9f veröffentlicht.",
+      "project": "zeldawwhdrecomp-android",
+      "games": [
+        "the-legend-of-zelda-the-wind-waker"
+      ],
+      "url": "https://github.com/GreenNaugahyde/ZeldaWWHDRecompAndroid/releases/tag/v0.9.9f"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "release",
+      "text": "Phantom Hourglass Recomp v0.3.0 veröffentlicht.",
+      "project": "phantom-hourglass-recomp",
+      "games": [
+        "the-legend-of-zelda-phantom-hourglass"
+      ],
+      "url": "https://github.com/dguillot-gh/phantom-hourglass-recomp/releases/tag/v0.3.0"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "release",
+      "text": "Obtainium Recomp Pack pack-2026.11.29-1157 veröffentlicht.",
+      "project": "obtainium-recomp-pack",
+      "url": "https://github.com/kyure001/obtainium_recomp_pack/releases/tag/pack-2026.11.29-1157"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "release",
+      "text": "MarathonRecomp Android v0.3.6 veröffentlicht.",
+      "project": "marathonrecomp-android",
+      "games": [
+        "sonic-the-hedgehog-2006"
+      ],
+      "url": "https://github.com/SansNope/MarathonRecomp-Android/releases/tag/v0.3.6"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "release",
+      "text": "Ninja Gaiden Black Recomp v1.0.5 veröffentlicht.",
+      "project": "ngbrecomp",
+      "games": [
+        "ninja-gaiden-2004"
+      ],
+      "url": "https://github.com/gamboozino/ngbrecomp/releases/tag/v1.0.5"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "release",
+      "text": "TotK Native v1.1.0 veröffentlicht.",
+      "project": "totk-native",
+      "games": [
+        "the-legend-of-zelda-tears-of-the-kingdom"
+      ],
+      "url": "https://github.com/AurelioB/totk-android/releases/tag/v1.1.0"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "release",
+      "text": "FF9Recomp v0.1.59 veröffentlicht.",
+      "project": "ff9-recomp-android",
+      "games": [
+        "final-fantasy-ix"
+      ],
+      "url": "https://github.com/bhuiyah/ff9-recomp-android/releases/tag/v0.1.59"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "release",
+      "text": "PrimeRecomp v0.1.4 veröffentlicht.",
+      "project": "primerecomp",
+      "games": [
+        "metroid-prime"
+      ],
+      "url": "https://github.com/gminustwo/primerecomp/releases/tag/v0.1.4"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "release",
+      "text": "nsmbu-recomp issue-95 (Vorabversion) veröffentlicht.",
+      "project": "nsmbu-recomp",
+      "games": [
+        "new-super-mario-bros-u"
+      ],
+      "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/tag/issue-95"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "release",
+      "text": "GBA DS v1.6.6 veröffentlicht.",
+      "project": "gba-ds",
+      "games": [
+        "metroid-fusion",
+        "metroid-zero-mission",
+        "castlevania-aria-of-sorrow"
+      ],
+      "url": "https://github.com/kyannon/gba-ds/releases/tag/v1.6.6"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "release",
+      "text": "Xash3D FWGS continuous-unvendoring (Vorabversion) veröffentlicht.",
+      "project": "xash3d-fwgs",
+      "games": [
+        "half-life"
+      ],
+      "url": "https://github.com/FWGS/xash3d-fwgs/releases/tag/continuous-unvendoring"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "release",
+      "text": "Eden Duo Companions pokemon-legends-z-a-1.1.0 veröffentlicht.",
+      "project": "eden-companions",
+      "games": [
+        "metroid-dread",
+        "persona-5-royal",
+        "mario-kart-8-deluxe",
+        "super-mario-bros-wonder",
+        "animal-crossing-new-horizons",
+        "fire-emblem-three-houses",
+        "the-binding-of-isaac-rebirth",
+        "pokemon-brilliant-diamond",
+        "pokemon-shining-pearl",
+        "crash-team-racing-nitro-fueled",
+        "dragon-quest-iii-hd-2d-remake",
+        "chained-echoes"
+      ],
+      "url": "https://github.com/igawa6/eden-duo-companions/releases/tag/pokemon-legends-z-a-1.1.0"
+    },
+    {
+      "date": "2026-11-29",
       "type": "mod-added",
       "by": "agent",
       "game": "morrowind",
@@ -8222,234 +8484,6 @@
       "type": "route-updated",
       "game": "jak-ii",
       "text": "2 Community-Berichte von EmuReady für Jak II (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-09",
-      "type": "route-updated",
-      "game": "jak-and-daxter-the-precursor-legacy",
-      "text": "3 Community-Berichte von EmuReady für Jak and Daxter: The Precursor Legacy (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-09",
-      "type": "route-updated",
-      "game": "jak-3",
-      "text": "1 Community-Berichte von EmuReady für Jak 3 (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-09",
-      "type": "route-updated",
-      "game": "ikaruga",
-      "text": "1 Community-Berichte von EmuReady für Ikaruga (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-09",
-      "type": "route-updated",
-      "game": "hotline-miami-2-wrong-number",
-      "text": "2 Community-Berichte von EmuReady für Hotline Miami 2: Wrong Number (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-09",
-      "type": "route-updated",
-      "game": "half-minute-hero",
-      "text": "1 Community-Berichte von EmuReady für Half-Minute Hero (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-09",
-      "type": "route-updated",
-      "game": "half-life-2",
-      "text": "1 Community-Berichte von EmuReady für Half-Life 2 (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-09",
-      "type": "route-updated",
-      "game": "hades",
-      "text": "18 Community-Berichte von EmuReady für Hades (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-09",
-      "type": "route-updated",
-      "game": "gravity-rush",
-      "text": "3 Community-Berichte von EmuReady für Gravity Rush (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-09",
-      "type": "route-updated",
-      "game": "grand-theft-auto-vice-city-stories",
-      "text": "2 Community-Berichte von EmuReady für Grand Theft Auto: Vice City Stories (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-09",
-      "type": "route-updated",
-      "game": "grand-theft-auto-liberty-city-stories",
-      "text": "1 Community-Berichte von EmuReady für Grand Theft Auto: Liberty City Stories (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-09",
-      "type": "route-updated",
-      "game": "gran-turismo",
-      "text": "1 Community-Berichte von EmuReady für Gran Turismo (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-09",
-      "type": "route-updated",
-      "game": "gran-turismo-3-a-spec",
-      "text": "1 Community-Berichte von EmuReady für Gran Turismo 3: A-Spec (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-09",
-      "type": "route-updated",
-      "game": "gran-turismo-2",
-      "text": "1 Community-Berichte von EmuReady für Gran Turismo 2 (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-09",
-      "type": "route-updated",
-      "game": "god-of-war",
-      "text": "5 Community-Berichte von EmuReady für God of War (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-09",
-      "type": "route-updated",
-      "game": "god-of-war-ii",
-      "text": "5 Community-Berichte von EmuReady für God of War II (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-09",
-      "type": "route-updated",
-      "game": "god-of-war-ghost-of-sparta",
-      "text": "1 Community-Berichte von EmuReady für God of War: Ghost of Sparta (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-09",
-      "type": "route-updated",
-      "game": "god-of-war-chains-of-olympus",
-      "text": "2 Community-Berichte von EmuReady für God of War: Chains of Olympus (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-09",
-      "type": "route-updated",
-      "game": "geist",
-      "text": "1 Community-Berichte von EmuReady für Geist (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-09",
-      "type": "route-updated",
-      "game": "fire-emblem-path-of-radiance",
-      "text": "2 Community-Berichte von EmuReady für Fire Emblem: Path of Radiance (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-09",
-      "type": "route-updated",
-      "game": "fire-emblem-echoes-shadows-of-valentia",
-      "text": "1 Community-Berichte von EmuReady für Fire Emblem Echoes: Shadows of Valentia (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-09",
-      "type": "route-updated",
-      "game": "fire-emblem-awakening",
-      "text": "3 Community-Berichte von EmuReady für Fire Emblem: Awakening (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-09",
-      "type": "route-updated",
-      "game": "final-fantasy-xii",
-      "text": "1 Community-Berichte von EmuReady für Final Fantasy XII (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-09",
-      "type": "route-updated",
-      "game": "final-fantasy-x",
-      "text": "1 Community-Berichte von EmuReady für Final Fantasy X (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-09",
-      "type": "route-updated",
-      "game": "final-fantasy-viii",
-      "text": "1 Community-Berichte von EmuReady für Final Fantasy VIII (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-09",
-      "type": "route-updated",
-      "game": "final-fantasy-vii",
-      "text": "2 Community-Berichte von EmuReady für Final Fantasy VII (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-09",
-      "type": "route-updated",
-      "game": "final-fantasy-ix",
-      "text": "3 Community-Berichte von EmuReady für Final Fantasy IX (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-09",
-      "type": "route-updated",
-      "game": "final-fantasy-iv-the-complete-collection",
-      "text": "1 Community-Berichte von EmuReady für Final Fantasy IV: The Complete Collection (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-09",
-      "type": "route-updated",
-      "game": "fatal-frame",
-      "text": "1 Community-Berichte von EmuReady für Fatal Frame (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-09",
-      "type": "route-updated",
-      "game": "fantasy-life",
-      "text": "2 Community-Berichte von EmuReady für Fantasy Life (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-09",
-      "type": "route-updated",
-      "game": "fallout-new-vegas",
-      "text": "12 Community-Berichte von EmuReady für Fallout: New Vegas (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-09",
-      "type": "route-updated",
-      "game": "fallout-4",
-      "text": "6 Community-Berichte von EmuReady für Fallout 4 (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-09",
-      "type": "route-updated",
-      "game": "f-zero-gx",
-      "text": "1 Community-Berichte von EmuReady für F-Zero GX (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-09",
-      "type": "route-updated",
-      "game": "excitebots-trick-racing",
-      "text": "1 Community-Berichte von EmuReady für Excitebots: Trick Racing (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-09",
-      "type": "route-updated",
-      "game": "excite-truck",
-      "text": "1 Community-Berichte von EmuReady für Excite Truck (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-09",
-      "type": "route-updated",
-      "game": "ever-oasis",
-      "text": "1 Community-Berichte von EmuReady für Ever Oasis (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-09",
-      "type": "route-updated",
-      "game": "eternal-darkness-sanity-s-requiem",
-      "text": "2 Community-Berichte von EmuReady für Eternal Darkness: Sanity's Requiem (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-09",
-      "type": "route-updated",
-      "game": "dragon-s-crown",
-      "text": "1 Community-Berichte von EmuReady für Dragon's Crown (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-09",
-      "type": "route-updated",
-      "game": "dragon-quest-vii-fragments-of-the-forgotten-past",
-      "text": "1 Community-Berichte von EmuReady für Dragon Quest VII: Fragments of the Forgotten Past (Geräte mit dem Chip des AYN Thor)"
     }
   ]
 }

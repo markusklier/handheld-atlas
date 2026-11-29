@@ -44,6 +44,41 @@
           "caption": "Titelbild",
           "source": "https://github.com/libretro-thumbnails/Sony_-_PlayStation_Portable"
         }
+      ],
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/ceb29901-fc2e-441f-a971-24f91952a262",
+          "device": "AYN Odin 2",
+          "emulator": "PPSSPP",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "No issue at native Odin's display resolution.",
+          "votes": 2,
+          "date": "2025-06-17",
+          "settings": {
+            "Emulator Version": "1.19.2",
+            "Backend": "Vulkan (Recommended)",
+            "Rendering Resolution": "100",
+            "Antialiasing (MSAA)": "8x MSAA",
+            "Texture Filtering": "Auto (Default)",
+            "Texture Scaling": "Off",
+            "Lower Resolution for Effects": "Off",
+            "Multithreaded (MT)": "True",
+            "Fast Memory": "True"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/e9b2fa82-01ea-459e-8c5a-ec8666365dbd"
+        },
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/d3fb7da5-aaf8-4fd1-8b03-b01ccc7514eb"
+        }
       ]
     }
   ],
