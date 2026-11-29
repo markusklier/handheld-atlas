@@ -16,10 +16,17 @@ import atlas  # noqa: E402
 
 class ResearchModeTest(unittest.TestCase):
     def setUp(self):
+        import covers
+        import media
+        import wikidata
         self.tmp = Path(tempfile.mkdtemp())
         shutil.copytree(atlas.DATA, self.tmp / 'data')
-        self.orig = (atlas.DATA, ai_research.DATA)
-        atlas.DATA = ai_research.DATA = self.tmp / 'data'
+        # media/covers/wikidata keep the data path from their first import (`from atlas import DATA`): when another test
+        # imported them first, they would write into the real data/ folder (media_state.json) – redirect them too
+        self.orig = (atlas.DATA, ai_research.DATA, media.DATA, covers.DATA, wikidata.DATA, wikidata.STATE, ai_research.images_basic)
+        atlas.DATA = ai_research.DATA = media.DATA = covers.DATA = wikidata.DATA = self.tmp / 'data'
+        wikidata.STATE = self.tmp / 'data' / 'wikidata_state.json'
+        ai_research.images_basic = lambda ids, log=print: None   # no network in tests (Steam, Wikipedia, libretro)
         self.env = dict(os.environ)
         self.argv = sys.argv
         for k in ('OPENAI_API_KEY', 'OPENAI_MONTHLY_BUDGET'):
@@ -28,7 +35,10 @@ class ResearchModeTest(unittest.TestCase):
         os.environ['RESEARCH_REPORT'] = str(self.report)
 
     def tearDown(self):
-        atlas.DATA, ai_research.DATA = self.orig
+        import covers
+        import media
+        import wikidata
+        atlas.DATA, ai_research.DATA, media.DATA, covers.DATA, wikidata.DATA, wikidata.STATE, ai_research.images_basic = self.orig
         sys.argv = self.argv
         os.environ.clear()
         os.environ.update(self.env)
