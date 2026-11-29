@@ -1,0 +1,567 @@
+{
+  "game": "morrowind",
+  "route": "mw-ds",
+  "device": "ayn-thor-max",
+  "app": {
+    "package": "org.openmw.ds",
+    "note": "OpenMW-DS (Alpha3-Launcher, gl4es/Krypton), Stand 27.–28.11.2026"
+  },
+  "verification": "ai-unverified",
+  "measuredAt": "2026-11-28",
+  "before": [
+    "Spieldaten (GOTY) und OpenMW-DS installiert; openmw.cfg und settings.cfg sichern.",
+    "Anzeige 120 Hz über die AYN-Schnellkachel (setzt Ober- und Untergrenze; per adb nur peak_refresh_rate reicht nicht).",
+    "ClusterTune-Profil nach jedem Neustart neu wählen (fällt auf Stock zurück).",
+    "Mods nach /storage/emulated/0/OpenMW-DS/Mods/ (Ordnernamen wie in openmwCfg.data)."
+  ],
+  "profiles": [
+    {
+      "id": "akku",
+      "name": "Akku",
+      "goal": "unterwegs, leise, lange Laufzeit",
+      "openmwCfg": {
+        "data": [
+          "<Morrowind Data Files>",
+          "Mods/patch-for-purists",
+          "Mods/mop/00 Core",
+          "Mods/mop/01 Lake Fjalding Anti-Suck",
+          "Mods/mop/04 Better Vanilla Textures",
+          "Mods/td/00 Data Files",
+          "Mods/td/01 Data Files - Normal Maps",
+          "Mods/tr/00 Core",
+          "Mods/tr/01 Faction Integration",
+          "Mods/met/MET 6-1 main",
+          "Mods/met/Interface",
+          "Mods/project-atlas/00 Core",
+          "Mods/project-atlas/01 Textures - MET",
+          "Mods/nm/Morrowind Enhanced Textures Normal Mapped",
+          "Mods/nm/03 Morrowind Enhanced Textures Atlas Normal Maps",
+          "Mods/gitd/00 Core",
+          "Mods/gitd/03 Telvanni Dormers on Vvardenfell",
+          "Mods/gitd/04 Raven Rock Glass Windows",
+          "Mods/gitd/07 Telvanni Tower Interior Glow OpenMW",
+          "Mods/ilfas/00 Core",
+          "Mods/ilfas/01 Smoke and Steam Emitters",
+          "Mods/project-atlas/06 Glow in the Dahrk Patch",
+          "Mods/project-atlas/08 ILFAS Patch",
+          "Mods/skies/Skies - .IV",
+          "Mods/skies/skies-vanilla",
+          "Mods/seafloor/00 Core",
+          "Mods/seafloor/01 Patch for vanilla Solstheim location",
+          "Mods/distantfixes",
+          "Mods/remiros/00 Core OpenMW",
+          "Mods/remiros/01b Thicker Grass OpenMW",
+          "Mods/remiros/03 TR Plugins"
+        ],
+        "content": [
+          "Morrowind.esm",
+          "Tribunal.esm",
+          "distant_seafloor_2.00.esm",
+          "Bloodmoon.esm",
+          "Tamriel_Data.esm",
+          "Tamriel_Data.omwscripts",
+          "TR_Mainland.esm",
+          "tamrielrebuilt.omwscripts",
+          "Patch for Purists.esm",
+          "Lake Fjalding Anti-Suck.ESP",
+          "GITD_Telvanni_Dormers.ESP",
+          "distant seafloor bloodmoon edges fix.esp",
+          "distant-fixes-lua-edition.omwscripts",
+          "TR_Factions.esp"
+        ],
+        "groundcover": [
+          "Rem_AC.esp",
+          "Rem_AI.esp",
+          "Rem_AL.esp",
+          "Rem_BC.esp",
+          "Rem_GL.esp",
+          "Rem_Solstheim.esp",
+          "Rem_WG.esp",
+          "Rem_AC_TR.esp",
+          "Rem_AI_TR.esp",
+          "Rem_AL_TR.esp",
+          "Rem_AT_TR.esp",
+          "Rem_BC_TR.esp",
+          "Rem_GL_TR.esp",
+          "Rem_RR_TR.esp",
+          "Rem_VM_TR.esp",
+          "Rem_WG_TR.esp"
+        ],
+        "fallback": [
+          "Weather_Clear_Cloud_Speed,0.25",
+          "Weather_Cloudy_Cloud_Speed,0.4",
+          "Weather_Foggy_Cloud_Speed,0.25",
+          "Weather_Thunderstorm_Cloud_Speed,0.6",
+          "Weather_Rain_Cloud_Speed,0.4",
+          "Weather_Overcast_Cloud_Speed,0.3",
+          "Weather_Ashstorm_Cloud_Speed,1.4",
+          "Weather_Blight_Cloud_Speed,1.8",
+          "Weather_Snow_Cloud_Speed,0.3",
+          "Weather_Blizzard_Cloud_Speed,1.5"
+        ]
+      },
+      "settings": {
+        "Video": {
+          "framerate limit": "40"
+        },
+        "Terrain": {
+          "object paging min size": "0.023"
+        },
+        "Shaders": {
+          "clamp lighting": "false",
+          "force per pixel lighting": "true",
+          "lighting method": "shaders",
+          "auto use terrain specular maps": "true",
+          "auto use terrain normal maps": "true",
+          "auto use object specular maps": "true",
+          "auto use object normal maps": "true",
+          "soft particles": "false",
+          "weather particle occlusion": "false"
+        },
+        "Fog": {
+          "sky blending": "true",
+          "exponential fog": "true",
+          "radial fog": "true"
+        },
+        "Cells": {
+          "preload fast travel": "true"
+        },
+        "Shadows": {
+          "enable shadows": "false",
+          "player shadows": "false",
+          "actor shadows": "false",
+          "object shadows": "false",
+          "maximum shadow map distance": "8192"
+        },
+        "Water": {
+          "refraction": "false",
+          "reflection detail": "1",
+          "rain ripple detail": "1"
+        }
+      },
+      "mods": [
+        "mw-optimization-patch",
+        "mw-patch-for-purists",
+        "mw-project-atlas",
+        "mw-met",
+        "mw-met-normal-maps",
+        "mw-glow-in-the-dahrk",
+        "mw-ilfas",
+        "mw-skies-iv",
+        "mw-distant-seafloor",
+        "mw-distant-fixes",
+        "mw-remiros-groundcover",
+        "mw-tamriel-rebuilt"
+      ],
+      "frameLimit": 40,
+      "displayHz": 120,
+      "ayn": {
+        "performanceMode": "Standard",
+        "fan": "Quiet",
+        "fanModeValue": 1
+      },
+      "clusterTune": {
+        "profile": "Medium Underclock",
+        "c0GHz": 1.56,
+        "c3GHz": 2.05,
+        "c7GHz": 2.09,
+        "gpu": "Stock"
+      },
+      "measured": {
+        "where": "Vvardenfell, 11 Messorte, am Akku",
+        "fps": "40,0 an allen Orten",
+        "onePercentLow": 40.0,
+        "batteryW": 3.76,
+        "cpuC": 54,
+        "estimatedHours": 6.0,
+        "note": "Gemessen mit Lüfter Smart (Zuordnung damals unbekannt); bei 54 °C reicht Quiet. Ohne Untertakten 4,78 W, Ausgewogen am Akku 5,35 W; Large Underclock brachte nichts mehr."
+      }
+    },
+    {
+      "id": "ausgewogen",
+      "name": "Ausgewogen",
+      "goal": "Standard: schöner, Stimmung bleibt, leise, unter 80–85 °C",
+      "openmwCfg": {
+        "data": [
+          "<Morrowind Data Files>",
+          "Mods/patch-for-purists",
+          "Mods/mop/00 Core",
+          "Mods/mop/01 Lake Fjalding Anti-Suck",
+          "Mods/mop/04 Better Vanilla Textures",
+          "Mods/td/00 Data Files",
+          "Mods/td/01 Data Files - Normal Maps",
+          "Mods/tr/00 Core",
+          "Mods/tr/01 Faction Integration",
+          "Mods/met/MET 6-1 main",
+          "Mods/met/Interface",
+          "Mods/project-atlas/00 Core",
+          "Mods/project-atlas/01 Textures - MET",
+          "Mods/nm/Morrowind Enhanced Textures Normal Mapped",
+          "Mods/nm/03 Morrowind Enhanced Textures Atlas Normal Maps",
+          "Mods/gitd/00 Core",
+          "Mods/gitd/03 Telvanni Dormers on Vvardenfell",
+          "Mods/gitd/04 Raven Rock Glass Windows",
+          "Mods/gitd/07 Telvanni Tower Interior Glow OpenMW",
+          "Mods/ilfas/00 Core",
+          "Mods/ilfas/01 Smoke and Steam Emitters",
+          "Mods/project-atlas/06 Glow in the Dahrk Patch",
+          "Mods/project-atlas/08 ILFAS Patch",
+          "Mods/skies/Skies - .IV",
+          "Mods/skies/skies-vanilla",
+          "Mods/seafloor/00 Core",
+          "Mods/seafloor/01 Patch for vanilla Solstheim location",
+          "Mods/distantfixes",
+          "Mods/remiros/00 Core OpenMW",
+          "Mods/remiros/01b Thicker Grass OpenMW",
+          "Mods/remiros/03 TR Plugins"
+        ],
+        "content": [
+          "Morrowind.esm",
+          "Tribunal.esm",
+          "distant_seafloor_2.00.esm",
+          "Bloodmoon.esm",
+          "Tamriel_Data.esm",
+          "Tamriel_Data.omwscripts",
+          "TR_Mainland.esm",
+          "tamrielrebuilt.omwscripts",
+          "Patch for Purists.esm",
+          "Lake Fjalding Anti-Suck.ESP",
+          "GITD_Telvanni_Dormers.ESP",
+          "distant seafloor bloodmoon edges fix.esp",
+          "distant-fixes-lua-edition.omwscripts",
+          "TR_Factions.esp"
+        ],
+        "groundcover": [
+          "Rem_AC.esp",
+          "Rem_AI.esp",
+          "Rem_AL.esp",
+          "Rem_BC.esp",
+          "Rem_GL.esp",
+          "Rem_Solstheim.esp",
+          "Rem_WG.esp",
+          "Rem_AC_TR.esp",
+          "Rem_AI_TR.esp",
+          "Rem_AL_TR.esp",
+          "Rem_AT_TR.esp",
+          "Rem_BC_TR.esp",
+          "Rem_GL_TR.esp",
+          "Rem_RR_TR.esp",
+          "Rem_VM_TR.esp",
+          "Rem_WG_TR.esp"
+        ],
+        "fallback": [
+          "Weather_Clear_Cloud_Speed,0.25",
+          "Weather_Cloudy_Cloud_Speed,0.4",
+          "Weather_Foggy_Cloud_Speed,0.25",
+          "Weather_Thunderstorm_Cloud_Speed,0.6",
+          "Weather_Rain_Cloud_Speed,0.4",
+          "Weather_Overcast_Cloud_Speed,0.3",
+          "Weather_Ashstorm_Cloud_Speed,1.4",
+          "Weather_Blight_Cloud_Speed,1.8",
+          "Weather_Snow_Cloud_Speed,0.3",
+          "Weather_Blizzard_Cloud_Speed,1.5"
+        ]
+      },
+      "settings": {
+        "Video": {
+          "framerate limit": "60"
+        },
+        "Terrain": {
+          "object paging min size": "0.01"
+        },
+        "Shaders": {
+          "clamp lighting": "false",
+          "force per pixel lighting": "true",
+          "lighting method": "shaders",
+          "auto use terrain specular maps": "true",
+          "auto use terrain normal maps": "true",
+          "auto use object specular maps": "true",
+          "auto use object normal maps": "true",
+          "soft particles": "false",
+          "weather particle occlusion": "false"
+        },
+        "Fog": {
+          "sky blending": "true",
+          "exponential fog": "true",
+          "radial fog": "true"
+        },
+        "Cells": {
+          "preload fast travel": "true"
+        },
+        "Shadows": {
+          "enable shadows": "false",
+          "player shadows": "false",
+          "actor shadows": "false",
+          "object shadows": "false",
+          "maximum shadow map distance": "8192"
+        },
+        "Water": {
+          "refraction": "false",
+          "reflection detail": "1",
+          "rain ripple detail": "1"
+        }
+      },
+      "mods": [
+        "mw-optimization-patch",
+        "mw-patch-for-purists",
+        "mw-project-atlas",
+        "mw-met",
+        "mw-met-normal-maps",
+        "mw-glow-in-the-dahrk",
+        "mw-ilfas",
+        "mw-skies-iv",
+        "mw-distant-seafloor",
+        "mw-distant-fixes",
+        "mw-remiros-groundcover",
+        "mw-tamriel-rebuilt"
+      ],
+      "frameLimit": 60,
+      "displayHz": 120,
+      "ayn": {
+        "performanceMode": "Standard",
+        "fan": "Quiet",
+        "fanModeValue": 1
+      },
+      "clusterTune": {
+        "profile": "Medium Underclock",
+        "c0GHz": 1.56,
+        "c3GHz": 2.05,
+        "c7GHz": 2.09,
+        "gpu": "Stock"
+      },
+      "measured": {
+        "where": "6 min Dauerlast Kampf/Zauber/Aschesturm, Netzteil (Bypass)",
+        "fps": "59,3–60",
+        "cpuMaxC": 78.1,
+        "cpuLastThirdC": 72.9,
+        "inputW": 4.79,
+        "estimatedHours": 4.7,
+        "noise": "sehr leise (Markus)",
+        "note": "Quiet Stock: CPU bis 90 °C; Smart Stock bis 83 °C, laut; Smart + Medium bis 73 °C, ~45–50 % Lüfter."
+      }
+    },
+    {
+      "id": "qualitaet",
+      "name": "Qualität",
+      "goal": "am Netzteil, Schatten und Stimmungs-Mods, darf hörbar sein",
+      "openmwCfg": {
+        "data": [
+          "<Morrowind Data Files>",
+          "Mods/patch-for-purists",
+          "Mods/mop/00 Core",
+          "Mods/mop/01 Lake Fjalding Anti-Suck",
+          "Mods/mop/04 Better Vanilla Textures",
+          "Mods/td/00 Data Files",
+          "Mods/td/01 Data Files - Normal Maps",
+          "Mods/tr/00 Core",
+          "Mods/tr/01 Faction Integration",
+          "Mods/met/MET 6-1 main",
+          "Mods/met/Interface",
+          "Mods/project-atlas/00 Core",
+          "Mods/project-atlas/01 Textures - MET",
+          "Mods/nm/Morrowind Enhanced Textures Normal Mapped",
+          "Mods/nm/03 Morrowind Enhanced Textures Atlas Normal Maps",
+          "Mods/gitd/00 Core",
+          "Mods/gitd/03 Telvanni Dormers on Vvardenfell",
+          "Mods/gitd/04 Raven Rock Glass Windows",
+          "Mods/gitd/07 Telvanni Tower Interior Glow OpenMW",
+          "Mods/ilfas/00 Core",
+          "Mods/ilfas/01 Smoke and Steam Emitters",
+          "Mods/project-atlas/06 Glow in the Dahrk Patch",
+          "Mods/project-atlas/08 ILFAS Patch",
+          "Mods/skies/Skies - .IV",
+          "Mods/skies/skies-vanilla",
+          "Mods/seafloor/00 Core",
+          "Mods/seafloor/01 Patch for vanilla Solstheim location",
+          "Mods/distantfixes",
+          "Mods/remiros/00 Core OpenMW",
+          "Mods/remiros/01b Thicker Grass OpenMW",
+          "Mods/remiros/03 TR Plugins",
+          "Mods/plus/waterfalls/00 Core",
+          "Mods/plus/waterfalls/02 Tamriel Rebuilt Water",
+          "Mods/plus/starfields/00 Core",
+          "Mods/plus/starfields/01 Option 2 (33% Opacity)",
+          "Mods/plus/dyingworlds",
+          "Mods/plus/mist",
+          "Mods/plus/meteors",
+          "Mods/plus/LeaveTheLightsOff",
+          "Mods/plus/tlad"
+        ],
+        "content": [
+          "Morrowind.esm",
+          "Tribunal.esm",
+          "distant_seafloor_2.00.esm",
+          "Bloodmoon.esm",
+          "Tamriel_Data.esm",
+          "Tamriel_Data.omwscripts",
+          "TR_Mainland.esm",
+          "tamrielrebuilt.omwscripts",
+          "Patch for Purists.esm",
+          "Lake Fjalding Anti-Suck.ESP",
+          "GITD_Telvanni_Dormers.ESP",
+          "distant seafloor bloodmoon edges fix.esp",
+          "distant-fixes-lua-edition.omwscripts",
+          "TR_Factions.esp",
+          "Meteor.esp",
+          "LeaveTheLightsOff.omwscripts",
+          "True_Lights_And_Darkness_1.1.esp"
+        ],
+        "groundcover": [
+          "Rem_AC.esp",
+          "Rem_AI.esp",
+          "Rem_AL.esp",
+          "Rem_BC.esp",
+          "Rem_GL.esp",
+          "Rem_Solstheim.esp",
+          "Rem_WG.esp",
+          "Rem_AC_TR.esp",
+          "Rem_AI_TR.esp",
+          "Rem_AL_TR.esp",
+          "Rem_AT_TR.esp",
+          "Rem_BC_TR.esp",
+          "Rem_GL_TR.esp",
+          "Rem_RR_TR.esp",
+          "Rem_VM_TR.esp",
+          "Rem_WG_TR.esp"
+        ],
+        "fallback": [
+          "Weather_Clear_Cloud_Speed,0.25",
+          "Weather_Cloudy_Cloud_Speed,0.4",
+          "Weather_Foggy_Cloud_Speed,0.25",
+          "Weather_Thunderstorm_Cloud_Speed,0.6",
+          "Weather_Rain_Cloud_Speed,0.4",
+          "Weather_Overcast_Cloud_Speed,0.3",
+          "Weather_Ashstorm_Cloud_Speed,1.4",
+          "Weather_Blight_Cloud_Speed,1.8",
+          "Weather_Snow_Cloud_Speed,0.3",
+          "Weather_Blizzard_Cloud_Speed,1.5"
+        ]
+      },
+      "settings": {
+        "Video": {
+          "framerate limit": "60"
+        },
+        "Terrain": {
+          "object paging min size": "0.01"
+        },
+        "Shaders": {
+          "clamp lighting": "false",
+          "force per pixel lighting": "true",
+          "lighting method": "shaders",
+          "auto use terrain specular maps": "true",
+          "auto use terrain normal maps": "true",
+          "auto use object specular maps": "true",
+          "auto use object normal maps": "true",
+          "soft particles": "true",
+          "weather particle occlusion": "true"
+        },
+        "Fog": {
+          "sky blending": "true",
+          "exponential fog": "true",
+          "radial fog": "true"
+        },
+        "Cells": {
+          "preload fast travel": "true"
+        },
+        "Shadows": {
+          "enable shadows": "true",
+          "player shadows": "true",
+          "actor shadows": "true",
+          "object shadows": "true",
+          "maximum shadow map distance": "4096"
+        },
+        "Water": {
+          "refraction": "true",
+          "reflection detail": "2",
+          "rain ripple detail": "2"
+        }
+      },
+      "mods": [
+        "mw-optimization-patch",
+        "mw-patch-for-purists",
+        "mw-project-atlas",
+        "mw-met",
+        "mw-met-normal-maps",
+        "mw-glow-in-the-dahrk",
+        "mw-ilfas",
+        "mw-skies-iv",
+        "mw-distant-seafloor",
+        "mw-distant-fixes",
+        "mw-remiros-groundcover",
+        "mw-tamriel-rebuilt",
+        "mw-true-lights-and-darkness",
+        "mw-leave-the-lights-off",
+        "mw-new-starfields",
+        "mw-dying-worlds",
+        "mw-better-waterfalls",
+        "mw-mist-retexture",
+        "mw-meteors"
+      ],
+      "frameLimit": 60,
+      "displayHz": 120,
+      "ayn": {
+        "performanceMode": "Standard",
+        "fan": "Smart (AYN-Standardkurve)",
+        "fanModeValue": 4
+      },
+      "clusterTune": {
+        "profile": "Medium Underclock",
+        "c0GHz": 1.56,
+        "c3GHz": 2.05,
+        "c7GHz": 2.09,
+        "gpu": "Stock"
+      },
+      "measured": {
+        "where": "6 min Dauerlast Kampf/Zauber/Aschesturm, Netzteil (Bypass)",
+        "fps": "56,4–60, meist 59–60",
+        "cpuMaxC": 83.2,
+        "cpuLastThirdC": 77.9,
+        "inputW": 5.94,
+        "plusModsExtraW": 0.5,
+        "note": "Dauerlast ohne die Stimmungs-Mods gemessen; Stimmungs-Mods kosten im A/B +0,5 W, FPS gleich. Stock + Smart: CPU bis 96 °C.",
+        "longTest": {
+          "what": "30 min Dauerlast Kampf/Zauber/Aschesturm (20 Runden), mit Stimmungs-Mods, Start 35 °C",
+          "fps": "Ø 57,7; Kampf/Zauber einzelne Runden 44–55, Aschesturm 59–60",
+          "onePercentLowAvg": 43.9,
+          "cpuAvgLastQuarterC": 84.8,
+          "cpuMaxC": 92.7,
+          "gpuMaxC": 80.5,
+          "batteryMaxC": 33.0,
+          "boardC": 65.7,
+          "inputW": 7.09,
+          "throttling": "keine",
+          "note": "Erwärmt sich ~20 min und pendelt bei CPU ~85 °C ein; die 6-min-Messung unterschätzt Dauerbetrieb."
+        }
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "post-processing",
+      "what": "MOMW Post-Processing-Pack (SSAO, Wolken, Godrays, HDR, …)",
+      "why": "Jede Shader-Kette halbiert die Bildrate über den Wrapper (60 → 25–33 FPS, 8–9 W); ssao_hq flackert."
+    },
+    {
+      "id": "vorrang-bildrate",
+      "what": "Bildrate bis 120 FPS",
+      "why": "Geht (Ausgewogen 106–120 FPS), aber CPU dauerhaft 91–95 °C, auch mit Small Underclock und Sports-Lüfter; Markus: gestrichen."
+    },
+    {
+      "id": "lueftermodus-sports",
+      "what": "AYN-Lüfter Sports",
+      "why": "Bläst schon bei niedrigen Temperaturen kräftig, kühlt bei hoher Last kaum mehr als Smart."
+    },
+    {
+      "id": "schatten-ausgewogen",
+      "what": "Schatten in Ausgewogen",
+      "why": "Markus: nur in Qualität (+1,1 W, +6–12 °C)."
+    }
+  ],
+  "tasteProfile": [
+    "Stimmung des Originals behalten, schöner machen",
+    "Nebel gehört dazu – runder, weicher Nebel statt weniger Nebel",
+    "leise wichtiger als letzte FPS",
+    "Ego- und Schulterperspektive"
+  ],
+  "method": "Werkstatt-Messfahrt (OpenMW-Lua): feste Stationen, Kamera dreht, 20 s je Station, Bildzeiten aus OpenMW, Temperaturen und Watt per adb; Dauerlast = 4 Runden Kampf/Zauber/Aschesturm ab xo-therm < 48 °C."
+}

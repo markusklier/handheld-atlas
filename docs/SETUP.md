@@ -25,6 +25,7 @@ Der eingebaute Selbsttest (unten) ist dafür da, genau das beim ersten Start her
 | ROM/BIOS erkennen (Ordner wählen, Prüfsummen) | noch nicht – Abhaken von Hand |
 | Atlas probiert Konfigurationen ganz allein (Testszene, virtuelles Gamepad) | noch nicht – hängt am Selbsttest |
 | Rückmeldung der Messfahrten in die Datenbank | fertig (Issue `setup-report:`) |
+| **Profil vor dem Start** (zuerst Morrowind/OpenMW-DS): Akku/Ausgewogen/Qualität, Bereit-Prüfung, Dateien + 120 Hz + Lüfter einstellen, starten | Test-Fassung am Spielweg, braucht Shizuku zum Einstellen (Abschnitt „Profil vor dem Start“) |
 
 ## Installieren
 
@@ -165,6 +166,8 @@ android/                      Kotlin-App (eine APK): WebView + native Brücke
   Measure.kt                  Bildzeiten, Temperaturen, Verbrauch; Vordergrunddienst der Messfahrt
   SelfTest.kt                 prüft auf dem Gerät, was wirklich geht
   Reddit.kt                   Reddit-Beitrag mit der Anmeldung des Nutzers lesen (docs/REDDIT.md)
+  GameProfile.kt              Profil vor dem Start (OpenMW-DS): Zustand lesen, Profil anwenden, harte Grenzen
+  OpenMwFiles.kt              Textänderung an settings.cfg/openmw.cfg (ohne Gerät, JVM-Test OpenMwFilesTest)
 app/setup.js                  der Assistent in der Atlas-Oberfläche (Checkliste, Messfahrt, Feintuning, zwei Bildschirme)
 app/app.js → native           Brücken-Client (native.call / native.on); im Browser ist native.available false
 scripts/setup.py              Setup-Daten prüfen, bündeln, Rückmeldungen übernehmen
@@ -193,6 +196,8 @@ Die Seite schickt `{"id","method","params"}`, die App antwortet `{"id","ok","res
 | `measureStart {package, label, seconds, meta}` / `measureStop` / `measureState` | Messfahrt |
 | `selftest` | Selbsttest |
 | `redditFetch {url}` / `redditLogin` / `redditState` | Reddit mit eigener Anmeldung |
+| `profileState {package, profiles}` | nur lesen: Anzeige-Hz, `min/peak_refresh_rate`, `fan_mode`, Höchsttakt je CPU-Gruppe, Netzteil, läuft das Spiel, Marker, fehlende Mod-Ordner, welches Profil die Dateien gerade haben |
+| `profileApply {package, profile}` | Sicherung, dann Dateien des Profils, 120 Hz und Lüfter setzen, Marker schreiben |
 
 Ereignisse: `measure` (waiting/running/done), `install` (download/installing/done/error/cancelled), `shizuku`,
 `reddit`, `relay`, `resume`, `error`.
@@ -220,6 +225,12 @@ Ereignisse: `measure` (waiting/running/done), `install` (download/installing/don
 - `selftest.json` – letzter Selbsttest je Gerät. **Der Pflege-Agent liest ihn**, bevor er an Messung, virtuellem
   Gamepad oder Konfigurationsdateien weiterbaut (`python3 scripts/setup.py`).
 - `learned.json` – Paketnamen, die beim Installieren erkannt wurden (Projekt → Paket).
+- `recipes/<spiel>.json` – Profile aus der Werkstatt (Messungen am Thor, erzeugt von `werkstatt/tools/rezept.py`):
+  je Profil `settings` (Schlüssel aus settings.cfg), `openmwCfg` (`data`/`content`/`groundcover`/`fallback`),
+  Bildrate, Anzeige-Hz, AYN-Lüfterstufe, ClusterTune-Ziel, Messwerte. `validate` prüft: nur erlaubte Felder und
+  Schlüssel (dieselbe Liste wie `GameProfile.SETTINGS`, ein Test vergleicht), Mod-Ordner nur unter `Mods/`, Mod-IDs
+  vorhanden, Lüfter nie aus, Takt nie über Werkseinstellung, **alle Profile nennen dieselben Schlüssel** (sonst
+  bliebe beim Wechsel z. B. die Bildrate 40 oder Schatten an stehen).
 
 Rückmeldung vom Gerät (Issue mit Label `recherche`, übernimmt die Action „KI-Recherche“ ohne KI):
 
@@ -242,6 +253,33 @@ setup-report: 1
 
 `verdict`: `good` · `ok` · `bad` · `broken` (startet nicht/stürzt ab; dann ohne Messwerte). Messfahrten werden nur
 für das unterstützte Gerät gemeldet.
+
+## Profil vor dem Start (Morrowind, Test-Fassung 28.11.2026)
+
+Auf der Spielseite Morrowind → Weg „OpenMW-DS“ steht unter „Einrichten“ der Bereich **Profil vor dem Start**: drei
+Knöpfe (Akku / Ausgewogen / Qualität, letzte Wahl gemerkt), darunter die **Bereit-Prüfung** (✓ passt, Schraubenschlüssel
+= stellt Atlas beim Spielen selbst ein, ⚠ musst du selbst tun) und **Spielen**. Spielen = Profil anwenden und OpenMW-DS
+oben starten; blockiert etwas (Shizuku aus, Spiel läuft noch, Mod fehlt), fragt Atlas „Trotzdem starten?“ und öffnet
+dann nur OpenMW-DS, ohne etwas zu ändern.
+
+Was `profileApply` tut (`GameProfile.kt`, alles über Shizuku):
+1. Abbruch, wenn das Spiel läuft (Fenster `org.openmw.EngineActivity` vorhanden – es schreibt beim Beenden seine
+   Einstellungen zurück). Der Prozess allein zählt nicht: Android hält ihn nach dem Schließen oft im Hintergrund.
+2. Ändert sich etwas: Sicherung von `openmw.cfg` und `settings.cfg` nach `OpenMW-DS/config/atlas-sicherung/<zeit>/`
+   (mit Vergleich), dann schreiben – über eine geprüfte Kopie daneben (md5), in die vorhandene Datei.
+3. `settings.cfg`: nur die Schlüssel des Profils, alles andere bleibt (auch Markus' eigene Einstellungen).
+   `openmw.cfg`: nur `data=`/`content=`/`groundcover=`/`fallback=`; der Spieldaten-Ordner (einziger `data=` außerhalb
+   von `Mods/`) und alle anderen Zeilen bleiben. Mehrere Ordner außerhalb von `Mods/` → Abbruch mit Hinweis.
+   Plugins, die in den Ordnern des Profils liegen, aber nicht dazugehören, schreibt Atlas als **ausgeschaltet**
+   (`;content=…`): Der OpenMW-DS-Launcher schaltet beim Öffnen sonst jedes Plugin eines `data=`-Ordners ein, das gar
+   keine Zeile hat (`SimplifiedLauncher.unregisteredContent`; am Thor 28.11. gesehen: GITD-Varianten doppelt aktiv).
+4. Anzeige: `peak_refresh_rate`, dann `min_refresh_rate` auf 120.00001. Lüfter: `fan_mode` 1 (Quiet) oder 4 (Smart).
+5. Marker `OpenMW-DS/config/atlas-profil.json` (Profil, Zeit, Sicherung).
+
+Harte Grenzen im Code: nur die Schlüssel aus `GameProfile.SETTINGS`, Lüfter nur 1/4 (nie 0 = aus), Anzeige nur 120 Hz,
+Mod-Pfade nur `Mods/…` ohne `..`, kein Takt (ClusterTune prüft Atlas nur), keine Temperatur- oder Systemdateien,
+keine Befehlszeilen aus der Seite. Ohne Shizuku liest die App trotzdem Anzeige, Takt (C3/C7; C0 ist nur für System
+lesbar) und `fan_mode` (geprüft am Thor 28.11.).
 
 ## Entscheidungen von Markus (10.11.2026)
 
@@ -274,7 +312,15 @@ für das unterstützte Gerät gemeldet.
 python3 scripts/setup.py                         # Überblick über Setup-Daten, letzter Selbsttest
 python3 -m unittest tests.test_setup             # Daten, Übernahme der Rückmeldung
 cd android && ./gradlew :app:assembleRelease     # APK lokal bauen (braucht Android SDK, JDK 17+)
+cd android && ./gradlew :app:testReleaseUnitTest # JVM-Tests (OpenMwFilesTest)
 ```
+
+**Test-Build mit lokaler Seite** (neue Oberfläche auf dem Gerät ausprobieren, ohne zu pushen):
+`python3 scripts/atlas.py build && python3 -m http.server -d dist 8765 --bind 127.0.0.1`, dann
+`adb reverse tcp:8765 tcp:8765` und `./gradlew :app:assembleRelease -PbuildNumber=<installierte Nummer> -PatlasWeb=http://localhost:8765/`
+installieren (`adb install -r`, gleiche Signatur). Die App heißt dann `0.1.<n>-lokal`, lädt die Seite vom Mac und
+funktioniert nur, solange Server und `adb reverse` laufen. Danach die normale APK wieder installieren.
+Nur `http://localhost:<port>/` ist erlaubt; der normale Build (ohne `-PatlasWeb`) bleibt unverändert.
 
 Die Oberfläche lässt sich ohne Gerät testen: vor dem Laden ein Objekt `window.AtlasBridge` mit `postMessage(json)`
 und `onmessage` bereitstellen, das die Funktionen oben nachbildet.

@@ -5,6 +5,11 @@ plugins {
 
 // CI passes -PbuildNumber=<run number>; every build is installable over the previous one.
 val buildNumber = (project.findProperty("buildNumber") as String?)?.toIntOrNull() ?: 1
+// Local test build only (docs/SETUP.md): -PatlasWeb=http://localhost:8765/ loads the page from the Mac (adb reverse).
+val localWeb = project.findProperty("atlasWeb") as String?
+require(localWeb == null || Regex("^http://localhost:[0-9]+/$").matches(localWeb)) { "atlasWeb: nur http://localhost:<port>/" }
+val webUrl = localWeb ?: "https://markusklier.github.io/handheld-atlas/"
+val webOrigin = Regex("^https?://[^/]+").find(webUrl)!!.value
 
 android {
     namespace = "io.github.markusklier.handheldatlas"
@@ -15,9 +20,10 @@ android {
         minSdk = 30
         targetSdk = 34
         versionCode = buildNumber
-        versionName = "0.1.$buildNumber"
-        buildConfigField("String", "WEB_URL", "\"https://markusklier.github.io/handheld-atlas/\"")
-        buildConfigField("String", "WEB_ORIGIN", "\"https://markusklier.github.io\"")
+        versionName = "0.1.$buildNumber" + if (localWeb != null) "-lokal" else ""
+        buildConfigField("String", "WEB_URL", "\"$webUrl\"")
+        buildConfigField("String", "WEB_ORIGIN", "\"$webOrigin\"")
+        manifestPlaceholders["cleartext"] = (localWeb != null).toString()
     }
 
     signingConfigs {
@@ -62,4 +68,5 @@ dependencies {
     implementation("androidx.webkit:webkit:1.11.0")
     implementation("dev.rikka.shizuku:api:13.1.5")
     implementation("dev.rikka.shizuku:provider:13.1.5")
+    testImplementation("junit:junit:4.13.2")
 }

@@ -30,6 +30,35 @@ VERDICTS = {'good', 'ok', 'bad', 'broken'}
 SOURCE_TYPES = {'github', 'play', 'page'}
 MAX_RUNS = 40
 
+# Rezepte (data/setup/recipes/<spiel>.json): Profile, die die Atlas-App vor dem Start anwendet (GameProfile.kt).
+RECIPE_FIELDS = {'game', 'route', 'device', 'app', 'verification', 'measuredAt', 'before', 'profiles', 'rejected',
+                 'tasteProfile', 'method'}
+PROFILE_FIELDS = {'id', 'name', 'goal', 'openmwCfg', 'settings', 'mods', 'frameLimit', 'displayHz', 'ayn', 'clusterTune',
+                  'measured'}
+RECIPE_PACKAGES = {'org.openmw.ds'}   # Apps, für die GameProfile.kt Dateien schreiben kann
+# Was die App in settings.cfg ändern darf. Dieselbe Liste steht in GameProfile.kt (SETTINGS); der Test vergleicht beide.
+OPENMW_SETTINGS = {
+    'Video': {'framerate limit'},
+    'Terrain': {'object paging min size'},
+    'Shaders': {'clamp lighting', 'force per pixel lighting', 'lighting method', 'soft particles', 'weather particle occlusion',
+                'auto use terrain specular maps', 'auto use terrain normal maps', 'auto use object specular maps',
+                'auto use object normal maps'},
+    'Fog': {'sky blending', 'exponential fog', 'radial fog'},
+    'Cells': {'preload fast travel'},
+    'Shadows': {'enable shadows', 'player shadows', 'actor shadows', 'object shadows', 'maximum shadow map distance'},
+    'Water': {'refraction', 'reflection detail', 'rain ripple detail'},
+}
+OPENMW_CFG_KEYS = ('data', 'content', 'groundcover', 'fallback')   # nur diese Zeilen ersetzt die App in openmw.cfg
+GAME_DATA = '<Morrowind Data Files>'   # Platzhalter: der vorhandene Spieldaten-Pfad bleibt
+SETTING_VALUE_RE = re.compile(r'^[A-Za-z0-9 ._-]{1,40}$')
+MOD_DIR_RE = re.compile(r'^Mods/[^\x00-\x1f"\\&]{1,200}$')
+PLUGIN_RE = re.compile(r'^[^/\\\x00-\x1f"]{1,120}\.(esm|esp|omwaddon|omwscripts|omwgame)$', re.I)
+FALLBACK_RE = re.compile(r'^[A-Za-z0-9_]{1,80},[^\x00-\x1f"]{0,80}$')
+FAN_MODES = {1: 'Quiet', 4: 'Smart'}   # AYN-Lüfterstufe (settings system fan_mode); 0 = aus gibt es hier nie
+DISPLAY_HZ = {120}                     # min_ und peak_refresh_rate
+# Werkseinstellung = Obergrenze: Rezepte dürfen nur untertakten (ClusterTune prüft die App nur, sie setzt keinen Takt).
+CPU_MAX_GHZ = {'ayn-thor-max': {'c0GHz': 2.02, 'c3GHz': 2.81, 'c7GHz': 3.19}}
+
 
 def _dir():
     return atlas.DATA / 'setup'
@@ -53,7 +82,97 @@ def load():
         'runs': runs,
         'selftest': _read('selftest.json', {}),
         'learned': _read('learned.json', {'packages': {}})['packages'],
+        'recipes': {f.stem: read(f) for f in sorted((_dir() / 'recipes').glob('*.json'))},
     }
+
+
+def _validate_recipe(stem, r, db, s, err):
+    w = f'setup/recipes/{stem}.json'
+    games = {g['id']: g for g in db['games']}
+    for k in sorted(set(r) - RECIPE_FIELDS):
+        err(f'{w}: unbekanntes Feld {k!r}')
+    g = games.get(r.get('game'))
+    if r.get('game') != stem or not g:
+        err(f"{w}: game {r.get('game')!r} muss dem Dateinamen entsprechen und existieren")
+        return
+    if r.get('route') not in {x['id'] for x in g.get('routes', [])}:
+        err(f"{w}: Spielweg {r.get('route')!r} fehlt in games/{stem}.json")
+    if r.get('device') not in {d['id'] for d in s['devices']}:
+        err(f"{w}: Gerät {r.get('device')!r} fehlt in devices.json")
+    if (r.get('app') or {}).get('package') not in RECIPE_PACKAGES:
+        err(f"{w}: app.package muss eine der Apps sein, für die Atlas Profile schreiben kann: {sorted(RECIPE_PACKAGES)}")
+    if r.get('verification') not in db['meta']['verification']:
+        err(f"{w}: verification {r.get('verification')!r} unbekannt")
+    mod_ids = {m['id'] for m in g.get('mods', [])}
+    profiles = r.get('profiles')
+    if not isinstance(profiles, list) or not profiles:
+        err(f'{w}: profiles fehlt')
+        return
+    seen, keysets = set(), {}
+    for p in profiles:
+        pw = f"{w}/{p.get('id')}"
+        if not ID_RE.match(str(p.get('id', ''))) or p['id'] in seen:
+            err(f'{pw}: id ungültig oder doppelt')
+        seen.add(p.get('id'))
+        for k in sorted(set(p) - PROFILE_FIELDS):
+            err(f'{pw}: unbekanntes Feld {k!r}')
+        if not p.get('name'):
+            err(f'{pw}: name fehlt')
+        cfg = p.get('openmwCfg') or {}
+        for k in sorted(set(cfg) - set(OPENMW_CFG_KEYS)):
+            err(f'{pw}: openmwCfg.{k} darf die App nicht schreiben')
+        for k in OPENMW_CFG_KEYS:
+            vals = cfg.get(k)
+            if not isinstance(vals, list) or not all(isinstance(v, str) for v in vals):
+                err(f'{pw}: openmwCfg.{k} muss eine Liste von Texten sein')
+                continue
+            if len(set(vals)) != len(vals):
+                err(f'{pw}: openmwCfg.{k} enthält Einträge doppelt')
+            for v in vals:
+                if k == 'data':
+                    ok = v == GAME_DATA or (MOD_DIR_RE.match(v) and '..' not in v.split('/') and not v.endswith('/'))
+                elif k == 'fallback':
+                    ok = FALLBACK_RE.match(v)
+                else:
+                    ok = PLUGIN_RE.match(v)
+                if not ok:
+                    err(f'{pw}: openmwCfg.{k} {v!r} ungültig')
+        if (cfg.get('data') or [None])[0] != GAME_DATA or cfg.get('data', []).count(GAME_DATA) != 1:
+            err(f'{pw}: openmwCfg.data muss mit {GAME_DATA!r} beginnen (genau einmal)')
+        settings = p.get('settings')
+        if not isinstance(settings, dict):
+            err(f'{pw}: settings fehlt')
+            settings = {}
+        keys = set()
+        for sec, kv in settings.items():
+            for k, v in (kv if isinstance(kv, dict) else {}).items():
+                keys.add((sec, k))
+                if k not in OPENMW_SETTINGS.get(sec, set()):
+                    err(f'{pw}: [{sec}] {k} steht nicht in der Liste, die die App ändern darf (OPENMW_SETTINGS)')
+                if not isinstance(v, str) or not SETTING_VALUE_RE.match(v):
+                    err(f'{pw}: [{sec}] {k} = {v!r} ungültig')
+        keysets[p.get('id')] = keys
+        for m in p.get('mods', []):
+            if m not in mod_ids:
+                err(f'{pw}: Mod {m!r} fehlt in games/{stem}.json mods')
+        limit = settings.get('Video', {}).get('framerate limit')
+        if not isinstance(p.get('frameLimit'), int) or (limit is not None and str(p['frameLimit']) != limit):
+            err(f'{pw}: frameLimit fehlt oder passt nicht zu [Video] framerate limit')
+        if p.get('displayHz') not in DISPLAY_HZ:
+            err(f"{pw}: displayHz {p.get('displayHz')!r} nicht in {sorted(DISPLAY_HZ)}")
+        if (p.get('ayn') or {}).get('fanModeValue') not in FAN_MODES:
+            err(f"{pw}: ayn.fanModeValue {(p.get('ayn') or {}).get('fanModeValue')!r} nicht in {FAN_MODES} (Lüfter nie aus)")
+        ct = p.get('clusterTune') or {}
+        for k, hi in CPU_MAX_GHZ.get(r.get('device'), {}).items():
+            v = ct.get(k)
+            if v is not None and (not isinstance(v, (int, float)) or not 0.3 <= v <= hi):
+                err(f'{pw}: clusterTune.{k} {v!r} über der Werkseinstellung {hi} GHz (nie übertakten)')
+    # Jedes Profil nennt dieselben Schlüssel – sonst bliebe beim Wechsel ein Wert des vorigen Profils stehen.
+    first = next(iter(keysets.values()), set())
+    for pid, keys in keysets.items():
+        if keys != first:
+            diff = sorted(f'[{a}] {b}' for a, b in keys ^ first)
+            err(f"{w}/{pid}: settings nennt andere Schlüssel als {profiles[0].get('id')}: {', '.join(diff[:5])}")
 
 
 def validate(db):
@@ -118,12 +237,15 @@ def validate(db):
         for r in runs:
             if not isinstance(r.get('fps', {}).get('avg'), (int, float)) and r.get('verdict') != 'broken':
                 err(f'setup/runs/{gid}.json: Messung ohne fps.avg')
+    for stem, r in s['recipes'].items():
+        _validate_recipe(stem, r, db, s, err)
     return errors
 
 
 def bundle():
     s = load()
     return {'devices': s['devices'], 'apps': s['apps'], 'policy': s['policy'], 'runs': s['runs'], 'learned': s['learned'],
+            'recipes': s['recipes'],
             'selftest': {k: {'at': v.get('at'), 'appVersion': v.get('appVersion')} for k, v in s['selftest'].items()}}
 
 

@@ -429,8 +429,164 @@ function setupBar(g, w) {
   const b = suBestRun(g, w);
   const s = suSessions()[g.id + '|' + w.key];
   const text = b ? `Auf dem ${esc(suProfile()?.name || 'Gerät')} gemessen: Ø ${b.fps.avg} FPS${b.fps.low1 ? `, 1 %-Low ${b.fps.low1}` : ''}` : s?.rounds?.length ? 'Einrichtung begonnen' : 'Noch nicht auf dem Gerät gemessen';
-  return `<div class="su-bar"><a class="btn primary" href="${suHref(g, w)}">${icon('play')}${s?.done ? 'Einrichtung ansehen' : s?.rounds?.length ? 'Weiter einrichten' : 'Einrichten'}</a><span class="faint">${text}</span></div>`;
+  return `<div class="su-bar"><a class="btn primary" href="${suHref(g, w)}">${icon('play')}${s?.done ? 'Einrichtung ansehen' : s?.rounds?.length ? 'Weiter einrichten' : 'Einrichten'}</a><span class="faint">${text}</span></div>`
+    + suProfPanel(g, w);
 }
+
+/* ---------- Profil-Schalter vor dem Start (Rezept data/setup/recipes/<spiel>.json, GameProfile.kt) ----------
+   Zum Testen am Spielweg: Profil wählen, Bereit-Prüfung, „Spielen“ = Profil anwenden (Sicherung, Dateien, 120 Hz,
+   Lüfter) und das Spiel oben starten. ClusterTune prüft Atlas nur – den Takt setzt es nie. */
+const suProf = {};   // gid → {state, at, busy, error, applying, confirm}
+const suRecipe = (g, w) => { const r = DB.setup.recipes?.[g.id]; return r && w.type === 'route' && w.r?.id === r.route ? r : null; };
+const suProfPick = (g, r) => {
+  const ids = r.profiles.map((p) => p.id);
+  const mine = store.get('profileChoice', {})[g.id], marker = suProf[g.id]?.state?.marker?.profile;
+  return [mine, marker, 'ausgewogen', ids[0]].find((x) => ids.includes(x));
+};
+const suGHz = (khz) => (khz / 1e6).toLocaleString('de-DE', { maximumFractionDigits: 2 });
+function suProfShort(p) {
+  const h = p.measured?.estimatedHours;
+  const fan = p.ayn?.fanModeValue === 1 ? 'leise' : 'Lüfter hörbar';
+  return [`${p.frameLimit} FPS`, p.settings?.Shadows?.['enable shadows'] === 'true' ? 'Schatten' : '', h ? `~${String(Math.round(h * 2) / 2).replace('.', ',')} h Akku` : 'am Netzteil', fan].filter(Boolean).join(' · ');
+}
+/* Bereit-Prüfung: [{state: ok|auto|warn|miss|info, text, block}] – block = Atlas kann das Profil so nicht anwenden. */
+function suProfChecks(r, p, st) {
+  const out = [], add = (state, text, block = false) => out.push({ state, text, block });
+  if (!st.installed) add('miss', 'OpenMW-DS ist nicht installiert.', true);
+  const sh = st.shizuku?.granted;
+  if (!sh) add('miss', st.shizuku?.running ? 'Shizuku läuft, aber Atlas ist nicht freigegeben – in Shizuku Atlas erlauben.' : 'Shizuku läuft nicht – in Shizuku „Starten“ tippen (nach jedem Neustart nötig).', true);
+  if (st.running) add('miss', 'OpenMW-DS läuft noch – erst im Spiel beenden (es schreibt beim Beenden seine Einstellungen zurück).', true);
+  // Anzeige
+  const peak = parseFloat(st.refresh?.peak?.value), min = parseFloat(st.refresh?.min?.value), want = p.displayHz || 120;
+  const hzOk = (min >= want - 1 && peak >= want - 1) || (isNaN(min) && st.display?.hz >= want - 1);
+  if (hzOk) add('ok', `Anzeige ${want} Hz`);
+  else add(sh ? 'auto' : 'warn', `Anzeige noch ${Math.round(st.display?.hz || min || 60)} Hz – ${sh ? `Atlas stellt beim Spielen auf ${want} Hz` : 'Kachel „Bildwiederholrate“ in den Schnelleinstellungen antippen'}.`);
+  // ClusterTune (nur prüfen)
+  const ct = p.clusterTune || {};
+  const cpu = Object.fromEntries((st.cpu || []).map((c) => [c.policy, c]));
+  const want7 = ct.c7GHz, cur7 = cpu[7]?.maxKHz, cur3 = cpu[3]?.maxKHz;
+  if (want7 && cur7) {
+    const near = (khz, ghz) => khz && Math.abs(khz / 1e6 - ghz) <= 0.03;
+    const ok = near(cur7, want7) && (!ct.c3GHz || !cur3 || near(cur3, ct.c3GHz)) && (!ct.c0GHz || !cpu[0]?.maxKHz || near(cpu[0].maxKHz, ct.c0GHz));
+    const stock = cpu[7]?.hwMaxKHz && Math.abs(cur7 - cpu[7].hwMaxKHz) < 20000;
+    add(ok ? 'ok' : 'warn', ok ? `ClusterTune ${ct.profile?.replace(' Underclock', '') || ''} (${suGHz(cur7)} GHz)`
+      : `Takt jetzt ${stock ? 'Stock' : 'anders'} (${suGHz(cur7)} GHz) – in ClusterTune „${ct.profile}“ wählen. Ist dort die Automatik für OpenMW-DS eingerichtet, schaltet sie beim Start selbst um.`);
+  } else if (want7) add('info', 'Takt nicht lesbar – ClusterTune bitte selbst prüfen.');
+  // Lüfter
+  const fanWant = p.ayn?.fanModeValue, fanNow = st.fan?.mode;
+  const fanName = (m) => ({ 1: 'Quiet', 4: 'Smart', 5: 'Sports', 0: 'Aus' }[m] || `Stufe ${m}`);
+  if (fanWant) {
+    if (fanNow === fanWant) add('ok', `Lüfter ${fanName(fanWant)}`);
+    else add(sh ? 'auto' : 'warn', `Lüfter ${fanNow !== undefined ? `steht auf ${fanName(fanNow)}` : 'unbekannt'} – ${sh ? `Atlas stellt beim Spielen auf ${fanName(fanWant)}` : `unteres AYN-Menü → Lüfter → ${fanName(fanWant)}`}.`);
+  }
+  // Dateien und Mods
+  const f = st.files;
+  if (f?.problem) add('miss', f.problem, true);
+  else if (f && !f.found) add('miss', 'Konfiguration von OpenMW-DS fehlt – OpenMW-DS einmal starten.', true);
+  else if (f) {
+    if (f.gameDataOk === false) add('miss', `Spieldaten nicht gefunden (Morrowind.esm in ${f.gameData}).`, true);
+    const now = r.profiles.find((x) => x.id === f.matches);
+    add(f.matches === p.id ? 'ok' : 'auto', f.matches === p.id ? `Profil-Dateien ${p.name}` : `Dateien stehen auf ${now ? now.name : 'eigenen Einstellungen'} – Atlas stellt beim Spielen auf ${p.name} um (vorher Sicherung).`);
+  }
+  const miss = st.missingMods?.[p.id];
+  if (miss?.length) add('miss', `Mod fehlt: ${miss.slice(0, 4).map((x) => x.replace(/^Mods\//, '')).join(', ')}${miss.length > 4 ? ` und ${miss.length - 4} weitere` : ''}`, true);
+  else if (miss) add('ok', `Alle ${(p.openmwCfg?.data || []).length - 1} Mod-Ordner da`);
+  if (st.problems?.[p.id]) add('miss', `Profil abgelehnt: ${st.problems[p.id]}`, true);
+  // Netzteil / Akku
+  const pw = st.power || {};
+  if (pw.plugged !== undefined) {
+    const where = pw.plugged ? 'Am Netzteil' : `Am Akku${pw.level != null ? ` (${pw.level} %)` : ''}`;
+    add('info', p.id === 'akku' && pw.plugged ? `${where} – das Akku-Profil spart hier nichts.` : p.id === 'qualitaet' && !pw.plugged ? `${where} – Qualität braucht rund 6–7 W.` : where);
+  }
+  return out;
+}
+function suProfBody(g, r) {
+  const ps = suProf[g.id] || {};
+  const pick = suProfPick(g, r), p = r.profiles.find((x) => x.id === pick);
+  const st = ps.state;
+  const btns = r.profiles.map((x) => `<button class="su-prof-btn" data-su="prof-pick" data-g="${esc(g.id)}" data-p="${esc(x.id)}" aria-pressed="${x.id === pick}">
+      <b>${esc(x.name)}</b><span>${esc(suProfShort(x))}</span></button>`).join('');
+  let checks = '';
+  if (!native.available) checks = '<p class="faint">Umschalten kann nur die Atlas-App auf dem Thor.</p>';
+  else if (ps.error) checks = `<p class="warn">${esc(ps.error)}</p>`;
+  else if (!st) checks = '<p class="faint">Prüfe …</p>';
+  else {
+    const list = suProfChecks(r, p, st);
+    const ico = { ok: 'check', auto: 'wrench', warn: 'alert', miss: 'alert', info: 'info' };
+    checks = `<ul class="su-prof-checks">${list.map((c) => `<li class="${c.state}">${icon(ico[c.state])}<span>${esc(c.text)}</span></li>`).join('')}</ul>`;
+    if (!st.shizuku?.granted) checks += `<div class="row"><button class="btn" data-su="shizuku" data-a="${st.shizuku?.running ? 'request' : 'open'}">${icon('wrench')}${st.shizuku?.running ? 'Atlas in Shizuku freigeben' : 'Shizuku öffnen'}</button></div>`;
+    const block = list.filter((c) => c.block);
+    if (ps.confirm) {
+      checks += `<div class="su-prof-confirm"><p><b>Trotzdem starten?</b> ${esc(block.map((c) => c.text).join(' '))} Atlas ändert dann nichts und öffnet nur OpenMW-DS.</p>
+        <div class="row"><button class="btn primary" data-su="prof-force" data-g="${esc(g.id)}">${icon('play')}Ohne Profil starten</button><button class="btn" data-su="prof-cancel" data-g="${esc(g.id)}">Abbrechen</button></div></div>`;
+    }
+    if (st.marker?.profile) {
+      const m = r.profiles.find((x) => x.id === st.marker.profile);
+      checks += `<p class="faint">Zuletzt angewendet: ${esc(m?.name || st.marker.profile)}, ${esc(new Date(st.marker.at).toLocaleString('de-DE', { dateStyle: 'short', timeStyle: 'short' }))}${st.marker.backup ? ` · Sicherung in ${esc(st.marker.backup.replace(/^.*\/OpenMW-DS\//, 'OpenMW-DS/'))}` : ''}</p>`;
+    }
+  }
+  const busy = ps.busy || ps.applying;
+  return `<h4>${icon('gamepad')}Profil vor dem Start <span class="tag">Test</span></h4>
+    <div class="su-prof-btns">${btns}</div>
+    ${p?.goal ? `<p class="faint">${esc(p.goal)}</p>` : ''}
+    ${checks}
+    ${native.available ? `<div class="row"><button class="btn primary" data-su="prof-play" data-g="${esc(g.id)}"${busy || !st ? ' disabled' : ''}>${icon('play')}${ps.applying ? 'Stelle ein …' : 'Spielen'}</button>
+      <button class="btn" data-su="prof-check" data-g="${esc(g.id)}"${busy ? ' disabled' : ''}>Neu prüfen</button></div>` : ''}`;
+}
+function suProfPanel(g, w) {
+  const r = suRecipe(g, w);
+  if (!r || (typeof dualRole === 'function' && dualRole() === 'companion')) return '';
+  const ps = suProf[g.id];
+  if (native.available && !ps?.busy && (!ps || Date.now() - (ps.at || 0) > 30e3)) setTimeout(() => suProfLoad(g.id), 0);
+  return `<div class="su-prof" id="su-prof-${esc(g.id)}">${suProfBody(g, r)}</div>`;
+}
+function suProfDraw(gid) {
+  const el = document.getElementById('su-prof-' + gid), g = DB.byId.get(gid), r = DB.setup.recipes?.[gid];
+  if (!el || !g || !r) return;
+  const focus = document.activeElement && el.contains(document.activeElement) ? document.activeElement.dataset : null;
+  el.innerHTML = suProfBody(g, r);
+  if (focus) el.querySelector(`[data-su="${focus.su}"]${focus.p ? `[data-p="${focus.p}"]` : ''}`)?.focus({ preventScroll: true });
+}
+async function suProfLoad(gid) {
+  const r = DB.setup.recipes?.[gid];
+  if (!r || !native.available) return;
+  const ps = (suProf[gid] ||= {});
+  if (ps.busy) return;
+  ps.busy = true; ps.at = Date.now(); suProfDraw(gid);
+  try {
+    ps.state = await native.call('profileState', { package: r.app.package, profiles: r.profiles }, 40000);
+    ps.error = null;
+  } catch (e) {
+    ps.error = /Unbekannte Funktion/.test(e.message) ? 'Diese Atlas-App kann noch keine Profile – neuere App nötig.' : e.message;
+  }
+  ps.busy = false; ps.at = Date.now(); suProfDraw(gid);
+}
+async function suProfPlay(gid, force) {
+  const r = DB.setup.recipes?.[gid], ps = suProf[gid];
+  if (!r || !ps?.state) return;
+  const p = r.profiles.find((x) => x.id === suProfPick(DB.byId.get(gid), r));
+  const block = suProfChecks(r, p, ps.state).filter((c) => c.block);
+  if (block.length && !force) { ps.confirm = true; suProfDraw(gid); return; }
+  ps.confirm = false;
+  if (!force) {   // „Ohne Profil starten“ ändert nichts
+    ps.applying = true; suProfDraw(gid);
+    try {
+      const res = await native.call('profileApply', { package: r.app.package, profile: p }, 60000);
+      const what = [res.changed?.length ? res.changed.join(' + ') : 'Dateien schon passend', res.hz ? `${res.hz} Hz` : '', res.fan ? `Lüfter ${res.fan.name}` : '',
+        res.switchedOff?.length ? `${res.switchedOff.length} Plugins ausgeschaltet` : ''].filter(Boolean).join(', ');
+      toast(`${esc(p.name)} eingestellt: ${esc(what)}${res.backup ? ' · Sicherung angelegt' : ''}`);
+    } catch (e) {
+      ps.applying = false; ps.error = null; suProfDraw(gid);
+      toast(`Profil nicht angewendet: ${esc(e.message)}`, 10000);
+      return;
+    }
+    ps.applying = false;
+  }
+  native.call('launch', { package: r.app.package }).catch((e) => toast(esc(e.message)));
+  ps.at = 0;   // beim Zurückkommen neu prüfen
+  setTimeout(() => suProfLoad(gid), 1500);
+}
+native.on('resume', () => { for (const gid of Object.keys(suProf)) if (document.getElementById('su-prof-' + gid)) suProfLoad(gid); });
 
 /* ---------- Info: Atlas-App, Shizuku, Selbsttest ---------- */
 const SU_APK = () => `https://github.com/${DB.meta.repo}/releases/latest/download/handheld-atlas.apk`;
@@ -659,7 +815,11 @@ document.addEventListener('click', (e) => {
   } else if (act === 'reddit-login') {
     native.call('redditLogin').catch((err) => toast(esc(err.message)));
   } else if (act === 'shizuku') {
-    native.call('shizuku', { action: t.dataset.a }).then((st) => { if (su.info) su.info.shizuku = st; suRender(); }).catch((err) => toast(esc(err.message)));
+    native.call('shizuku', { action: t.dataset.a }).then((st) => {
+      if (su.info) su.info.shizuku = st;
+      suRender();
+      for (const gid of Object.keys(suProf)) if (document.getElementById('su-prof-' + gid)) suProfLoad(gid);
+    }).catch((err) => toast(esc(err.message)));
   } else if (act === 'second') {
     native.call('second', { open: t.dataset.open === '1' }).then(() => suLoadInfo()).catch((err) => toast(esc(err.message)));
   } else if (act === 'confirm-device') {
@@ -678,6 +838,17 @@ document.addEventListener('click', (e) => {
     }).catch((err) => toast(esc(err.message))).finally(() => { delete su.busy.selftest; suRender(); });
   } else if (act === 'report') {
     suReport(true);
+  } else if (act === 'prof-pick') {
+    store.set('profileChoice', { ...store.get('profileChoice', {}), [t.dataset.g]: t.dataset.p });
+    if (suProf[t.dataset.g]) suProf[t.dataset.g].confirm = false;
+    suProfDraw(t.dataset.g);
+  } else if (act === 'prof-check') {
+    suProfLoad(t.dataset.g);
+  } else if (act === 'prof-play' || act === 'prof-force') {
+    suProfPlay(t.dataset.g, act === 'prof-force');
+  } else if (act === 'prof-cancel') {
+    if (suProf[t.dataset.g]) suProf[t.dataset.g].confirm = false;
+    suProfDraw(t.dataset.g);
   } else if (ctx) {
     const { g, w, s } = ctx;
     const comps = suComponents(g, w);

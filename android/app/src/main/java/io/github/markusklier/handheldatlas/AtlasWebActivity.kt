@@ -80,7 +80,7 @@ abstract class AtlasWebActivity : Activity() {
     private fun query(): String = "app=${BuildConfig.VERSION_CODE}" + if (role == Screens.COMPANION) "&screen=companion" else ""
 
     private fun isAtlas(u: Uri): Boolean =
-        u.scheme == "https" && u.host == Uri.parse(BuildConfig.WEB_URL).host && (u.path ?: "").startsWith(Uri.parse(BuildConfig.WEB_URL).path ?: "/")
+        u.scheme == Uri.parse(BuildConfig.WEB_URL).scheme && u.authority == Uri.parse(BuildConfig.WEB_URL).authority && (u.path ?: "").startsWith(Uri.parse(BuildConfig.WEB_URL).path ?: "/")
 
     fun openExternal(u: Uri) {
         try {

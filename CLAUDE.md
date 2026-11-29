@@ -24,7 +24,7 @@ data/watch.json        Suchanfragen/Feeds des Watchers – darfst du erweitern
 app/                   die Web-App (lädt dist/data.json)
 app/setup.js           Setup-Assistent in der Oberfläche (Einrichten, Messfahrt, Feintuning, zwei Bildschirme) – docs/SETUP.md
 android/               Atlas-App (Kotlin, WebView + native Brücke); die Action „Android-App“ baut und veröffentlicht die APK
-data/setup/            Setup-Daten: devices, apps (handverlesen!), policy, runs/<spiel>.json (Messfahrten), selftest, learned
+data/setup/            Setup-Daten: devices, apps (handverlesen!), policy, runs/<spiel>.json (Messfahrten), selftest, learned, recipes/<spiel>.json (Profile aus der Werkstatt)
 scripts/atlas.py       validate | build | stats | format | repair | check | merge | split
 scripts/watch.py       Watcher (läuft täglich als GitHub Action)
 scripts/covers.py      Cover + Originalscreenshots aus libretro-thumbnails

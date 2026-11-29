@@ -93,6 +93,9 @@ class Bridge(private val act: AtlasWebActivity) : WebViewCompat.WebMessageListen
         "measureState" -> JSONObject().put("running", MeasureService.running).put("live", MeasureService.live ?: JSONObject.NULL)
             .put("last", MeasureService.last(act) ?: JSONObject.NULL)
         "selftest" -> SelfTest.run(act)
+        // Profile switch (OpenMW-DS): read state for the ready check / back up and apply one recipe profile (GameProfile.kt)
+        "profileState" -> GameProfile.state(act, p)
+        "profileApply" -> GameProfile.apply(p)
         "redditFetch" -> RedditFetcher.fetch(act, p.getString("url"))
         "redditLogin" -> { act.runOnUiThread { act.startActivity(Intent(act, RedditLoginActivity::class.java)) }; true }
         "redditState" -> JSONObject().put("loggedIn", RedditFetcher.loggedIn())
