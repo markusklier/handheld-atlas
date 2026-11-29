@@ -283,9 +283,201 @@
       "release": [
         "pc"
       ]
+    },
+    {
+      "id": "mw-met",
+      "name": "Morrowind Enhanced Textures",
+      "category": "graphics",
+      "url": "https://www.nexusmods.com/morrowind/mods/46221",
+      "edition": "Original-PC-Dateien mit OpenMW",
+      "description": "Hochauflösende, originalgetreue Texturen für das ganze Spiel. In der Werkstatt auf dem Thor kein messbarer Ruckel-Preis (Profile Ausgewogen/Qualität).",
+      "verification": "ai-unverified",
+      "release": [
+        "pc"
+      ]
+    },
+    {
+      "id": "mw-met-normal-maps",
+      "name": "Morrowind Enhanced Textures – Normal Mapped",
+      "category": "graphics",
+      "url": "https://www.nexusmods.com/morrowind/mods/52567",
+      "edition": "Original-PC-Dateien mit OpenMW",
+      "description": "Normal Maps für MET, Project Atlas und Tamriel_Data; braucht Shader-Licht in OpenMW. In der Werkstatt ohne messbaren Preis.",
+      "verification": "ai-unverified",
+      "release": [
+        "pc"
+      ]
+    },
+    {
+      "id": "mw-glow-in-the-dahrk",
+      "name": "Glow in the Dahrk",
+      "category": "graphics",
+      "url": "https://www.nexusmods.com/morrowind/mods/45886",
+      "edition": "Original-PC-Dateien mit OpenMW",
+      "description": "Fenster leuchten nachts, Tageslicht fällt durch Fenster in Innenräume. Mit Project-Atlas-Patch.",
+      "verification": "ai-unverified",
+      "release": [
+        "pc"
+      ]
+    },
+    {
+      "id": "mw-ilfas",
+      "name": "Improved Lights for All Shaders",
+      "category": "graphics",
+      "url": "https://www.nexusmods.com/morrowind/mods/51463",
+      "edition": "Original-PC-Dateien mit OpenMW",
+      "description": "Lichtquellen für OpenMWs Shader-Licht neu abgestimmt (OpenMW: clamp lighting = false), dazu Rauch- und Dampf-Effekte.",
+      "verification": "ai-unverified",
+      "release": [
+        "pc"
+      ]
+    },
+    {
+      "id": "mw-skies-iv",
+      "name": "Skies .IV",
+      "category": "graphics",
+      "url": "https://www.nexusmods.com/morrowind/mods/43311",
+      "edition": "Original-PC-Dateien mit OpenMW",
+      "description": "Neue Himmel und Wolken für alle Wetterlagen, nah am Original.",
+      "verification": "ai-unverified",
+      "release": [
+        "pc"
+      ]
+    },
+    {
+      "id": "mw-distant-seafloor",
+      "name": "Distant Seafloor",
+      "category": "graphics",
+      "url": "https://www.nexusmods.com/morrowind/mods/50796",
+      "edition": "Original-PC-Dateien mit OpenMW",
+      "description": "Meeresboden bis zum Horizont statt leerem Wasser. Ladereihenfolge: distant_seafloor_2.00.esm vor Bloodmoon.esm, sonst Meldungsfenster im Spiel.",
+      "verification": "ai-unverified",
+      "release": [
+        "pc"
+      ]
+    },
+    {
+      "id": "mw-distant-fixes",
+      "name": "Distant Fixes: Lua Edition",
+      "category": "fixes",
+      "url": "https://modding-openmw.com/mods/distant-fixes-lua-edition/",
+      "edition": "Original-PC-Dateien mit OpenMW",
+      "description": "Behebt Fehler der fernen Landschaft und Objekte in OpenMW (OpenMW-Lua).",
+      "verification": "ai-unverified",
+      "release": [
+        "pc"
+      ]
+    },
+    {
+      "id": "mw-remiros-groundcover",
+      "name": "Remiros' Groundcover",
+      "category": "graphics",
+      "url": "https://www.nexusmods.com/morrowind/mods/46733",
+      "edition": "Original-PC-Dateien mit OpenMW",
+      "description": "Gras für OpenMW (groundcover=), mit Plugins für Tamriel Rebuilt. Auf dem Thor in dichter Wildnis etwas mehr kurze Ruckler, kaum Watt.",
+      "verification": "ai-unverified",
+      "release": [
+        "pc"
+      ]
+    },
+    {
+      "id": "mw-tamriel-rebuilt",
+      "name": "Tamriel Rebuilt",
+      "category": "content",
+      "url": "https://www.nexusmods.com/morrowind/mods/42145",
+      "edition": "Original-PC-Dateien mit OpenMW",
+      "description": "Baut das Festland von Morrowind mit eigenen Städten und Questlinien; braucht Tamriel_Data (https://www.nexusmods.com/morrowind/mods/44537). Laut OpenMW-DS-README kompatibel; in der Werkstatt auf Vvardenfell ohne messbaren Preis, Festland 57–60 FPS.",
+      "verification": "ai-unverified",
+      "release": [
+        "pc"
+      ]
+    },
+    {
+      "id": "mw-true-lights-and-darkness",
+      "name": "True Lights and Darkness",
+      "category": "graphics",
+      "url": "https://www.nexusmods.com/morrowind/mods/39605",
+      "edition": "Original-PC-Dateien mit OpenMW",
+      "description": "Größerer Lichtschein, dunkle Innenräume ohne Lichtquelle, Tageslicht durch Fenster; zuletzt laden (AMBI). Wirkt nur auf Original-Innenräume, nicht auf Tamriel Rebuilt.",
+      "verification": "ai-unverified",
+      "release": [
+        "pc"
+      ]
+    },
+    {
+      "id": "mw-leave-the-lights-off",
+      "name": "(OpenMW) Leave The Lights Off",
+      "category": "graphics",
+      "url": "https://www.nexusmods.com/morrowind/mods/57510",
+      "edition": "Original-PC-Dateien mit OpenMW",
+      "description": "Laternen und Fackeln draußen brennen nur nachts (OpenMW-Lua).",
+      "verification": "ai-unverified",
+      "release": [
+        "pc"
+      ]
+    },
+    {
+      "id": "mw-new-starfields",
+      "name": "New Starfields",
+      "category": "graphics",
+      "url": "https://www.nexusmods.com/morrowind/mods/43246",
+      "edition": "Original-PC-Dateien mit OpenMW",
+      "description": "Neuer hochauflösender Sternenhimmel in mehreren Varianten und Deckkräften.",
+      "verification": "ai-unverified",
+      "release": [
+        "pc"
+      ]
+    },
+    {
+      "id": "mw-dying-worlds",
+      "name": "Dying Worlds – moons retexture",
+      "category": "graphics",
+      "url": "https://www.nexusmods.com/morrowind/mods/43023",
+      "edition": "Original-PC-Dateien mit OpenMW",
+      "description": "Masser und Secunda als sterbende Welten. Altes RAR-Archiv (entpacken z. B. mit unar).",
+      "verification": "ai-unverified",
+      "release": [
+        "pc"
+      ]
+    },
+    {
+      "id": "mw-better-waterfalls",
+      "name": "Better Waterfalls",
+      "category": "graphics",
+      "url": "https://www.nexusmods.com/morrowind/mods/45424",
+      "edition": "Original-PC-Dateien mit OpenMW",
+      "description": "Neue Wasserfall-Effekte und -Texturen, mit Teil für Tamriel Rebuilt.",
+      "verification": "ai-unverified",
+      "release": [
+        "pc"
+      ]
+    },
+    {
+      "id": "mw-mist-retexture",
+      "name": "Remiros' Minor Retextures – Mist Retexture",
+      "category": "graphics",
+      "url": "https://www.nexusmods.com/morrowind/mods/44322",
+      "edition": "Original-PC-Dateien mit OpenMW",
+      "description": "Schönerer Nebel in Ahnengräbern.",
+      "verification": "ai-unverified",
+      "release": [
+        "pc"
+      ]
+    },
+    {
+      "id": "mw-meteors",
+      "name": "Meteors",
+      "category": "graphics",
+      "url": "https://modding-openmw.com/mods/meteors/",
+      "edition": "Original-PC-Dateien mit OpenMW",
+      "description": "Nachts gelegentliche Sternschnuppen und Meteorschauer (altes Skript-Plugin, laut Modding-OpenMW voll lauffähig).",
+      "verification": "ai-unverified",
+      "release": [
+        "pc"
+      ]
     }
   ],
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-11-28",
   "wikidata": "Q718448",
   "wikipedia": "https://en.wikipedia.org/wiki/The_Elder_Scrolls_III%3A_Morrowind",
   "website": "https://elderscrolls.bethesda.net/morrowind/",
