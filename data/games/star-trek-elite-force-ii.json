@@ -1,0 +1,83 @@
+{
+  "id": "star-trek-elite-force-ii",
+  "title": "Star Trek: Elite Force II",
+  "franchise": "Star Trek: Elite Force",
+  "platforms": [
+    "PC",
+    "Macintosh"
+  ],
+  "genre": "Ego-Shooter",
+  "summary": "Ritual-Shooter von 2003 (id Tech 3); ein nativer Android-Port mit eigenem Vulkan-Renderer nutzt die eigenen Retail-Daten.",
+  "versions": [
+    {
+      "id": "pc",
+      "name": "PC (2003)",
+      "type": "original",
+      "platforms": [
+        "PC"
+      ],
+      "year": 2003
+    },
+    {
+      "id": "macintosh",
+      "name": "Macintosh (2004)",
+      "type": "port",
+      "platforms": [
+        "Macintosh"
+      ],
+      "year": 2004
+    }
+  ],
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/imjustadudegamer/Provenance-Elite-Force-II-decomp-Android-linux/HEAD/docs/img/gameplay-720p.png",
+          "caption": "Spielszene auf Android mit Touch-Steuerung",
+          "source": "https://github.com/imjustadudegamer/Provenance-Elite-Force-II-decomp-Android-linux",
+          "credit": "Provenance: Elite Force II",
+          "check": "source-verified"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/imjustadudegamer/Provenance-Elite-Force-II-decomp-Android-linux"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-11-30",
+      "id": "provenance-ef2",
+      "name": "Provenance: Elite Force II",
+      "release": "pc",
+      "kind": "source-port",
+      "edition": "Retail-Fassung (PC)",
+      "runtime": "id Tech 3 / OpenMoHAA-Abkömmling, eigener Vulkan-Renderer (GLES 3.2 wählbar)",
+      "projects": [
+        "provenance-ef2"
+      ],
+      "features": [
+        "native-arm",
+        "touch",
+        "controller",
+        "widescreen"
+      ],
+      "requires": [
+        "Eigene Retail-Daten von Elite Force II (.pk3-Pakete und Spiel-DLL)",
+        "Android 8.0+ (arm64)"
+      ],
+      "benefit": "Touch- und volle Gamepad-Steuerung, Breitbild, LAN-Mehrspieler ohne Server.",
+      "caveat": "Laut Autor noch nicht vollständig durchgespielt; einzelne Effekte weichen noch ab.",
+      "effort": "guided"
+    }
+  ],
+  "updatedAt": "2026-11-30"
+}

@@ -1,0 +1,87 @@
+{
+  "id": "animal-crossing",
+  "title": "Animal Crossing",
+  "franchise": "Animal Crossing",
+  "platforms": [
+    "Nintendo 64",
+    "Nintendo GameCube"
+  ],
+  "genre": "Lebenssimulation",
+  "summary": "Der Serienstart (Dōbutsu no Mori); die japanische GameCube-Fassung e+ läuft dank Dekompilierung als native Android-App.",
+  "versions": [
+    {
+      "id": "nintendo-64",
+      "name": "Nintendo 64 (2001, Dōbutsu no Mori)",
+      "type": "original",
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "year": 2001,
+      "note": "Nur in Japan erschienen."
+    },
+    {
+      "id": "gamecube",
+      "name": "Nintendo GameCube (2001)",
+      "type": "port",
+      "platforms": [
+        "Nintendo GameCube"
+      ],
+      "year": 2001,
+      "note": "Japan als Dōbutsu no Mori+, 2002 als Animal Crossing in Nordamerika."
+    },
+    {
+      "id": "gamecube-e-plus",
+      "name": "Dōbutsu no Mori e+ (GameCube, 2003)",
+      "type": "rerelease",
+      "platforms": [
+        "Nintendo GameCube"
+      ],
+      "year": 2003,
+      "note": "Erweiterte japanische Neuauflage mit e-Reader-Unterstützung; Grundlage von afe-port."
+    }
+  ],
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/cailet0422/afe-port"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-11-30",
+      "id": "afe-port",
+      "name": "afe-port",
+      "release": "gamecube-e-plus",
+      "kind": "decomp",
+      "edition": "Dōbutsu no Mori e+ Rev 1 (GAEJ01), japanisch – optional koreanische Fan-Übersetzung",
+      "runtime": "Dekompilierung afe-decomp, SDL2 (OpenGL ES 3 oder Vulkan)",
+      "projects": [
+        "afe-port"
+      ],
+      "features": [
+        "native-arm",
+        "touch",
+        "controller",
+        "online"
+      ],
+      "requires": [
+        "Eigenes Disc-Abbild von Dōbutsu no Mori e+ Rev 1 (GAEJ01) als .iso/.ciso/.gcm",
+        "Android 5.0+"
+      ],
+      "benefit": "Touch-Gamepad oder Vollbild-Touchmodus, Minikarte, nahtlose Übergänge zwischen Feldern, Mehrspieler im eigenen Dorf ohne Server, optionale HD-Texturen.",
+      "caveat": "Spiel ist japanisch (Patch nur für Koreanisch). Laut Autor auf Android vor allem im Emulator getestet, auf echten Geräten noch wenig.",
+      "effort": "guided"
+    }
+  ],
+  "updatedAt": "2026-11-30"
+}

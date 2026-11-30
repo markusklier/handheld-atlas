@@ -48,8 +48,48 @@
       ]
     }
   ],
-  "routes": [],
-  "updatedAt": "2026-11-08",
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/mrOt4/babel-recomp"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-11-30",
+      "id": "babel-recomp",
+      "name": "Babel Recomp",
+      "release": "snes",
+      "kind": "recomp",
+      "edition": "SNES (USA)",
+      "runtime": "Statische Recompilation (snesrecomp) + recomp-ui",
+      "projects": [
+        "babel-recomp"
+      ],
+      "features": [
+        "native-arm",
+        "widescreen",
+        "upscaling"
+      ],
+      "requires": [
+        "Eigene Illusion-of-Gaia-ROM (USA)"
+      ],
+      "benefit": "Nativer Port mit Sprachen, MSU-1-Soundtrack, HD-Skalierung, New Game+ und RetroAchievements.",
+      "caveat": "Laut Autor baut die Android-APK, ist aber noch auf keinem Gerät getestet.",
+      "effort": "experimental"
+    }
+  ],
+  "updatedAt": "2026-11-30",
   "wikidata": "Q1658920",
   "wikipedia": "https://en.wikipedia.org/wiki/Illusion_of_Gaia",
   "genre": "role-playing video game"

@@ -4301,6 +4301,154 @@
         "url": "https://github.com/Dreamaker12313/OpenAok-HD/releases/tag/v1.7",
         "date": "2026-11-29"
       }
+    },
+    {
+      "id": "balatro-royale",
+      "name": "Balatro Royale",
+      "kind": "port",
+      "url": "https://github.com/GOLDKatastrophe/balatro-royale",
+      "repo": "GOLDKatastrophe/balatro-royale",
+      "description": "Inoffizieller Android-Launcher (LÖVE) für die eigene Steam-Kopie von Balatro: lädt das Spiel aus dem Steam-Konto, Steam-Cloud-Spielstände, Controller, optionale Mods (Lovely/Steamodded) und ein Info-Panel auf dem zweiten Bildschirm des AYN Thor.",
+      "games": [
+        "balatro"
+      ],
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "id": "wc3-android-recomp",
+      "name": "wc3_android_recomp",
+      "kind": "port",
+      "url": "https://github.com/NIK2703/WC3_AndroidRecomp",
+      "repo": "NIK2703/WC3_AndroidRecomp",
+      "description": "Statische Recompilation von Warcraft III: The Frozen Throne 1.27 (x86 → ARM64) als native Android-App; startet Reign of Chaos und Frozen Throne. Eigene Spieldaten (MPQ) nötig.",
+      "games": [
+        "warcraft-iii-reign-of-chaos"
+      ],
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "id": "forgotten-sands-recomp-android",
+      "name": "Forgotten Sands Android Recomp",
+      "kind": "port",
+      "url": "https://github.com/retrogameworld/ForgottenSandsRecomp-Android",
+      "repo": "retrogameworld/ForgottenSandsRecomp-Android",
+      "description": "Inoffizieller nativer Android-Port von Prince of Persia: Die vergessene Zeit (Xbox 360) per statischer Recompilation mit Vulkan und SDL. Eigenes Xbox-360-Disc-Abbild nötig.",
+      "games": [
+        "prince-of-persia-the-forgotten-sands"
+      ],
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "id": "provenance-ef2",
+      "name": "Provenance: Elite Force II",
+      "kind": "port",
+      "url": "https://github.com/imjustadudegamer/Provenance-Elite-Force-II-decomp-Android-linux",
+      "repo": "imjustadudegamer/Provenance-Elite-Force-II-decomp-Android-linux",
+      "description": "Nativer Android-/Linux-Port von Star Trek: Voyager – Elite Force II auf id-Tech-3-/OpenMoHAA-Basis mit eigenem Vulkan-Renderer, Touch und Gamepad. Eigene Retail-Spieldaten nötig.",
+      "games": [
+        "star-trek-elite-force-ii"
+      ],
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "id": "tmnt-port",
+      "name": "Teenage Mutant Ninja Turtles – port",
+      "kind": "port",
+      "url": "https://github.com/cheviman/tmnt-port",
+      "repo": "cheviman/tmnt-port",
+      "description": "Nativer Port des TMNT-Automaten (Konami 1989) auf Basis der Dekompilierung tmntarcade-decomp, u. a. für Android; zwei Spiele: Automatenfassung und eine Heimfassung in 16:9. Eigener MAME-ROM-Satz nötig.",
+      "games": [
+        "teenage-mutant-ninja-turtles-1989"
+      ],
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "id": "afe-port",
+      "name": "afe-port",
+      "kind": "port",
+      "url": "https://github.com/cailet0422/afe-port",
+      "repo": "cailet0422/afe-port",
+      "description": "Nativer Windows-, Linux- und Android-Port von Dōbutsu no Mori e+ (GameCube) auf Basis der Dekompilierung afe-decomp, mit Touch-Steuerung, Minikarte und Mehrspieler ohne Server. Eigenes Disc-Abbild (GAEJ01 Rev 1) nötig.",
+      "games": [
+        "animal-crossing"
+      ],
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "id": "walkthor",
+      "name": "WalkThor",
+      "kind": "launcher",
+      "url": "https://github.com/nerf-herder-29/WalkThor",
+      "repo": "nerf-herder-29/WalkThor",
+      "description": "Zwei-Bildschirm-Startbildschirm und Frontend für den AYN Thor: Spiele unten, Auswahl oben; während des Spiels zeigt der untere Bildschirm eigene Lösungen (PDF/TXT), eine gespiegelte Minikarte und Leistungswerte.",
+      "games": [],
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "id": "orbit-launcher",
+      "name": "Orbit Launcher",
+      "kind": "launcher",
+      "url": "https://github.com/cmRGIT/orbit-launcher",
+      "repo": "cmRGIT/orbit-launcher",
+      "description": "Konsolenartiger Android-Launcher für Retro-Handhelds (Retroid, AYN, Anbernic), mit Gamepad bedienbar; ROMs, Android-Spiele und Apps in einer Reihe.",
+      "games": [],
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "id": "droiddeck-thor-helper",
+      "name": "DroidDeck Thor Helper",
+      "kind": "tool",
+      "url": "https://github.com/goob472/droiddeck-thor-helper",
+      "repo": "goob472/droiddeck-thor-helper",
+      "description": "Hilfs-App für den AYN Thor, die abgestimmte DroidDeck-Einstellungen pro Spiel einspielt (ohne Root, über DroidDeck-Ordner im Dateiauswähler).",
+      "games": [],
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "id": "joey64",
+      "name": "Joey64",
+      "kind": "emulator",
+      "url": "https://github.com/JoeysRetroHandhelds/Joey64",
+      "repo": "JoeysRetroHandhelds/Joey64",
+      "description": "N64-Emulator für Android-Handhelds mit eigenem Mupen64Plus-Next-Fork: wählt Renderer, Turnip-Treiber und Einstellungen je GPU selbst, Fixes pro Spiel eingebaut; frühes Stadium.",
+      "games": [],
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "id": "locomotion-android",
+      "name": "Locomotion for Android",
+      "kind": "port",
+      "url": "https://github.com/monizb/locomotion-android",
+      "repo": "monizb/locomotion-android",
+      "description": "Inoffizieller nativer arm64-Android-Port von OpenLoco (Neuimplementierung von Chris Sawyer's Locomotion) mit Touch-Steuerung; importiert die Dateien der eigenen Steam- oder GOG-Kopie.",
+      "games": [
+        "chris-sawyers-locomotion"
+      ],
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "id": "babel-recomp",
+      "name": "Babel Recomp",
+      "kind": "port",
+      "url": "https://github.com/mrOt4/babel-recomp",
+      "repo": "mrOt4/babel-recomp",
+      "description": "Nativer Port von Illusion of Gaia (SNES, USA) per statischer Recompilation (snesrecomp) für PC, Switch, 3DS, Vita und Android, mit MSU-1, HD-Skalierung und New Game+. Eigene ROM nötig.",
+      "games": [
+        "illusion-of-gaia"
+      ],
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "id": "re6-recomp",
+      "name": "re6-recomp",
+      "kind": "port",
+      "url": "https://github.com/MithrandirTheBrave/re6-recomp",
+      "repo": "MithrandirTheBrave/re6-recomp",
+      "description": "Switch-Fassung von Resident Evil 6 nativ auf Android (ARM64-Code direkt, NVN → Vulkan), basiert auf mhrise-recomp. Eigener Switch-Dump nötig.",
+      "games": [
+        "resident-evil-6"
+      ],
+      "checkedAt": "2026-11-30"
     }
   ]
 }

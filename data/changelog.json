@@ -2,6 +2,106 @@
   "entries": [
     {
       "date": "2026-11-30",
+      "type": "route-added",
+      "by": "agent",
+      "game": "balatro",
+      "text": "Neuer Spielweg: Balatro Royale – eigene Steam-Kopie auf Android mit Steam-Cloud und Info-Panel auf dem zweiten Bildschirm (KI-Fund)",
+      "url": "https://github.com/GOLDKatastrophe/balatro-royale"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "game-added",
+      "by": "agent",
+      "game": "warcraft-iii-reign-of-chaos",
+      "text": "Neues Spiel: Warcraft III mit nativem Recompilation-Port wc3_android_recomp (experimentell, KI-Fund)",
+      "url": "https://github.com/NIK2703/WC3_AndroidRecomp"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "game-added",
+      "by": "agent",
+      "game": "prince-of-persia-the-forgotten-sands",
+      "text": "Neues Spiel: Prince of Persia: The Forgotten Sands – Xbox-360-Fassung nativ per Recompilation (KI-Fund)",
+      "url": "https://github.com/retrogameworld/ForgottenSandsRecomp-Android"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "game-added",
+      "by": "agent",
+      "game": "star-trek-elite-force-ii",
+      "text": "Neues Spiel: Star Trek: Elite Force II mit nativem Android-Port Provenance (KI-Fund)",
+      "url": "https://github.com/imjustadudegamer/Provenance-Elite-Force-II-decomp-Android-linux"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "game-added",
+      "by": "agent",
+      "game": "teenage-mutant-ninja-turtles-1989",
+      "text": "Neues Spiel: TMNT-Automat (1989) als nativer Decomp-Port, auch für Android (KI-Fund)",
+      "url": "https://github.com/cheviman/tmnt-port"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "game-added",
+      "by": "agent",
+      "game": "animal-crossing",
+      "text": "Neues Spiel: Animal Crossing (GameCube) – Dōbutsu no Mori e+ als nativer Decomp-Port afe-port (KI-Fund)",
+      "url": "https://github.com/cailet0422/afe-port"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "game-added",
+      "by": "agent",
+      "game": "chris-sawyers-locomotion",
+      "text": "Neues Spiel: Chris Sawyer's Locomotion mit nativem OpenLoco-Port für Android (KI-Fund)",
+      "url": "https://github.com/monizb/locomotion-android"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "game-added",
+      "by": "agent",
+      "game": "resident-evil-6",
+      "text": "Neues Spiel: Resident Evil 6 – Switch-Fassung nativ per re6-recomp, laut Autor 60 FPS auf dem Odin 2 (KI-Fund)",
+      "url": "https://github.com/MithrandirTheBrave/re6-recomp"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "route-added",
+      "by": "agent",
+      "game": "illusion-of-gaia",
+      "text": "Neuer Spielweg: Babel Recomp – nativer Illusion-of-Gaia-Port, Android-APK noch ungetestet (KI-Fund)",
+      "url": "https://github.com/mrOt4/babel-recomp"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "project-added",
+      "by": "agent",
+      "text": "Neue Werkzeuge für Handhelds: WalkThor (Zwei-Bildschirm-Frontend mit Lösungen und Minikarte), Orbit Launcher, DroidDeck Thor Helper, N64-Emulator Joey64 (KI-Fund)",
+      "url": "https://github.com/nerf-herder-29/WalkThor"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "screenshot-added",
+      "by": "agent",
+      "game": "castlevania-symphony-of-the-night",
+      "text": "RetroDS: 3 Dual-Screen-Bilder geprüft; fremde Castlevania-Bilder bei A Link to the Past und Super Metroid entfernt"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "screenshot-added",
+      "by": "agent",
+      "game": "age-of-empires-ii",
+      "text": "OpenAokHD: 4 Bilder geprüft und deutsch beschriftet"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "screenshot-added",
+      "by": "agent",
+      "game": "fight-night-round-3",
+      "text": "FightNight3OGX: 4 Bilder geprüft und deutsch beschriftet"
+    },
+    {
+      "date": "2026-11-30",
       "type": "route-updated",
       "game": "timesplitters-2",
       "text": "1 Community-Berichte von EmuReady für TimeSplitters 2 (Geräte mit dem Chip des AYN Thor)"

@@ -1,0 +1,92 @@
+{
+  "id": "prince-of-persia-the-forgotten-sands",
+  "title": "Prince of Persia: The Forgotten Sands",
+  "franchise": "Prince of Persia",
+  "platforms": [
+    "Xbox 360",
+    "PlayStation 3",
+    "PC"
+  ],
+  "genre": "Action-Adventure",
+  "summary": "Die Konsolenfassung von 2010 läuft per statischer Recompilation nativ auf Android – mit eigenem Xbox-360-Disc-Abbild.",
+  "versions": [
+    {
+      "id": "xbox-360",
+      "name": "Xbox 360 (2010)",
+      "type": "original",
+      "platforms": [
+        "Xbox 360"
+      ],
+      "year": 2010,
+      "note": "Grundlage des Android-Ports (Titel-ID 5553083E)."
+    },
+    {
+      "id": "playstation-3",
+      "name": "PlayStation 3 (2010)",
+      "type": "original",
+      "platforms": [
+        "PlayStation 3"
+      ],
+      "year": 2010
+    },
+    {
+      "id": "pc",
+      "name": "PC (2010)",
+      "type": "original",
+      "platforms": [
+        "PC"
+      ],
+      "year": 2010
+    }
+  ],
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "status": "active",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/retrogameworld/ForgottenSandsRecomp-Android"
+        }
+      ],
+      "reports": [],
+      "performance": [
+        {
+          "device": "AYN Odin 3",
+          "result": "60 FPS in den Levels (laut Autor)",
+          "source": "https://github.com/retrogameworld/ForgottenSandsRecomp-Android",
+          "date": "2026-11-30"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "id": "forgotten-sands-recomp-android",
+      "name": "Forgotten Sands Android Recomp",
+      "release": "xbox-360",
+      "kind": "recomp",
+      "edition": "Xbox 360 (Disc)",
+      "runtime": "Statische Recompilation, Vulkan + SDL",
+      "projects": [
+        "forgotten-sands-recomp-android"
+      ],
+      "features": [
+        "native-arm",
+        "controller"
+      ],
+      "requires": [
+        "Eigenes Disc-Abbild (.iso) der Xbox-360-Fassung",
+        "Android 11+, arm64, Vulkan-GPU ab Adreno 740 (Thor erfüllt das)",
+        "ca. 6 GB frei, bei der Einrichtung ca. 13 GB"
+      ],
+      "benefit": "Kein Emulator: läuft als normale Android-App, laut Autor 60 FPS auf dem AYN Odin 3.",
+      "caveat": "Laut Autor nur auf AYN Odin 3 und Galaxy S26 getestet; auf dem Thor (Adreno 740) ungetestet.",
+      "effort": "advanced"
+    }
+  ],
+  "updatedAt": "2026-11-30"
+}

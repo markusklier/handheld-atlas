@@ -1,0 +1,83 @@
+{
+  "id": "teenage-mutant-ninja-turtles-1989",
+  "title": "Teenage Mutant Ninja Turtles (Arcade)",
+  "franchise": "Teenage Mutant Ninja Turtles",
+  "platforms": [
+    "Arcade"
+  ],
+  "genre": "Beat ’em up",
+  "summary": "Konamis Automaten-Klassiker von 1989 als nativer Port auf Basis einer Dekompilierung – auch als Android-App mit Breitbild-Heimfassung.",
+  "versions": [
+    {
+      "id": "arcade",
+      "name": "Arcade (1989)",
+      "type": "original",
+      "platforms": [
+        "Arcade"
+      ],
+      "year": 1989
+    },
+    {
+      "id": "nes",
+      "name": "NES (1990)",
+      "type": "port",
+      "platforms": [
+        "NES"
+      ],
+      "year": 1990,
+      "note": "Als „Teenage Mutant Ninja Turtles II: The Arcade Game“ erschienen."
+    }
+  ],
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "status": "active",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/cheviman/tmnt-port/HEAD/docs/screenshots/console_four_turtles_wide.png",
+          "caption": "Vier Spieler in der 16:9-Heimfassung",
+          "source": "https://github.com/cheviman/tmnt-port",
+          "credit": "TMNT – port",
+          "check": "source-verified"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/cheviman/tmnt-port"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-11-30",
+      "id": "tmnt-port",
+      "name": "TMNT – port (tmntarcade-decomp)",
+      "release": "arcade",
+      "kind": "decomp",
+      "edition": "Arcade (MAME-Satz „tmnt“, World 4 Players)",
+      "runtime": "Dekompilierter C-Code, SDL",
+      "projects": [
+        "tmnt-port"
+      ],
+      "features": [
+        "native-arm",
+        "controller",
+        "widescreen",
+        "touch"
+      ],
+      "requires": [
+        "Eigener ROM-Satz des Automaten (MAME „tmnt“, World 4 Players)",
+        "APK wird mit dem mitgelieferten Werkzeug aus den eigenen Daten erzeugt"
+      ],
+      "benefit": "Zwei Spiele: die Automatenfassung wie im Original und eine Heimfassung in 16:9; jeder Controller ist ein Spieler.",
+      "caveat": "Die Android-APKs werden mit den eigenen Spieldaten selbst gebaut und signiert; Thor-Erfahrungen fehlen.",
+      "effort": "advanced"
+    }
+  ],
+  "updatedAt": "2026-11-30"
+}

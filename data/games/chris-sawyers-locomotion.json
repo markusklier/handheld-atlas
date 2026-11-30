@@ -1,0 +1,76 @@
+{
+  "id": "chris-sawyers-locomotion",
+  "title": "Chris Sawyer's Locomotion",
+  "franchise": "Locomotion",
+  "platforms": [
+    "PC"
+  ],
+  "genre": "Wirtschaftssimulation",
+  "summary": "Transport-Tycoon-Nachfolger von 2004; über die Neuimplementierung OpenLoco läuft er als native Android-App mit Touch-Steuerung.",
+  "versions": [
+    {
+      "id": "pc",
+      "name": "PC (2004)",
+      "type": "original",
+      "platforms": [
+        "PC"
+      ],
+      "year": 2004
+    }
+  ],
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "status": "active",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/monizb/locomotion-android/HEAD/docs/screenshots/gameplay.png",
+          "caption": "Spielszene auf einem Android-Telefon",
+          "source": "https://github.com/monizb/locomotion-android",
+          "credit": "Locomotion for Android",
+          "check": "readme"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/monizb/locomotion-android"
+        },
+        {
+          "label": "OpenLoco",
+          "url": "https://github.com/OpenLoco/OpenLoco"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-11-30",
+      "id": "locomotion-android",
+      "name": "Locomotion for Android (OpenLoco)",
+      "release": "pc",
+      "kind": "source-port",
+      "edition": "PC (Steam/GOG)",
+      "runtime": "OpenLoco v26.09, SDL 3",
+      "projects": [
+        "locomotion-android"
+      ],
+      "features": [
+        "native-arm",
+        "touch",
+        "controller"
+      ],
+      "requires": [
+        "Eigene Kopie von Chris Sawyer's Locomotion (Steam oder GOG), ca. 510 MB Spieldateien",
+        "Android 7.0+, arm64"
+      ],
+      "benefit": "Kein Emulator und kein Wine: native App, Import der Originaldateien beim ersten Start, volle Touch-Steuerung; Maus, Tastatur und Gamepad per Bluetooth.",
+      "caveat": "Inoffiziell; Bedienung mit den Thor-Tasten nicht beschrieben.",
+      "effort": "guided"
+    }
+  ],
+  "updatedAt": "2026-11-30"
+}

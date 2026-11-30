@@ -1,0 +1,111 @@
+{
+  "id": "resident-evil-6",
+  "title": "Resident Evil 6",
+  "franchise": "Resident Evil",
+  "platforms": [
+    "PlayStation 3",
+    "Xbox 360",
+    "PC"
+  ],
+  "genre": "Action, Survival-Horror",
+  "summary": "Die Switch-Fassung (2019) läuft per Recompilation nativ auf Android – laut Autor stabile 60 FPS auf dem AYN Odin 2 mit dem Chip des Thor.",
+  "versions": [
+    {
+      "id": "playstation-3",
+      "name": "PlayStation 3 (2012)",
+      "type": "original",
+      "platforms": [
+        "PlayStation 3"
+      ],
+      "year": 2012
+    },
+    {
+      "id": "xbox-360",
+      "name": "Xbox 360 (2012)",
+      "type": "original",
+      "platforms": [
+        "Xbox 360"
+      ],
+      "year": 2012
+    },
+    {
+      "id": "pc",
+      "name": "PC (2013)",
+      "type": "port",
+      "platforms": [
+        "PC"
+      ],
+      "year": 2013
+    },
+    {
+      "id": "ps4-xbox-one",
+      "name": "PlayStation 4, Xbox One (2016)",
+      "type": "rerelease",
+      "platforms": [
+        "PlayStation 4",
+        "Xbox One"
+      ],
+      "year": 2016
+    },
+    {
+      "id": "nintendo-switch",
+      "name": "Nintendo Switch (2019)",
+      "type": "port",
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "year": 2019,
+      "note": "Grundlage von re6-recomp; Update 1.0.2 bringt Bewegungszielen."
+    }
+  ],
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "status": "active",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/MithrandirTheBrave/re6-recomp"
+        }
+      ],
+      "reports": [],
+      "performance": [
+        {
+          "device": "AYN Odin 2",
+          "result": "stabile 60 FPS in 720p (laut Autor)",
+          "settings": "Qualcomm-Systemtreiber",
+          "source": "https://github.com/MithrandirTheBrave/re6-recomp",
+          "date": "2026-11-30"
+        }
+      ],
+      "checkedAt": "2026-11-30",
+      "id": "re6-recomp",
+      "name": "re6-recomp",
+      "release": "nintendo-switch",
+      "kind": "recomp",
+      "edition": "Switch 1.0.0 oder Update 1.0.2",
+      "runtime": "Nativer ARM64-Code, NVN → Vulkan (Basis: mhrise-recomp)",
+      "projects": [
+        "re6-recomp"
+      ],
+      "features": [
+        "native-arm",
+        "controller"
+      ],
+      "requires": [
+        "Eigener Dump (exefs + romfs) der Switch-Fassung, ca. 19 GB",
+        "Android 11+, arm64; auf Adreno 7xx laut Autor den Qualcomm-Systemtreiber nutzen"
+      ],
+      "benefit": "Kein CPU-Emulator: deutlich schneller als Switch-Emulation; Shader werden nach dem ersten Besuch eines Gebiets zwischengespeichert.",
+      "caveat": "Laut Autor bisher nur auf Lenovo Legion Y700 und AYN Odin 2 getestet; Turnip auf dem Odin 2 nur 43–51 FPS in schweren Szenen.",
+      "effort": "advanced"
+    }
+  ],
+  "updatedAt": "2026-11-30"
+}
