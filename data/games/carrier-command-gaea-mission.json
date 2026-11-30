@@ -1,0 +1,157 @@
+{
+  "id": "carrier-command-gaea-mission",
+  "title": "Carrier Command: Gaea Mission",
+  "franchise": "Carrier Command",
+  "platforms": [
+    "PC",
+    "Xbox 360"
+  ],
+  "genre": "Echtzeitstrategie / Action",
+  "summary": "Bohemias Neuauflage des Amiga-Klassikers: Flugzeugträger, Walrus-Panzer und Manta-Jets erobern ein Inselreich. Die Steam-Fassung (DirectX 9, 32 Bit) läuft auf Snapdragon-Handhelds über PC-Laufzeiten wie GameNative, GameHub und DroidDeck.",
+  "versions": [
+    {
+      "id": "pc",
+      "name": "PC (2012)",
+      "type": "original",
+      "year": 2012,
+      "platforms": [
+        "PC"
+      ],
+      "note": "Steam-App 65740, Enforce-Engine, DirectX 9, 32-Bit-EXE, nur Steam-DRM, kein Steam Cloud. Letzter Patch 1.07.0025 nur im Steam-Beta-Zweig.",
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/65740/"
+        },
+        {
+          "label": "PCGamingWiki",
+          "url": "https://www.pcgamingwiki.com/wiki/Carrier_Command:_Gaea_Mission"
+        },
+        {
+          "label": "ProtonDB",
+          "url": "https://www.protondb.com/app/65740"
+        }
+      ]
+    },
+    {
+      "id": "xbox-360",
+      "name": "Xbox 360 (2012)",
+      "type": "port",
+      "year": 2012,
+      "platforms": [
+        "Xbox 360"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "cc-gamenative",
+      "name": "GameNative (Steam)",
+      "release": "pc",
+      "kind": "pc-runtime",
+      "edition": "Steam (Beta 1.07.0025)",
+      "runtime": "GameNative: Proton ARM64EC, FEXCore, DXVK, Turnip",
+      "projects": [
+        "gamenative"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "controller",
+        "fps-cap",
+        "touch"
+      ],
+      "dualScreen": "Unterer Bildschirm als Trackpad (GameNative „External Display Input“), oben direkter Touch („Touch mode“).",
+      "requires": [
+        "Eigene Steam-Lizenz von Carrier Command: Gaea Mission",
+        "Steam-Anmeldung in GameNative"
+      ],
+      "benefit": "Kühlster und leisester Weg mit direkter Eingabe; unteres Trackpad steuert den Spielcursor.",
+      "caveat": "DXVK_FRAME_RATE wirkt in GameNative nicht – den eigenen FPS-Begrenzer im Schnellmenü nutzen. Für eine gleichmäßige 30er-Grenze die Anzeige auf 60 Hz stellen. Mit Box64 als 32-Bit-Emulator deutlich langsamer als mit FEXCore.",
+      "effort": "guided",
+      "status": "active",
+      "verification": "thor-tested",
+      "testedOn": [
+        "AYN Thor"
+      ],
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "id": "cc-gamehub",
+      "name": "GameHub (Steam)",
+      "release": "pc",
+      "kind": "pc-runtime",
+      "edition": "Steam (Beta 1.07.0025)",
+      "runtime": "GameHub (GameSir): Proton 11 ARM64X, FEX, DXVK, Turnip",
+      "projects": [
+        "gamehub"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "controller",
+        "fps-cap"
+      ],
+      "requires": [
+        "Eigene Steam-Lizenz",
+        "GameHub-Konto und Steam-Anmeldung"
+      ],
+      "benefit": "Gute Voreinstellungen ab Werk; mit Steam-„Offline mode“ auch ohne Netz startbar.",
+      "caveat": "Fragt beim Start eigene Server ab (in manchen Netzen gesperrt) – Offline-Modus einschalten. Keine eigenen GPU-Treiber importierbar.",
+      "effort": "easy",
+      "status": "active",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "id": "cc-droiddeck",
+      "name": "DroidDeck (Steam)",
+      "release": "pc",
+      "kind": "pc-runtime",
+      "edition": "Steam (Beta 1.07.0025)",
+      "runtime": "DroidDeck: Valves ARM64-Steam und -Proton, FEX, DXVK, DD-Turnip",
+      "projects": [
+        "droiddeck"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "controller",
+        "fps-cap",
+        "dual-screen",
+        "touch"
+      ],
+      "dualScreen": "Steam-Deck-Trackpads auf dem unteren Bildschirm (Steam Input).",
+      "requires": [
+        "Eigene Steam-Lizenz",
+        "Steam-Anmeldung in DroidDeck"
+      ],
+      "benefit": "Echter Steam-Client mit Steam Input, Beta-Zweigen und Frame-Limiter.",
+      "caveat": "Mit dem Standard-FEX-Preset sehr langsam (CPU-gebunden); FEX-Preset „Intermediate“ im Quick Access nötig. Spürbare Eingabe-Latenz, Steam-Maus und Spielcursor getrennt.",
+      "effort": "advanced",
+      "status": "active",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "checkedAt": "2026-11-30"
+    }
+  ],
+  "mods": [
+    {
+      "id": "cc-deadly-islands",
+      "name": "Deadly Islands",
+      "category": "gameplay",
+      "release": [
+        "pc"
+      ],
+      "url": "https://www.moddb.com/mods/deadlyislands",
+      "edition": "v1.40 (August 2025), braucht Patch 1.07.0025 (Steam-Beta)",
+      "description": "Umfassende Überarbeitung, im Spiel einstellbar: neue Deckwaffen, erweiterter Produktionsbildschirm, Autosave mit Timer und vor jeder Insel-Ankunft. Ordner deadlyislands in den Spielordner, Startoption -mod deadlyislands.",
+      "verification": "ai-unverified"
+    }
+  ],
+  "updatedAt": "2026-11-30"
+}

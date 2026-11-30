@@ -2,6 +2,20 @@
   "entries": [
     {
       "date": "2026-11-30",
+      "type": "verified",
+      "by": "agent",
+      "game": "carrier-command-gaea-mission",
+      "text": "GameNative auf dem AYN Thor getestet (Markus): 30 FPS gleichmäßig mit eigenem Begrenzer und 60 Hz, Turnip 27, FEX für 32 Bit, Trackpad unten, ca. 60 °C mit Lüfter Quiet"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "game-added",
+      "by": "agent",
+      "game": "carrier-command-gaea-mission",
+      "text": "Carrier Command: Gaea Mission mit drei PC-Spielwegen (GameNative, GameHub, DroidDeck) und dem Mod Deadly Islands (Werkstatt am Thor)"
+    },
+    {
+      "date": "2026-11-30",
       "type": "route-added",
       "by": "agent",
       "game": "balatro",
