@@ -12,6 +12,38 @@
       "type": "original",
       "platforms": [
         "PlayStation 2"
+      ],
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/ea97a8e1-4136-438f-b30e-b41491f5636c",
+          "device": "AYN Thor Max",
+          "emulator": "NethersX2",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "2.5x native. Remains above 30FPS.",
+          "votes": 2,
+          "date": "2026-04-05",
+          "settings": {
+            "Emulator Version": "v2.2n-4248 (Patched)",
+            "Renderer": "Vulkan (Recommended)",
+            "BIOS Region": "USA (NTSC-U)",
+            "Internal Resolution": "1",
+            "Upscale Multiplier": "2.5",
+            "Multi-threaded VU": "True",
+            "Threading Mode": "Multi-threaded (Default)",
+            "Texture Filtering": "Bilinear (PS2)",
+            "Frame Pacing": "True",
+            "EE Cycle Rate (Underclocking)": "100% (0)"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/7108de43-3b49-49a3-9af1-25adfb691a1d"
+        }
       ]
     }
   ],

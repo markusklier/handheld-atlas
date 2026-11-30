@@ -13,7 +13,199 @@
       "platforms": [
         "PC"
       ],
-      "year": 2015
+      "year": 2015,
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/b62bc012-d9df-4992-ad2d-f3e10a887e2f",
+          "device": "AYN Odin 2 Max",
+          "emulator": "GameHub",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Rating between Great and Perfect. 95% Score. This for GOG Game of the Year Edition 1.31. NOT the modern 4.04a Next Gen Update Complete Edition. You can download Game of the Year Edition from GOG as Witcher 3 GOTY Classic",
+          "votes": 3,
+          "date": "2026-01-26",
+          "settings": {
+            "Emulator Version": "5.10",
+            "Using GameHub Lite": "True",
+            "Native Rendering+": "Disabled",
+            "Game Resolution": "1280 x 720",
+            "Command Line": "-dx11",
+            "Compatibility Layer": "proton10.0-arm64x-2",
+            "Translation Parameters": "Game Preset",
+            "DInput Library": "Prefer Builtin",
+            "GPU Driver": "turnipv26_0.0_R4",
+            "Surface Format": "RGBA8"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/6627201d-d899-4bc1-bf16-2b578adb4a94",
+          "device": "AYN Thor Max",
+          "emulator": "GameNative",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "**DXVK Version 2.7.1-1-gplasync-0** 1280x720, mixture of low and medium settings. I played through all of White Orchard to the Griffin fight and the game remained stable, though with pretty wildly variable frame rate. 25",
+          "votes": 4,
+          "date": "2026-06-08",
+          "settings": {
+            "Emulator Version": "v1.0.0",
+            "Container Variant": "bionic",
+            "Wine Version": "proton-9.0-x86_64",
+            "Exec Arguments": "-dx11",
+            "Resolution (Screen Size)": "1280x720 (16:9)",
+            "Audio Driver": "pulse",
+            "Steam Type": "normal",
+            "Startup Selection": "Aggressive (Stop services on startup)",
+            "32-bit Emulator": "fex",
+            "64-bit Emulator": "fex"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/39669baa-80a9-4d28-b8b5-12ab209ba39a",
+          "device": "AYN Odin 2 Portal Pro",
+          "emulator": "GameHub",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "Not using the DX12 version. Settings on Low. Pretty steady 35 FPS in the tutorial area.",
+          "votes": 3,
+          "date": "2026-01-18",
+          "settings": {
+            "Emulator Version": "v5.10",
+            "Using GameHub Lite": "True",
+            "Native Rendering+": "Disabled",
+            "Game Resolution": "1280 x 720",
+            "Compatibility Layer": "proton10.0-arm64x-2",
+            "Translation Parameters": "Extreme",
+            "DInput Library": "Prefer Native",
+            "GPU Driver": "turnip_v26.0.0_R7",
+            "Surface Format": "RGBA8",
+            "Audio Driver": "Pulse"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/5e8f3ea5-ef21-4de2-953c-40ed37652a78",
+          "device": "AYN Odin 2 Max",
+          "emulator": "Winlator",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "Processor Affinity: Enable all 8 boxes. Shortcut Specific Settings: Advanced Executive Arguments: -dx11 will force directx 11 rendering, which has much better performance than dx12 in winlator. In Game Settings: Postproc",
+          "votes": 3,
+          "date": "2025-11-13",
+          "settings": {
+            "Winlator Fork": "cmod_bionic",
+            "Emulator Version": "13.1.1",
+            "Controller Support": "True",
+            "Wine Version": "Proton-9.0-x86_64",
+            "Turnip Driver Version ": "[KIMCHI Turnip] v26.0.0 - Revision 2|||Turnip_v26.0.0_R2.zip",
+            "Graphics Driver": "Wrapper-v2",
+            "DX Wrapper": "DXVK",
+            "DX Wrapper Config (Version, Frame Rate, Max Memory)": "2.4.1\nFrame Rate : 0\nMax Device Memory : 0",
+            "Audio Driver": "ALSA",
+            "Environment Variables": "BOX64_DYNAREC_STRONGMEM = 1\nBOX64_DYNAREC_WEAKBARRIER = 1"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/4ed4c21f-f132-4781-9810-51c6428cfd37",
+          "device": "AYN Thor Max",
+          "emulator": "GameHub",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "First time I booted the game it crashed after I tried loading my game, second time it seemed to work. I set the game to the \"Steam Deck\" preset and performance in Kaer Morhen hovered between 30 and 35 fps. It can of cour",
+          "votes": 2,
+          "date": "2026-02-05"
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/304764a7-b5b6-4d03-9cc1-6831686e6d0a",
+          "device": "Retroid Pocket 6",
+          "emulator": "GameNative",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "Runs 60FPS with LLS. Keep in mind to put every in game setting to low and turn off other graphic settings according to preferences. I also used GameNatives FSR.",
+          "votes": 0,
+          "date": "2026-09-11",
+          "settings": {
+            "Emulator Version": "v1.2.0",
+            "Container Variant": "bionic",
+            "Wine Version": "proton-11.0.-1-arm64ec-1",
+            "Exec Arguments": "-dx11",
+            "Resolution (Screen Size)": "1280x720 (16:9)",
+            "Audio Driver": "pulse",
+            "Steam Type": "normal",
+            "Startup Selection": "Essential (Load only essential services)",
+            "32-bit Emulator": "fex",
+            "64-bit Emulator": "fex"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/cbb397d0-800d-4566-a188-fd7e6ed64c30",
+          "device": "AYN Thor Pro",
+          "emulator": "GameHub",
+          "rating": "Playable",
+          "ratingDe": "Spielbar",
+          "rank": 3,
+          "summary": "Gamehub Lite, Max Performance profile, all settings on low at 30 FPS. I havent played extensively. It might crash in the first second after loading a save. If it doesnt do that then it should run ok.",
+          "votes": 1,
+          "date": "2025-11-24"
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/60bef43a-f2fd-434d-97bf-48231429744d",
+          "device": "AYN Thor Max",
+          "emulator": "DroidDeck",
+          "rating": "Playable",
+          "ratingDe": "Spielbar",
+          "rank": 3,
+          "summary": "*W3 Remastered* Used default settings of DroidDeck. Can reach 30 fps. Experiencing constant stutters as of DD 0.5.0.",
+          "votes": 0,
+          "date": "2026-10-23",
+          "settings": {
+            "Emulator Version": "0.5.0",
+            "Store": "Steam"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/c1bbf49e-182d-44ba-8d4a-8236d60d5bed",
+          "device": "Sony Xperia 1 V",
+          "emulator": "Winlator",
+          "rating": "Playable",
+          "ratingDe": "Spielbar",
+          "rank": 3,
+          "summary": "- Lowest ingame settings - In-game it can range anywhere between 20-32FPS - Very heavy areas or heavy combat can drop it to 18ish. - A lot of microstuttering (30fps doesn't feel like 30, more like 20)",
+          "votes": 0,
+          "date": "2025-07-10",
+          "settings": {
+            "Winlator Fork": "cmod_bionic",
+            "Emulator Version": "Bionic 1.5.2 Ludashi (7.1.3)",
+            "Controller Support": "True",
+            "Wine Version": "proton9.0_x86-x64",
+            "Graphics Driver": "Turnip 25.2.0-R13-auto",
+            "DX Wrapper": "DXVK",
+            "DX Wrapper Config (Version, Frame Rate, Max Memory)": "2.6.2 / 0 fps (unlimited) / 4096MB",
+            "Audio Driver": "ALSA",
+            "Box64 Preset": "Performance",
+            "Startup Selection": "Aggressive (Stop services on startup)"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/36787a0c-091d-455c-abc8-2cb065384103"
+        }
+      ]
     },
     {
       "id": "playstation-4-2015",

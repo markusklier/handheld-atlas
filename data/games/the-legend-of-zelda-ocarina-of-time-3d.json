@@ -32,6 +32,38 @@
           "caption": "Titelbild",
           "source": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS"
         }
+      ],
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/9e42c7e0-4196-42a6-9130-247e5412c779",
+          "device": "AYN Thor Pro",
+          "emulator": "Citra",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "",
+          "votes": 2,
+          "date": "2026-01-18",
+          "settings": {
+            "Emulator Version": "Citra MMJ",
+            "Graphics API": "OpenGL",
+            "Resolution Factor": "1",
+            "Texture Filter": "None",
+            "Texture Sampling": "Game Controlled",
+            "Layout Option": "Default",
+            "Use Hardware Shader": "True",
+            "Use Shader JIT": "True",
+            "Use VSync": "True",
+            "Use Disk Shader Cache": "True"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/8f2f4e82-d8a3-402f-b8f8-4c1ff7051649"
+        }
       ]
     }
   ],

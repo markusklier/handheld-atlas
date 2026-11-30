@@ -44,6 +44,62 @@
           "caption": "Titelbild",
           "source": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS"
         }
+      ],
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/09bac1f5-3513-4db1-b5f5-ca05567c2a7b",
+          "device": "AYN Thor Max",
+          "emulator": "Azahar",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Microstutters during shader generations that go away well before the end of the game. Change the shader settings if thats unacceptable for you but I couldnt get rid of them. Accurate Multiplication MUST be on or you get ",
+          "votes": 5,
+          "date": "2025-12-22",
+          "settings": {
+            "Emulator Version": "AzaharPlus 0db2f72e8",
+            "Graphics Driver": "[KIMCHI Turnip] v26.0.0 - Revision 6|||Turnip_v26.0.0_R6.zip",
+            "Graphics API": "Vulkan",
+            "Enable SPIR-V shader generation": "True",
+            "Disable SPIR-V Optimizer": "True",
+            "Enable Async Shader Compilation": "True",
+            "Internal Resolution": "5",
+            "Linear Filtering": "True",
+            "Accurate Multiplication": "True",
+            "Disk Shader Cache": "True"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/01e60f95-0349-4abf-94ae-ade2f6fa2010",
+          "device": "AYN Thor Pro",
+          "emulator": "Azahar",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "A few Visual bugs on the main menu for a moment, But smooths out. Game runs stable with not hitches or stutters Avg FPS 55-60",
+          "votes": 2,
+          "date": "2026-03-22",
+          "settings": {
+            "Emulator Version": "2124.3-Vanilla",
+            "Graphics Driver": "[Mr. Purple Turnip] turnip_mrpurple_T26-toasted.adpkg|||turnip_mrpurple_T26-toas",
+            "Graphics API": "Vulkan",
+            "Enable SPIR-V shader generation": "True",
+            "Enable Async Shader Compilation": "True",
+            "Internal Resolution": "native",
+            "Linear Filtering": "True",
+            "Accurate Multiplication": "True",
+            "Disk Shader Cache": "True",
+            "Texture Filter": "None"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/4c2a4fef-c377-469b-8f11-35f115c8754d"
+        }
       ]
     }
   ],

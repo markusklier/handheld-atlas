@@ -32,6 +32,74 @@
           "caption": "Titelbild",
           "source": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS"
         }
+      ],
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/25a91492-b097-4ac5-8fc2-69ca6a331da3",
+          "device": "AYN Thor Max",
+          "emulator": "Azahar",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Vulkan; Hardware Shaders off in debug menu; Unstable visible framerate can be fixed by enabling 120 fps mode in Ayn menu. I would not recommend to disable Right Eye Render for supposed performance boost, it will ruin the",
+          "votes": 2,
+          "date": "2025-12-04",
+          "settings": {
+            "Emulator Version": "2123.3",
+            "Graphics Driver": "[Mr. Purple Turnip] turnip_mrpurple_T22hf-toasted.adpkg|||turnip_mrpurple_T22hf-",
+            "Graphics API": "Vulkan",
+            "Enable SPIR-V shader generation": "True",
+            "Disable SPIR-V Optimizer": "True",
+            "Enable Async Shader Compilation": "True",
+            "Internal Resolution": "2",
+            "Linear Filtering": "True",
+            "Disk Shader Cache": "True",
+            "Texture Filter": "None"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/97985133-0a58-4428-98ab-e4e5f9fcf202",
+          "device": "AYN Thor Max",
+          "emulator": "Azahar",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Runs perfectly with the right settings, keywords on the right settings. Ive found that most of the normal settings youd have work fine but disable right eye rendering completely breaks it. Works great with 4k texttures a",
+          "votes": 1,
+          "date": "2026-04-26",
+          "settings": {
+            "Emulator Version": "Azahar 2125.1.1",
+            "Graphics Driver": "[Mr. Purple Turnip] turnip_mrpurple_T27-toasted.adpkg|||turnip_mrpurple_T27-toas",
+            "Graphics API": "Vulkan",
+            "Enable SPIR-V shader generation": "True",
+            "Disable SPIR-V Optimizer": "True",
+            "Enable Async Shader Compilation": "True",
+            "Internal Resolution": "4",
+            "Linear Filtering": "True",
+            "Accurate Multiplication": "True",
+            "Disk Shader Cache": "True"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/bdd6263c-4a78-4ddb-ad8d-057c14c579c9",
+          "device": "AYN Thor Pro",
+          "emulator": "Azahar",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "Was able to Get to Clock Town with minimal graphical bugs that smoothed out while playing. Game ran Great otherwise. Avg FPS: 28-30",
+          "votes": 2,
+          "date": "2026-03-23"
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/41faaa3d-c106-43cd-81bd-26aed34d5ffc"
+        }
       ]
     }
   ],

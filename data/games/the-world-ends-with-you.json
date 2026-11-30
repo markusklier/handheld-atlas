@@ -45,6 +45,35 @@
           "caption": "Titelbild",
           "source": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_DS"
         }
+      ],
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/f930c03f-6023-40a3-99c8-84895403f60b",
+          "device": "AYN Thor Base",
+          "emulator": "melonDS",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "emulator crashes during second cutscene; fixed by temporarily playing jap ver until it gives saving option. After that, .sav file may be renamed to the played ver rom's name and game plays perfectly onwards.",
+          "votes": 1,
+          "date": "2026-05-28",
+          "settings": {
+            "Emulator Version": "2.0.1",
+            "Renderer": "Software",
+            "Resolution Scale": "4",
+            "Texture Filtering": "True",
+            "Threaded Rendering": "True",
+            "JIT Enabled": "True",
+            "Audio Interpolation": "Linear"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/3282a4b8-8e3c-4a39-bf4f-580435fa9d11"
+        }
       ]
     }
   ],
