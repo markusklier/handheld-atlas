@@ -52,7 +52,17 @@ dann automatisch. Danach muss die App einmal neu installiert werden (andere Sign
 Jeder Spielweg hat auf der Spielseite den Knopf **Einrichten** – auch allgemeine Emulatoren und Wege, die Atlas
 nicht empfiehlt. Der Nutzer entscheidet; der Assistent sagt nur ehrlich, was die Berichte erwarten lassen.
 
-1. **Gerät** – erkannt oder von dir bestätigt; Hinweis, wenn Shizuku fehlt.
+1. **Treiber/Übersetzer (Just Cause 2, 01.12.)**
+- Bei 32-Bit-Spielen in GameNative zuerst den **32-bit Emulator** prüfen: Standard war Box64 (Preset Compatibility), FEXCore brachte
+  +26 % – größter Einzelhebel, wie bei Carrier Command. Danach Treiber: neuere Turnip sind nicht automatisch schneller (27.0.0-R1: −18 %).
+- CPU-gebunden erkennen: AA aus ohne Wirkung → Grafikregler hoch lassen, Hebel sind Übersetzer, Takt und FPS-Grenze.
+- Neue GameNative-Container können andere Standards setzen („Launch Steam Client“, Gamescope) → nach jedem Neuanlegen alle Einstellungen
+  gegen das Rezept prüfen.
+- „Import as Steam games“ mit Steam-Dateien aus geteiltem Ordner klappt nicht bei jedem Spiel (JC2 startete nicht, CC schon); Custom-Imports
+  lassen sich nicht dauerhaft löschen, solange ihr Ordner existiert.
+- Nutzerurteil: 40 FPS @ 120 Hz fühlte sich „sehr viel flüssiger“ an als 30 @ 60 Hz bei kaum mehr Wärme → beide Stufen anbieten.
+
+**Gerät** – erkannt oder von dir bestätigt; Hinweis, wenn Shizuku fehlt.
 2. **App(s) installieren** – aus `data/setup/apps.json` oder direkt aus dem GitHub-Release des Projekts. Gibt es
    mehrere passende Apps (z. B. Eden und Eden Duo), wählst du.
 3. **Deine Dateien** – was du selbst besitzen musst (`requires` des Wegs). Atlas lädt nie Spieldateien.

@@ -176,9 +176,40 @@
       ]
     }
   ],
-  "routes": [],
+  "routes": [
+    {
+      "id": "jc2-gamenative",
+      "name": "GameNative (Steam)",
+      "release": "pc",
+      "kind": "pc-runtime",
+      "edition": "Steam (App 8190), Version 1.0.0.2; GOG Complete läuft gleich schnell, aber ohne Cloud/JC2-MP",
+      "runtime": "GameNative: bionic, Proton 11.0-2 arm64ec, Turnip 26.0.0 R8, DXVK 1.10.3, X11, 32 Bit FEXCore (Extreme)",
+      "projects": [
+        "gamenative"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "controller",
+        "fps-cap"
+      ],
+      "requires": [
+        "Eigene Lizenz von Just Cause 2 (Steam oder GOG)"
+      ],
+      "benefit": "Benchmark Concrete Jungle auf dem Thor (ClusterTune Medium): 49,4 FPS mit FEXCore für 32 Bit (Box64: 39,1). Mit GameNative-FPS-Limiter 40 @ 120 Hz flüssig (CPU max. 67 °C), 30 @ 60 Hz sparsam (CPU max. 65 °C, ~3,5 W). Schwere Spielszene 29,6 FPS ohne Tonaussetzer.",
+      "caveat": "32-bit Emulator auf FEXCore umstellen (Standard Box64 ist 26 % langsamer). Display Server Gamescope stürzt ab → X11; Startargument /dxadapter=0. DXVK 2.x → „Fatal DirectX error“ (auch mit Turnip 27), bei 1.10.3 bleiben; DXVK_FRAME_RATE wirkt nicht, Limiter im GameNative-Menü nutzen. Turnip 27.0.0-R1 18 % langsamer. Spiel ist CPU-gebunden: AA/Texturen kosten kaum. Steam-Dateien aus geteiltem Ordner (Import als Steam-Spiel) starteten nicht – GameNative-eigenen Download nutzen.",
+      "effort": "guided",
+      "status": "active",
+      "verification": "ai-unverified",
+      "testedOn": [
+        "AYN Thor"
+      ],
+      "checkedAt": "2026-12-01"
+    }
+  ],
   "wikipedia": "https://en.wikipedia.org/wiki/Just_Cause_2",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-01",
   "wikidata": "Q1114167",
   "cover": {
     "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8190/library_600x900_2x.jpg",
@@ -226,7 +257,7 @@
       ],
       "url": "https://store.steampowered.com/app/259080",
       "edition": "Steam-Fassung von Just Cause 2 (kostenloser Zusatz auf Steam)",
-      "description": "Offiziell auf Steam veröffentlichter Fan-Mehrspieler-Mod (Dezember 2013) für hunderte Spieler auf einem Server in Panau. Ob er unter GameHub/Winlator auf Android läuft, ist nicht belegt.",
+      "description": "Offiziell auf Steam veröffentlichter Fan-Mehrspieler-Mod (Dezember 2013) für hunderte Spieler auf einem Server in Panau. Ob er unter GameHub/Winlator auf Android läuft, ist nicht belegt. Braucht die Steam-Fassung; der inoffizielle Android-Port („JC2 Recomp“) ist damit nicht vereinbar.",
       "verification": "ai-unverified"
     }
   ]
