@@ -257,7 +257,7 @@
       ],
       "url": "https://store.steampowered.com/app/259080",
       "edition": "Steam-Fassung von Just Cause 2 (kostenloser Zusatz auf Steam)",
-      "description": "Offiziell auf Steam veröffentlichter Fan-Mehrspieler-Mod (Dezember 2013) für hunderte Spieler auf einem Server in Panau. Braucht die Steam-Fassung. Auf dem AYN Thor unter GameNative nicht lauffähig (eigener Container findet JustCause2.exe nicht; Launcher im JC2-Container startet nicht), Valve: auf SteamOS „Unsupported“. Weg über DroidDeck (echter Steam-Client) noch ungeprüft.",
+      "description": "Offiziell auf Steam veröffentlichter Fan-Mehrspieler-Mod (Dezember 2013) für hunderte Spieler auf einem Server in Panau. Braucht die Steam-Fassung. Auf dem AYN Thor unter GameNative nicht lauffähig (eigener Container findet JustCause2.exe nicht; Launcher im JC2-Container startet nicht), Valve: auf SteamOS „Unsupported“. Über DroidDeck (echter Steam-Client) lädt der Client sein Hauptmenü und beendet sich dann (auch mit Proton Experimental).",
       "verification": "ai-unverified"
     }
   ]
