@@ -60,6 +60,9 @@ nicht empfiehlt. Der Nutzer entscheidet; der Assistent sagt nur ehrlich, was die
   gegen das Rezept prüfen.
 - „Import as Steam games“ mit Steam-Dateien aus geteiltem Ordner klappt nicht bei jedem Spiel (JC2 startete nicht, CC schon); Custom-Imports
   lassen sich nicht dauerhaft löschen, solange ihr Ordner existiert.
+- Mods mit eigenem Steam-Eintrag (JC2-MP) bekommen in GameNative einen eigenen Container und sehen das Hauptspiel nicht; Zusatzlaufwerk +
+  „Open container“ startet den Launcher ohne Steam-Client nicht → für solche Mods einen Weg mit echtem Steam-Client (DroidDeck) prüfen.
+- Akku: Bildratengrenze 30 statt 40 sparte nur ~13 % (5,2 vs. 6,0 W) – kleiner Gewinn gegen deutlich zäheres Spielgefühl.
 - Nutzerurteil: 40 FPS @ 120 Hz fühlte sich „sehr viel flüssiger“ an als 30 @ 60 Hz bei kaum mehr Wärme → beide Stufen anbieten.
 
 **Gerät** – erkannt oder von dir bestätigt; Hinweis, wenn Shizuku fehlt.

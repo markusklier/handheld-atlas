@@ -197,11 +197,11 @@
       "requires": [
         "Eigene Lizenz von Just Cause 2 (Steam oder GOG)"
       ],
-      "benefit": "Benchmark Concrete Jungle auf dem Thor (ClusterTune Medium): 49,4 FPS mit FEXCore für 32 Bit (Box64: 39,1). Mit GameNative-FPS-Limiter 40 @ 120 Hz flüssig (CPU max. 67 °C), 30 @ 60 Hz sparsam (CPU max. 65 °C, ~3,5 W). Schwere Spielszene 29,6 FPS ohne Tonaussetzer.",
+      "benefit": "Benchmark Concrete Jungle auf dem Thor (ClusterTune Medium): 49,4 FPS mit FEXCore für 32 Bit (Box64: 39,1). Mit GameNative-FPS-Limiter 40 @ 120 Hz flüssig (CPU max. 67 °C), 30 @ 60 Hz sparsam (CPU max. 65 °C, ~3,5 W). Schwere Spielszene 29,6 FPS ohne Tonaussetzer. Akku (Netzteil ab, gespielt): 40 @ 120 Hz 6,0 W ≈ 4 h, 30 @ 60 Hz 5,2 W ≈ 4,6 h.",
       "caveat": "32-bit Emulator auf FEXCore umstellen (Standard Box64 ist 26 % langsamer). Display Server Gamescope stürzt ab → X11; Startargument /dxadapter=0. DXVK 2.x → „Fatal DirectX error“ (auch mit Turnip 27), bei 1.10.3 bleiben; DXVK_FRAME_RATE wirkt nicht, Limiter im GameNative-Menü nutzen. Turnip 27.0.0-R1 18 % langsamer. Spiel ist CPU-gebunden: AA/Texturen kosten kaum. Steam-Dateien aus geteiltem Ordner (Import als Steam-Spiel) starteten nicht – GameNative-eigenen Download nutzen.",
       "effort": "guided",
       "status": "active",
-      "verification": "ai-unverified",
+      "verification": "thor-tested",
       "testedOn": [
         "AYN Thor"
       ],
@@ -257,7 +257,7 @@
       ],
       "url": "https://store.steampowered.com/app/259080",
       "edition": "Steam-Fassung von Just Cause 2 (kostenloser Zusatz auf Steam)",
-      "description": "Offiziell auf Steam veröffentlichter Fan-Mehrspieler-Mod (Dezember 2013) für hunderte Spieler auf einem Server in Panau. Ob er unter GameHub/Winlator auf Android läuft, ist nicht belegt. Braucht die Steam-Fassung; der inoffizielle Android-Port („JC2 Recomp“) ist damit nicht vereinbar.",
+      "description": "Offiziell auf Steam veröffentlichter Fan-Mehrspieler-Mod (Dezember 2013) für hunderte Spieler auf einem Server in Panau. Braucht die Steam-Fassung. Auf dem AYN Thor unter GameNative nicht lauffähig (eigener Container findet JustCause2.exe nicht; Launcher im JC2-Container startet nicht), Valve: auf SteamOS „Unsupported“. Weg über DroidDeck (echter Steam-Client) noch ungeprüft.",
       "verification": "ai-unverified"
     }
   ]
