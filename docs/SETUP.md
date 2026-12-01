@@ -281,6 +281,48 @@ Mod-Pfade nur `Mods/…` ohne `..`, kein Takt (ClusterTune prüft Atlas nur), ke
 keine Befehlszeilen aus der Seite. Ohne Shizuku liest die App trotzdem Anzeige, Takt (C3/C7; C0 ist nur für System
 lesbar) und `fan_mode` (geprüft am Thor 28.11.).
 
+## Lehren aus der Werkstatt (Morrowind, Carrier Command, Just Cause 2 – Stand 01.12.2026)
+
+Was der Assistent bei jedem neuen Spiel und Spielweg beachten soll. Quelle: Protokolle in `werkstatt/log/` (außerhalb des Repos).
+Ziel: mit jedem Spiel schlauer werden – neue Lehren hier ergänzen.
+
+**Ablauf je Spiel:** Wege grob prüfen → Ziel festlegen (30/60, kühl + gleichmäßig vor schön) → **Wege fair vergleichen**
+(gleiche Grafik, gleiche Szene, je App wirksame Bildratengrenze und beste Treiber-/Übersetzerwahl) → Grafik → Takt → Lüfter →
+erst dann Aufwertungen (Auflösung, Upscaling/Frame Generation, Mods). Treiber/Übersetzer (Turnip, DXVK, FEX/Box64) können mehr
+bringen als Feintuning, gehören also nach vorn.
+
+**Messen**
+- **Szene:** feste, wiederholbare Stelle (Speicherstand), dazu die **schwerste typische Szene** (Kampf, Explosionen, Wetter;
+  Morrowind: Aschesturm, Carrier Command: Inselkampf). Menü/Ladebildschirm zählen nicht.
+- **Streuung:** Einzelfahrten streuen so stark wie kleine Effekte (1 %-Low 37–47 bei gleichen Einstellungen). Große Effekte
+  reichen mit einer Fahrt, kleine nur mit A/B/A/B; Werte nur innerhalb einer Reihe vergleichen. Wetter, Kamera, Starttemperatur fest.
+- **Kurz halten:** Bildrate ~60 s, Lüfter/Temperatur 2–3 min; Overhead je Lauf (Start, Menü, Laden, Abkühlen) klein halten.
+- **Gleichmäßigkeit statt Ø:** Bildzeit-Verteilung in Vielfachen der Bildwiederholzeit. 30 FPS auf 120 Hz taktet 25/33/42 ms
+  (Judder) → für 30er-Spiele **60 Hz** (bei Carrier Command spürbar ruhiger). Die Profil-Regel „Anzeige nur 120 Hz“ muss dafür
+  je Spiel 60 Hz erlauben.
+- **Wirkt die Einstellung?** Nach jeder Änderung prüfen, dass sie gespeichert ist und greift (GameNative: DXVK-Grenze griff nicht,
+  eigener FPS-Limiter schon; Treiberwahl ohne Speichern verloren). Bildrate oberhalb der Grenze = Grenze wirkt nicht.
+- **Plausibilität:** Nach App-Updates kann sich die Bildebene ändern (DroidDeck: `droiddeck_wayland_game`) → unplausible Werte
+  (0,4 FPS) verwerfen, Ebene neu suchen.
+- **Was keine Messung zeigt:** Eingabe-Latenz (DroidDeck „wie Streaming“), Ton, Steuerungsgefühl → nach dem fairen Vergleich den
+  Nutzer kurz spielen lassen; sein Urteil entscheidet mit.
+- **Ton** lässt sich messen: Aufnahme derselben Strecke (scrcpy `--audio-source=output`), Lücken 2–60 ms zählen, mehrere Aufnahmen
+  zeitlich abgleichen (gleiche Stelle in allen = Inhalt, nicht Aussetzer). Android-Underrun-Zähler sehen Aussetzer im Wine-Pfad nicht.
+  Carrier Command/GameNative: 44,1→48 kHz ohne Wirkung, Puffer 200 ms ~⅓ weniger, ALSA ohne Wirkung; GameHub ohne Lücken.
+
+**Gerät**
+- Lüfter- und Bildschirmeinstellungen können von selbst auf Standard springen (`fan_mode` 0 = **Lüfter aus**!) → vor und nach jeder
+  Messung prüfen.
+- Hz nicht schnell hintereinander umschalten (Soft-Reboot durch WindowManager-Deadlock) – einmal setzen, dann messen.
+- Spielwege, die einen Online-Server brauchen (GameHub), können im Heimnetz blockiert sein → Offline-Modus suchen.
+
+**Dateien und Quellen**
+- Ports/Recomps sind oft an eine **bestimmte Dateifassung** gebunden (Just Cause 2: Port prüft exe-Größe und Archive, weder
+  Steam- noch GOG-Fassung passt; erwartet eine Piraterie-Zusammenstellung). Vor einem Kauf klären, welche Fassung erwartet wird
+  (exe-Größe/Prüfsumme); Atlas sollte die eigene exe-Prüfsumme anzeigen und mit dem Weg vergleichen.
+- APKs nur aus offizieller Quelle; gibt es nur Discord/Spiegelseiten, lädt der Nutzer selbst, Prüfsumme notieren.
+- Kopierschutz nicht entfernen (z. B. Steamless; in DE § 95a UrhG), auch bei gekauften Spielen.
+
 ## Entscheidungen von Markus (10.11.2026)
 
 - Eine App, kein separates Setup-Programm; zwei Bildschirme gehören dazu. WebView oder nativ durfte der Agent

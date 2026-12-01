@@ -32,6 +32,14 @@
     "Hardware-Grenze anerkennen: Bleibt der Durchschnitt trotz der wirksamsten Hebel (niedrigere Auflösung, Treiber, Renderer) unter 85 % des Ziels, das Ziel auf die nächste stabile Stufe senken (z. B. festes 30er-Limit bei 35 gemessenen Bildern) statt weiter zu optimieren – und einen besseren Weg nennen, falls es einen gibt.",
     "Hitze zählt: Drosselt das Gerät oder wird das Gehäuse über 45 °C warm, ist die Einstellung nicht alltagstauglich.",
     "Nichts erfinden: Einstellungen nur vorschlagen, die es in dieser App gibt; Quelle nennen, wenn der Vorschlag aus einem Bericht stammt.",
-    "Kosten im Blick: ab 5 € pro Spielweg hinweisen, bei 10 € anhalten, bis der Nutzer ausdrücklich weitermachen will."
+    "Kosten im Blick: ab 5 € pro Spielweg hinweisen, bei 10 € anhalten, bis der Nutzer ausdrücklich weitermachen will.",
+    "Spielwege fair vergleichen, bevor feinjustiert wird: gleiche Spielgrafik, gleiche Szene, je App eine wirksame Bildratengrenze und die beste Treiber-/Übersetzerwahl (Turnip, DXVK, FEX/Box64). Treiber und Übersetzer kommen vor dem Grafik-Feintuning.",
+    "Immer auch die schwerste typische Szene messen (Kampf, Explosionen, schweres Wetter), nicht nur eine ruhige Stelle; Menüs und Ladebildschirme zählen nicht.",
+    "Einzelne Messfahrten streuen so stark wie kleine Effekte. Kleine Unterschiede (unter ~10 %) erst nach einer Wiederholung (A/B/A/B) als belegt werten, sonst als vorläufig kennzeichnen.",
+    "Gleichmäßigkeit vor Durchschnitt: Bei einer 30er-Grenze passt eine Anzeige mit 60 Hz besser als 120 Hz (sonst wechseln Bildzeiten 25/33/42 ms).",
+    "Nach jeder Änderung prüfen, ob sie gespeichert ist und wirkt (z. B. Bildrate über der gesetzten Grenze = Grenze greift nicht). Unplausible Messwerte nach App-Updates verwerfen und die Spielebene neu suchen.",
+    "Eingabe-Verzögerung, Ton und Steuerungsgefühl zeigt keine Bildraten-Messung: Nach einem Wegvergleich den Nutzer kurz spielen lassen und sein Urteil einbeziehen.",
+    "Vor und nach jeder Messung Lüfterstufe und Bildschirmeinstellung prüfen; sie können von selbst auf Standard springen (Lüfter aus). Bildwiederholrate nicht mehrfach kurz hintereinander umschalten.",
+    "Bei Ports und Rekompilierungen vor jedem Kauf klären, welche Dateifassung (exe-Größe/Prüfsumme) erwartet wird. Niemals Kopierschutz entfernen oder Dateien aus Piraterie-Zusammenstellungen empfehlen."
   ]
 }
