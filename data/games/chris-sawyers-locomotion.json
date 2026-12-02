@@ -34,6 +34,41 @@
           "source": "https://github.com/monizb/locomotion-android",
           "credit": "Locomotion for Android",
           "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/monizb/locomotion-android/HEAD/docs/screenshots/title.png",
+          "caption": "Locomotion running on an Android phone: title screen",
+          "source": "https://github.com/monizb/locomotion-android",
+          "credit": "Locomotion for Android",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/monizb/locomotion-android/HEAD/docs/screenshots/construction.png",
+          "caption": "Railway construction window with touch controls",
+          "source": "https://github.com/monizb/locomotion-android",
+          "credit": "Locomotion for Android",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/monizb/locomotion-android/HEAD/docs/screenshots/build-trains.png",
+          "caption": "Build Trains window on a phone",
+          "source": "https://github.com/monizb/locomotion-android",
+          "credit": "Locomotion for Android",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/monizb/locomotion-android/HEAD/docs/screenshots/scenarios.png",
+          "caption": "Scenario selection",
+          "source": "https://github.com/monizb/locomotion-android",
+          "credit": "Locomotion for Android",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/monizb/locomotion-android/HEAD/docs/screenshots/import.png",
+          "caption": "First launch: import your Locomotion files",
+          "source": "https://github.com/monizb/locomotion-android",
+          "credit": "Locomotion for Android",
+          "check": "readme"
         }
       ],
       "links": [
@@ -72,5 +107,43 @@
       "effort": "guided"
     }
   ],
-  "updatedAt": "2026-11-30"
+  "updatedAt": "2026-11-30",
+  "wikidata": "Q861222",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chris_Sawyer%27s_Locomotion",
+  "cover": {
+    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/356430/library_600x900_2x.jpg",
+    "source": "https://store.steampowered.com/app/356430/"
+  },
+  "screenshots": [
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/356430/ss_d08b240400468651dd950a503ad3388f7a3adc8e.1920x1080.jpg?t=1668116367",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/356430/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/356430/ss_c31b33590a2e646d9ce2929a994e229f92ecfd8b.1920x1080.jpg?t=1668116367",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/356430/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/356430/ss_cd1f2990ea02877b188b49bffa5ee6bb3ca3427b.1920x1080.jpg?t=1668116367",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/356430/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/356430/ss_92540c304ab93632dfa105d58274a703060bab86.1920x1080.jpg?t=1668116367",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/356430/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/356430/ss_456d16621bf20f8fea10e10f1fa6f77a16051d23.1920x1080.jpg?t=1668116367",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/356430/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/356430/ss_cb75e5ff07b8c629fdb6765099c90e7bd1bd7850.1920x1080.jpg?t=1668116367",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/356430/"
+    }
+  ]
 }

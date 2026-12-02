@@ -44,6 +44,13 @@
           "source": "https://github.com/imjustadudegamer/Provenance-Elite-Force-II-decomp-Android-linux",
           "credit": "Provenance: Elite Force II",
           "check": "source-verified"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/imjustadudegamer/Provenance-Elite-Force-II-decomp-Android-linux/v1.2.0/docs/img/lan-multiplayer.png",
+          "caption": "A two player LAN match: the host's weapon is visible in the joining player's vie",
+          "source": "https://github.com/imjustadudegamer/Provenance-Elite-Force-II-decomp-Android-linux",
+          "credit": "Provenance: Elite Force II",
+          "check": "readme"
         }
       ],
       "links": [
@@ -79,5 +86,11 @@
       "effort": "guided"
     }
   ],
-  "updatedAt": "2026-11-30"
+  "updatedAt": "2026-11-30",
+  "wikidata": "Q1115005",
+  "wikipedia": "https://en.wikipedia.org/wiki/Star_Trek%3A_Elite_Force_II",
+  "cover": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/55/STEF2_Cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/Star_Trek%3A_Elite_Force_II"
+  }
 }

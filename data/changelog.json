@@ -1,6 +1,381 @@
 {
   "entries": [
     {
+      "date": "2026-12-02",
+      "type": "route-updated",
+      "game": "tomb-raider-anniversary",
+      "text": "1 Community-Berichte von EmuReady für Tomb Raider: Anniversary (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-02",
+      "type": "route-updated",
+      "game": "silent-hill",
+      "text": "2 Community-Berichte von EmuReady für Silent Hill (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-02",
+      "type": "route-updated",
+      "game": "warcraft-iii-reign-of-chaos",
+      "text": "1 Community-Berichte von EmuReady für Warcraft III: Reign of Chaos (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-02",
+      "type": "route-updated",
+      "game": "resident-evil-6",
+      "text": "4 Community-Berichte von EmuReady für Resident Evil 6 (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "release",
+      "text": "re6-recomp v0.1.14 veröffentlicht.",
+      "project": "re6-recomp",
+      "games": [
+        "resident-evil-6"
+      ],
+      "url": "https://github.com/MithrandirTheBrave/re6-recomp/releases/tag/v0.1.14"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "release",
+      "text": "Babel Recomp v1.0.1 veröffentlicht.",
+      "project": "babel-recomp",
+      "games": [
+        "illusion-of-gaia"
+      ],
+      "url": "https://github.com/mrOt4/babel-recomp/releases/tag/v1.0.1"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "release",
+      "text": "Locomotion for Android v26.09-android.1 veröffentlicht.",
+      "project": "locomotion-android",
+      "games": [
+        "chris-sawyers-locomotion"
+      ],
+      "url": "https://github.com/monizb/locomotion-android/releases/tag/v26.09-android.1"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "release",
+      "text": "Joey64 v0.2.12 veröffentlicht.",
+      "project": "joey64",
+      "url": "https://github.com/JoeysRetroHandhelds/Joey64/releases/tag/v0.2.12"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "release",
+      "text": "DroidDeck Thor Helper v1.0.19 veröffentlicht.",
+      "project": "droiddeck-thor-helper",
+      "url": "https://github.com/goob472/droiddeck-thor-helper/releases/tag/v1.0.19"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "release",
+      "text": "Orbit Launcher v1.0.0 veröffentlicht.",
+      "project": "orbit-launcher",
+      "url": "https://github.com/cmRGIT/orbit-launcher/releases/tag/v1.0.0"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "release",
+      "text": "WalkThor v2.6.0 veröffentlicht.",
+      "project": "walkthor",
+      "url": "https://github.com/nerf-herder-29/WalkThor/releases/tag/v2.6.0"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "release",
+      "text": "afe-port v1.8.4 veröffentlicht.",
+      "project": "afe-port",
+      "games": [
+        "animal-crossing"
+      ],
+      "url": "https://github.com/cailet0422/afe-port/releases/tag/v1.8.4"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "release",
+      "text": "Teenage Mutant Ninja Turtles – port v1.1.2 veröffentlicht.",
+      "project": "tmnt-port",
+      "games": [
+        "teenage-mutant-ninja-turtles-1989"
+      ],
+      "url": "https://github.com/cheviman/tmnt-port/releases/tag/v1.1.2"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "release",
+      "text": "Provenance: Elite Force II v1.2.0 veröffentlicht.",
+      "project": "provenance-ef2",
+      "games": [
+        "star-trek-elite-force-ii"
+      ],
+      "url": "https://github.com/imjustadudegamer/Provenance-Elite-Force-II-decomp-Android-linux/releases/tag/v1.2.0"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "release",
+      "text": "Forgotten Sands Android Recomp v1.4.4 veröffentlicht.",
+      "project": "forgotten-sands-recomp-android",
+      "games": [
+        "prince-of-persia-the-forgotten-sands"
+      ],
+      "url": "https://github.com/retrogameworld/ForgottenSandsRecomp-Android/releases/tag/v1.4.4"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "release",
+      "text": "Balatro Royale v1.1.2 veröffentlicht.",
+      "project": "balatro-royale",
+      "games": [
+        "balatro"
+      ],
+      "url": "https://github.com/GOLDKatastrophe/balatro-royale/releases/tag/v1.1.2"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "release",
+      "text": "AW Recompiled v0.1.14 veröffentlicht.",
+      "project": "aw-recomp",
+      "games": [
+        "call-of-duty-advanced-warfare"
+      ],
+      "url": "https://github.com/yassinsolim/aw-recomp/releases/tag/v0.1.14"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "release",
+      "text": "Snap64 Recomp v1.1.9 veröffentlicht.",
+      "project": "snap64recomp",
+      "games": [
+        "pokemon-snap"
+      ],
+      "url": "https://github.com/JackandBeans/Snap64Recomp/releases/tag/v1.1.9"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "release",
+      "text": "Spirit Tracks Recomp v0.5.4 veröffentlicht.",
+      "project": "spirit-tracks-recomp",
+      "games": [
+        "the-legend-of-zelda-spirit-tracks"
+      ],
+      "url": "https://github.com/dguillot-gh/spirit-tracks-recomp/releases/tag/v0.5.4"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "release",
+      "text": "WhiteRecomp v0.0.26 veröffentlicht.",
+      "project": "whiterecomp",
+      "games": [
+        "final-fantasy-xiii"
+      ],
+      "url": "https://github.com/ps4star/WhiteRecomp/releases/tag/v0.0.26"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "release",
+      "text": "Járngreipr v4.4.1 veröffentlicht.",
+      "project": "jarngreipr",
+      "url": "https://github.com/BrianJr03/Jarngreipr/releases/tag/v4.4.1"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "release",
+      "text": "CoD4 Recompiled v0.1.14 veröffentlicht.",
+      "project": "cod4-recomp",
+      "games": [
+        "call-of-duty-4-modern-warfare"
+      ],
+      "url": "https://github.com/yassinsolim/cod4-recomp/releases/tag/v0.1.14"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "release",
+      "text": "FightNight3OGX v84.3.0 veröffentlicht.",
+      "project": "fightnight3ogx",
+      "games": [
+        "fight-night-round-3"
+      ],
+      "url": "https://github.com/Oxide-Shift/FightNight3OGX/releases/tag/v84.3.0"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "release",
+      "text": "Seawolves v1.0.0-alpha.2 (Vorabversion) veröffentlicht.",
+      "project": "seawolves",
+      "games": [
+        "sea-dogs-to-each-his-own"
+      ],
+      "url": "https://github.com/maxyo/seawolves/releases/tag/v1.0.0-alpha.2"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "release",
+      "text": "MW3 Recompiled v0.1.19 veröffentlicht.",
+      "project": "mw3-recomp",
+      "games": [
+        "call-of-duty-modern-warfare-3"
+      ],
+      "url": "https://github.com/yassinsolim/mw3-recomp/releases/tag/v0.1.19"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "release",
+      "text": "MW2 Recompiled v0.1.19 veröffentlicht.",
+      "project": "mw2-recomp",
+      "games": [
+        "call-of-duty-modern-warfare-2"
+      ],
+      "url": "https://github.com/yassinsolim/mw2-recomp/releases/tag/v0.1.19"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "release",
+      "text": "OpenMW Android (Andiweli) 0.51.0-20 veröffentlicht.",
+      "project": "openmw-android-andiweli",
+      "games": [
+        "morrowind"
+      ],
+      "url": "https://github.com/Andiweli/OpenMW-Android/releases/tag/0.51.0-20"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "release",
+      "text": "SMZ3 Universe v0.17.0 veröffentlicht.",
+      "project": "smz3-universe",
+      "games": [
+        "super-metroid",
+        "a-link-to-the-past"
+      ],
+      "url": "https://github.com/doctor-utsugi/smz3-universe/releases/tag/v0.17.0"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "release",
+      "text": "Phantom Hourglass Recomp v0.4.4 veröffentlicht.",
+      "project": "phantom-hourglass-recomp",
+      "games": [
+        "the-legend-of-zelda-phantom-hourglass"
+      ],
+      "url": "https://github.com/dguillot-gh/phantom-hourglass-recomp/releases/tag/v0.4.4"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "release",
+      "text": "Obtainium Recomp Pack pack-2026.12.01-2105 veröffentlicht.",
+      "project": "obtainium-recomp-pack",
+      "url": "https://github.com/kyure001/obtainium_recomp_pack/releases/tag/pack-2026.12.01-2105"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "release",
+      "text": "slingshot-animals-recomp v1.3.4 veröffentlicht.",
+      "project": "slingshot-animals-recomp",
+      "games": [
+        "angry-birds"
+      ],
+      "url": "https://github.com/Berny23/slingshot-animals-recomp/releases/tag/v1.3.4"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "release",
+      "text": "WoW Forever for Android v2.4.8-rc2 (Vorabversion) veröffentlicht.",
+      "project": "wow-forever-android",
+      "games": [
+        "world-of-warcraft-forever"
+      ],
+      "url": "https://github.com/jaredgei/wow-forever-android/releases/tag/v2.4.8-rc2"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "release",
+      "text": "ME1Recomp profile-me1-9 veröffentlicht.",
+      "project": "me1recomp",
+      "games": [
+        "mass-effect"
+      ],
+      "url": "https://github.com/udarmolota/ME1Recomp/releases/tag/profile-me1-9"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "release",
+      "text": "Ninja Gaiden Black Recomp v1.0.7 veröffentlicht.",
+      "project": "ngbrecomp",
+      "games": [
+        "ninja-gaiden-2004"
+      ],
+      "url": "https://github.com/gamboozino/ngbrecomp/releases/tag/v1.0.7"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "release",
+      "text": "FF9Recomp v1.0.3 veröffentlicht.",
+      "project": "ff9-recomp-android",
+      "games": [
+        "final-fantasy-ix"
+      ],
+      "url": "https://github.com/bhuiyah/ff9-recomp-android/releases/tag/v1.0.3"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "release",
+      "text": "nsmbu-recomp issue-98 (Vorabversion) veröffentlicht.",
+      "project": "nsmbu-recomp",
+      "games": [
+        "new-super-mario-bros-u"
+      ],
+      "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/tag/issue-98"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "release",
+      "text": "Xenogears-Link v2.0.0.27 veröffentlicht.",
+      "project": "xenogears-link",
+      "games": [
+        "xenogears"
+      ],
+      "url": "https://github.com/Nihilspire/Xenogears-Link/releases/tag/v2.0.0.27"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "release",
+      "text": "Skyrim_Android 0.50.4 (Vorabversion) veröffentlicht.",
+      "project": "skyrim-android",
+      "games": [
+        "the-elder-scrolls-v-skyrim"
+      ],
+      "url": "https://github.com/ttom795/Skyrim_Android/releases/tag/0.50.4"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "release",
+      "text": "Recompa v0.6.0 veröffentlicht.",
+      "project": "recompa",
+      "url": "https://github.com/kalasyan/recompa/releases/tag/v0.6.0"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "release",
+      "text": "Eden Duo Companions xenoblade-chronicles-x-definitive-edition-1.0.1 veröffentlicht.",
+      "project": "eden-companions",
+      "games": [
+        "metroid-dread",
+        "persona-5-royal",
+        "mario-kart-8-deluxe",
+        "super-mario-bros-wonder",
+        "animal-crossing-new-horizons",
+        "fire-emblem-three-houses",
+        "the-binding-of-isaac-rebirth",
+        "pokemon-brilliant-diamond",
+        "pokemon-shining-pearl",
+        "crash-team-racing-nitro-fueled",
+        "dragon-quest-iii-hd-2d-remake",
+        "chained-echoes"
+      ],
+      "url": "https://github.com/igawa6/eden-duo-companions/releases/tag/xenoblade-chronicles-x-definitive-edition-1.0.1"
+    },
+    {
       "date": "2026-11-30",
       "type": "verified",
       "by": "agent",
@@ -8278,507 +8653,6 @@
         "new-super-mario-bros-u"
       ],
       "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/tag/v0.9.1"
-    },
-    {
-      "date": "2026-11-10",
-      "type": "release",
-      "text": "Free Riders Recompiled v0.10.52 veröffentlicht.",
-      "project": "free-riders-recompiled",
-      "games": [
-        "sonic-free-riders"
-      ],
-      "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.52"
-    },
-    {
-      "date": "2026-11-10",
-      "type": "release",
-      "text": "Silksong Android v2.0.1 veröffentlicht.",
-      "project": "silksong-android",
-      "games": [
-        "hollow-knight-silksong"
-      ],
-      "url": "https://github.com/jakobkhansen/SilksongAndroid/releases/tag/v2.0.1"
-    },
-    {
-      "date": "2026-11-10",
-      "type": "release",
-      "text": "DS Forever v1.0.21 veröffentlicht.",
-      "project": "ds-forever",
-      "games": [
-        "world-of-warcraft-forever"
-      ],
-      "url": "https://github.com/Jreese702/DS-Forever/releases/tag/v1.0.21"
-    },
-    {
-      "date": "2026-11-10",
-      "type": "release",
-      "text": "Xenogears-Link v2.0.0.23 veröffentlicht.",
-      "project": "xenogears-link",
-      "games": [
-        "xenogears"
-      ],
-      "url": "https://github.com/Nihilspire/Xenogears-Link/releases/tag/v2.0.0.23"
-    },
-    {
-      "date": "2026-11-10",
-      "type": "release",
-      "text": "WiiDS v1.2.3 veröffentlicht.",
-      "project": "wiids",
-      "games": [
-        "mario-kart-wii",
-        "new-super-mario-bros-wii",
-        "super-mario-sunshine"
-      ],
-      "url": "https://github.com/Maddex712/WiiDS/releases/tag/v1.2.3"
-    },
-    {
-      "date": "2026-11-10",
-      "type": "release",
-      "text": "DroidDeck 0.7.1 veröffentlicht.",
-      "project": "droiddeck",
-      "games": [
-        "cyberpunk-2077",
-        "doom-64"
-      ],
-      "url": "https://github.com/Droid-Deck/DroidDeck/releases/tag/0.7.1"
-    },
-    {
-      "type": "route-added",
-      "text": "Neuer Spielweg: PrimeHack-Android mit Handheld-Controllerprofil (Wii, KI-Recherche)",
-      "url": "https://github.com/Starlightbotanist/PrimeHack-Android/releases/tag/v1.0.9a",
-      "date": "2026-11-10",
-      "by": "ai-research",
-      "game": "metroid-prime"
-    },
-    {
-      "type": "mod-added",
-      "text": "Neuer Mod: Warm_Path – Odin-/Retroid-Controllerprofile (KI-Recherche)",
-      "url": "https://github.com/Starlightbotanist/PrimeHack-Android/releases/tag/Controller_config_files",
-      "date": "2026-11-10",
-      "by": "ai-research",
-      "game": "metroid-prime"
-    },
-    {
-      "type": "mod-added",
-      "text": "Neuer Mod: Warm_Path – Retroid/Odin Button Prompts (KI-Recherche)",
-      "url": "https://www.reddit.com/r/retroid/comments/1oq9ldc/primehack_metroid_prime_trilogy_with_proper_fps/",
-      "date": "2026-11-10",
-      "by": "ai-research",
-      "game": "metroid-prime"
-    },
-    {
-      "type": "route-updated",
-      "text": "Neue Fassung: Metroid Prime: Trilogy (KI-Recherche)",
-      "url": "https://www.nintendo.com/en-gb/Games/Wii/Metroid-Prime-Trilogy-282035.html",
-      "date": "2026-11-10",
-      "by": "ai-research",
-      "game": "metroid-prime-3-corruption"
-    },
-    {
-      "type": "route-added",
-      "text": "Neuer Spielweg: PrimeHack Android: Trilogy mit Dual-Stick-Steuerung (Metroid Prime: Trilogy, KI-Recherche)",
-      "url": "https://github.com/shiiion/dolphin/wiki/Controllers-&-GamePads",
-      "date": "2026-11-10",
-      "by": "ai-research",
-      "game": "metroid-prime-3-corruption"
-    },
-    {
-      "type": "mod-added",
-      "text": "Neuer Mod: Metroid Prime 1,2,3 and Trilogy HD Texture Pack (KI-Recherche)",
-      "url": "https://forums.dolphin-emu.org/Thread-metroid-prime-1-2-3-and-trilogy-hd-texture-pack",
-      "date": "2026-11-10",
-      "by": "ai-research",
-      "game": "metroid-prime-3-corruption"
-    },
-    {
-      "type": "mod-added",
-      "text": "Neuer Mod: Metroid Prime Trilogy – HD Interface Textures (KI-Recherche)",
-      "url": "https://forums.dolphin-emu.org/Thread-metroid-prime-trilogy-hd-interface-textures-v-1-7-may-01-2021",
-      "date": "2026-11-10",
-      "by": "ai-research",
-      "game": "metroid-prime-3-corruption"
-    },
-    {
-      "type": "mod-added",
-      "text": "Neuer Mod: Corruptovania (KI-Recherche)",
-      "url": "https://github.com/Schwork-Corruption/corruptovania",
-      "date": "2026-11-10",
-      "by": "ai-research",
-      "game": "metroid-prime-3-corruption"
-    },
-    {
-      "type": "mod-added",
-      "text": "Neuer Mod: MP3Update (KI-Recherche)",
-      "url": "https://github.com/MrMiguel211/MP3Update",
-      "date": "2026-11-10",
-      "by": "ai-research",
-      "game": "metroid-prime-3-corruption"
-    },
-    {
-      "type": "route-updated",
-      "text": "Neue Fassung: Metroid Prime: Trilogy – Wii-U-Download (KI-Recherche)",
-      "url": "https://www.nintendo.com/en-za/News/2015/January/Weekly-download-news-952465.html",
-      "date": "2026-11-10",
-      "by": "ai-research",
-      "game": "metroid-prime-2-echoes"
-    },
-    {
-      "type": "route-added",
-      "text": "Neuer Spielweg: Echoes Unbound – nativer Android-Port (Nintendo GameCube, KI-Recherche)",
-      "url": "https://github.com/Odrannnn/MetroidPrime2Port/releases",
-      "date": "2026-11-10",
-      "by": "ai-research",
-      "game": "metroid-prime-2-echoes"
-    },
-    {
-      "type": "route-added",
-      "text": "Neuer Spielweg: GameCube-Fassung mit EchoesWidescreenHUD und 16:9-Code (Nintendo GameCube, KI-Recherche)",
-      "url": "https://github.com/Nystrata/EchoesWidescreenHUD",
-      "date": "2026-11-10",
-      "by": "ai-research",
-      "game": "metroid-prime-2-echoes"
-    },
-    {
-      "type": "mod-added",
-      "text": "Neuer Mod: EchoesWidescreenHUD (KI-Recherche)",
-      "url": "https://github.com/Nystrata/EchoesWidescreenHUD",
-      "date": "2026-11-10",
-      "by": "ai-research",
-      "game": "metroid-prime-2-echoes"
-    },
-    {
-      "type": "mod-added",
-      "text": "Neuer Mod: Metroid Prime Trilogy – HD Interface Textures (KI-Recherche)",
-      "url": "https://forums.dolphin-emu.org/Thread-metroid-prime-trilogy-hd-interface-textures-v-1-7-may-01-2021",
-      "date": "2026-11-10",
-      "by": "ai-research",
-      "game": "metroid-prime-2-echoes"
-    },
-    {
-      "type": "mod-added",
-      "text": "Neuer Mod: Metroid Prime 1, 2, 3 and Trilogy HD Texture Pack (KI-Recherche)",
-      "url": "https://forums.dolphin-emu.org/Thread-metroid-prime-1-2-3-and-trilogy-hd-texture-pack",
-      "date": "2026-11-10",
-      "by": "ai-research",
-      "game": "metroid-prime-2-echoes"
-    },
-    {
-      "type": "mod-added",
-      "text": "Neuer Mod: Echoes Unbound – integrierte Anzugfarben und Texturpaket-Import (KI-Recherche)",
-      "url": "https://github.com/Odrannnn/MetroidPrime2Port/blob/port/docs/MODS.md",
-      "date": "2026-11-10",
-      "by": "ai-research",
-      "game": "metroid-prime-2-echoes"
-    },
-    {
-      "type": "route-updated",
-      "text": "Neue Fassung: Metroid Prime: Trilogy (KI-Recherche)",
-      "url": "https://www.nintendo.com/en-gb/Games/Wii/Metroid-Prime-Trilogy-282035.html",
-      "date": "2026-11-09",
-      "by": "ai-research",
-      "game": "metroid-prime"
-    },
-    {
-      "type": "route-added",
-      "text": "Neuer Spielweg: Metroid Prime Unbound – nativer Android-Port (Nintendo GameCube, KI-Recherche)",
-      "url": "https://github.com/Odrannnn/MetroidPrimePort",
-      "date": "2026-11-09",
-      "by": "ai-research",
-      "game": "metroid-prime"
-    },
-    {
-      "type": "route-added",
-      "text": "Neuer Spielweg: PrimeHack Android – Trilogy mit Dual-Stick-Steuerung (Metroid Prime: Trilogy, KI-Recherche)",
-      "url": "https://github.com/Starlightbotanist/PrimeHack-Android/releases",
-      "date": "2026-11-09",
-      "by": "ai-research",
-      "game": "metroid-prime"
-    },
-    {
-      "type": "route-added",
-      "text": "Neuer Spielweg: PrimeRecomp – experimentelle Android-Rekompilierung des Remasters (Metroid Prime Remastered (2023), KI-Recherche)",
-      "url": "https://github.com/gminustwo/primerecomp/blob/main/docs/android.md",
-      "date": "2026-11-09",
-      "by": "ai-research",
-      "game": "metroid-prime"
-    },
-    {
-      "type": "route-added",
-      "text": "Neuer Spielweg: MP Checklist – manuelle Zweitbildschirm-Begleitung (Metroid Prime Remastered (2023), KI-Recherche)",
-      "url": "https://play.google.com/store/apps/details?id=com.stifdev.mpchecklist&pli=1",
-      "date": "2026-11-09",
-      "by": "ai-research",
-      "game": "metroid-prime"
-    },
-    {
-      "type": "mod-added",
-      "text": "Neuer Mod: Metroid Prime Trilogy – HD Interface Textures (KI-Recherche)",
-      "url": "https://forums.dolphin-emu.org/Thread-metroid-prime-trilogy-hd-interface-textures-v-1-7-may-01-2021",
-      "date": "2026-11-09",
-      "by": "ai-research",
-      "game": "metroid-prime"
-    },
-    {
-      "type": "mod-added",
-      "text": "Neuer Mod: Another Metroid Prime 1, 2, 3 or Trilogy HD Texture Pack (KI-Recherche)",
-      "url": "https://forums.dolphin-emu.org/Thread-another-metroid-prime-1-2-3-or-trilogy-hd-texture-pack-ai",
-      "date": "2026-11-09",
-      "by": "ai-research",
-      "game": "metroid-prime"
-    },
-    {
-      "type": "mod-added",
-      "text": "Neuer Mod: Remastered-Asset-Import für Metroid Prime Unbound (KI-Recherche)",
-      "url": "https://github.com/Odrannnn/MetroidPrimePort/blob/port/docs/MODS.md",
-      "date": "2026-11-09",
-      "by": "ai-research",
-      "game": "metroid-prime"
-    },
-    {
-      "type": "mod-added",
-      "text": "Neuer Mod: Randovania – Metroid Prime Randomizer (KI-Recherche)",
-      "url": "https://randovania.org/games/prime1/",
-      "date": "2026-11-09",
-      "by": "ai-research",
-      "game": "metroid-prime"
-    },
-    {
-      "type": "route-updated",
-      "text": "Neue Fassung: Wii U Virtual Console (2013) (KI-Recherche)",
-      "url": "https://www.nintendo.com/en-gb/Games/Super-Nintendo/Super-Metroid-279613.html",
-      "date": "2026-11-09",
-      "by": "ai-research",
-      "game": "super-metroid"
-    },
-    {
-      "type": "route-updated",
-      "text": "Neue Fassung: New Nintendo 3DS Virtual Console (2016) (KI-Recherche)",
-      "url": "https://www.nintendo.com/en-gb/Games/Super-Nintendo/Super-Metroid-279613.html",
-      "date": "2026-11-09",
-      "by": "ai-research",
-      "game": "super-metroid"
-    },
-    {
-      "type": "route-updated",
-      "text": "Neue Fassung: Super NES Classic Edition (2017) (KI-Recherche)",
-      "url": "https://en.wikipedia.org/wiki/Super_NES_Classic_Edition",
-      "date": "2026-11-09",
-      "by": "ai-research",
-      "game": "super-metroid"
-    },
-    {
-      "type": "route-updated",
-      "text": "Neue Fassung: Nintendo Switch Online / Nintendo Classics (2019) (KI-Recherche)",
-      "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Super-Nintendo-Entertainment-System-Nintendo-Classics-1632515.html",
-      "date": "2026-11-09",
-      "by": "ai-research",
-      "game": "super-metroid"
-    },
-    {
-      "type": "route-updated",
-      "text": "Neue Fassung: Super Metroid SP: Samus Aran’s Ultimate Arsenal! (2022) (KI-Recherche)",
-      "url": "https://omegametroid.com/super-metroid-sp-edition-added-to-nintendo-switch-online/",
-      "date": "2026-11-09",
-      "by": "ai-research",
-      "game": "super-metroid"
-    },
-    {
-      "type": "route-added",
-      "text": "Neuer Spielweg: SuperMetroidDecomp: nativer C#-Android-Port (SNES (1994), KI-Recherche)",
-      "url": "https://github.com/MrJackSpade/SuperMetroidDecomp",
-      "date": "2026-11-09",
-      "by": "ai-research",
-      "game": "super-metroid"
-    },
-    {
-      "type": "mod-added",
-      "text": "Neuer Mod: Super Metroid Redux (KI-Recherche)",
-      "url": "https://github.com/ShadowOne333/Super-Metroid-Redux",
-      "date": "2026-11-09",
-      "by": "ai-research",
-      "game": "super-metroid"
-    },
-    {
-      "type": "mod-added",
-      "text": "Neuer Mod: Project Base (KI-Recherche)",
-      "url": "https://www.begrimed.com/pb/",
-      "date": "2026-11-09",
-      "by": "ai-research",
-      "game": "super-metroid"
-    },
-    {
-      "type": "mod-added",
-      "text": "Neuer Mod: Super Metroid: Subversion (KI-Recherche)",
-      "url": "https://github.com/amoebaOfDoom/subversion",
-      "date": "2026-11-09",
-      "by": "ai-research",
-      "game": "super-metroid"
-    },
-    {
-      "type": "mod-added",
-      "text": "Neuer Mod: Hyper Metroid SUPER (KI-Recherche)",
-      "url": "https://metroidconstruction.com/hack.php?id=823",
-      "date": "2026-11-09",
-      "by": "ai-research",
-      "game": "super-metroid"
-    },
-    {
-      "type": "mod-added",
-      "text": "Neuer Mod: Super Metroid Map Rando (KI-Recherche)",
-      "url": "https://maprando.com/",
-      "date": "2026-11-09",
-      "by": "ai-research",
-      "game": "super-metroid"
-    },
-    {
-      "type": "route-updated",
-      "text": "Aktualisiert: MetroidArch – Version v1.5.0 (2026-10-03), Hinweis (KI-Recherche)",
-      "url": "https://github.com/Raekwon1603/RetroArch/releases/tag/v1.5.0",
-      "date": "2026-11-09",
-      "by": "ai-research",
-      "game": "super-metroid"
-    },
-    {
-      "type": "route-updated",
-      "text": "Aktualisiert: MetroidArch – Hinweis (KI-Recherche)",
-      "url": "https://raw.githubusercontent.com/Raekwon1603/RetroArch/metroidarch-dual-screen/README.md",
-      "date": "2026-11-09",
-      "by": "ai-research",
-      "game": "super-metroid"
-    },
-    {
-      "type": "route-updated",
-      "text": "Aktualisiert: Super Metroid Android (alt) – Hinweis (KI-Recherche)",
-      "url": "https://github.com/Raekwon1603/super_metroid-android",
-      "date": "2026-11-09",
-      "by": "ai-research",
-      "game": "super-metroid"
-    },
-    {
-      "type": "route-updated",
-      "text": "Neue Fassung: Original (2025) (KI-Recherche)",
-      "url": "https://www.nintendo.com/ph/news/article/5cO1ScZizXa224ZCA5J9Yg",
-      "date": "2026-11-09",
-      "by": "ai-research",
-      "game": "metroid-prime-4-beyond"
-    },
-    {
-      "type": "route-updated",
-      "text": "Neue Fassung: Nintendo Switch 2 Edition (KI-Recherche)",
-      "url": "https://www.nintendo.com/us/store/products/metroid-prime-4-beyond-nintendo-switch-2-edition-121491/",
-      "date": "2026-11-09",
-      "by": "ai-research",
-      "game": "metroid-prime-4-beyond"
-    },
-    {
-      "type": "route-added",
-      "text": "Neuer Spielweg: Switch-Fassung mit Eden und spielspezifischen Fehlerkorrekturen (Original (2025), KI-Recherche)",
-      "url": "https://git.eden-emu.dev/eden-emu/eden/releases",
-      "date": "2026-11-09",
-      "by": "ai-research",
-      "game": "metroid-prime-4-beyond"
-    },
-    {
-      "type": "mod-added",
-      "text": "Neuer Mod: Fl4sh: Dynamic-FPS-Patches (KI-Recherche)",
-      "url": "https://github.com/Fl4sh9174/Switch-Emulator-Ultrawide-FPS-Mods",
-      "date": "2026-11-09",
-      "by": "ai-research",
-      "game": "metroid-prime-4-beyond"
-    },
-    {
-      "type": "mod-added",
-      "text": "Neuer Mod: Kledd: Scan-safe 1080p-Patch (KI-Recherche)",
-      "url": "https://git.eden-emu.dev/melos555/eden-kledd-backup",
-      "date": "2026-11-09",
-      "by": "ai-research",
-      "game": "metroid-prime-4-beyond"
-    },
-    {
-      "date": "2026-11-09",
-      "type": "game-added",
-      "by": "agent",
-      "game": "sonic-free-riders",
-      "text": "Neues Spiel: Sonic Free Riders mit Spielweg Free Riders Recompiled (native Xbox-360-Rekompilierung, KI-Fund)",
-      "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled"
-    },
-    {
-      "date": "2026-11-09",
-      "type": "game-added",
-      "by": "agent",
-      "game": "new-super-mario-bros-u",
-      "text": "Neues Spiel: New Super Mario Bros. U mit Spielwegen nsmbu-recomp und RedU (native Rekompilierung, KI-Fund)",
-      "url": "https://github.com/nsmbu-recomp/nsmbu-recomp"
-    },
-    {
-      "date": "2026-11-09",
-      "type": "game-added",
-      "by": "agent",
-      "game": "star-wars-rogue-squadron",
-      "text": "Neues Spiel: Star Wars: Rogue Squadron mit Spielweg Rogue Squadron 64 Recompiled (KI-Fund)",
-      "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp"
-    },
-    {
-      "date": "2026-11-09",
-      "type": "game-added",
-      "by": "agent",
-      "game": "project-igi-im-going-in",
-      "text": "Neues Spiel: Project I.G.I. mit nativem Android-Port (KI-Fund)",
-      "url": "https://github.com/rayishere0/Project-IGI-Android-Port"
-    },
-    {
-      "date": "2026-11-09",
-      "type": "game-added",
-      "by": "agent",
-      "game": "dave-mirra-freestyle-bmx",
-      "text": "Neues Spiel: Dave Mirra Freestyle BMX mit Spielweg Open Freestyle BMX (KI-Fund)",
-      "url": "https://github.com/DenzoNL/open-freestyle-bmx"
-    },
-    {
-      "date": "2026-11-09",
-      "type": "route-added",
-      "by": "agent",
-      "game": "shantae",
-      "text": "Neuer Spielweg: Shantae Dual / Shantae Link – Live-Karte und Items auf dem zweiten Bildschirm (KI-Fund)",
-      "url": "https://github.com/Nihilspire/Shantae-Dual-Screen-Mods"
-    },
-    {
-      "date": "2026-11-09",
-      "type": "route-added",
-      "by": "agent",
-      "game": "tomb-raider-iii-adventures-of-lara-croft",
-      "text": "Neue Fassung Tomb Raider I–III Remastered und Spielweg offizielle Android-App ergänzt (KI-Fund)",
-      "url": "https://www.pocketgamer.com/tomb-raider-i-iii-remastered-starring-lara-croft/out-now-on-mobile"
-    },
-    {
-      "date": "2026-11-09",
-      "type": "route-updated",
-      "by": "agent",
-      "game": "tomb-raider-the-angel-of-darkness",
-      "text": "Neue Fassung: The Angel of Darkness in Tomb Raider IV–VI Remastered (2025)",
-      "url": "https://www.tombraider.com/news/Video%20Games/tomb-raider-iv-vi-remastered-available-now"
-    },
-    {
-      "date": "2026-11-09",
-      "type": "removed",
-      "by": "agent",
-      "game": "tomb-raider-the-last-revelation",
-      "text": "Sammlungen als Fassungen zusammengeführt: Tomb Raider IV–VI Remastered, The Lara Croft Collection und Definitive Survivor Trilogy sind keine eigenen Spiele mehr"
-    },
-    {
-      "date": "2026-11-09",
-      "type": "route-updated",
-      "by": "agent",
-      "game": "grand-theft-auto-iv",
-      "text": "LibertyRecompAndroid: Projekt laut README pausiert, Hinweis auf Fork XHYN IV ergänzt",
-      "url": "https://github.com/vaduur/LibertyRecompAndroid"
-    },
-    {
-      "date": "2026-11-09",
-      "type": "screenshot-added",
-      "by": "agent",
-      "game": "minecraft",
-      "text": "3 unklare Spielweg-Bilder geprüft und bestätigt (GTA IV, Minecraft, Skyrim)"
     }
   ]
 }

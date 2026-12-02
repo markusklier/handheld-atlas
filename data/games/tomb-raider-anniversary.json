@@ -56,9 +56,39 @@
         {
           "label": "GOG",
           "url": "https://www.gog.com/de/game/tomb_raider_anniversary"
+        },
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/ad461db1-c837-4941-9b54-358593c2264a"
         }
       ],
-      "note": "PC-Fassung, weiterhin digital bei Steam und GOG erhältlich. Auf dem Handheld nur über Windows-Laufzeiten; belegte Erfahrungsberichte dazu gibt es bisher nicht."
+      "note": "PC-Fassung, weiterhin digital bei Steam und GOG erhältlich. Auf dem Handheld nur über Windows-Laufzeiten; belegte Erfahrungsberichte dazu gibt es bisher nicht.",
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/94f3bd12-bc59-4948-a04c-3e94917b16d5",
+          "device": "AYN Thor Max",
+          "emulator": "GameHub",
+          "rating": "Loadable",
+          "ratingDe": "Lädt nur",
+          "rank": 7,
+          "summary": "Boots but says steam is missing. Even tried it on native with legacy drm and installing steam function but then said it had a problem while installing steam.",
+          "votes": 0,
+          "date": "2026-04-30",
+          "settings": {
+            "Emulator Version": "v5.0.4",
+            "Native Rendering+": "Disabled",
+            "Game Resolution": "1280 x 720",
+            "Compatibility Layer": "proton10.0-x64x-1",
+            "Translation Parameters": "Game Preset",
+            "DInput Library": "Prefer Native",
+            "GPU Driver": "Turnip_v26.1.0_R4",
+            "Surface Format": "RGBA8",
+            "Audio Driver": "Pulse",
+            "VKD3D Version": "vkd3d-2.12"
+          }
+        }
+      ]
     },
     {
       "id": "playstation-2-psp",

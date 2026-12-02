@@ -35,7 +35,14 @@
       "platforms": [
         "PC"
       ],
-      "year": 2013
+      "year": 2013,
+      "reports": [],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/9a46dece-8e7e-4d24-8206-31c92529572d"
+        }
+      ]
     },
     {
       "id": "ps4-xbox-one",
@@ -55,7 +62,87 @@
         "Nintendo Switch"
       ],
       "year": 2019,
-      "note": "Grundlage von re6-recomp; Update 1.0.2 bringt Bewegungszielen."
+      "note": "Grundlage von re6-recomp; Update 1.0.2 bringt Bewegungszielen.",
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/c2ac4fc1-8679-4903-a278-767fe57ff16a",
+          "device": "AYN Odin 2 Portal Pro",
+          "emulator": "Eden",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "This game has an uncapped framerate on the Nintendo Switch, and the same behavior applies when played through emulation. During cutscenes, it drops to 30 FPS, but it quickly returns to around 54–60 FPS during gameplay, e",
+          "votes": 2,
+          "date": "2025-10-31",
+          "settings": {
+            "Game Version": "1.0.2",
+            "Average FPS": "54-60",
+            "Limit Speed": "True",
+            "GPU API": "Vulkan",
+            "CPU accuracy": "Auto",
+            "CPU backend": "Native code execution (NCE)",
+            "Enhanced Frame Pacing": "True",
+            "VRAM Usage Mode": "Conservative",
+            "NVDEC Emulation": "CPU",
+            "ASTC Recompression Method": "Uncompressed"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/0c3ba85c-2ddb-4812-b368-abf9d580f4db",
+          "device": "Retroid Pocket 6",
+          "emulator": "Eden",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Enable maximum clock speed in graphics settings. It works without any particular problems.",
+          "votes": 1,
+          "date": "2026-04-15",
+          "settings": {
+            "Emulator Version": "0.2.0-rc2",
+            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple-T19-toasted.adpkg|||turnip_mrpurple-T19-toas",
+            "Limit Speed": "True",
+            "Accuracy Level": "Normal",
+            "Resolution": "1",
+            "Disk shader cache": "True",
+            "VSync Mode": "FIFO (On)",
+            "Anti-aliasing method": "None",
+            "Anisotropic filtering": "Default",
+            "Window adapting filter": "Bilinear"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/9716bc3d-616e-4277-87e3-92f9f815d2f2",
+          "device": "AYN Thor Max",
+          "emulator": "Eden",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Runs perfectly on high performance!",
+          "votes": 0,
+          "date": "2026-03-30"
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/c095b51f-dc4a-43cb-9b9f-d1103023a168",
+          "device": "AYN Odin 2 Portal Pro",
+          "emulator": "Eden",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "The game runs on uncapped framerate on actual switch. It varies from 54-60fps during gameplay and 30fps during cut scenes. Due to implementation on uncapped frame rate the game works very smooth with no noticeable slowdo",
+          "votes": 0,
+          "date": "2025-10-31"
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/dc21bf90-ee54-4ab8-b0ae-ce99f5881524"
+        }
+      ]
     }
   ],
   "routes": [
@@ -107,5 +194,43 @@
       "effort": "advanced"
     }
   ],
-  "updatedAt": "2026-11-30"
+  "updatedAt": "2026-11-30",
+  "wikidata": "Q939806",
+  "wikipedia": "https://en.wikipedia.org/wiki/Resident_Evil_6",
+  "cover": {
+    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/221040/library_600x900_2x.jpg",
+    "source": "https://store.steampowered.com/app/221040/"
+  },
+  "screenshots": [
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221040/ss_42cfd0ed6ef0bf03a28e48f1faf25c21777d6fa6.1920x1080.jpg?t=1768960676",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/221040/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221040/ss_23c74c345e615e8296d03dc78f328e7a75f8d5d5.1920x1080.jpg?t=1768960676",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/221040/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221040/ss_5908a7f8e9dec8385ad657025b1ac0873ed56443.1920x1080.jpg?t=1768960676",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/221040/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221040/ss_14d9261471fea1cf17a7874132c1c10bedf2d7f7.1920x1080.jpg?t=1768960676",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/221040/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221040/ss_0a639c5912f2b359824cf80f35c7351b9e5ba984.1920x1080.jpg?t=1768960676",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/221040/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221040/ss_1cb825264d03a32ff0171d371165de09041cd0eb.1920x1080.jpg?t=1768960676",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/221040/"
+    }
+  ]
 }
