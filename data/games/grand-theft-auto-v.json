@@ -384,6 +384,70 @@
       "dualScreenType": "companion"
     },
     {
+      "id": "gta5-gamenative",
+      "name": "GameNative (Steam, Legacy, mit Rockstar-Anmeldung)",
+      "release": "pc",
+      "kind": "pc-runtime",
+      "edition": "PC Legacy (DirectX 10/11); Steam-Kauf enthält Legacy und Enhanced",
+      "runtime": "GameNative ab 1.3.0 (Rockstar-Unterstützung), empfohlen 1.4.1: bionic, Proton arm64ec, FEXCore, Turnip, DXVK",
+      "projects": [
+        "gamenative"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "controller",
+        "fps-cap"
+      ],
+      "dualScreen": null,
+      "requires": [
+        "Eigene Lizenz von GTA V (Steam; Epic seit GameNative 1.4.1)",
+        "Rockstar-Konto: einmalige Anmeldung mit Internet",
+        "Steam-Client im Headless-Modus (laut Release-Notes 1.3.0)",
+        "Etwa 95–120 GB Speicher"
+      ],
+      "benefit": "Ein Thor-Bericht auf EmuReady bewertet diesen Weg mit „Perfekt“ und nennt vollständige Einstellungen: bionic, Proton 10.0-2 arm64ec, Startargument -nobattleye, Turnip 26.0.0 R8, DXVK 2.7.1, 32 Bit über FEXCore, im Spiel DirectX 11 mit halber VSync (30 FPS). Seit 1.4.1 startet der Story-Modus nach einer Online-Anmeldung auch ohne Internet.",
+      "caveat": "Nur der Story-Modus: -nobattleye schaltet das Anti-Cheat ab, GTA Online ist so nicht möglich. Die Enhanced-Fassung (DirectX 12) ist in GameNative zwar angebunden, aber laut Entwickler nie gestartet worden. Berichte nennen Abstürze nach 1–2 Stunden ohne VRAM-Grenze (1–2 GB). Gelegentlich bricht der Start ab; der Rockstar-Helfer startet dann neu.",
+      "steps": [],
+      "version": "GameNative 1.4.1",
+      "effort": "guided",
+      "status": "active",
+      "verification": "community",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "EmuReady-Bericht AYN Thor (GameNative)",
+          "url": "https://www.emuready.com/listings/d1a55430-3392-4c00-8770-d90c711bdd88"
+        },
+        {
+          "label": "GameNative 1.4.1 (Release-Notes)",
+          "url": "https://github.com/utkarshdalal/GameNative/releases/tag/v1.4.1"
+        },
+        {
+          "label": "PR #2491: Rockstar-Start ohne Internet",
+          "url": "https://github.com/utkarshdalal/GameNative/pull/2491"
+        }
+      ],
+      "reports": [
+        {
+          "url": "https://www.emuready.com/listings/d1a55430-3392-4c00-8770-d90c711bdd88",
+          "device": "AYN Thor Max",
+          "summary": "„Perfekt“ mit GameNative 0.8.0: bionic, Proton 10.0-2 arm64ec, -nobattleye, Turnip 26.0.0 R8, DXVK 2.7.1, FEXCore, 1280×720, im Spiel DirectX 11 und VSync halb.",
+          "date": "2026-03-12"
+        },
+        {
+          "url": "https://github.com/utkarshdalal/GameNative/pull/2491",
+          "device": "AYN Odin 3",
+          "summary": "Entwicklertest: GTA V Legacy meldet sich online an und erreicht das Hauptmenü; der Story-Modus startet danach im Flugmodus.",
+          "date": "2026-11-22"
+        }
+      ],
+      "performance": [],
+      "checkedAt": "2026-12-02"
+    },
+    {
       "id": "gta5-xhyn-v",
       "name": "XHYN V – GTA V auf Android",
       "release": "pc",
@@ -408,7 +472,7 @@
         "Englische Texte und Schriften in den Spieldaten"
       ],
       "benefit": "Launcher mit Touch- und Controller-Steuerung, Grafik- und Treibereinstellungen (Treiber-ZIPs importieren, Shader-Caches verwalten), Story-Mode-Trainer, Mod-Schnittstellen und Diagnose-Aufzeichnung. Eigener Mehrspieler-Modus im Story-Mode (LAN oder über die Bridge-App), kein GTA Online.",
-      "caveat": "Entwicklungs-Vorschau (0.3 Preview 4): Spielbarkeit und GPU-Kompatibilität sind laut README noch nicht breit getestet, einige Engine- und Texturfehler offen. Eine „Edition“ von XHYN-PH; die Herkunft der Laufzeit ist im README nicht offengelegt. Auf dem Thor unbelegt.",
+      "caveat": "Entwicklungs-Vorschau (0.3 Preview 4): Spielbarkeit und GPU-Kompatibilität sind laut README noch nicht breit getestet, einige Engine- und Texturfehler offen. Eine „Edition“ von XHYN-PH; die Herkunft der Laufzeit ist im README nicht offengelegt. Auf dem Thor unbelegt. Laut eigener Doku (docs/SOURCE.md) lädt die App eine mitgelieferte kompilierte Spiel-Engine (libgtav.so) aus einem nicht offengelegten älteren Port; Herkunft und Erlaubnis zur Weitergabe sind nicht belegt. Es ist also kein Recomp, der nur die eigenen Spieldaten nutzt.",
       "steps": [],
       "version": "0.3 Preview 4",
       "effort": "advanced",
@@ -428,10 +492,10 @@
       ],
       "reports": [],
       "performance": [],
-      "checkedAt": "2026-11-20"
+      "checkedAt": "2026-12-02"
     }
   ],
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-12-02",
   "wikidata": "Q17452",
   "wikipedia": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_V",
   "website": "https://www.rockstargames.com/V"
