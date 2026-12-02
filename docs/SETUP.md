@@ -52,20 +52,7 @@ dann automatisch. Danach muss die App einmal neu installiert werden (andere Sign
 Jeder Spielweg hat auf der Spielseite den Knopf **Einrichten** – auch allgemeine Emulatoren und Wege, die Atlas
 nicht empfiehlt. Der Nutzer entscheidet; der Assistent sagt nur ehrlich, was die Berichte erwarten lassen.
 
-1. **Treiber/Übersetzer (Just Cause 2, 01.12.)**
-- Bei 32-Bit-Spielen in GameNative zuerst den **32-bit Emulator** prüfen: Standard war Box64 (Preset Compatibility), FEXCore brachte
-  +26 % – größter Einzelhebel, wie bei Carrier Command. Danach Treiber: neuere Turnip sind nicht automatisch schneller (27.0.0-R1: −18 %).
-- CPU-gebunden erkennen: AA aus ohne Wirkung → Grafikregler hoch lassen, Hebel sind Übersetzer, Takt und FPS-Grenze.
-- Neue GameNative-Container können andere Standards setzen („Launch Steam Client“, Gamescope) → nach jedem Neuanlegen alle Einstellungen
-  gegen das Rezept prüfen.
-- „Import as Steam games“ mit Steam-Dateien aus geteiltem Ordner klappt nicht bei jedem Spiel (JC2 startete nicht, CC schon); Custom-Imports
-  lassen sich nicht dauerhaft löschen, solange ihr Ordner existiert.
-- Mods mit eigenem Steam-Eintrag (JC2-MP) bekommen in GameNative einen eigenen Container und sehen das Hauptspiel nicht; Zusatzlaufwerk +
-  „Open container“ startet den Launcher ohne Steam-Client nicht → für solche Mods einen Weg mit echtem Steam-Client (DroidDeck) prüfen.
-- Akku: Bildratengrenze 30 statt 40 sparte nur ~13 % (5,2 vs. 6,0 W) – kleiner Gewinn gegen deutlich zäheres Spielgefühl.
-- Nutzerurteil: 40 FPS @ 120 Hz fühlte sich „sehr viel flüssiger“ an als 30 @ 60 Hz bei kaum mehr Wärme → beide Stufen anbieten.
-
-**Gerät** – erkannt oder von dir bestätigt; Hinweis, wenn Shizuku fehlt.
+1. **Gerät** – erkannt oder von dir bestätigt; Hinweis, wenn Shizuku fehlt.
 2. **App(s) installieren** – aus `data/setup/apps.json` oder direkt aus dem GitHub-Release des Projekts. Gibt es
    mehrere passende Apps (z. B. Eden und Eden Duo), wählst du.
 3. **Deine Dateien** – was du selbst besitzen musst (`requires` des Wegs). Atlas lädt nie Spieldateien.
@@ -294,7 +281,7 @@ Mod-Pfade nur `Mods/…` ohne `..`, kein Takt (ClusterTune prüft Atlas nur), ke
 keine Befehlszeilen aus der Seite. Ohne Shizuku liest die App trotzdem Anzeige, Takt (C3/C7; C0 ist nur für System
 lesbar) und `fan_mode` (geprüft am Thor 28.11.).
 
-## Lehren aus der Werkstatt (Morrowind, Carrier Command, Just Cause 2 – Stand 01.12.2026)
+## Lehren aus der Werkstatt (Morrowind, Carrier Command, Just Cause 2 – Stand 02.12.2026)
 
 Was der Assistent bei jedem neuen Spiel und Spielweg beachten soll. Quelle: Protokolle in `werkstatt/log/` (außerhalb des Repos).
 Ziel: mit jedem Spiel schlauer werden – neue Lehren hier ergänzen.
@@ -322,6 +309,38 @@ bringen als Feintuning, gehören also nach vorn.
 - **Ton** lässt sich messen: Aufnahme derselben Strecke (scrcpy `--audio-source=output`), Lücken 2–60 ms zählen, mehrere Aufnahmen
   zeitlich abgleichen (gleiche Stelle in allen = Inhalt, nicht Aussetzer). Android-Underrun-Zähler sehen Aussetzer im Wine-Pfad nicht.
   Carrier Command/GameNative: 44,1→48 kHz ohne Wirkung, Puffer 200 ms ~⅓ weniger, ALSA ohne Wirkung; GameHub ohne Lücken.
+
+**Spielweg PC/Wine (Just Cause 2, 01.12.)**
+- Bei 32-Bit-Spielen in GameNative zuerst den **32-bit Emulator** prüfen: Standard war Box64 (Preset Compatibility), FEXCore brachte
+  +26 % – größter Einzelhebel, wie bei Carrier Command. Danach Treiber: neuere Turnip sind nicht automatisch schneller (27.0.0-R1: −18 %).
+- CPU-gebunden erkennen: AA aus ohne Wirkung → Grafikregler hoch lassen, Hebel sind Übersetzer, Takt und FPS-Grenze.
+- Neue GameNative-Container können andere Standards setzen („Launch Steam Client“, Gamescope) → nach jedem Neuanlegen alle Einstellungen
+  gegen das Rezept prüfen.
+- „Import as Steam games“ mit Steam-Dateien aus geteiltem Ordner klappt nicht bei jedem Spiel (JC2 startete nicht, CC schon); Custom-Imports
+  lassen sich nicht dauerhaft löschen, solange ihr Ordner existiert.
+- Mods mit eigenem Steam-Eintrag (JC2-MP) bekommen in GameNative einen eigenen Container und sehen das Hauptspiel nicht; Zusatzlaufwerk +
+  „Open container“ startet den Launcher ohne Steam-Client nicht → für solche Mods einen Weg mit echtem Steam-Client (DroidDeck) prüfen.
+- Akku: Bildratengrenze 30 statt 40 sparte nur ~13 % (5,2 vs. 6,0 W) – kleiner Gewinn gegen deutlich zäheres Spielgefühl.
+- Nutzerurteil: 40 FPS @ 120 Hz fühlte sich „sehr viel flüssiger“ an als 30 @ 60 Hz bei kaum mehr Wärme → beide Stufen anbieten.
+- **Berichte gegen die eigene Messung halten, bevor ein Weg verworfen wird:** EmuReady meldet für JC2 auf dem Odin 2 (gleicher Chip) in
+  GameHub 70–120 FPS (Benchmark Ø 88, Proton x64, „Translation Performance“). Auf dem Thor wurde GameHub nach **einem** Startversuch mit
+  Standard-Einstellungen verworfen. Ein Weg mit deutlich besseren Berichten bekommt mindestens die Einstellungen aus dem Bericht.
+- **Übersetzer zuerst, Treiber danach erneut:** Der Turnip-Vergleich lief noch mit Box64; nach dem Wechsel auf FEXCore wurde er nicht
+  wiederholt. Wenn sich der größte Hebel ändert, die früheren Einzeltests (Treiber, DXVK) kurz nachmessen.
+- **Ablage vor dem Download festlegen.** GameNative-Steam-Spiele bleiben im privaten Speicher; Umhängen auf einen geteilten Ordner brach
+  den Start (JC2), Custom-Einträge kommen nach dem Löschen wieder, „Uninstall“ im Storage Manager löscht auch den Container. Ergebnis
+  bei JC2: fünf Downloads à ~5 GB und mehrere Neuinstallationen. Erst entscheiden, welcher Weg bleibt, dann einmal laden.
+- **Mods/Zusatz-Steam-Apps nie in Ordner oder Container eines laufenden Spiels installieren** (JC2-MP als DLC in GameNative → JC2 stürzt
+  nach „Press Start“ ab, „Verify files“ half nicht, nur Neuinstallation). Vorher Spielordner + Container-Einstellungen sichern.
+- **Container-Einstellungen sind das eigentliche Rezept:** bei jeder Neuinstallation weg. Nach jedem Neuanlegen die Liste aus dem Rezept
+  abhaken und nach dem Speichern wieder öffnen (32-bit Emulator, Display Server, Startargument, Treiber, DXVK, „Launch Steam Client“).
+- **Limiter-Stand vor der Messung prüfen:** In GameNative war unbemerkt eine 60er-Grenze aktiv. Werte blieben gültig, weil Ø < 60,
+  aber bei schnelleren Varianten hätte sie das Ergebnis gedeckelt.
+- **40 FPS @ 120 Hz** ist eine gute Mittelstufe (25 ms = 3 × 8,33 ms, gleichmäßig): bei 30er-fähigen Spielen immer mit anbieten.
+- **Cloud-Spielstände bei zwei Apps mit demselben Steam-Konto:** „Pending Upload“ in einer App zuerst hochladen lassen, sonst droht ein
+  Konflikt; nie „Play anyway“ ohne Rückfrage.
+- **Eingebauter Benchmark** ist die beste feste Szene, wenn das Spiel einen hat (JC2: Anzeige = fps.py ±1 %); trotzdem einmal eine
+  echte schwere Spielszene mit Ton messen.
 
 **Gerät**
 - Lüfter- und Bildschirmeinstellungen können von selbst auf Standard springen (`fan_mode` 0 = **Lüfter aus**!) → vor und nach jeder

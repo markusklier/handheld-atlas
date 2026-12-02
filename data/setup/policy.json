@@ -40,6 +40,10 @@
     "Nach jeder Änderung prüfen, ob sie gespeichert ist und wirkt (z. B. Bildrate über der gesetzten Grenze = Grenze greift nicht). Unplausible Messwerte nach App-Updates verwerfen und die Spielebene neu suchen.",
     "Eingabe-Verzögerung, Ton und Steuerungsgefühl zeigt keine Bildraten-Messung: Nach einem Wegvergleich den Nutzer kurz spielen lassen und sein Urteil einbeziehen.",
     "Vor und nach jeder Messung Lüfterstufe und Bildschirmeinstellung prüfen; sie können von selbst auf Standard springen (Lüfter aus). Bildwiederholrate nicht mehrfach kurz hintereinander umschalten.",
-    "Bei Ports und Rekompilierungen vor jedem Kauf klären, welche Dateifassung (exe-Größe/Prüfsumme) erwartet wird. Niemals Kopierschutz entfernen oder Dateien aus Piraterie-Zusammenstellungen empfehlen."
+    "Bei Ports und Rekompilierungen vor jedem Kauf klären, welche Dateifassung (exe-Größe/Prüfsumme) erwartet wird. Niemals Kopierschutz entfernen oder Dateien aus Piraterie-Zusammenstellungen empfehlen.",
+    "Einen Spielweg nicht nach einem einzigen Fehlversuch verwerfen, wenn Berichte vom selben Chip deutlich bessere Werte nennen: zuerst die Einstellungen aus dem besten Bericht übernehmen.",
+    "Bei 32-Bit-Windows-Spielen zuerst den Übersetzer für 32 Bit prüfen (z. B. GameNative: FEXCore statt Box64). Ändert sich der größte Hebel, frühere Einzeltests (Treiber, DXVK) kurz wiederholen.",
+    "Erst den Spielweg und den Speicherort festlegen, dann einmal herunterladen. Spieldateien nicht nachträglich zwischen privatem und geteiltem Speicher umhängen, ohne die Folgen (Container, Start) zu kennen.",
+    "Mods und Zusatzprogramme nie in Ordner oder Container eines funktionierenden Spiels installieren, ohne Spielordner und Container-Einstellungen vorher zu sichern."
   ]
 }
