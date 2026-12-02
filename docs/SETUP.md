@@ -325,6 +325,9 @@ bringen als Feintuning, gehören also nach vorn.
 - **Berichte gegen die eigene Messung halten, bevor ein Weg verworfen wird:** EmuReady meldet für JC2 auf dem Odin 2 (gleicher Chip) in
   GameHub 70–120 FPS (Benchmark Ø 88, Proton x64, „Translation Performance“). Auf dem Thor wurde GameHub nach **einem** Startversuch mit
   Standard-Einstellungen verworfen. Ein Weg mit deutlich besseren Berichten bekommt mindestens die Einstellungen aus dem Bericht.
+- **Nachtest 02.12. bestätigt beides:** Unter FEXCore drehte sich der Treibervergleich um (Turnip 27.0.0-R1 jetzt +6 % statt −18 % unter Box64).
+  GameHub 6.3.2 mit beiden Bericht-Konfigurationen (proton10 x64 bzw. arm64x, /dxadapter=0) startete JC2 nicht; Berichte stammten von 5.x,
+  einige Optionen (Lite, Native Rendering+) gibt es nicht mehr → **App-Version des Berichts mit der eigenen vergleichen**.
 - **Übersetzer zuerst, Treiber danach erneut:** Der Turnip-Vergleich lief noch mit Box64; nach dem Wechsel auf FEXCore wurde er nicht
   wiederholt. Wenn sich der größte Hebel ändert, die früheren Einzeltests (Treiber, DXVK) kurz nachmessen.
 - **Ablage vor dem Download festlegen.** GameNative-Steam-Spiele bleiben im privaten Speicher; Umhängen auf einen geteilten Ordner brach
