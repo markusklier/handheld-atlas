@@ -269,7 +269,7 @@
         }
       ],
       "checkedAt": "2026-11-08",
-      "release": "pc",
+      "release": "complete-2020",
       "reports": [
         {
           "url": "https://www.reddit.com/r/EmulationOnAndroid/comments/1xbgmrm/repost_after_taken_down_best_way_to_play_gta_iv/",
@@ -280,6 +280,71 @@
       ],
       "performance": [],
       "dualScreenType": "companion"
+    },
+    {
+      "id": "gta4-gamenative",
+      "name": "GameNative (Steam, mit Rockstar-Anmeldung)",
+      "release": "complete-2020",
+      "kind": "pc-runtime",
+      "edition": "Steam: Grand Theft Auto IV – The Complete Edition (App 12210), Build 1.2.0.59",
+      "runtime": "GameNative ab 1.3.0 (Rockstar-Unterstützung), empfohlen 1.4.1: Proton 11.0-2 arm64ec, 32-Bit-Übersetzer FEXCore, Turnip, DXVK",
+      "projects": [
+        "gamenative"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "controller",
+        "fps-cap",
+        "mods"
+      ],
+      "dualScreen": null,
+      "requires": [
+        "Eigene Steam-Lizenz der Complete Edition",
+        "Rockstar-Konto: einmalige Anmeldung mit Internet beim ersten Start",
+        "Steam-Client im Headless-Modus (laut Release-Notes 1.3.0)",
+        "Etwa 22 GB Speicher im GameNative-Bereich"
+      ],
+      "benefit": "Seit GameNative 1.3.0 startet GTA IV über einen eigenen Social-Club-Helfer mit echter Rockstar-Anmeldung, ohne Eingriff in den Kopierschutz. Seit 1.4.1 startet das Spiel nach einer Online-Anmeldung auch ohne Internet. Auf dem Odin 3 erreichte es laut Entwickler das Menü mit 60 FPS; FusionFix, Mjolnir IV und Grand Theft Companion zielen auf denselben Build.",
+      "caveat": "Ältere EmuReady-Berichte vom Thor (GameNative 0.5/0.9: „Requires Rockstar Launcher“, „Path not found“) stammen aus der Zeit vor dieser Unterstützung. Der Start kann gelegentlich nach ~1,5 s abbrechen (Fehler im Startmodul des Spiels, der Helfer startet bis zu dreimal). Wie die Rockstar-Hilfsdateien mit dem dinput8-Override von FusionFix zusammenspielen, ist nicht belegt: zuerst ohne Mods starten. Das Spiel ist CPU-gebunden und hat über 60 FPS Timing-Fehler, deshalb immer eine Bildratengrenze setzen.",
+      "steps": [],
+      "version": "GameNative 1.4.1",
+      "effort": "guided",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GameNative 1.4.1 (Release-Notes)",
+          "url": "https://github.com/utkarshdalal/GameNative/releases/tag/v1.4.1"
+        },
+        {
+          "label": "PR #1988: 32-Bit-Rockstar-Titel (GTA IV)",
+          "url": "https://github.com/utkarshdalal/GameNative/pull/1988"
+        },
+        {
+          "label": "PR #2491: Rockstar-Start ohne Internet",
+          "url": "https://github.com/utkarshdalal/GameNative/pull/2491"
+        }
+      ],
+      "reports": [
+        {
+          "url": "https://github.com/utkarshdalal/GameNative/pull/2491",
+          "device": "AYN Odin 3",
+          "summary": "Entwicklertest: GTA IV meldet sich online an, das Titelmenü läuft mit 60 FPS; danach startet das Spiel auch ohne Internet.",
+          "date": "2026-11-22"
+        },
+        {
+          "url": "https://www.emuready.com/listings/7db977a7-681f-4b84-bfd9-1ee7b8e50242",
+          "device": "Motorola Edge+ (2023), Snapdragon 8 Gen 2",
+          "summary": "„Spielbar“ mit GameNative 1.1.0: bionic, Proton 11.0-1 arm64ec, FEX für 32 und 64 Bit, Mr.-Purple-Turnip T29, DXVK 2.4.1, 1280×720.",
+          "date": "2026-07-16"
+        }
+      ],
+      "performance": [],
+      "checkedAt": "2026-12-02"
     },
     {
       "id": "ai-libertyrecompandroid-native-xbox-360-rekompilierung",
@@ -416,7 +481,7 @@
       "checkedAt": "2026-11-08"
     }
   ],
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-12-02",
   "mods": [
     {
       "id": "fusionfix",
@@ -424,10 +489,16 @@
       "category": "fixes",
       "url": "https://github.com/ThirteenAG/GTAIV.EFLC.FusionFix",
       "edition": "PC: The Complete Edition; alte PC-Builds nur mit zusätzlichem Legacy Addon",
-      "description": "Umfangreiche Korrekturen für die PC-Fassung; der Einsatz über GameNative ist auf Odin 2 und Retroid Pocket 6 dokumentiert. Unter Wine muss der vom Projekt beschriebene DLL-Override eingerichtet werden; dies ist kein Mod für die Xbox-360-Rekompilierung.",
+      "description": "Umfangreiche Korrekturen für die PC-Fassung mit eigenem FPS-Limiter (auch für Zwischensequenzen), Shader-Vorkompilierung gegen Ruckler und Controller-Fixes. Unter Wine/GameNative braucht es den Override WINEDLLOVERRIDES=dinput8=n,b; die Grafik-API im Spiel auf DirectX 9 stellen, damit die DXVK des Containers greift. Über 60 FPS hat GTA IV Timing-Fehler, deshalb den Limiter auf 30, 40 oder 60 setzen. Kein Mod für die Xbox-360-Rekompilierung.",
       "verification": "ai-unverified",
       "release": [
         "complete-2020"
+      ],
+      "links": [
+        {
+          "label": "Gillian's GTA IV Modding Guide (Einstellungen, auch Steam Deck)",
+          "url": "https://gillian-guide.github.io/additional-setup/"
+        }
       ]
     },
     {
@@ -436,7 +507,7 @@
       "category": "performance",
       "url": "https://github.com/llamacomma/Mjolnir_IV",
       "edition": "PC: The Complete Edition, insbesondere Steam-Build 1.2.0.59",
-      "description": "Adressiert unter anderem die CPU-Kernbindung und eine Busy-Wait-Schleife; ein Android-Handheld-Bericht dokumentiert den gemeinsamen Einsatz mit FusionFix über GameNative. Bei vorhandenem ASI-Loader die ASI-Variante verwenden, statt eine zweite dinput8.dll darüberzukopieren; keinen pauschalen Leistungsgewinn erwarten.",
+      "description": "Hebt die Bindung des Haupt-Threads an CPU-Kern 0 auf, ersetzt eine leer drehende Warteschleife durch SwitchToThread() und schaltet den fehlerhaften Qualitäts-Autoregler ab (PC-Messung: Kern 0 von 72 auf 29 %). Prüft die Opcodes und patcht nur Build 1.2.0.59. Mit FusionFix die ASI-Variante in den plugins-Ordner legen, statt eine zweite dinput8.dll darüberzukopieren. Unter FEX/Box64 ist die Wirkung nicht gemessen; keinen pauschalen Leistungsgewinn erwarten.",
       "verification": "ai-unverified",
       "release": [
         "complete-2020"
