@@ -4522,6 +4522,137 @@
         "url": "https://github.com/MithrandirTheBrave/re6-recomp/releases/tag/v0.1.16",
         "date": "2026-12-02"
       }
+    },
+    {
+      "id": "peanuts-native",
+      "name": "Peanuts Native",
+      "kind": "runtime",
+      "url": "https://github.com/igawa6/peanuts-native",
+      "repo": "igawa6/peanuts-native",
+      "description": "Macht aus dem eigenen Dump eines Switch-Spiels eine native Android-App (ARM64-Code direkt, Grafik über Vulkan, Shader auf dem Gerät übersetzt); auf Dual-Screen-Handhelds wie dem AYN Thor läuft unten ein Live-Companion (Eden-Duo-Format). Laut README über 150 Spiele.",
+      "games": [
+        "metroid-dread",
+        "mario-kart-8-deluxe",
+        "persona-5-royal",
+        "pokemon-legends-arceus",
+        "the-legend-of-zelda-breath-of-the-wild"
+      ],
+      "checkedAt": "2026-12-03"
+    },
+    {
+      "id": "ffta-recomp",
+      "name": "Final Fantasy Tactics Advance Recomp",
+      "kind": "port",
+      "url": "https://github.com/james2doyle/ffta-recomp",
+      "repo": "james2doyle/ffta-recomp",
+      "description": "Statische Rekompilierung von Final Fantasy Tactics Advance (GBA) für Linux, Windows, Android und Steam Deck, mit Breitbild, Shadern, Schnellvorlauf und Speicherständen. Eigene US-ROM nötig; freies BIOS (emibios) liegt bei.",
+      "games": [
+        "final-fantasy-tactics-advance"
+      ],
+      "checkedAt": "2026-12-03"
+    },
+    {
+      "id": "brawl-recompiled-android",
+      "name": "Brawl Recompiled for Android",
+      "kind": "port",
+      "url": "https://github.com/RenaeTheRaven/BrawlRecompiled-Android",
+      "repo": "RenaeTheRaven/BrawlRecompiled-Android",
+      "description": "Inoffizieller Android-Build von JosiahGs Brawl Recompiled: Super Smash Bros. Brawl statisch nach ARM64 rekompiliert (WiiCompiled). Baut das Spiel auf dem Gerät aus der eigenen Disc; Companion mit Live-HUD auf dem zweiten Bildschirm des AYN Thor.",
+      "games": [
+        "super-smash-bros-brawl"
+      ],
+      "checkedAt": "2026-12-03"
+    },
+    {
+      "id": "atmarecomp",
+      "name": "AtmaRecomp",
+      "kind": "port",
+      "url": "https://github.com/GeigeeTech/AtmaRecomp",
+      "repo": "GeigeeTech/AtmaRecomp",
+      "description": "FINAL FANTASY VI (Steam-Fassung 2015) statisch von x86 nach ARM64-Android rekompiliert, mit Mod-Launcher für Atma Weapon und Party-Anzeige auf dem zweiten Bildschirm des AYN Thor. Mit KI-Agenten gebaut; eigene Steam-Kopie nötig.",
+      "games": [
+        "final-fantasy-vi"
+      ],
+      "checkedAt": "2026-12-03"
+    },
+    {
+      "id": "msr2ds",
+      "name": "msr2ds",
+      "kind": "port",
+      "url": "https://github.com/gminustwo/msr2ds",
+      "repo": "gminustwo/msr2ds",
+      "description": "Metroid: Samus Returns als native Fassung für Windows, macOS, Linux und Android (rekompiliert aus dem eigenen 3DS-Dump, keine Emulation); auf Dual-Screen-Geräten optional der untere Bildschirm auf dem zweiten Display.",
+      "games": [
+        "metroid-samus-returns"
+      ],
+      "checkedAt": "2026-12-03"
+    },
+    {
+      "id": "orre-launcher-android",
+      "name": "Orre Launcher for Android",
+      "kind": "launcher",
+      "url": "https://github.com/StonedModder/orre-launcher-android",
+      "repo": "StonedModder/orre-launcher-android",
+      "description": "Android-Fassung des Colosseum Launchers für den nativen Decomp-Port von Pokémon Colosseum: prüft die eigene Disc, installiert das HD-Texturpaket, verwaltet Memory-Card-Spielstände und zeigt auf dem AYN Thor einen Companion (Team, Beutel, Karte) unten.",
+      "games": [
+        "pokemon-colosseum"
+      ],
+      "checkedAt": "2026-12-03"
+    },
+    {
+      "id": "dsr-native",
+      "name": "dsr-native",
+      "kind": "port",
+      "url": "https://github.com/kvse/dsr-native",
+      "repo": "kvse/dsr-native",
+      "description": "Lädt den ARM64-Code der Switch-Fassung von Dark Souls: Remastered direkt auf Android (keine Emulation); Snapdragon voll, Mali größtenteils unterstützt. Eigene Spielkopie nötig.",
+      "games": [
+        "dark-souls"
+      ],
+      "checkedAt": "2026-12-03"
+    },
+    {
+      "id": "cerulean",
+      "name": "Cerulean",
+      "kind": "port",
+      "url": "https://github.com/teton-dev/Cerulean",
+      "repo": "teton-dev/Cerulean",
+      "description": "Pokémon: Let's Go, Pikachu!/Evoli! aus der eigenen Kopie nativ für Android umgebaut (Rekompilierung auf dem Gerät), 60 FPS und optional klassische Wildkämpfe mit Fangen im Kampfmenü.",
+      "games": [
+        "pokemon-lets-go-pikachu",
+        "pokemon-lets-go-eevee"
+      ],
+      "checkedAt": "2026-12-03"
+    },
+    {
+      "id": "foldcade",
+      "name": "Foldcade",
+      "kind": "launcher",
+      "url": "https://github.com/predmore/foldcade",
+      "repo": "predmore/foldcade",
+      "description": "Open-Source-Spiele-Frontend für den AYN Thor: oben Artwork des markierten Spiels, unten die Bibliothek; Emulator-Installation, RomM-Anbindung, N64-Recomps als „Öffnen mit“, Moonlight-Plugin.",
+      "games": [],
+      "checkedAt": "2026-12-03"
+    },
+    {
+      "id": "odindeck",
+      "name": "OdinDeck",
+      "kind": "launcher",
+      "url": "https://github.com/Tortugas12/OdinDeck",
+      "repo": "Tortugas12/OdinDeck",
+      "description": "Gamepad-Startbildschirm für AYN Odin 3 und Thor: ROMs, RomM, PC-Streaming und Android-Apps in einer Oberfläche, mit Companion auf dem unteren OLED des Thor (Artwork, Leistungswerte, RetroAchievements).",
+      "games": [],
+      "checkedAt": "2026-12-03"
+    },
+    {
+      "id": "loadout",
+      "name": "Loadout",
+      "kind": "tool",
+      "url": "https://github.com/jzsimcox-pixel/Loadout",
+      "repo": "jzsimcox-pixel/Loadout",
+      "description": "Einrichtungshelfer für Android-Handhelds (in Arbeit): erkennt das Gerät, liest die SD-Karte, installiert Emulatoren und richtet ES-DE und Emulator-Einstellungen nach Vorlagen ein.",
+      "games": [],
+      "checkedAt": "2026-12-03"
     }
   ]
 }

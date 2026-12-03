@@ -95,9 +95,66 @@
           "url": "https://github.com/Maddex712/WiiDS/releases/tag/v1.2.0"
         }
       ]
+    },
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "status": "active",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/RenaeTheRaven/BrawlRecompiled-Android/master/screenshots/05_castle_siege.jpg",
+          "caption": "Donkey Kong gegen die Ice Climbers auf Burgbelagerung (4K)",
+          "source": "https://github.com/RenaeTheRaven/BrawlRecompiled-Android",
+          "credit": "Brawl Recompiled for Android",
+          "check": "source-verified"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/RenaeTheRaven/BrawlRecompiled-Android"
+        },
+        {
+          "label": "Brawl Recompiled (Original)",
+          "url": "https://github.com/josiahg2502-glitch/BrawlRecompiled"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-03",
+      "release": "wii",
+      "id": "brawl-recompiled-android",
+      "name": "Brawl Recompiled for Android",
+      "kind": "recomp",
+      "edition": "Wii (USA, RSBE01)",
+      "runtime": "WiiCompiled (statische Rekompilierung, Vulkan)",
+      "projects": [
+        "brawl-recompiled-android"
+      ],
+      "features": [
+        "native-arm",
+        "dual-screen",
+        "controller",
+        "mods",
+        "high-fps"
+      ],
+      "dualScreenType": "integrated",
+      "dualScreen": "Live-Kampf-HUD (Schaden, Leben, Uhr) und Spezialattacken aller Kämpfer; Touch nimmt dem Spiel den Controller nicht weg",
+      "requires": [
+        "Eigene Disc von Super Smash Bros. Brawl (USA, RSBE01)",
+        "Android 11+ (arm64, Vulkan)",
+        "Viel RAM für den Bau auf dem Gerät (laut README klappt es auf dem 16-GB-Thor, 8-GB-Geräte evtl. nicht)"
+      ],
+      "benefit": "Kein Emulator; 120-FPS-Bildinterpolation (Spiel läuft mit 60), Mod-Builds wie Project+, REX oder Brawl Minus über die SD-Karte wählbar, externer Bildschirm wird unterstützt.",
+      "caveat": "Inoffizieller Fork, alle Port-Arbeit stammt von JosiahG und den WiiCompiled-Autoren. Der Bau auf dem Gerät dauert laut README auf dem Thor 40–50 Minuten. Mit dem PC-Builder erstellte APKs enthalten Spielcode und dürfen nicht weitergegeben werden.",
+      "effort": "advanced"
     }
   ],
-  "updatedAt": "2026-11-11",
+  "updatedAt": "2026-12-03",
   "wikidata": "Q843131",
   "wikipedia": "https://en.wikipedia.org/wiki/Super_Smash_Bros._Brawl",
   "genre": "platform fighter"

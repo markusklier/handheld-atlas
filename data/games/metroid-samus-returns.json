@@ -79,8 +79,60 @@
       ]
     }
   ],
-  "routes": [],
-  "updatedAt": "2026-11-08",
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/gminustwo/msr2ds/main/images/samus1.jpg",
+          "caption": "Samus auf ihrem Raumschiff (PC-Fassung)",
+          "source": "https://github.com/gminustwo/msr2ds",
+          "credit": "msr2ds",
+          "check": "source-verified"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/gminustwo/msr2ds"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-03",
+      "release": "nintendo-3ds",
+      "id": "msr2ds",
+      "name": "msr2ds",
+      "kind": "recomp",
+      "edition": "Nintendo 3DS (USA, Europa oder Japan)",
+      "runtime": "Native Rekompilierung (Android-App io.github.gminustwo.msrnative)",
+      "projects": [
+        "msr2ds"
+      ],
+      "features": [
+        "native-arm",
+        "two-screens",
+        "controller"
+      ],
+      "dualScreenType": "native",
+      "dualScreen": "Unterer 3DS-Bildschirm auf dem zweiten Display (standardmäßig aus)",
+      "requires": [
+        "Eigener entschlüsselter Dump von Metroid: Samus Returns",
+        "Ein PC, der den nativen Code für Android erzeugt (wird in den App-Ordner kopiert)",
+        "Android 10+ (arm64)"
+      ],
+      "benefit": "Keine 3DS-Emulation; auf PC zusätzlich Breitbild und hohe Auflösung.",
+      "caveat": "Die Entwickler haben kein Android-Gerät zum Testen; laut README gibt es Leistungsprobleme auf Android, die nur mit Rückmeldungen aus der Community behoben werden können.",
+      "effort": "experimental"
+    }
+  ],
+  "updatedAt": "2026-12-03",
   "wikidata": "Q30325600",
   "wikipedia": "https://en.wikipedia.org/wiki/Metroid%3A_Samus_Returns",
   "genre": "Metroidvania",

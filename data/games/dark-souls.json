@@ -1,0 +1,121 @@
+{
+  "id": "dark-souls",
+  "title": "Dark Souls",
+  "franchise": "Dark Souls",
+  "platforms": [
+    "PlayStation 3",
+    "Xbox 360",
+    "PC"
+  ],
+  "genre": "Action-Rollenspiel",
+  "summary": "Die Switch-Fassung von Dark Souls: Remastered läuft über dsr-native als nativer ARM64-Code auf Android – laut Projekt auch auf dem AYN Thor.",
+  "versions": [
+    {
+      "id": "playstation-3",
+      "name": "PlayStation 3 (2011)",
+      "type": "original",
+      "year": 2011,
+      "platforms": [
+        "PlayStation 3"
+      ]
+    },
+    {
+      "id": "xbox-360",
+      "name": "Xbox 360 (2011)",
+      "type": "original",
+      "year": 2011,
+      "platforms": [
+        "Xbox 360"
+      ]
+    },
+    {
+      "id": "pc",
+      "name": "Prepare to Die Edition – PC (2012)",
+      "type": "port",
+      "year": 2012,
+      "platforms": [
+        "PC"
+      ]
+    },
+    {
+      "id": "remastered-pc",
+      "name": "Remastered – PC (2018)",
+      "type": "remaster",
+      "year": 2018,
+      "platforms": [
+        "PC"
+      ]
+    },
+    {
+      "id": "remastered-playstation-4-xbox-one",
+      "name": "Remastered – PlayStation 4/Xbox One (2018)",
+      "type": "remaster",
+      "year": 2018,
+      "platforms": [
+        "PlayStation 4",
+        "Xbox One"
+      ]
+    },
+    {
+      "id": "remastered-nintendo-switch",
+      "name": "Remastered – Nintendo Switch (2018)",
+      "type": "remaster",
+      "year": 2018,
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "note": "Grundlage von dsr-native (Basis 1.0.0 und Update 1.0.3)."
+    }
+  ],
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/kvse/dsr-native"
+        }
+      ],
+      "reports": [],
+      "performance": [
+        {
+          "device": "Snapdragon 8 Gen 2",
+          "result": "stabile 60 FPS in 720p (laut Autor)",
+          "settings": "Standard-Grafikeinstellungen",
+          "source": "https://github.com/kvse/dsr-native",
+          "date": "2026-12-03"
+        }
+      ],
+      "checkedAt": "2026-12-03",
+      "release": "remastered-nintendo-switch",
+      "id": "dsr-native",
+      "name": "dsr-native",
+      "kind": "recomp",
+      "edition": "Nintendo Switch (Basis 1.0.0, Update 1.0.3)",
+      "runtime": "Nativer ARM64-Code (exefs/main) mit eigener Systemschicht, Vulkan",
+      "projects": [
+        "dsr-native"
+      ],
+      "features": [
+        "native-arm",
+        "controller",
+        "touch"
+      ],
+      "requires": [
+        "Eigene Switch-Fassung von Dark Souls: Remastered (Basis 1.0.0 + Update 1.0.3)",
+        "Android 10+, mehr als 6 GB RAM empfohlen"
+      ],
+      "benefit": "Keine Switch-Emulation; 720p, FSR 1, Bildratenbegrenzung, eigene Treiber, Seitenverhältnis-Optionen und Rumble.",
+      "caveat": "Frühe Entwicklung: Textur-Flackern und Ruckler beim ersten Betreten neuer Gebiete. Laut Autor auf dem AYN Thor getestet, stabile 60 FPS auf einem Snapdragon 8 Gen 2 (Autorangabe). Ein Dual-Screen-Mod steht nur auf der Roadmap.",
+      "effort": "advanced"
+    }
+  ],
+  "updatedAt": "2026-12-03"
+}

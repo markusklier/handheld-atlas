@@ -47,8 +47,50 @@
       ]
     }
   ],
-  "routes": [],
-  "updatedAt": "2026-11-08",
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/james2doyle/ffta-recomp"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-03",
+      "release": "game-boy-advance",
+      "id": "ffta-recomp",
+      "name": "FFTA Recomp",
+      "kind": "recomp",
+      "edition": "Game Boy Advance (USA)",
+      "runtime": "gbarecompx (statisch rekompiliert, nativer ARM64-Code)",
+      "projects": [
+        "ffta-recomp"
+      ],
+      "features": [
+        "native-arm",
+        "widescreen",
+        "controller",
+        "touch"
+      ],
+      "requires": [
+        "Eigene ROM von Final Fantasy Tactics Advance (USA)",
+        "Android 9+ (arm64-v8a)"
+      ],
+      "benefit": "Kein Emulator: Breitbildansicht bis 448 px, zuschaltbare Shader (MMPX, LCD-Gitter), Bildinterpolation, Schnellvorlauf 2–10×, Speicherstände.",
+      "caveat": "Laut Autor experimentelle Vorschau mit Ecken und Kanten; die APK ist nur Debug-signiert.",
+      "effort": "guided"
+    }
+  ],
+  "updatedAt": "2026-12-03",
   "wikidata": "Q1072868",
   "wikipedia": "https://en.wikipedia.org/wiki/Final_Fantasy_Tactics_Advance",
   "genre": "tactical role-playing game"

@@ -24,7 +24,7 @@
   "versions": [
     {
       "id": "snes",
-      "name": "SNES",
+      "name": "SNES (1994)",
       "type": "original",
       "platforms": [
         "SNES"
@@ -46,10 +46,139 @@
           "source": "https://github.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System"
         }
       ]
+    },
+    {
+      "id": "playstation",
+      "name": "PlayStation (1999)",
+      "type": "port",
+      "year": 1999,
+      "platforms": [
+        "PlayStation"
+      ],
+      "note": "Portierung mit FMV-Sequenzen, in Nordamerika in Final Fantasy Anthology."
+    },
+    {
+      "id": "game-boy-advance",
+      "name": "Final Fantasy VI Advance – Game Boy Advance (2006)",
+      "type": "port",
+      "year": 2006,
+      "platforms": [
+        "Game Boy Advance"
+      ],
+      "note": "Neue Übersetzung und Zusatzinhalte (u. a. Dragon's Den)."
+    },
+    {
+      "id": "android-2014",
+      "name": "Android (2014)",
+      "type": "android",
+      "year": 2014,
+      "platforms": [
+        "Android"
+      ],
+      "note": "Mobile Neufassung mit neu gezeichneten Grafiken."
+    },
+    {
+      "id": "pc-2015",
+      "name": "PC (2015)",
+      "type": "port",
+      "year": 2015,
+      "platforms": [
+        "PC"
+      ],
+      "note": "Steam-Fassung der Mobile-Neufassung (App 382900); Grundlage von AtmaRecomp."
+    },
+    {
+      "id": "pixel-remaster-android-2022",
+      "name": "Pixel Remaster – Android (2022)",
+      "type": "remaster",
+      "year": 2022,
+      "platforms": [
+        "Android"
+      ]
+    },
+    {
+      "id": "pixel-remaster-pc-2022",
+      "name": "Pixel Remaster – PC (2022)",
+      "type": "remaster",
+      "year": 2022,
+      "platforms": [
+        "PC"
+      ]
+    },
+    {
+      "id": "pixel-remaster-nintendo-switch-2023",
+      "name": "Pixel Remaster – Nintendo Switch (2023)",
+      "type": "remaster",
+      "year": 2023,
+      "platforms": [
+        "Nintendo Switch"
+      ]
+    },
+    {
+      "id": "pixel-remaster-playstation-4-2023",
+      "name": "Pixel Remaster – PlayStation 4 (2023)",
+      "type": "remaster",
+      "year": 2023,
+      "platforms": [
+        "PlayStation 4"
+      ]
     }
   ],
-  "routes": [],
-  "updatedAt": "2026-11-08",
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/GeigeeTech/AtmaRecomp/main/docs/images/second-screen.jpg",
+          "caption": "Unterer Bildschirm: Party mit HP/MP, Gil, Schritte und Touch-Tasten",
+          "source": "https://github.com/GeigeeTech/AtmaRecomp",
+          "credit": "AtmaRecomp",
+          "check": "source-verified"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/GeigeeTech/AtmaRecomp"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-03",
+      "release": "pc-2015",
+      "id": "atmarecomp",
+      "name": "AtmaRecomp",
+      "kind": "recomp",
+      "edition": "PC (Steam, 2015)",
+      "runtime": "pcrecomp (statische Rekompilierung), gl4es auf GLES",
+      "projects": [
+        "atmarecomp"
+      ],
+      "features": [
+        "native-arm",
+        "dual-screen",
+        "mods",
+        "controller",
+        "touch"
+      ],
+      "dualScreenType": "integrated",
+      "dualScreen": "Party live (Level, HP/MP, Status), Gil und Schritte, dazu Touch-Tasten (Menü, Hinweis, L/R …)",
+      "requires": [
+        "Eigene Steam-Fassung von FINAL FANTASY VI (2015, App 382900), ganzer Spielordner",
+        "Android 10+ (arm64)"
+      ],
+      "benefit": "Keine Emulation, kein Wine; Atma-Weapon-Mods (Grafik, Musik, Spielmechanik) ohne Änderung am Spielordner. Erster Bau auf dem Gerät laut Autor ca. 8 Minuten auf dem Thor.",
+      "caveat": "Laut Autor fast vollständig von KI-Agenten geschrieben und nicht von Menschen geprüft; spielbar bis in die Narshe-Minen getestet, Companion-Funktionen noch in Arbeit.",
+      "effort": "advanced"
+    }
+  ],
+  "updatedAt": "2026-12-03",
   "wikidata": "Q535940",
   "wikipedia": "https://en.wikipedia.org/wiki/Final_Fantasy_VI",
   "genre": "role-playing video game",

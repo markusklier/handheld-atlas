@@ -47,8 +47,71 @@
       ]
     }
   ],
-  "routes": [],
-  "updatedAt": "2026-11-08",
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/StonedModder/orre-launcher-android/master/docs/media/hero-banner.png",
+          "caption": "Spiel oben, Orre Companion mit Team unten (AYN Thor)",
+          "source": "https://github.com/StonedModder/orre-launcher-android",
+          "credit": "Orre Launcher for Android",
+          "check": "source-verified"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/StonedModder/orre-launcher-android"
+        },
+        {
+          "label": "Colosseum Launcher (PC)",
+          "url": "https://github.com/chasem-dev/colosseum-launcher"
+        }
+      ],
+      "reports": [],
+      "performance": [
+        {
+          "device": "AYN Thor",
+          "result": "59–60 FPS im Feld (laut Autor)",
+          "settings": "Android 13, armeabi-v7a-Kern",
+          "source": "https://github.com/StonedModder/orre-launcher-android",
+          "date": "2026-12-03"
+        }
+      ],
+      "checkedAt": "2026-12-03",
+      "release": "nintendo-gamecube",
+      "id": "orre-launcher",
+      "name": "Orre Launcher + nativer Port",
+      "kind": "decomp",
+      "edition": "Nintendo GameCube (USA, GC6E01 Rev. 0)",
+      "runtime": "Decomp-basierter nativer Port (libsms_port.so, Vulkan)",
+      "projects": [
+        "orre-launcher-android"
+      ],
+      "features": [
+        "dual-screen",
+        "upscaling",
+        "controller"
+      ],
+      "dualScreenType": "companion",
+      "dualScreen": "Orre Companion: Team, Beutel und Karte auf dem unteren Bildschirm",
+      "requires": [
+        "Eigenes Disc-Abbild von Pokémon Colosseum (USA, GC6E01, Revision 0)",
+        "Nativer Port-Kern (libsms_port.so) – nicht im Repository enthalten"
+      ],
+      "benefit": "Keine GameCube-Emulation; 4×-HD-Texturpaket; laut Autor auf dem AYN Thor 59–60 FPS im Feld.",
+      "caveat": "Der Launcher bringt den spielbaren Kern nicht mit (er wird aus main.dol der eigenen Disc gebaut); ohne ihn meldet „Play“ einen fehlenden Kern. Wie man den Kern für Android erhält, ist im README nur über port/ beschrieben.",
+      "effort": "experimental"
+    }
+  ],
+  "updatedAt": "2026-12-03",
   "wikidata": "Q2291002",
   "wikipedia": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Colosseum",
   "genre": "role-playing video game"
