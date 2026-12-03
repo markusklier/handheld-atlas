@@ -1,6 +1,510 @@
 {
   "leads": [
     {
+      "url": "https://modrinth.com/modpack/vulkan-cross-device-compatible",
+      "title": "Vulkan Cross Device Comaptible",
+      "excerpt": "High-FPS Fabric 1.21.11 Vulkan modpack for Android & PC. Engineered for 120 FPS+ with native Vulkan, full animations, smooth lighting, and zero lag.",
+      "game": null,
+      "source": "modrinth",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://modrinth.com/modpack/pojavly-optimized",
+      "title": "Pojavly Optimized",
+      "excerpt": "PojavLauncher, MojoLauncher and Amethyst  Launcher optimization Modpack for Android/iOS!",
+      "game": null,
+      "source": "modrinth",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://modrinth.com/mod/streamcraft-live",
+      "title": "StreamCraft Live",
+      "excerpt": "StreamCraft Live brings real-time video streaming into Minecraft. NOTICE! Make sure you download your OS-specific version. Now available for Windows, Mac (arm64/intel), Linux and Android.",
+      "game": null,
+      "source": "modrinth",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://modrinth.com/modpack/android-mtr-optimize-pack",
+      "title": "手机版mtr铁路整合包",
+      "excerpt": "Mobile-optimized MTR train modpack for Android. Full performance tweaks for low-end phones, built to run railway mods smoothly on mobile launchers. Minor frame drops expected on entry devices like Redmi Note 8.",
+      "game": null,
+      "source": "modrinth",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://modrinth.com/modpack/framewalk_mobile",
+      "title": "FrameWalk Mobile",
+      "excerpt": "a modpack that makes your old android phone actually play minecraft java edition, made by ScrewedSause on yt and modrinth",
+      "game": null,
+      "source": "modrinth",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/undertaq/openmw",
+      "title": "undertaq/openmw (Fork von OpenMW/openmw)",
+      "excerpt": "OpenMW is an open-source open-world RPG game engine that supports playing Morrowind. Main repo and issue tracker can be found here: https://gitlab.com/OpenMW/openmw/",
+      "game": null,
+      "source": "github-fork",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/itaskaev2/openmw",
+      "title": "itaskaev2/openmw (Fork von OpenMW/openmw)",
+      "excerpt": "OpenMW is an open-source open-world RPG game engine that supports playing Morrowind. Main repo and issue tracker can be found here: https://gitlab.com/OpenMW/openmw/",
+      "game": null,
+      "source": "github-fork",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/onnie81/melonDS-android",
+      "title": "onnie81/melonDS-android (Fork von rafaelvcaetano/melonDS-android)",
+      "excerpt": "Android port of melonDS",
+      "game": null,
+      "source": "github-fork",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/Gilanoix31/bymr-android",
+      "title": "Gilanoix31/bymr-android",
+      "excerpt": "Android port of Backyard Monsters Revamped: WebView host with the game shell and art mirrored into the APK",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/Va1kyrie666/slotbound-android-port--",
+      "title": "Va1kyrie666/slotbound-android-port--",
+      "excerpt": "逆向并移植一个 LÖVE 11.5 游戏到安卓：SBDAT008 容器 / AES-256-GCM / 运行时抓主密钥 / 2077 文件全量解包 / 绕过完整性校验 / Lua 重写原生函数 / love-android 打包 APK。 Reverse-engineering a Steam LÖVE 11.5 game for Android: custom AES-256-GCM container, runtime key extraction, 2077-file unpack, integrity bypass, Lua native shim, love-android APK.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/cheke18/N64RecompStudio",
+      "title": "cheke18/N64RecompStudio",
+      "excerpt": "Create PC, android and XR ports. Only 64. No emulation. SEMI-VIBECODED",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/james2doyle/ffta-recomp",
+      "title": "james2doyle/ffta-recomp",
+      "excerpt": "Native recompilation of Final Fantasy Tactics Advance with shaders, post-processing, haptics/rumble, and native Android support",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/eepykith/ff7recomp-core",
+      "title": "eepykith/ff7recomp-core",
+      "excerpt": "FF7Recomp Core for Apple: the engine of FF7Recomp for iOS (FINAL FANTASY VII recompiled to ARM64, FFNx on Metal). Forked from FF7Recomp for Android.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/Doctor45dev/pes2015-recomp",
+      "title": "Doctor45dev/pes2015-recomp",
+      "excerpt": "PES 2015 (PC) recompilado estaticamente para Android ARM64 via recomp-kit",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/Lostforever07/DS3-Recompiler-Android-APK",
+      "title": "Lostforever07/DS3-Recompiler-Android-APK",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/ILFforever/YW4Recomp-Android",
+      "title": "ILFforever/YW4Recomp-Android",
+      "excerpt": "Work toward running YW4 Recomp (Yo-kai Watch 4++ static recompilation) on Android phones and handhelds. Device test app first. Bring your own dump: no game files or keys included.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/foisalislambd/all-ai-provider-list",
+      "title": "foisalislambd/all-ai-provider-list",
+      "excerpt": "🚀 The ultimate 700+ list of AI and LLM providers, AI APIs, OpenAI-compatible services, model endpoints, pricing, documentation, and developer resources. Find and compare OpenAI, Claude, Gemini, DeepSeek, Groq, Mistral, OpenRouter, Together AI, and more.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/HachiMiku39/pjdv_mega39s_ios",
+      "title": "HachiMiku39/pjdv_mega39s_ios",
+      "excerpt": "PJDV M39：Project DIVA MEGA39’s Switch → iOS replantation research, record ARM64 compatibility, NVN → Metal, texture and luminance verification",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/n3-rf/peanuts-native",
+      "title": "n3-rf/peanuts-native",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/Tefa2009M/Tefa-custom-driver",
+      "title": "Tefa2009M/Tefa-custom-driver",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/joe1chief/awesome-llm-tech-reports",
+      "title": "joe1chief/awesome-llm-tech-reports",
+      "excerpt": "Model releases and technical reports for large language and multimodal models, with a release timeline and a word cloud built from source documents.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/Producdevity/duodeck",
+      "title": "Producdevity/duodeck",
+      "excerpt": "SteamOS-style Arch Linux ARM for the Anbernic RG DS: Steam Big Picture on the top screen, a companion app on the bottom one",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/JochemKuipers/NeoOS",
+      "title": "JochemKuipers/NeoOS",
+      "excerpt": "SteamOS-shaped aarch64 appliance for AYN handhelds (Odin 2 first)",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/jzsimcox-pixel/Loadout",
+      "title": "jzsimcox-pixel/Loadout",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/WindowNodeConverter/No-More-Room-In-Hell-Overlay",
+      "title": "WindowNodeConverter/No-More-Room-In-Hell-Overlay",
+      "excerpt": "Lightweight overlay to tweak HUD elements and presets without leaving the game.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/zbergus/homeroom",
+      "title": "zbergus/homeroom",
+      "excerpt": "Self-hosted, local-first sports engine: TV views + Home Assistant bridge",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/SHARUNJOSEPH/pdf-presenter",
+      "title": "SHARUNJOSEPH/pdf-presenter",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/Exhilo62/luma-core",
+      "title": "Exhilo62/luma-core",
+      "excerpt": "Luma Core: a 3DS-style Home for dual-screen handhelds, with 4K texture packs, optimized DS games and Game Boy companions. Presented by Mage's Arcane Gazette.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/RegiRex/typhoon-fast",
+      "title": "RegiRex/typhoon-fast",
+      "excerpt": "An accelerated fully AI built version of my project typhoon",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/RenaeTheRaven/BrawlRecompiled-Android",
+      "title": "RenaeTheRaven/BrawlRecompiled-Android",
+      "excerpt": "Unofficial Android build of JosiahG's Brawl Recompiled (Super Smash Bros. Brawl, statically recompiled). Bring your own disc: build the APK with the Windows/Linux builder.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/Bhazito/dsr-native-controles",
+      "title": "Bhazito/dsr-native-controles",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/esko997/patchcart",
+      "title": "esko997/patchcart",
+      "excerpt": "Cartridge pixel-art modular synthesizer for Android handhelds, phones, and Linux",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/Willow-source/thortracking.github.io",
+      "title": "Willow-source/thortracking.github.io",
+      "excerpt": "AYN Thor Tracker",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/RegiRex/project-typhoon",
+      "title": "RegiRex/project-typhoon",
+      "excerpt": "Inspired by project rainfall, this project intends to bring The Last Story, Pandora's Tower, and Xenoblade Chronicles from the Wii to a native version for PC and Android",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/teton-dev/Cerulean",
+      "title": "teton-dev/Cerulean",
+      "excerpt": "Pokémon: Let's Go, recompiled for Android, with traditional wild battles and capture mechanics",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/predmore/foldcade",
+      "title": "predmore/foldcade",
+      "excerpt": "An open-source gaming frontend built for the AYN Thor.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/kench/workbench-android",
+      "title": "kench/workbench-android",
+      "excerpt": "Workbench Android application",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/Tortugas12/OdinDeck",
+      "title": "Tortugas12/OdinDeck",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/SkYNewZ/awesome-stars",
+      "title": "SkYNewZ/awesome-stars",
+      "excerpt": "My awesome stars list",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/gminustwo/msr2ds",
+      "title": "gminustwo/msr2ds",
+      "excerpt": "Metroid: Samus Returns without an emulator: the game's code recompiled from your own dump into native code, for Windows, Linux / Steam Deck and Android. Bring your own dump.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/mholzi/beatify",
+      "title": "mholzi/beatify",
+      "excerpt": "🎵 Music quiz party game for Home Assistant with two modes, guess the release year or name the title and artist. Streams from Spotify, Apple Music, Tidal, Deezer, YouTube Music and Amazon Music, or plays your own library via Plex, Jellyfin and local files. Runs on Sonos, Alexa and any Music Assistant speaker.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/StonedModder/orre-launcher-android",
+      "title": "StonedModder/orre-launcher-android",
+      "excerpt": "Orre Launcher for Android — a native launcher for the Pokémon Colosseum port, with dual-screen support for the AYN Thor",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/P3DROVFX/ii-tools",
+      "title": "P3DROVFX/ii-tools",
+      "excerpt": "Android companion for the ii shell: the phone as a remote, microphone, webcam, second screen and more, in place of KDE Connect",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/veritr1x/bunker",
+      "title": "veritr1x/bunker",
+      "excerpt": "Run Nier Reincarnation on Android and iOS (with experimental support for Mac & Windows): the game with an embedded Lunar Tear server on one device. Build it yourself from your own files.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/GeigeeTech/AtmaRecomp",
+      "title": "GeigeeTech/AtmaRecomp",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/chongyangzhang92-hub/Sol-Next",
+      "title": "chongyangzhang92-hub/Sol-Next",
+      "excerpt": "Pocket productivity agent — 4 background 120Hz Android virtual phones; plays real apps & mobile MMORPGs like AskTao (《问道》) live (PRs welcome) | 口袋里的生产力智能体",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/Latrixz/cloudstream-asian",
+      "title": "Latrixz/cloudstream-asian",
+      "excerpt": "CloudStream extension repository: Chinese and Asian drama sources, plus English ones",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/aryan4502/jiodive-sbs-studio",
+      "title": "aryan4502/jiodive-sbs-studio",
+      "excerpt": "Native Rust + Slint VR SBS Movie Studio calibrated for Google Pixel 9a and JioDive VR",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/muneebranjha10/iOSVolume",
+      "title": "muneebranjha10/iOSVolume",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/Opennet-sastra/opennet",
+      "title": "Opennet-sastra/opennet",
+      "excerpt": "Open-source SASTRA student app built on sastrakit. Attendance, marks, grades and campus updates, all on-device. Working name.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/hifihedgehog/PadForge",
+      "title": "hifihedgehog/PadForge",
+      "excerpt": "The ULTIMATE Windows controller remapper. Any input device in, any virtual controller out: Xbox, PlayStation, Nintendo, flight sticks, wheels, third-party gamepads, MIDI, keyboard+mouse, VR, NFC. Built on SDL3, HIDMaestro, HidHide, and .NET 10.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/cluelessfr/FTC-Summit-2026-27",
+      "title": "cluelessfr/FTC-Summit-2026-27",
+      "excerpt": "FTC Summit's Github Repo to track all code changes",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/longkum/trending-agent-skills",
+      "title": "longkum/trending-agent-skills",
+      "excerpt": "Daily-tracked trending AI agent skills & AI repositories from GitHub Trending — bilingual summaries, refreshed daily. 每日追踪 GitHub 热门 skills 与 AI 仓库",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/theStyleWithin/sudo-make-art",
+      "title": "theStyleWithin/sudo-make-art",
+      "excerpt": "Always-offline creative suite: design, video, pixel art, tiles, tracker music, Game Boy games, manga, TCG, writing, and visual novels — your assets stay on your machine.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/skyliner2008/PersonalAIBot-ESP32",
+      "title": "skyliner2008/PersonalAIBot-ESP32",
+      "excerpt": "แจ้งปัญหา tikkok ​: bestasales",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/Dominic789654/awesome-deepseek-harness",
+      "title": "Dominic789654/awesome-deepseek-harness",
+      "excerpt": "A curated list of plugins, skills, MCP servers, patch/profile layers, orchestrators & UIs for DeepSeek Harness (DSH). Visualization · PPT · Coding · Agents · Loops (auto-research) and more. #dsh",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/aj885829/react-native-security",
+      "title": "aj885829/react-native-security",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/santjsx/Line",
+      "title": "santjsx/Line",
+      "excerpt": "A native Android dialer with a Vice City-inspired interface, custom contact posters, and intelligent call management.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/maansinghsidhu/crumb-ratio",
+      "title": "maansinghsidhu/crumb-ratio",
+      "excerpt": "CrumbRatio: Sourdough Baker — Offline sourdough baker's percentage & true hydration engine for artisan bread.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/Kuuuiii/w2w",
+      "title": "Kuuuiii/w2w",
+      "excerpt": "Open-source serverless P2P remote desktop (AGPL-3.0) — zero-login, zero-relay, 4×4 Windows/macOS/Linux/Android, 1080p@240fps Gaming Mode & real-time audio",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/EBOLABOY/android-agent",
+      "title": "EBOLABOY/android-agent",
+      "excerpt": "Native low-latency Android AI Agent MCP Server (KernelSU Go ARM64 Daemon + Edge/Chrome CDP + Android 16 Clipboard + Game Anti-Risk Guard + Microsoft Rewards Daily Skill)",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/notwhy20040308-ctrl/pocket-cove",
+      "title": "notwhy20040308-ctrl/pocket-cove",
+      "excerpt": "Local-first mobile cockpit for AI coding agents (Codex, Antigravity, AI Studio) — Liquid Glass x Paper Journal Android app + zero-cloud PC gateway.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/imsovikde/OpenCult",
+      "title": "imsovikde/OpenCult",
+      "excerpt": "Local-first GPL-3.0 Android client for Cult Smart Scale (CS-BF01) & Pro 8E: raw BLE telemetry, 75 BIA metrics, Health Connect sync, and AES-256-GCM backups.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-03"
+    },
+    {
       "url": "https://modrinth.com/modpack/amethyst-optimized",
       "title": "Amethyst Optimized",
       "excerpt": "Pojavlauncher or Amethyst Launcher optimization Modpack for Android/iOS!",
@@ -5925,510 +6429,6 @@
       "game": null,
       "source": "github-search",
       "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://github.com/theblak817/trisolaris-soul-reshuffling",
-      "title": "theblak817/trisolaris-soul-reshuffling",
-      "excerpt": "Three Body Technology Lost Soul AI Hack Tool 2026 Updated Performance Boost",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://github.com/yazilimperver/sdl-painter",
-      "title": "yazilimperver/sdl-painter",
-      "excerpt": "A Modern C++17 2D drawing library for SDL3 with dual OpenGL/Vulkan backends",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://github.com/nickspiker/ferros",
-      "title": "nickspiker/ferros",
-      "excerpt": "",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://github.com/tedotojy/MediaTek-SP-Flash-Setup-Guide",
-      "title": "tedotojy/MediaTek-SP-Flash-Setup-Guide",
-      "excerpt": "MediaTek SP Flash Tool Setup Guide for Windows 11 and 10 in 2026",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://github.com/s3ntin3l8/branchdam-mobile",
-      "title": "s3ntin3l8/branchdam-mobile",
-      "excerpt": "Native mobile companion application for branchDAM (Android Pixel Fold & iOS) with background capture ingest, RAW+JPEG lineage pairing, and safe space reclaim.",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://github.com/Abhinav-A-Mechanical-mafia/SayWattBiobuzz",
-      "title": "Abhinav-A-Mechanical-mafia/SayWattBiobuzz",
-      "excerpt": "",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://github.com/broamaproheadshot7/Air-Display-Connect-Full-Version",
-      "title": "broamaproheadshot7/Air-Display-Connect-Full-Version",
-      "excerpt": "Air Display Connect is a free full-version remote control application for Windows that allows you to use a second screen as a monitor. Enjoy wireless touch control and orientation flexibility for enhanced productivity. Download the latest version free.",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://github.com/benabdinadama-hash/mvs-bot",
-      "title": "benabdinadama-hash/mvs-bot",
-      "excerpt": "",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://github.com/pratham-1002-adg/fmhy-blocklists",
-      "title": "pratham-1002-adg/fmhy-blocklists",
-      "excerpt": "",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://github.com/HSAdib/PhoneSpeaker",
-      "title": "HSAdib/PhoneSpeaker",
-      "excerpt": "",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://github.com/XRTM8/Audio",
-      "title": "XRTM8/Audio",
-      "excerpt": "",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://github.com/tubers9999/craft-anything-andriod",
-      "title": "tubers9999/craft-anything-andriod",
-      "excerpt": "Craft Anything Android APK Build",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://github.com/WRLS6H05T/Signal_IntelGo",
-      "title": "WRLS6H05T/Signal_IntelGo",
-      "excerpt": "Signal Intelligence app that goes with wardriving.",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://github.com/derek22190/cleancart",
-      "title": "derek22190/cleancart",
-      "excerpt": "CleanCart PureOverlay — deterministic ingredient grader, 1-tap clean swaps, Chrome extension, Android overlay & iOS Shortcut",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://github.com/Todd0042/commander-america-rpg",
-      "title": "Todd0042/commander-america-rpg",
-      "excerpt": "",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://github.com/thenisaiventhans/Slate-Digital-VerbSuite-Collection-v1-2",
-      "title": "thenisaiventhans/Slate-Digital-VerbSuite-Collection-v1-2",
-      "excerpt": "Slate Digital VerbSuite Classics v1.1.5.0 Full Suite 2026",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://github.com/open-ott-play/ottplay-foss",
-      "title": "open-ott-play/ottplay-foss",
-      "excerpt": "IPTV/OTT set-top-box player — HLS/DASH playback, EPG, M3U/Xtream/Stalker providers, webhook push commands",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://github.com/Ambaks/ominin",
-      "title": "Ambaks/ominin",
-      "excerpt": "AI solutions for restaurants, decreasing their operating costs and facilitating their operations.",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://github.com/iningochiy3700/thenatan-flanger-phaser-toolkit",
-      "title": "iningochiy3700/thenatan-flanger-phaser-toolkit",
-      "excerpt": "Thenatan FlangerPhaser Advanced Audio Plugin Suite 2026",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://github.com/ccamel/awesome-ccamel",
-      "title": "ccamel/awesome-ccamel",
-      "excerpt": "🔖 A collection of awesome things for me, myself and I.",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://github.com/Pixel-Logic-Apps/expo-utils",
-      "title": "Pixel-Logic-Apps/expo-utils",
-      "excerpt": "",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://github.com/cassius-software/Crimson-Noir-AI-Agent-City",
-      "title": "cassius-software/Crimson-Noir-AI-Agent-City",
-      "excerpt": "",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://github.com/eranra/quest-ai-companion",
-      "title": "eranra/quest-ai-companion",
-      "excerpt": "Zero-install WebXR 3D AI companion for Meta Quest 3 with dual local WebLLM & Google Gemini engine.",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://github.com/Krishna1998/VideoPlayer",
-      "title": "Krishna1998/VideoPlayer",
-      "excerpt": "MPV Player Fork",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://github.com/zander2k1/groovy-openmw",
-      "title": "zander2k1/groovy-openmw (Fork von OpenMW/openmw)",
-      "excerpt": "Groovy openmw",
-      "game": null,
-      "source": "github-fork",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://github.com/stascake/ayn-ship-eta",
-      "title": "stascake/ayn-ship-eta",
-      "excerpt": "Unofficial AYN Thor / Odin 3 ship date estimator based on the shipment dashboard history",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://github.com/gevky/DuoDash",
-      "title": "gevky/DuoDash",
-      "excerpt": "Control center for Android handhelds and the Retroid Dual Screen, with saved display profiles for TVs, glasses and add-on screens.",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://github.com/Unpiloted0852/DashCam",
-      "title": "Unpiloted0852/DashCam",
-      "excerpt": "Dual-camera Android dashcam with GPS/speed/altitude stamp, far-focus lock, loop recording and self-update",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://github.com/infosave2007/cmf",
-      "title": "infosave2007/cmf",
-      "excerpt": "One backbone, many specialists. CMF is a self-describing, memory-mappable single-file format and a dependency-free runtime for quantized LLMs — zero-copy execution on CPU or GPU (Vulkan · Metal · DX12) that overlays task-specialized skills onto one shared model, with no per-model duplication.",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://github.com/beastspirit2005/Digital-Rakshak",
-      "title": "beastspirit2005/Digital-Rakshak",
-      "excerpt": "An AI-powered Cyber Threat Intelligence Platform featuring a topological multi-agent swarm, spatial threat mapping, Neo4j crime syndicate clustering, and a local air-gapped PyTorch framework for secure offline currency & cyber investigation.",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://github.com/daftAI2026/awesome-jev",
-      "title": "daftAI2026/awesome-jev",
-      "excerpt": "Curated TypeSafe Jev / System One GitHub projects, open-source alternatives, and Jev news",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://github.com/gmilano/education-kb",
-      "title": "gmilano/education-kb",
-      "excerpt": "",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://github.com/smp971/nokia-6300-android81",
-      "title": "smp971/nokia-6300-android81",
-      "excerpt": "Experimental Android 8.1 Go bring-up for Nokia 6300 4G TA-1286: sources, build scripts and diagnostics",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://github.com/balch/orphic-fm-app",
-      "title": "balch/orphic-fm-app",
-      "excerpt": "An 12-oscillator synthesizer built with Kotlin Multiplatform, targeting Desktop and Android.",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://github.com/everett6/piquant-live-optimized",
-      "title": "everett6/piquant-live-optimized",
-      "excerpt": "",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://github.com/sseengal/idleRPG",
-      "title": "sseengal/idleRPG",
-      "excerpt": "",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://github.com/aandujar98/xora",
-      "title": "aandujar98/xora",
-      "excerpt": "",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://github.com/tjorim/daynest",
-      "title": "tjorim/daynest",
-      "excerpt": "",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://github.com/automateyournetwork/netclaw",
-      "title": "automateyournetwork/netclaw",
-      "excerpt": "An AI agent that claws through your network",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://github.com/joakimeriksson/fm1-dock",
-      "title": "joakimeriksson/fm1-dock",
-      "excerpt": "One FM-1 firmware, installed once: synths as modules in flash slots, deployed over MIDI (based on Dinghy, GPL-3.0)",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://github.com/timerloggedout-spec/termux-monorepo",
-      "title": "timerloggedout-spec/termux-monorepo",
-      "excerpt": "Engineering 🧫 🥼 Sciences 🔭 🧪 Applied Research",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://github.com/FranciscoArias1974/mi-boveda-segura",
-      "title": "FranciscoArias1974/mi-boveda-segura",
-      "excerpt": "",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://github.com/nordstjernen-web/nordstjernen-sol-browser",
-      "title": "nordstjernen-web/nordstjernen-sol-browser",
-      "excerpt": "Nordstjernen Sol web browser. A open source web browser with dual GPL 3+ or NSL license, written from scratch in 2026.",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://www.reddit.com/r/SBCGaming/comments/1xk8j1o/retroforge_a_free_opensource_android_front_end/",
-      "title": "RetroForge: a free, open-source Android front end I've been building (beta)",
-      "excerpt": "",
-      "game": null,
-      "source": "rss",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://www.reddit.com/r/SBCGaming/comments/1xkwtu2/i_made_a_free_retro_game_launcher_nori_for_android/",
-      "title": "I made a free retro game launcher \"Nori\" (for Android)",
-      "excerpt": "",
-      "game": null,
-      "source": "rss",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://www.reddit.com/r/SBCGaming/comments/1xl0a8v/cocoon_31_is_bringing_android_handhelds_closer_to/",
-      "title": "Cocoon 3.1 Is Bringing Android Handhelds Closer to the Console Experience",
-      "excerpt": "",
-      "game": null,
-      "source": "rss",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://www.reddit.com/r/SBCGaming/comments/1xq1kjq/skyrim_se_dual_screen_on_the_ayn_thor/",
-      "title": "Skyrim SE Dual Screen on the AYN Thor",
-      "excerpt": "",
-      "game": null,
-      "source": "rss",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://www.reddit.com/r/SBCGaming/comments/1xqeepk/i_forked_openmwds_to_make_morrowind_run_smoothly/",
-      "title": "I forked OpenMW-DS to make Morrowind run smoothly on the Retroid Pocket Duo Lit",
-      "excerpt": "",
-      "game": null,
-      "source": "rss",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://modrinth.com/modpack/visionsteps",
-      "title": "VisionSteps",
-      "excerpt": "The official modpack of the VisionSteps server, for Fabric 1.20.1 and 1.21.1!",
-      "game": null,
-      "source": "modrinth",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://modrinth.com/mod/visionsteps-origins",
-      "title": "VisionSteps Origins",
-      "excerpt": "The Origins meant to be played with the VisionSteps modpack.",
-      "game": null,
-      "source": "modrinth",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://modrinth.com/mod/novaclient-kaoakwkwkwkwkwkwkaoakakaakak-collab",
-      "title": "NovaClient",
-      "excerpt": "project is speccialy made for android devices hehe",
-      "game": null,
-      "source": "modrinth",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://modrinth.com/modpack/excellentoptimizedfarmpack",
-      "title": "优化极好的田园整合包",
-      "excerpt": "A well‑optimized cozy pastoral modpack for 1.20.1 Forge. Casual farming and survival, cross‑platform for PC and Android , includes Sinytra Connector for Fabric mods.",
-      "game": null,
-      "source": "modrinth",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://modrinth.com/modpack/create-complete-redroided",
-      "title": "Create : Complete Redroided",
-      "excerpt": "Modpack used by Shalz in his Create survival series Create: Complete. I Have Made it To Work On Android , All Other things Were Done By Shalz Himself , Credits To Him.",
-      "game": null,
-      "source": "modrinth",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://modrinth.com/modpack/android-optimized",
-      "title": "Android Optimized",
-      "excerpt": "Speedy performance, optional shader support and familiar features in a lightweight package for Android.",
-      "game": null,
-      "source": "modrinth",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://modrinth.com/mod/flashback-redroided",
-      "title": "FBA - Flashback For Android",
-      "excerpt": "Android compatibility patches for Flashback",
-      "game": null,
-      "source": "modrinth",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://modrinth.com/mod/axiom_android",
-      "title": "AFA - Axiom For Android",
-      "excerpt": "AFA is a client-side Fabric compatibility mod that adapts the Axiom editor for Android launchers. It keeps Axiom’s building workflow intact while fixing the platform issues that normally prevent it from working on mobile.",
-      "game": null,
-      "source": "modrinth",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://modrinth.com/mod/poxy",
-      "title": "Poxy",
-      "excerpt": "Small mod that mixins into Voxy to make it \"work\" with Minecraft launchers on Android.",
-      "game": null,
-      "source": "modrinth",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://modrinth.com/resourcepack/apples-to-androids",
-      "title": "Apples to Androids",
-      "excerpt": "It turns all of those annoying closed source apples into fully open source androids! Hooray!",
-      "game": null,
-      "source": "modrinth",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://modrinth.com/modpack/mirass-modpack-for-phones",
-      "title": "Miras's Modpack for Phones",
-      "excerpt": "Minecraft Java for Android/iOS as it should have been by default, with performance optimizations and QoL improvements.",
-      "game": null,
-      "source": "modrinth",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://modrinth.com/modpack/vulkandroid",
-      "title": "Vulkan Droid",
-      "excerpt": "A performance modpack with Vulkan ready for Android devices that support it!",
-      "game": null,
-      "source": "modrinth",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://modrinth.com/modpack/pixandroidboost",
-      "title": "Pix Android Boost",
-      "excerpt": "Optimization Integration for ZalithLauncher/Fold Craft Launcher\nPlease go to QQ Channel PixABoost1798 to report issues or suggestions.",
-      "game": null,
-      "source": "modrinth",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://modrinth.com/modpack/androidphoneoptimoze",
-      "title": "mc手机java优化",
-      "excerpt": "是给手机玩家准备的，优化不是很好，因为很多mod不适配手机,Optimized for mobile players. Some mods lack full‑mobile compatibility, so performance may not be perfec",
-      "game": null,
-      "source": "modrinth",
-      "foundAt": "2026-11-08"
-    },
-    {
-      "url": "https://modrinth.com/mod/bedrock-voice-chat",
-      "title": "Bedrock Voice Chat",
-      "excerpt": "Bedrock Voice Chat is a voice chat program that allows players to communicate with each other on Windows, iOS, and Android devices, and works on both Minecraft Bedrock server, and Minecraft Java servers with Fabric, and allows for cross platform voice chat",
-      "game": null,
-      "source": "modrinth",
-      "foundAt": "2026-11-08"
     }
   ],
   "rejected": [
@@ -6962,9 +6962,9 @@
     "summary": "Keine offenen Abo-Anfragen, Warteschlange leer. 66 Leads bearbeitet (alle vom 30.11. + 4 vom 29.11.) und 28 eindeutig fachfremde Funde vom 29.11. verworfen: 7 neue Spiele mit nativen Wegen (Warcraft III, PoP Forgotten Sands, Elite Force II, TMNT-Automat, Animal Crossing/afe-port, Locomotion, Resident Evil 6), neue Wege für Balatro (Balatro Royale, Dual Screen) und Illusion of Gaia, 4 Werkzeug-Projekte. Verworfen u. a. OpenYAMM DualS (Upstream verteilt Might-and-Magic-Spieldaten), Modern Combat 1/2 Reborn (Spieldaten im APK), AC4-Mod für fremd portierte APK, Tales of Berseria Remastered (zu dünn), MHGU-Mod-Menü (Recomp-Projekt unklar). Bildprüfung: 11 README-Bilder bestätigt, 7 fremde RetroDS-Bilder entfernt; Reddit/YouTube/Google Play/GitHub-Anhänge weiter nicht ladbar, daher 25 ai-unclear-Bilder offen. 5 Reihen korrigiert (u. a. The 3rd Birthday → Parasite Eve)."
   },
   "watcher": {
-    "lastRun": "2026-12-01T23:58:02Z",
-    "newLeads": 98,
-    "newEvents": 36
+    "lastRun": "2026-12-03T05:07:22Z",
+    "newLeads": 63,
+    "newEvents": 22
   },
   "aiResearch": {
     "tomb-raider": "2026-11-08",

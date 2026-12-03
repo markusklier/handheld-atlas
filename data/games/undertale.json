@@ -53,7 +53,39 @@
       "cover": {
         "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/391540/library_600x900_2x.jpg",
         "source": "https://store.steampowered.com/app/391540/"
-      }
+      },
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/38fa0f0b-7ac3-436d-9efa-185d852344fd",
+          "device": "AYN Thor Max",
+          "emulator": "GameNative",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "Copied from rain4cat's report: \"**IMPORTANT:** On the first boot, you must change a setting, otherwise you literally can't move UP in the menu and in-game you will constantly move up. To fix this, open Undertale and do t",
+          "votes": 0,
+          "date": "2026-05-07",
+          "settings": {
+            "Emulator Version": "0.9.1",
+            "Container Variant": "bionic",
+            "Wine Version": "proton-10.0-arm64ec",
+            "Resolution (Screen Size)": "1920x1080 (16:9)",
+            "Audio Driver": "pulse",
+            "Steam Type": "normal",
+            "Graphics Driver": "Vortek (Universal)",
+            "Dynamic Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T26-toasted.adpkg|||turnip_mrpurple_T26-toas",
+            "DX Wrapper": "DXVK",
+            "DXVK Version": "async-1.10.3"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/01929372-a67c-43c7-adfa-5f570665b994"
+        }
+      ]
     },
     {
       "id": "macintosh-2015",
@@ -112,8 +144,13 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q21039924"
+        },
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/38eda0df-ddca-42e4-bd6c-a5c6aef6e312"
         }
-      ]
+      ],
+      "reports": []
     },
     {
       "id": "xbox-series-2021",

@@ -1,6 +1,256 @@
 {
   "entries": [
     {
+      "date": "2026-12-03",
+      "type": "route-updated",
+      "game": "vagrant-story",
+      "text": "1 Community-Berichte von EmuReady für Vagrant Story (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "route-updated",
+      "game": "undertale",
+      "text": "1 Community-Berichte von EmuReady für Undertale (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "route-updated",
+      "game": "uncharted-golden-abyss",
+      "text": "2 Community-Berichte von EmuReady für Uncharted: Golden Abyss (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "route-updated",
+      "game": "tomodachi-life",
+      "text": "1 Community-Berichte von EmuReady für Tomodachi Life (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "route-updated",
+      "game": "wizard101",
+      "text": "1 Community-Berichte von EmuReady für Wizard101 (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "route-updated",
+      "game": "animal-crossing",
+      "text": "2 Community-Berichte von EmuReady für Animal Crossing (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "release",
+      "text": "re6-recomp v0.1.16 veröffentlicht.",
+      "project": "re6-recomp",
+      "games": [
+        "resident-evil-6"
+      ],
+      "url": "https://github.com/MithrandirTheBrave/re6-recomp/releases/tag/v0.1.16"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "release",
+      "text": "WalkThor v2.9.0 veröffentlicht.",
+      "project": "walkthor",
+      "url": "https://github.com/nerf-herder-29/WalkThor/releases/tag/v2.9.0"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "release",
+      "text": "Balatro Royale v1.1.4 veröffentlicht.",
+      "project": "balatro-royale",
+      "games": [
+        "balatro"
+      ],
+      "url": "https://github.com/GOLDKatastrophe/balatro-royale/releases/tag/v1.1.4"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "release",
+      "text": "mafia2-re v0.1.7 veröffentlicht.",
+      "project": "mafia2-re",
+      "games": [
+        "mafia-ii"
+      ],
+      "url": "https://github.com/VinTeRuS/mafia2-re/releases/tag/v0.1.7"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "release",
+      "text": "Spirit Tracks Recomp v0.5.7 veröffentlicht.",
+      "project": "spirit-tracks-recomp",
+      "games": [
+        "the-legend-of-zelda-spirit-tracks"
+      ],
+      "url": "https://github.com/dguillot-gh/spirit-tracks-recomp/releases/tag/v0.5.7"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "release",
+      "text": "WWE '13 Recomp für Android v1.0.7 veröffentlicht.",
+      "project": "wwe13-recomp-android",
+      "games": [
+        "wwe-13"
+      ],
+      "url": "https://github.com/dzepdzep/wwe13-recomp-android/releases/tag/v1.0.7"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "release",
+      "text": "WhiteRecomp v0.0.29 veröffentlicht.",
+      "project": "whiterecomp",
+      "games": [
+        "final-fantasy-xiii"
+      ],
+      "url": "https://github.com/ps4star/WhiteRecomp/releases/tag/v0.0.29"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "release",
+      "text": "Járngreipr v4.5.0-rc (Vorabversion) veröffentlicht.",
+      "project": "jarngreipr",
+      "url": "https://github.com/BrianJr03/Jarngreipr/releases/tag/v4.5.0-rc"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "release",
+      "text": "SMRPG Recomp for Android 0.12.0-alpha veröffentlicht.",
+      "project": "smrpg-recompiled-android",
+      "games": [
+        "super-mario-rpg-2023"
+      ],
+      "url": "https://github.com/ElKiro1311/smrpg-recompiled-android/releases/tag/0.12.0-alpha"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "release",
+      "text": "ss-delta v0.7.2 veröffentlicht.",
+      "project": "ss-delta",
+      "games": [
+        "soul-sacrifice-delta"
+      ],
+      "url": "https://github.com/vita-recomps/ss-delta/releases/tag/v0.7.2"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "release",
+      "text": "SMZ3 Universe v0.17.2 veröffentlicht.",
+      "project": "smz3-universe",
+      "games": [
+        "super-metroid",
+        "a-link-to-the-past"
+      ],
+      "url": "https://github.com/doctor-utsugi/smz3-universe/releases/tag/v0.17.2"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "release",
+      "text": "Phantom Hourglass Recomp v0.4.7 veröffentlicht.",
+      "project": "phantom-hourglass-recomp",
+      "games": [
+        "the-legend-of-zelda-phantom-hourglass"
+      ],
+      "url": "https://github.com/dguillot-gh/phantom-hourglass-recomp/releases/tag/v0.4.7"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "release",
+      "text": "Obtainium Recomp Pack pack-2026.12.03-0218 veröffentlicht.",
+      "project": "obtainium-recomp-pack",
+      "url": "https://github.com/kyure001/obtainium_recomp_pack/releases/tag/pack-2026.12.03-0218"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "release",
+      "text": "slingshot-animals-recomp v1.3.5 veröffentlicht.",
+      "project": "slingshot-animals-recomp",
+      "games": [
+        "angry-birds"
+      ],
+      "url": "https://github.com/Berny23/slingshot-animals-recomp/releases/tag/v1.3.5"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "release",
+      "text": "WoW Forever for Android v2.4.8 veröffentlicht.",
+      "project": "wow-forever-android",
+      "games": [
+        "world-of-warcraft-forever"
+      ],
+      "url": "https://github.com/jaredgei/wow-forever-android/releases/tag/v2.4.8"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "release",
+      "text": "MarathonRecomp v1.0.1 veröffentlicht.",
+      "project": "marathonrecomp",
+      "games": [
+        "sonic-the-hedgehog-2006"
+      ],
+      "url": "https://github.com/sonicnext-dev/MarathonRecomp/releases/tag/v1.0.1"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "release",
+      "text": "Ninja Gaiden Black Recomp v1.0.8 veröffentlicht.",
+      "project": "ngbrecomp",
+      "games": [
+        "ninja-gaiden-2004"
+      ],
+      "url": "https://github.com/gamboozino/ngbrecomp/releases/tag/v1.0.8"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "release",
+      "text": "RA3 Native v0.4.0 veröffentlicht.",
+      "project": "ra3-native",
+      "games": [
+        "command-and-conquer-red-alert-3"
+      ],
+      "url": "https://github.com/blackorange-sketch/RA3-Native/releases/tag/v0.4.0"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "release",
+      "text": "FF9Recomp v1.0.4 veröffentlicht.",
+      "project": "ff9-recomp-android",
+      "games": [
+        "final-fantasy-ix"
+      ],
+      "url": "https://github.com/bhuiyah/ff9-recomp-android/releases/tag/v1.0.4"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "release",
+      "text": "Shantae Dual v0.60 veröffentlicht.",
+      "project": "shantae-dual",
+      "games": [
+        "shantae"
+      ],
+      "url": "https://github.com/Nihilspire/Shantae-Dual-Screen-Mods/releases/tag/v0.60"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "release",
+      "text": "GBA DS v1.7.1 veröffentlicht.",
+      "project": "gba-ds",
+      "games": [
+        "metroid-fusion",
+        "metroid-zero-mission",
+        "castlevania-aria-of-sorrow"
+      ],
+      "url": "https://github.com/kyannon/gba-ds/releases/tag/v1.7.1"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "release",
+      "text": "DS Forever v1.0.45 veröffentlicht.",
+      "project": "ds-forever",
+      "games": [
+        "world-of-warcraft-forever"
+      ],
+      "url": "https://github.com/Jreese702/DS-Forever/releases/tag/v1.0.45"
+    },
+    {
       "date": "2026-12-02",
       "type": "route-added",
       "by": "agent",
@@ -8421,254 +8671,6 @@
         "sonic-free-riders"
       ],
       "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.55"
-    },
-    {
-      "date": "2026-11-11",
-      "type": "release",
-      "text": "DS Forever v1.0.24 veröffentlicht.",
-      "project": "ds-forever",
-      "games": [
-        "world-of-warcraft-forever"
-      ],
-      "url": "https://github.com/Jreese702/DS-Forever/releases/tag/v1.0.24"
-    },
-    {
-      "date": "2026-11-11",
-      "type": "release",
-      "text": "Classic Core Engines / com.mobilerpgpack.phone 3.6.0 veröffentlicht.",
-      "project": "classic-core-engines-com-mobilerpgpack-phone",
-      "games": [
-        "doom-1993",
-        "doom-ii",
-        "final-doom",
-        "doom-64"
-      ],
-      "url": "https://github.com/sandstranger/com.mobilerpgpack.phone/releases/tag/3.6.0"
-    },
-    {
-      "date": "2026-11-11",
-      "type": "release",
-      "text": "SkyrimSE-DualScreen v1.0.3 veröffentlicht.",
-      "project": "skyrimse-dualscreen",
-      "games": [
-        "the-elder-scrolls-v-skyrim"
-      ],
-      "url": "https://github.com/Plus-Cloud/SkyrimSE-DualScreen/releases/tag/v1.0.3"
-    },
-    {
-      "date": "2026-11-11",
-      "type": "release",
-      "text": "Recompa v0.4.2 veröffentlicht.",
-      "project": "recompa",
-      "url": "https://github.com/kalasyan/recompa/releases/tag/v0.4.2"
-    },
-    {
-      "date": "2026-11-11",
-      "type": "release",
-      "text": "PokeDaisy v1.5.0.1 veröffentlicht.",
-      "project": "pokedaisy",
-      "games": [
-        "pokemon-emerald"
-      ],
-      "url": "https://github.com/lidor30/pokedaisy/releases/tag/v1.5.0.1"
-    },
-    {
-      "date": "2026-11-11",
-      "type": "release",
-      "text": "Eden Duo v1.3.5.1 veröffentlicht.",
-      "project": "eden",
-      "games": [
-        "metroid-dread",
-        "persona-5-royal",
-        "the-legend-of-zelda-link-s-awakening",
-        "mario-kart-8-deluxe",
-        "super-mario-bros-wonder",
-        "animal-crossing-new-horizons",
-        "fire-emblem-three-houses",
-        "the-binding-of-isaac-rebirth",
-        "pokemon-brilliant-diamond",
-        "pokemon-shining-pearl",
-        "crash-team-racing-nitro-fueled",
-        "dragon-quest-iii-hd-2d-remake"
-      ],
-      "url": "https://github.com/igawa6/eden-duo/releases/tag/v1.3.5.1"
-    },
-    {
-      "date": "2026-11-10",
-      "type": "system",
-      "text": "Neu: Atlas-App mit Setup-Assistent für den AYN Thor Max (Vorabversion, auf dem Gerät noch ungetestet). Jeder Spielweg hat jetzt „Einrichten“: Apps installieren, Startkonfiguration aus Berichten, Messfahrt, Feintuning. Installation unter Info → Atlas-App.",
-      "url": "https://github.com/markusklier/handheld-atlas/blob/main/docs/SETUP.md"
-    },
-    {
-      "date": "2026-11-10",
-      "type": "route-updated",
-      "game": "persona-4-golden",
-      "text": "1 Community-Berichte von EmuReady für Persona 4 Golden (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-10",
-      "type": "route-updated",
-      "game": "patapon",
-      "text": "1 Community-Berichte von EmuReady für Patapon (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-10",
-      "type": "route-updated",
-      "game": "patapon-3",
-      "text": "1 Community-Berichte von EmuReady für Patapon 3 (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-10",
-      "type": "route-updated",
-      "game": "patapon-2",
-      "text": "1 Community-Berichte von EmuReady für Patapon 2 (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-10",
-      "type": "route-updated",
-      "game": "parasite-eve",
-      "text": "1 Community-Berichte von EmuReady für Parasite Eve (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-10",
-      "type": "route-updated",
-      "game": "parasite-eve-ii",
-      "text": "1 Community-Berichte von EmuReady für Parasite Eve II (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-10",
-      "type": "route-updated",
-      "game": "paper-mario",
-      "text": "1 Community-Berichte von EmuReady für Paper Mario (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-10",
-      "type": "route-updated",
-      "game": "paper-mario-the-thousand-year-door",
-      "text": "1 Community-Berichte von EmuReady für Paper Mario: The Thousand-Year Door (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-10",
-      "type": "route-updated",
-      "game": "tomb-raider-iii-adventures-of-lara-croft",
-      "text": "1 Community-Berichte von EmuReady für Tomb Raider III: Adventures of Lara Croft (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-10",
-      "type": "route-updated",
-      "game": "new-super-mario-bros-u",
-      "text": "1 Community-Berichte von EmuReady für New Super Mario Bros. U (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-10",
-      "type": "release",
-      "text": "EchoesWidescreenHUD v20240515-0 veröffentlicht.",
-      "project": "echoeswidescreenhud",
-      "games": [
-        "metroid-prime-2-echoes"
-      ],
-      "url": "https://github.com/Nystrata/EchoesWidescreenHUD/releases/tag/v20240515-0"
-    },
-    {
-      "date": "2026-11-10",
-      "type": "release",
-      "text": "Echoes Unbound / MetroidPrime2Port v0.14.0 veröffentlicht.",
-      "project": "echoes-unbound-metroidprime2port",
-      "games": [
-        "metroid-prime-2-echoes"
-      ],
-      "url": "https://github.com/Odrannnn/MetroidPrime2Port/releases/tag/v0.14.0"
-    },
-    {
-      "date": "2026-11-10",
-      "type": "release",
-      "text": "PrimeRecomp v0.0.9 veröffentlicht.",
-      "project": "primerecomp",
-      "games": [
-        "metroid-prime"
-      ],
-      "url": "https://github.com/gminustwo/primerecomp/releases/tag/v0.0.9"
-    },
-    {
-      "date": "2026-11-10",
-      "type": "release",
-      "text": "PrimeHack-Android v1.0.9a veröffentlicht.",
-      "project": "primehack-android",
-      "games": [
-        "metroid-prime",
-        "metroid-prime-3-corruption"
-      ],
-      "url": "https://github.com/Starlightbotanist/PrimeHack-Android/releases/tag/v1.0.9a"
-    },
-    {
-      "date": "2026-11-10",
-      "type": "release",
-      "text": "Metroid Prime Unbound / MetroidPrimePort v0.44.0 veröffentlicht.",
-      "project": "metroid-prime-unbound-metroidprimeport",
-      "games": [
-        "metroid-prime"
-      ],
-      "url": "https://github.com/Odrannnn/MetroidPrimePort/releases/tag/v0.44.0"
-    },
-    {
-      "date": "2026-11-10",
-      "type": "release",
-      "text": "SuperMetroidDecomp v0.8.0 veröffentlicht.",
-      "project": "supermetroiddecomp",
-      "games": [
-        "super-metroid"
-      ],
-      "url": "https://github.com/MrJackSpade/SuperMetroidDecomp/releases/tag/v0.8.0"
-    },
-    {
-      "date": "2026-11-10",
-      "type": "release",
-      "text": "Shantae Dual V0.45 veröffentlicht.",
-      "project": "shantae-dual",
-      "games": [
-        "shantae"
-      ],
-      "url": "https://github.com/Nihilspire/Shantae-Dual-Screen-Mods/releases/tag/V0.45"
-    },
-    {
-      "date": "2026-11-10",
-      "type": "release",
-      "text": "Open Freestyle BMX v0.1.0 veröffentlicht.",
-      "project": "open-freestyle-bmx",
-      "games": [
-        "dave-mirra-freestyle-bmx"
-      ],
-      "url": "https://github.com/DenzoNL/open-freestyle-bmx/releases/tag/v0.1.0"
-    },
-    {
-      "date": "2026-11-10",
-      "type": "release",
-      "text": "Project IGI Android Port Features_Bug_Fixes veröffentlicht.",
-      "project": "project-igi-android-port",
-      "games": [
-        "project-igi-im-going-in"
-      ],
-      "url": "https://github.com/rayishere0/Project-IGI-Android-Port/releases/tag/Features_Bug_Fixes"
-    },
-    {
-      "date": "2026-11-10",
-      "type": "release",
-      "text": "RedU v1.0.5 veröffentlicht.",
-      "project": "redu",
-      "games": [
-        "new-super-mario-bros-u"
-      ],
-      "url": "https://github.com/HUEVOMAN77/RedU/releases/tag/v1.0.5"
-    },
-    {
-      "date": "2026-11-10",
-      "type": "release",
-      "text": "nsmbu-recomp v0.9.1 veröffentlicht.",
-      "project": "nsmbu-recomp",
-      "games": [
-        "new-super-mario-bros-u"
-      ],
-      "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/tag/v0.9.1"
     }
   ]
 }

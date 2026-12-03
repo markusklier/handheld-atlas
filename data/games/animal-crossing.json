@@ -43,6 +43,61 @@
           "caption": "Titelbild",
           "source": "https://github.com/libretro-thumbnails/Nintendo_-_GameCube"
         }
+      ],
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/83ac1b53-1f32-4ed9-86fe-b9d7cb333991",
+          "device": "AYN Thor Max",
+          "emulator": "Dolphin",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "",
+          "votes": 1,
+          "date": "2026-10-16",
+          "settings": {
+            "Emulator Version": "2606a",
+            "Graphics Backend": "Vulkan",
+            "Internal Resolution": "1",
+            "Enable Dual Core": "True",
+            "DSP Emulator Engine": "HLE (Fast, Default)",
+            "Shader Compilation": "Specialized (Default)",
+            "Anti-Aliasing": "Off",
+            "Anisotropic Filtering": "1",
+            "VSync": "True"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/637c0620-7ae0-4be0-9aba-59290b0e65d9",
+          "device": "AYN Thor Max",
+          "emulator": "Dolphin",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Standard Performance Mode is more than enough but if you are using Custom HD Textures I'd recommend High Performance Mode (I never had any issues on Standard but it doesn't overheat on High so may as well for stability)",
+          "votes": 0,
+          "date": "2026-04-28",
+          "settings": {
+            "Emulator Version": "2603a",
+            "Graphics Backend": "Vulkan",
+            "Internal Resolution": "4",
+            "DSP Emulator Engine": "HLE (Fast, Default)",
+            "Shader Compilation": "Specialized (Default)",
+            "Anti-Aliasing": "Off",
+            "Anisotropic Filtering": "2",
+            "VSync": "True",
+            "Game Version": "1.1",
+            "Average FPS": "60"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/28ccac95-bfcb-4e28-bcb2-7344cf67a065"
+        }
       ]
     },
     {

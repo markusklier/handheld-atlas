@@ -12,6 +12,60 @@
       "type": "original",
       "platforms": [
         "PlayStation Vita"
+      ],
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/505b38b2-be1a-44b0-a364-0d9f30b85aa9",
+          "device": "AYN Thor Max",
+          "emulator": "Vita3K",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "Mr. Turnips v26 drivers work, 28 dont. Scaling 1.75. will update after more playing",
+          "votes": 0,
+          "date": "2026-06-16",
+          "settings": {
+            "Emulator Version": "0.2.1",
+            "Backend Renderer": "Vulkan",
+            "GPU Backend": "Dynarmic",
+            "Resolution Multiplier": "1",
+            "Anisotropic Filtering": "1x",
+            "Texture Cache": "True",
+            "Shader Cache": "True",
+            "VSync": "True"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/548ea99f-8170-44a8-920c-4ae1ecee1a88",
+          "device": "AYN Odin 2 Max",
+          "emulator": "Vita3K",
+          "rating": "Poor",
+          "ratingDe": "Schwach",
+          "rank": 4,
+          "summary": "The 3D textures are poorly rendered, flickering, and buggy. In short, nothing works. Firmware: 3.74 / Drivers: Turnip 22 Hot Fix / Upscale: FSR / Internal Resolution Upscaling: x2 (1980x1088) Screenshot available.",
+          "votes": 2,
+          "date": "2026-01-07",
+          "settings": {
+            "Emulator Version": "0.2.1 (3875-789b78d8)",
+            "Backend Renderer": "Vulkan",
+            "GPU Backend": "Dynarmic",
+            "Resolution Multiplier": "1",
+            "Anisotropic Filtering": "1x",
+            "Texture Cache": "True",
+            "Shader Cache": "True",
+            "VSync": "True",
+            "Game Version": "1.00",
+            "Average FPS": "30"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/0b5db115-e630-4a64-a82b-597af7105e10"
+        }
       ]
     }
   ],

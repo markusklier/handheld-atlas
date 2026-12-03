@@ -44,6 +44,38 @@
           "caption": "Titelbild",
           "source": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS"
         }
+      ],
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/65355987-14e7-416e-9d0f-b1bf1047c674",
+          "device": "AYN Thor Base",
+          "emulator": "Azahar",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "There are no real issues with the game itself, it runs real well on the defaults, but it likes to glitch out a little when showing the miis faces in certain situations.",
+          "votes": 2,
+          "date": "2026-04-20",
+          "settings": {
+            "Emulator Version": "0.1.4",
+            "Graphics Driver": "[Mr. Purple Turnip] turnip_mrpurple_T26-toasted.adpkg|||turnip_mrpurple_T26-toas",
+            "Graphics API": "Vulkan",
+            "Enable SPIR-V shader generation": "True",
+            "Disable SPIR-V Optimizer": "True",
+            "Internal Resolution": "3",
+            "Linear Filtering": "True",
+            "Disk Shader Cache": "True",
+            "Texture Filter": "None",
+            "Stereoscopic 3D Mode": "Off"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/810ef5c5-16f9-48b6-853f-351ec91d6bea"
+        }
       ]
     }
   ],
