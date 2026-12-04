@@ -38,6 +38,80 @@
           "label": "EmuReady",
           "url": "https://www.emuready.com/games/68776605-b9f5-49a4-b3dd-11bee7db1d19"
         }
+      ],
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/0370a8a0-38ec-4691-ba65-fe2dbb8243f6",
+          "device": "Samsung Galaxy S23 (SD)",
+          "emulator": "Winlator",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "60 fps with Winlator bionic, 4 cores checked only, Turnip 25.0.0 R8, dxvk 2.3.1-gplasync-arm64",
+          "votes": 3,
+          "date": "2025-06-27",
+          "settings": {
+            "Winlator Fork": "cmod_bionic",
+            "Emulator Version": "1.5.0",
+            "Wine Version": "9.0 proton x86",
+            "Graphics Driver": "25.0.0 R8",
+            "DX Wrapper": "DXVK",
+            "DX Wrapper Config (Version, Frame Rate, Max Memory)": "dxvk 2.3.1 gplsync arm64",
+            "Audio Driver": "PulseAudio",
+            "Box64 Preset": "Performance",
+            "Startup Selection": "Aggressive (Stop services on startup)",
+            "Box64 Version": "0.3.7"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/eda9aed4-ad2d-4c94-9358-721c2aac20c0",
+          "device": "Samsung Galaxy S23 (SD)",
+          "emulator": "Winlator",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Mandatory to install Widescreen fix and Controller fix. Info here https://www.youtube.com/watch?v=GJYKrX-jCnc",
+          "votes": 1,
+          "date": "2025-06-16",
+          "settings": {
+            "Winlator Fork": "frost_proot",
+            "Emulator Version": "10.0 Final V4.1",
+            "Wine Version": "9.2",
+            "Graphics Driver": "Turnip 25.2.0",
+            "DX Wrapper": "DXVK",
+            "DX Wrapper Config (Version, Frame Rate, Max Memory)": "2.6.2, FPS 30, No Limit",
+            "Audio Driver": "PulseAudio",
+            "Box64 Preset": "Other/Custom",
+            "Startup Selection": "Essential (Load only essential services)",
+            "Box64 Version": "0.3.5"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/e23acd78-cb3e-4925-82c6-862793a7bc62",
+          "device": "Sony Xperia 1 V",
+          "emulator": "GameHub",
+          "rating": "Playable",
+          "ratingDe": "Spielbar",
+          "rank": 3,
+          "summary": "Edsob",
+          "votes": 0,
+          "date": "2025-12-10",
+          "settings": {
+            "Emulator Version": "v5.0.6",
+            "Using GameHub Lite": "True",
+            "Native Rendering+": "Disabled",
+            "Game Resolution": "1280 x 720",
+            "Environment Variables": "Edso45363o ",
+            "Command Line": "-dv12",
+            "Disable Graphics Enhancement Plugin": "True",
+            "Compatibility Layer": "proton10.0-x64x-1",
+            "Translation Parameters": "Intermediate",
+            "DInput Library": "Prefer Native"
+          }
+        }
       ]
     },
     {
@@ -52,6 +126,10 @@
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Need_for_Speed:_Most_Wanted_(2005_video_game)"
+        },
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/13391208-2095-4864-806d-199f1001a86e"
         }
       ],
       "cover": {
@@ -68,6 +146,116 @@
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Titles/Need%20for%20Speed%20-%20Most%20Wanted%20%28USA%29%20%28v1.01%29.png",
           "caption": "Titelbild",
           "source": "https://github.com/libretro-thumbnails/Sony_-_PlayStation_2"
+        }
+      ],
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/252b801f-1cbe-4bbe-8a85-8afa871cc1d8",
+          "device": "AYN Odin 2 Portal",
+          "emulator": "NethersX2",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "EE Cycle Rate 180%, Framerate for NTSC 61hz, Hardware Download Mode: Disable (Ignore Transfers), Host VSync ON; Runs better than original PS2, can get minimal slowdown when too many cops spawn in the same area. Tested ti",
+          "votes": 4,
+          "date": "2025-06-28",
+          "settings": {
+            "Emulator Version": "V2.0",
+            "Renderer": "Vulkan (Recommended)",
+            "BIOS Region": "USA (NTSC-U)",
+            "Internal Resolution": "1",
+            "Upscale Multiplier": "2",
+            "Multi-threaded VU": "True",
+            "Threading Mode": "Multi-threaded (Default)",
+            "Texture Filtering": "Bilinear (PS2)",
+            "Frame Pacing": "True",
+            "Game Version": "Black Edition 1.3"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/6c0fe97c-fa99-4339-9894-7fd6daa861b8",
+          "device": "AYN Thor Max",
+          "emulator": "NethersX2",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Native support 16:9 Game can be completed. Rare FPS drops up to 90%. Sun rays do not affect. ClusterTune: medium underclock.",
+          "votes": 0,
+          "date": "2026-09-24",
+          "settings": {
+            "Emulator Version": "v2.2n (4248 - Patch)",
+            "Renderer": "Vulkan (Recommended)",
+            "BIOS Region": "USA (NTSC-U)",
+            "Internal Resolution": "1",
+            "Upscale Multiplier": "2.2",
+            "Multi-threaded VU": "True",
+            "Threading Mode": "Multi-threaded (Default)",
+            "Texture Filtering": "Bilinear (PS2)",
+            "Frame Pacing": "True",
+            "Game Version": "SLUS-21351"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/24b9faf7-cd25-42e2-87ed-19d39c3d7039",
+          "device": "AYN Odin 2",
+          "emulator": "ARMSX2",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "",
+          "votes": 1,
+          "date": "2026-09-18",
+          "settings": {
+            "Emulator Version": "2.6.9",
+            "Custom FPS Limit": "50",
+            "Aspect Ratio": "16:9",
+            "Fast Boot": "True",
+            "Renderer": "Vulkan",
+            "Upscale": "1",
+            "Texture Filtering": "PS2 (default)",
+            "Interlace Mode": "Automatic",
+            "Texture Preloading": "Full",
+            "Blending Accuracy": "Basic"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/2fb6712a-43d1-41fb-817d-baf264571102",
+          "device": "AYN Thor Pro",
+          "emulator": "ARMSX2",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "Ran this game using a small underclock on clustertune and medium performance profile with temps not passing the 80c mark and averaging low-mid 70s. Vulkan renderer was used with stock system drivers due to the fact that ",
+          "votes": 0,
+          "date": "2026-08-15",
+          "settings": {
+            "Emulator Version": "2.6.6.6",
+            "Custom FPS Limit": "60",
+            "Aspect Ratio": "16:9",
+            "Fast Boot": "True",
+            "Renderer": "Vulkan",
+            "Upscale": "3",
+            "Texture Filtering": "PS2 (default)",
+            "Interlace Mode": "Automatic",
+            "Texture Preloading": "Full",
+            "Blending Accuracy": "Basic"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/a0253a63-4c19-4337-9bc7-b526cbab7635",
+          "device": "AYN Thor Pro",
+          "emulator": "NethersX2",
+          "rating": "Playable",
+          "ratingDe": "Spielbar",
+          "rank": 3,
+          "summary": "Runs and plays well unless when the sun blooms completely on the screen, even on default settings.",
+          "votes": 1,
+          "date": "2026-02-12"
         }
       ]
     },
@@ -98,6 +286,10 @@
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Need_for_Speed:_Most_Wanted_(2005_video_game)"
+        },
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/68776605-b9f5-49a4-b3dd-11bee7db1d19"
         }
       ],
       "cover": {
@@ -115,7 +307,8 @@
           "caption": "Titelbild",
           "source": "https://github.com/libretro-thumbnails/Nintendo_-_GameCube"
         }
-      ]
+      ],
+      "reports": []
     },
     {
       "id": "xbox-360",

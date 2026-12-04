@@ -15,6 +15,86 @@
       "year": 2018,
       "platforms": [
         "Nintendo Switch"
+      ],
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/9cbd663a-a40d-41a5-a4e1-e1d6f0112623",
+          "device": "AYN Thor Max",
+          "emulator": "Eden",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "",
+          "votes": 4,
+          "date": "2026-05-02",
+          "settings": {
+            "Emulator Version": "Nightly (1991bd18ef)",
+            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T26-toasted.adpkg|||turnip_mrpurple_T26-toas",
+            "Docked Mode": "True",
+            "Accuracy Level": "Normal",
+            "Resolution": "1",
+            "Disk shader cache": "True",
+            "VSync Mode": "FIFO (On)",
+            "Anti-aliasing method": "None",
+            "Anisotropic filtering": "Default",
+            "Window adapting filter": "Bilinear"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/baffc2b1-e2ab-493d-b3f7-8c10b001f0ad",
+          "device": "AYN Thor Pro",
+          "emulator": "Eden",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Stable 30FPS no issues",
+          "votes": 2,
+          "date": "2025-11-20",
+          "settings": {
+            "Emulator Version": "0.0.4-rc2",
+            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T22hf-toasted.adpkg|||turnip_mrpurple_T22hf-",
+            "Limit Speed": "True",
+            "Accuracy Level": "Normal",
+            "Resolution": "1",
+            "Disk shader cache": "True",
+            "VSync Mode": "FIFO (On)",
+            "Anti-aliasing method": "SMAA",
+            "Anisotropic filtering": "Default",
+            "Window adapting filter": "Bilinear"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/1e3daf39-0e01-41dc-9aff-2410716a80d7",
+          "device": "AYN Odin 2 Portal Max",
+          "emulator": "Eden",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "",
+          "votes": 1,
+          "date": "2026-05-02"
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/02865c57-d127-4bc0-baf3-9fe118e4091c",
+          "device": "AYN Thor Max",
+          "emulator": "Eden",
+          "rating": "Playable",
+          "ratingDe": "Spielbar",
+          "rank": 3,
+          "summary": "Ran fine but then slowed to 50% after first going on Rt 1",
+          "votes": 0,
+          "date": "2026-02-07"
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/46bd5610-f406-470e-a35b-7fd3c5648d7f"
+        }
       ]
     }
   ],
@@ -27,7 +107,22 @@
       "status": "experimental",
       "verification": "ai-unverified",
       "testedOn": [],
-      "screenshots": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/teton-dev/Cerulean/HEAD/docs/screenshots/cerulean-banner.png",
+          "caption": "Cerulean",
+          "source": "https://github.com/teton-dev/Cerulean",
+          "credit": "Cerulean",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/teton-dev/Cerulean/HEAD/docs/screenshots/cerulean-catch.gif",
+          "caption": "Traditional Battle + Catching Mechanics",
+          "source": "https://github.com/teton-dev/Cerulean",
+          "credit": "Cerulean",
+          "check": "readme"
+        }
+      ],
       "links": [
         {
           "label": "GitHub",
@@ -61,5 +156,12 @@
       "effort": "guided"
     }
   ],
-  "updatedAt": "2026-12-03"
+  "updatedAt": "2026-12-03",
+  "wikidata": "Q54456778",
+  "website": "https://pokemonletsgo.pokemon.com/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pok%C3%A9mon%3A_Let%27s_Go%2C_Pikachu%21_and_Let%27s_Go%2C_Eevee%21",
+  "cover": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/47/Pok%C3%A9mon_Let%27s_Go%2C_Pikachu%21_and_Let%27s_Go%2C_Eevee%21.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/Pok%C3%A9mon%3A_Let%27s_Go%2C_Pikachu%21_and_Let%27s_Go%2C_Eevee%21"
+  }
 }

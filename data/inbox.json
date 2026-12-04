@@ -1,6 +1,470 @@
 {
   "leads": [
     {
+      "url": "https://modrinth.com/modpack/android-optimized",
+      "title": "Android Optimized",
+      "excerpt": "Speedy performance, optional shader support and familiar features in a lightweight package for Android.",
+      "game": null,
+      "source": "modrinth",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://modrinth.com/mod/flashback-redroided",
+      "title": "FBA - Flashback For Android",
+      "excerpt": "Android compatibility patches for Flashback",
+      "game": null,
+      "source": "modrinth",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://modrinth.com/mod/axiom_android",
+      "title": "AFA - Axiom For Android",
+      "excerpt": "AFA is a client-side Fabric compatibility mod that adapts the Axiom editor for Android launchers. It keeps Axiom’s building workflow intact while fixing the platform issues that normally prevent it from working on mobile.",
+      "game": null,
+      "source": "modrinth",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://modrinth.com/mod/poxy",
+      "title": "Poxy",
+      "excerpt": "Small mod that mixins into Voxy to make it \"work\" with Minecraft launchers on Android.",
+      "game": null,
+      "source": "modrinth",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://modrinth.com/resourcepack/apples-to-androids",
+      "title": "Apples to Androids",
+      "excerpt": "It turns all of those annoying closed source apples into fully open source androids! Hooray!",
+      "game": null,
+      "source": "modrinth",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://modrinth.com/modpack/vulkandroid",
+      "title": "Vulkan Droid",
+      "excerpt": "A performance modpack with Vulkan ready for Android devices that support it!",
+      "game": null,
+      "source": "modrinth",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://modrinth.com/modpack/pixandroidboost",
+      "title": "Pix Android Boost",
+      "excerpt": "Optimization Integration for ZalithLauncher/Fold Craft Launcher\nPlease go to QQ Channel PixABoost1798 to report issues or suggestions.",
+      "game": null,
+      "source": "modrinth",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://modrinth.com/modpack/androidphoneoptimoze",
+      "title": "mc手机java优化",
+      "excerpt": "是给手机玩家准备的，优化不是很好，因为很多mod不适配手机,Optimized for mobile players. Some mods lack full‑mobile compatibility, so performance may not be perfec",
+      "game": null,
+      "source": "modrinth",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://modrinth.com/mod/bedrock-voice-chat",
+      "title": "Bedrock Voice Chat",
+      "excerpt": "Bedrock Voice Chat is a voice chat program that allows players to communicate with each other on Windows, iOS, and Android devices, and works on both Minecraft Bedrock server, and Minecraft Java servers with Fabric, and allows for cross platform voice chat",
+      "game": null,
+      "source": "modrinth",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://modrinth.com/modpack/mirass-modpack-for-phones",
+      "title": "Miras's Modpack for Phones",
+      "excerpt": "Minecraft Java for Android/iOS as it should have been by default, with performance optimizations and QoL improvements.",
+      "game": null,
+      "source": "modrinth",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/zander2k1/groovy-openmw",
+      "title": "zander2k1/groovy-openmw (Fork von OpenMW/openmw)",
+      "excerpt": "Groovy openmw",
+      "game": null,
+      "source": "github-fork",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/SavantEnvs/openmw",
+      "title": "SavantEnvs/openmw (Fork von OpenMW/openmw)",
+      "excerpt": "OpenMW is an open-source open-world RPG game engine that supports playing Morrowind. Main repo and issue tracker can be found here: https://gitlab.com/OpenMW/openmw/",
+      "game": null,
+      "source": "github-fork",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/uotamy/melonDS-android",
+      "title": "uotamy/melonDS-android (Fork von rafaelvcaetano/melonDS-android)",
+      "excerpt": "Android port of melonDS",
+      "game": null,
+      "source": "github-fork",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/GUPRON98/MidnightPool2-Android",
+      "title": "GUPRON98/MidnightPool2-Android",
+      "excerpt": "Native Android port of Midnight Pool 2 (Nokia E6-00 640x480) with direct touch, fullscreen mode, and in-game cheat engine",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/lxnis/DMC4SE-Android",
+      "title": "lxnis/DMC4SE-Android",
+      "excerpt": "Experimental Android port of Devil May Cry 4 Special Edition, based on zFitness/gow3_android. No game files included.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/ZEYI0/Selaco-Android",
+      "title": "ZEYI0/Selaco-Android",
+      "excerpt": "Native arm64 Android port of SELACO — touch HUD, weapon wheel, tactical map, button editor and in-app updates. English + Chinese. No game data included.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/tfewfew/retro_oldGame",
+      "title": "tfewfew/retro_oldGame",
+      "excerpt": "Android Studio Gradle maintenance project for the Android port of Tian Zhi Hen.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/camillerobin/gct2-recomp-android",
+      "title": "camillerobin/gct2-recomp-android",
+      "excerpt": "Grand Slam Tennis 2 (Xbox 360) recompiled for Android with ReXGlue: the game is built on your device from your own disc",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/Goaisim/Peggle-2-Recomp",
+      "title": "Goaisim/Peggle-2-Recomp",
+      "excerpt": "Peggle 2 Recomp for iOS, Android, Windows, and Linux",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/ensapra/romora",
+      "title": "ensapra/romora",
+      "excerpt": "Romora is a lightweight, controller-first game launcher for Windows, Linux and Android. Search your games, PC recomps and emulators, pick one, and Romora sets everything up and drops you back where you left off.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/PateeerQ/FreedomUniteRecomp",
+      "title": "PateeerQ/FreedomUniteRecomp",
+      "excerpt": "AI Driven Project to Port Monster Hunter Freedom Unite Natively on Windows and Android, Multiplayer Supports across Platform and Regions.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/GawdMode/CemuLDPlus",
+      "title": "GawdMode/CemuLDPlus",
+      "excerpt": "Cemu LD+: an unofficial build of SSimco's Cemu for Android made for LEGO Dimensions. Lighting fix, a Toy Pad on the second screen with every character and vehicle ready to place (pictures, Toy Tags, franchise logos, search), and better sound.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/RJNY/Obtainium-Emulation-Pack",
+      "title": "RJNY/Obtainium-Emulation-Pack",
+      "excerpt": "An Obtainium import file containing an Android emulation pack ",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/abduali-dev/DroidBridge",
+      "title": "abduali-dev/DroidBridge",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/Max1081018/open_code",
+      "title": "Max1081018/open_code",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/Muhammad-Sharif-Ullah/droidbridge",
+      "title": "Muhammad-Sharif-Ullah/droidbridge",
+      "excerpt": "Mirror Android calls and app notifications to your macOS menu bar over USB or Wi-Fi.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/DankMiimer/minecraft-bedrock-handheld-port",
+      "title": "DankMiimer/minecraft-bedrock-handheld-port",
+      "excerpt": "Unofficial Minecraft Bedrock manual-install port for aarch64 handhelds. No game files included; bring your own APK.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/lucker6/ayn-thor-gki-kernel",
+      "title": "lucker6/ayn-thor-gki-kernel",
+      "excerpt": "KMI-safe GKI 2.0 (5.15 android13-8) custom kernel CI & KernelSU companion tuner for AYN Thor (SM8550 Stock Android 13)",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/kaixinbaba/awesome-rea",
+      "title": "kaixinbaba/awesome-rea",
+      "excerpt": "Open-source reverse-engineering projects, reimplementations and compatible alternatives. Primary sources, licenses and honest limits; REA usage optional.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/AnierinBliss/android_device_ayn_thorlite",
+      "title": "AnierinBliss/android_device_ayn_thorlite",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/daniel-h-0/lsfg-hexagon",
+      "title": "daniel-h-0/lsfg-hexagon",
+      "excerpt": "LSFG motion estimation on the Qualcomm Hexagon compute DSP (NPU)",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/bwasilewski/superb-hunch-out",
+      "title": "bwasilewski/superb-hunch-out",
+      "excerpt": "Unofficial native Linux port of the SNES boxing game Super Punch-Out!!, statically recompiled to C. Bring your own ROM. Educational use only.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/Jfranco-1/alpine-releases",
+      "title": "Jfranco-1/alpine-releases",
+      "excerpt": "Alpine Test Releases ",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/hazm8/heimdall",
+      "title": "hazm8/heimdall",
+      "excerpt": "Open-source AYN Thor companion for watching and steering Hermes agent sessions.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/simplysanatori/simplysanatori",
+      "title": "simplysanatori/simplysanatori",
+      "excerpt": "Profile README",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/Mirmire-Launcher/mirmire",
+      "title": "Mirmire-Launcher/mirmire",
+      "excerpt": "Android Launcher for Retro Games",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/MrJackSpade/KairoDos",
+      "title": "MrJackSpade/KairoDos",
+      "excerpt": "DOSBox Staging based Android DOS app with shared Kairo frontend",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/danillogical/GZSelaco-android",
+      "title": "danillogical/GZSelaco-android",
+      "excerpt": "Unofficial Android and macOS port of Selaco",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/liltbsp/kokoro",
+      "title": "liltbsp/kokoro",
+      "excerpt": "KOKORO - a dual-screen Flat Y2K game launcher for the AYN Thor",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/TristanAdams03/diptych",
+      "title": "TristanAdams03/diptych",
+      "excerpt": "Companion app for dual-screen Android handhelds: a second screen for the games you play",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/keithah/coax",
+      "title": "keithah/coax",
+      "excerpt": "coax",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/orzanai/ai-vault",
+      "title": "orzanai/ai-vault",
+      "excerpt": "Free prompts and resources from @orzan.ai reels on AI, agents and building with code.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/mcajun87/skyward-d1x",
+      "title": "mcajun87/skyward-d1x",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/Ghostofzenin08/Farm-but-not-Aura",
+      "title": "Ghostofzenin08/Farm-but-not-Aura",
+      "excerpt": "Farm but not Aura",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/RachelForster/Shinsekai",
+      "title": "RachelForster/Shinsekai",
+      "excerpt": "AI RPG maker",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/sqeuka/AstraKeys",
+      "title": "sqeuka/AstraKeys",
+      "excerpt": "Roblox piano autoplayer (download from 'Releases' -> choose version -> download .exe -> open the file and wait)",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/mystivara-creator/CoreFlow-Engine",
+      "title": "mystivara-creator/CoreFlow-Engine",
+      "excerpt": "Next-Generation Native C++ System Engine for Android. Real-time dynamic kernel & OS tuning with zero sub-shell overhead.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/BulletTeam/Green-Bull-Algo-Builder",
+      "title": "BulletTeam/Green-Bull-Algo-Builder",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/rohan-81/kids-eduction",
+      "title": "rohan-81/kids-eduction",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/JuanenRac/HYDRA-UMC-EDITOR-URDF",
+      "title": "JuanenRac/HYDRA-UMC-EDITOR-URDF",
+      "excerpt": "Graphical URDF editor to validate and push robot models to the catalog.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/Manish22med003/dailer",
+      "title": "Manish22med003/dailer",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/skyweezydeezy/ICEYfish",
+      "title": "skyweezydeezy/ICEYfish",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/MardonovAbdulaziz/samo-home",
+      "title": "MardonovAbdulaziz/samo-home",
+      "excerpt": "Samo-home smart-home app prototype (HTML/CSS/JS): relay, curtain, contact sensor, light",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/xyrelune/nixos",
+      "title": "xyrelune/nixos",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/tungstalker/tunlink",
+      "title": "tungstalker/tunlink",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/mizi709/SplitScreenx",
+      "title": "mizi709/SplitScreenx",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/ModernNomad-98/Project-Aegis",
+      "title": "ModernNomad-98/Project-Aegis",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/VAIPROG/VAIPROG",
+      "title": "VAIPROG/VAIPROG",
+      "excerpt": "Config files for my GitHub profile.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-04"
+    },
+    {
       "url": "https://modrinth.com/modpack/vulkan-cross-device-compatible",
       "title": "Vulkan Cross Device Comaptible",
       "excerpt": "High-FPS Fabric 1.21.11 Vulkan modpack for Android & PC. Engineered for 120 FPS+ with native Vulkan, full animations, smooth lighting, and zero lag.",
@@ -6519,9 +6983,9 @@
     "summary": "Keine offenen Abo-Anfragen, Warteschlange leer. 62 Leads vom 03.12. bearbeitet: 3 neue Spiele (Dark Souls, Pokémon: Let's Go Pikachu/Evoli) und 13 neue Spielwege – Peanuts Native (Switch nativ mit Companion) für 5 Spiele, FFTA Recomp, Brawl Recompiled for Android, AtmaRecomp (FF VI, Dual Screen), msr2ds, Orre Launcher (Pokémon Colosseum), dsr-native, Cerulean; FF VI um 8 Fassungen ergänzt; 3 Launcher/Werkzeuge (Foldcade, OdinDeck, Loadout). 53 Funde verworfen (u. a. Bunker/NieR-Server mit Ressourcen-Dump, bymr-android spiegelt fremde Spielgrafik, leere/iOS-/Linux-Repos, Forks ohne Änderungen). Offen gelassen: PES 2015-, YW4- und Project-Typhoon-Recomps (noch ohne spielbares Release) und 4 Minecraft-Modpacks (Modrinth aus der Sitzung nicht abrufbar). Bildprüfung: 8 README-Bilder bestätigt; 25 ai-unclear-Bilder (Reddit/YouTube/GitHub-Anhänge) weiter nicht ladbar."
   },
   "watcher": {
-    "lastRun": "2026-12-03T05:07:22Z",
-    "newLeads": 63,
-    "newEvents": 22
+    "lastRun": "2026-12-04T06:01:43Z",
+    "newLeads": 58,
+    "newEvents": 32
   },
   "aiResearch": {
     "tomb-raider": "2026-11-08",

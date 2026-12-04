@@ -77,6 +77,10 @@
         {
           "label": "PCSX2-Wiki",
           "url": "https://wiki.pcsx2.net/Need_for_Speed_Underground_2"
+        },
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/1d417ce3-9bd5-4b6e-a0be-2b045652f7c2"
         }
       ],
       "cover": {
@@ -93,6 +97,32 @@
           "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Titles/Need%20for%20Speed%20-%20Underground%202%20%28USA%29.png",
           "caption": "Titelbild",
           "source": "https://github.com/libretro-thumbnails/Sony_-_PlayStation_2"
+        }
+      ],
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/caa90819-7861-4015-aab7-f12c8877cba8",
+          "device": "AYN Thor Pro",
+          "emulator": "NethersX2",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "",
+          "votes": 2,
+          "date": "2025-12-01",
+          "settings": {
+            "Emulator Version": "2.2b-4248",
+            "Renderer": "Vulkan (Recommended)",
+            "BIOS Region": "USA (NTSC-U)",
+            "Internal Resolution": "100",
+            "Upscale Multiplier": "1.7",
+            "Multi-threaded VU": "True",
+            "Threading Mode": "Multi-threaded (Default)",
+            "Texture Filtering": "Bilinear (PS2)",
+            "Frame Pacing": "True",
+            "Average FPS": "60"
+          }
         }
       ]
     },

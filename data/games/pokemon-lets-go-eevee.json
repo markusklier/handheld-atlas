@@ -15,6 +15,86 @@
       "year": 2018,
       "platforms": [
         "Nintendo Switch"
+      ],
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/750c2e74-d9a4-4449-8232-64e7c459ce9d",
+          "device": "AYN Odin 2",
+          "emulator": "Eden",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Runs 30 fps default game speed but you can adjust game speed 1.5x for 45 fps and 2x speed for 60 fps if you want faster gameplay",
+          "votes": 2,
+          "date": "2025-10-05",
+          "settings": {
+            "Emulator Version": "0.0.3",
+            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T22hf-toasted.adpkg|||turnip_mrpurple_T22hf-",
+            "Accuracy Level": "Normal",
+            "Resolution": "1080p",
+            "VSync Mode": "FIFO (On)",
+            "Window adapting filter": "Bilinear",
+            "Anti-aliasing method": "None",
+            "Anisotropic filtering": "Default",
+            "Disk shader cache": "True",
+            "Use async shaders": "True"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/1720c9b9-cc92-497a-8f58-0b89f7127965",
+          "device": "AYN Odin 2 Portal Max",
+          "emulator": "Eden",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "",
+          "votes": 1,
+          "date": "2026-05-02",
+          "settings": {
+            "Emulator Version": "Nightly (1991bd18ef)",
+            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T26-toasted.adpkg|||turnip_mrpurple_T26-toas",
+            "Docked Mode": "True",
+            "Accuracy Level": "Normal",
+            "Resolution": "1",
+            "Disk shader cache": "True",
+            "VSync Mode": "FIFO (On)",
+            "Anti-aliasing method": "None",
+            "Anisotropic filtering": "Default",
+            "Window adapting filter": "Bilinear"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/514b58ba-a1d3-4f11-9473-550ef96d3b0a",
+          "device": "AYN Thor Max",
+          "emulator": "Eden",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "",
+          "votes": 1,
+          "date": "2026-05-02"
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/c8c31da5-7455-482a-a5e4-0d7ea4f043bf",
+          "device": "Samsung Galaxy S23 (SD)",
+          "emulator": "Eden",
+          "rating": "Playable",
+          "ratingDe": "Spielbar",
+          "rank": 3,
+          "summary": "Works great but has many slowdowns on android. But you Know how erika is.",
+          "votes": 2,
+          "date": "2025-07-23"
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/2c9c7923-5e91-4350-ae53-a67799672d3e"
+        }
       ]
     }
   ],
@@ -27,7 +107,22 @@
       "status": "experimental",
       "verification": "ai-unverified",
       "testedOn": [],
-      "screenshots": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/teton-dev/Cerulean/HEAD/docs/screenshots/cerulean-banner.png",
+          "caption": "Cerulean",
+          "source": "https://github.com/teton-dev/Cerulean",
+          "credit": "Cerulean",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/teton-dev/Cerulean/HEAD/docs/screenshots/cerulean-catch.gif",
+          "caption": "Traditional Battle + Catching Mechanics",
+          "source": "https://github.com/teton-dev/Cerulean",
+          "credit": "Cerulean",
+          "check": "readme"
+        }
+      ],
       "links": [
         {
           "label": "GitHub",
@@ -61,5 +156,12 @@
       "effort": "guided"
     }
   ],
-  "updatedAt": "2026-12-03"
+  "updatedAt": "2026-12-03",
+  "wikidata": "Q54456778",
+  "website": "https://pokemonletsgo.pokemon.com/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pok%C3%A9mon%3A_Let%27s_Go%2C_Pikachu%21_and_Let%27s_Go%2C_Eevee%21",
+  "cover": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/47/Pok%C3%A9mon_Let%27s_Go%2C_Pikachu%21_and_Let%27s_Go%2C_Eevee%21.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/Pok%C3%A9mon%3A_Let%27s_Go%2C_Pikachu%21_and_Let%27s_Go%2C_Eevee%21"
+  }
 }

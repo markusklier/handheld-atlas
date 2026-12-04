@@ -76,7 +76,50 @@
       "status": "experimental",
       "verification": "ai-unverified",
       "testedOn": [],
-      "screenshots": [],
+      "screenshots": [
+        {
+          "url": "https://github.com/user-attachments/assets/1f08d681-820d-40d6-a912-261bbbfcf294",
+          "caption": "Screenshot 20261110 204928 Top",
+          "source": "https://github.com/kvse/dsr-native",
+          "credit": "dsr-native",
+          "check": "readme"
+        },
+        {
+          "url": "https://github.com/user-attachments/assets/4ad23816-32d2-4020-aacd-e974e5371cbd",
+          "caption": "Screenshot 20261201 211148 Top",
+          "source": "https://github.com/kvse/dsr-native",
+          "credit": "dsr-native",
+          "check": "readme"
+        },
+        {
+          "url": "https://github.com/user-attachments/assets/ba214bf6-cdcf-4787-8a62-5899561758c5",
+          "caption": "Screenshot 20261201 211113 Top",
+          "source": "https://github.com/kvse/dsr-native",
+          "credit": "dsr-native",
+          "check": "readme"
+        },
+        {
+          "url": "https://github.com/user-attachments/assets/df3497e3-9eb8-4203-92d5-51fd5b3ecf94",
+          "caption": "Screenshot 20261201 211421 Top",
+          "source": "https://github.com/kvse/dsr-native",
+          "credit": "dsr-native",
+          "check": "readme"
+        },
+        {
+          "url": "https://github.com/user-attachments/assets/f8fb1b83-a22e-4777-b029-8f23190f366e",
+          "caption": "Screenshot 20261201 211348 Top",
+          "source": "https://github.com/kvse/dsr-native",
+          "credit": "dsr-native",
+          "check": "readme"
+        },
+        {
+          "url": "https://github.com/user-attachments/assets/092c0704-999e-4c6f-ae2d-11d818986e96",
+          "caption": "Screenshot 20261201 205113 Top",
+          "source": "https://github.com/kvse/dsr-native",
+          "credit": "dsr-native",
+          "check": "readme"
+        }
+      ],
       "links": [
         {
           "label": "GitHub",
@@ -117,5 +160,12 @@
       "effort": "advanced"
     }
   ],
-  "updatedAt": "2026-12-03"
+  "updatedAt": "2026-12-03",
+  "wikidata": "Q1166232",
+  "website": "https://www.bandainamcoent.com/games/ds-remastered",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dark_Souls_%28video_game%29",
+  "cover": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/8d/Dark_Souls_Cover_Art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/Dark_Souls_%28video_game%29"
+  }
 }
