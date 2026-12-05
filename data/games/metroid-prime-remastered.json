@@ -83,6 +83,30 @@
         },
         {
           "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/06151b90-19a3-4959-a254-122de068d940",
+          "device": "Retroid Pocket 6",
+          "emulator": "Eden",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "",
+          "votes": 1,
+          "date": "2026-06-07",
+          "settings": {
+            "Average FPS": "60",
+            "Limit Speed": "True",
+            "GPU API": "Vulkan",
+            "CPU accuracy": "Accurate",
+            "CPU backend": "Native code execution (NCE)",
+            "Extended Dynamic State": "1",
+            "Enhanced Frame Pacing": "True",
+            "VRAM Usage Mode": "Aggressive",
+            "NVDEC Emulation": "CPU",
+            "ASTC Recompression Method": "Uncompressed"
+          }
+        },
+        {
+          "source": "EmuReady",
           "url": "https://www.emuready.com/listings/c746be57-f30b-43fc-8201-19ca76021a66",
           "device": "AYN Odin 2 Max",
           "emulator": "Eden",
@@ -115,19 +139,7 @@
           "rank": 2,
           "summary": "Game runs at 60 fps with only occasional stutters on building shaders. The only noticable graphics glitch is some weird water colors seen on this [screenshot](https://imgur.com/a/v0d21T8) Other than that, the game is ver",
           "votes": 1,
-          "date": "2025-12-03",
-          "settings": {
-            "Average FPS": "60",
-            "Limit Speed": "True",
-            "GPU API": "Vulkan",
-            "CPU accuracy": "Auto",
-            "CPU backend": "Native code execution (NCE)",
-            "Use Fast GPU Time": "True",
-            "VRAM Usage Mode": "Conservative",
-            "NVDEC Emulation": "GPU",
-            "ASTC Recompression Method": "Uncompressed",
-            "Optimize SPIRV output": "Never"
-          }
+          "date": "2025-12-03"
         },
         {
           "source": "EmuReady",
@@ -140,18 +152,6 @@
           "summary": "Setting GPU Mode to Accurate fixes crashes when loading into certain rooms. FPS drops are pretty frequent when moving between door transitions, but once loaded into a room it's stable at 60 FPS. Nothing I tried could fix",
           "votes": 0,
           "date": "2026-09-14"
-        },
-        {
-          "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/06151b90-19a3-4959-a254-122de068d940",
-          "device": "Retroid Pocket 6",
-          "emulator": "Eden",
-          "rating": "Great",
-          "ratingDe": "Sehr gut",
-          "rank": 2,
-          "summary": "",
-          "votes": 0,
-          "date": "2026-06-07"
         },
         {
           "source": "EmuReady",
