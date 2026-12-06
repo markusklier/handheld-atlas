@@ -1,6 +1,331 @@
 {
   "entries": [
     {
+      "date": "2026-12-06",
+      "type": "route-updated",
+      "game": "wario-world",
+      "text": "1 Community-Berichte von EmuReady für Wario World (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "route-updated",
+      "game": "xenoblade-chronicles-2",
+      "text": "2 Community-Berichte von EmuReady für Xenoblade Chronicles 2 (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "route-updated",
+      "game": "monster-hunter-stories-2-wings-of-ruin",
+      "text": "2 Community-Berichte von EmuReady für Monster Hunter Stories 2: Wings of Ruin (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "route-updated",
+      "game": "just-cause-2",
+      "text": "5 Community-Berichte von EmuReady für Just Cause 2 (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "route-updated",
+      "game": "hyrule-warriors-age-of-calamity",
+      "text": "7 Community-Berichte von EmuReady für Hyrule Warriors: Age of Calamity (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "route-updated",
+      "game": "darkwatch",
+      "text": "1 Community-Berichte von EmuReady für Darkwatch (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "route-updated",
+      "game": "colin-mcrae-dirt-2",
+      "text": "1 Community-Berichte von EmuReady für Colin McRae: DiRT 2 (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "route-updated",
+      "game": "call-of-duty-modern-warfare-2",
+      "text": "2 Community-Berichte von EmuReady für Call of Duty: Modern Warfare 2 (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "route-updated",
+      "game": "bioshock",
+      "text": "1 Community-Berichte von EmuReady für BioShock (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "release",
+      "text": "Foldcade v0.1.24 veröffentlicht.",
+      "project": "foldcade",
+      "url": "https://github.com/predmore/foldcade/releases/tag/v0.1.24"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "release",
+      "text": "Cerulean v1.4 veröffentlicht.",
+      "project": "cerulean",
+      "games": [
+        "pokemon-lets-go-pikachu",
+        "pokemon-lets-go-eevee"
+      ],
+      "url": "https://github.com/teton-dev/Cerulean/releases/tag/v1.4"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "release",
+      "text": "AtmaRecomp v0.1.4 veröffentlicht.",
+      "project": "atmarecomp",
+      "games": [
+        "final-fantasy-vi"
+      ],
+      "url": "https://github.com/GeigeeTech/AtmaRecomp/releases/tag/v0.1.4"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "release",
+      "text": "Brawl Recompiled for Android builder-v0.5.8 veröffentlicht.",
+      "project": "brawl-recompiled-android",
+      "games": [
+        "super-smash-bros-brawl"
+      ],
+      "url": "https://github.com/RenaeTheRaven/BrawlRecompiled-Android/releases/tag/builder-v0.5.8"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "release",
+      "text": "Teenage Mutant Ninja Turtles – port testing-build (Vorabversion) veröffentlicht.",
+      "project": "tmnt-port",
+      "games": [
+        "teenage-mutant-ninja-turtles-1989"
+      ],
+      "url": "https://github.com/cheviman/tmnt-port/releases/tag/testing-build"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "release",
+      "text": "mafia2-re v0.1.8-test3 (Vorabversion) veröffentlicht.",
+      "project": "mafia2-re",
+      "games": [
+        "mafia-ii"
+      ],
+      "url": "https://github.com/VinTeRuS/mafia2-re/releases/tag/v0.1.8-test3"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "release",
+      "text": "AW Recompiled v0.1.15 veröffentlicht.",
+      "project": "aw-recomp",
+      "games": [
+        "call-of-duty-advanced-warfare"
+      ],
+      "url": "https://github.com/yassinsolim/aw-recomp/releases/tag/v0.1.15"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "release",
+      "text": "Spirit Tracks Recomp wurde archiviert (nicht mehr gepflegt).",
+      "project": "spirit-tracks-recomp",
+      "games": [
+        "the-legend-of-zelda-spirit-tracks"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "type": "release",
+      "text": "Schoolbag v0.4.5-test.48 (Vorabversion) veröffentlicht.",
+      "project": "schoolbag",
+      "games": [
+        "the-binding-of-isaac-rebirth"
+      ],
+      "url": "https://github.com/seandettmann/schoolbag/releases/tag/v0.4.5-test.48"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "release",
+      "text": "WhiteRecomp v0.0.32 veröffentlicht.",
+      "project": "whiterecomp",
+      "games": [
+        "final-fantasy-xiii"
+      ],
+      "url": "https://github.com/ps4star/WhiteRecomp/releases/tag/v0.0.32"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "release",
+      "text": "WarioWare: Twisted! Recomp v0.0.3 (Vorabversion) veröffentlicht.",
+      "project": "warioware-twisted-recomp",
+      "games": [
+        "warioware-twisted"
+      ],
+      "url": "https://github.com/mstan/WarioWareTwistedRecomp/releases/tag/v0.0.3"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "release",
+      "text": "CoD4 Recompiled v0.1.15 veröffentlicht.",
+      "project": "cod4-recomp",
+      "games": [
+        "call-of-duty-4-modern-warfare"
+      ],
+      "url": "https://github.com/yassinsolim/cod4-recomp/releases/tag/v0.1.15"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "release",
+      "text": "Seawolves v1.0.0-alpha.3 veröffentlicht.",
+      "project": "seawolves",
+      "games": [
+        "sea-dogs-to-each-his-own"
+      ],
+      "url": "https://github.com/maxyo/seawolves/releases/tag/v1.0.0-alpha.3"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "release",
+      "text": "Carmageddon 2 Android port v3.0.1 veröffentlicht.",
+      "project": "carmageddon-2-android",
+      "games": [
+        "carmageddon-ii-carpocalypse-now"
+      ],
+      "url": "https://github.com/afrowebster/Carmageddon-2-Android-port/releases/tag/v3.0.1"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "release",
+      "text": "XHYN V wurde archiviert (nicht mehr gepflegt).",
+      "project": "xhyn-v",
+      "games": [
+        "grand-theft-auto-v"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "type": "release",
+      "text": "MW3 Recompiled v0.1.20 veröffentlicht.",
+      "project": "mw3-recomp",
+      "games": [
+        "call-of-duty-modern-warfare-3"
+      ],
+      "url": "https://github.com/yassinsolim/mw3-recomp/releases/tag/v0.1.20"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "release",
+      "text": "MW2 Recompiled v0.1.20 veröffentlicht.",
+      "project": "mw2-recomp",
+      "games": [
+        "call-of-duty-modern-warfare-2"
+      ],
+      "url": "https://github.com/yassinsolim/mw2-recomp/releases/tag/v0.1.20"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "release",
+      "text": "ss-delta v0.7.4 veröffentlicht.",
+      "project": "ss-delta",
+      "games": [
+        "soul-sacrifice-delta"
+      ],
+      "url": "https://github.com/vita-recomps/ss-delta/releases/tag/v0.7.4"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "release",
+      "text": "SMZ3 Universe v0.18.4 veröffentlicht.",
+      "project": "smz3-universe",
+      "games": [
+        "super-metroid",
+        "a-link-to-the-past"
+      ],
+      "url": "https://github.com/doctor-utsugi/smz3-universe/releases/tag/v0.18.4"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "release",
+      "text": "DW2003 Dual Screen v2.1 veröffentlicht.",
+      "project": "dw2003-dual-screen",
+      "games": [
+        "digimon-world-3"
+      ],
+      "url": "https://github.com/rsigristc/DW3-DS-Android/releases/tag/v2.1"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "release",
+      "text": "Phantom Hourglass Recomp st-v0.5.8 veröffentlicht.",
+      "project": "phantom-hourglass-recomp",
+      "games": [
+        "the-legend-of-zelda-phantom-hourglass"
+      ],
+      "url": "https://github.com/dguillot-gh/phantom-tracks/releases/tag/st-v0.5.8"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "release",
+      "text": "Obtainium Recomp Pack pack-2026.12.06-1156 veröffentlicht.",
+      "project": "obtainium-recomp-pack",
+      "url": "https://github.com/kyure001/obtainium_recomp_pack/releases/tag/pack-2026.12.06-1156"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "release",
+      "text": "Marchwind 64 (SRW64 Recomp) mod-battle-voices-originals-ai-1.1.0 veröffentlicht.",
+      "project": "srw64-recomp",
+      "games": [
+        "super-robot-wars-64"
+      ],
+      "url": "https://github.com/dyzz/srw64-recomp/releases/tag/mod-battle-voices-originals-ai-1.1.0"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "release",
+      "text": "TotK Native v1.3.0 (Vorabversion) veröffentlicht.",
+      "project": "totk-native",
+      "games": [
+        "the-legend-of-zelda-tears-of-the-kingdom"
+      ],
+      "url": "https://github.com/AurelioB/totk-android/releases/tag/v1.3.0"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "release",
+      "text": "SuperMetroidDecomp v1.2.0-test.16 (Vorabversion) veröffentlicht.",
+      "project": "supermetroiddecomp",
+      "games": [
+        "super-metroid"
+      ],
+      "url": "https://github.com/MrJackSpade/SuperMetroidDecomp/releases/tag/v1.2.0-test.16"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "release",
+      "text": "Skyrim_Android 0.50.8 veröffentlicht.",
+      "project": "skyrim-android",
+      "games": [
+        "the-elder-scrolls-v-skyrim"
+      ],
+      "url": "https://github.com/ttom795/Skyrim_Android/releases/tag/0.50.8"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "release",
+      "text": "Zalith Launcher 2 2.9.2 veröffentlicht.",
+      "project": "zalith",
+      "games": [
+        "minecraft"
+      ],
+      "url": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/tag/2.9.2"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "release",
+      "text": "DuckStation latest veröffentlicht.",
+      "project": "duckstation",
+      "url": "https://github.com/stenzek/duckstation/releases/tag/latest"
+    },
+    {
       "date": "2026-12-05",
       "type": "route-updated",
       "game": "viewtiful-joe",
@@ -8424,317 +8749,6 @@
       "type": "route-updated",
       "game": "sonic-adventure",
       "text": "1 Community-Berichte von EmuReady für Sonic Adventure (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-16",
-      "type": "route-updated",
-      "game": "sonic-adventure-2",
-      "text": "4 Community-Berichte von EmuReady für Sonic Adventure 2 (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-16",
-      "type": "route-updated",
-      "game": "sly-cooper-and-the-thievius-raccoonus",
-      "text": "3 Community-Berichte von EmuReady für Sly Cooper and the Thievius Raccoonus (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-16",
-      "type": "route-updated",
-      "game": "sly-2-band-of-thieves",
-      "text": "1 Community-Berichte von EmuReady für Sly 2: Band of Thieves (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-16",
-      "type": "route-updated",
-      "game": "slay-the-spire",
-      "text": "12 Community-Berichte von EmuReady für Slay the Spire (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-16",
-      "type": "route-updated",
-      "game": "skies-of-arcadia-legends",
-      "text": "1 Community-Berichte von EmuReady für Skies of Arcadia Legends (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-16",
-      "type": "route-updated",
-      "game": "silent-hill",
-      "text": "2 Community-Berichte von EmuReady für Silent Hill (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-16",
-      "type": "route-updated",
-      "game": "silent-hill-4-the-room",
-      "text": "1 Community-Berichte von EmuReady für Silent Hill 4: The Room (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-16",
-      "type": "release",
-      "text": "Bayonetta 3 Recomp v0.3.8 veröffentlicht.",
-      "project": "bayo3-recomp",
-      "games": [
-        "bayonetta-3"
-      ],
-      "url": "https://github.com/aoxzh/bayo3-recomp/releases/tag/v0.3.8"
-    },
-    {
-      "date": "2026-11-16",
-      "type": "release",
-      "text": "Project IGI Android Port gamepad_and_gyroscope veröffentlicht.",
-      "project": "project-igi-android-port",
-      "games": [
-        "project-igi-im-going-in"
-      ],
-      "url": "https://github.com/rayishere0/Project-IGI-Android-Port/releases/tag/gamepad_and_gyroscope"
-    },
-    {
-      "date": "2026-11-16",
-      "type": "release",
-      "text": "Free Riders Recompiled v0.10.64 veröffentlicht.",
-      "project": "free-riders-recompiled",
-      "games": [
-        "sonic-free-riders"
-      ],
-      "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.64"
-    },
-    {
-      "date": "2026-11-16",
-      "type": "release",
-      "text": "ducvd89/Bloodborne-Android android-2.3.0 veröffentlicht.",
-      "project": "ducvd89-bloodborne-android",
-      "games": [
-        "bloodborne"
-      ],
-      "url": "https://github.com/ducvd89/Bloodborne-Android/releases/tag/android-2.3.0"
-    },
-    {
-      "date": "2026-11-16",
-      "type": "release",
-      "text": "GBA DS v1.5.3 veröffentlicht.",
-      "project": "gba-ds",
-      "games": [
-        "metroid-fusion",
-        "metroid-zero-mission",
-        "castlevania-aria-of-sorrow"
-      ],
-      "url": "https://github.com/kyannon/gba-ds/releases/tag/v1.5.3"
-    },
-    {
-      "date": "2026-11-16",
-      "type": "release",
-      "text": "Classic Core Engines / com.mobilerpgpack.phone 4.0.0 veröffentlicht.",
-      "project": "classic-core-engines-com-mobilerpgpack-phone",
-      "games": [
-        "doom-1993",
-        "doom-ii",
-        "final-doom",
-        "doom-64"
-      ],
-      "url": "https://github.com/sandstranger/com.mobilerpgpack.phone/releases/tag/4.0.0"
-    },
-    {
-      "date": "2026-11-16",
-      "type": "release",
-      "text": "WiiDS v1.26.1 (Vorabversion) veröffentlicht.",
-      "project": "wiids",
-      "games": [
-        "mario-kart-wii",
-        "new-super-mario-bros-wii",
-        "super-mario-sunshine",
-        "super-mario-galaxy",
-        "mario-kart-double-dash",
-        "super-smash-bros-brawl"
-      ],
-      "url": "https://github.com/Maddex712/WiiDS/releases/tag/v1.26.1"
-    },
-    {
-      "date": "2026-11-16",
-      "type": "release",
-      "text": "Eden Duo Companions skyward-sword-hd-1.0.0 veröffentlicht.",
-      "project": "eden-companions",
-      "games": [
-        "metroid-dread",
-        "persona-5-royal",
-        "mario-kart-8-deluxe",
-        "super-mario-bros-wonder",
-        "animal-crossing-new-horizons",
-        "fire-emblem-three-houses",
-        "the-binding-of-isaac-rebirth",
-        "pokemon-brilliant-diamond",
-        "pokemon-shining-pearl",
-        "crash-team-racing-nitro-fueled",
-        "dragon-quest-iii-hd-2d-remake",
-        "chained-echoes"
-      ],
-      "url": "https://github.com/igawa6/eden-duo-companions/releases/tag/skyward-sword-hd-1.0.0"
-    },
-    {
-      "date": "2026-11-16",
-      "type": "release",
-      "text": "Eden Duo v1.4.0 veröffentlicht.",
-      "project": "eden",
-      "games": [
-        "metroid-dread",
-        "persona-5-royal",
-        "mario-kart-8-deluxe",
-        "super-mario-bros-wonder",
-        "animal-crossing-new-horizons",
-        "fire-emblem-three-houses",
-        "the-binding-of-isaac-rebirth",
-        "pokemon-brilliant-diamond",
-        "pokemon-shining-pearl",
-        "crash-team-racing-nitro-fueled",
-        "dragon-quest-iii-hd-2d-remake",
-        "chained-echoes"
-      ],
-      "url": "https://github.com/igawa6/eden-duo/releases/tag/v1.4.0"
-    },
-    {
-      "date": "2026-11-15",
-      "type": "screenshot-added",
-      "by": "ai-research",
-      "text": "KI-Bildprüfung: 0 Screenshots bestätigt, 0 unpassende entfernt"
-    },
-    {
-      "date": "2026-11-15",
-      "type": "route-updated",
-      "game": "shenmue",
-      "text": "1 Community-Berichte von EmuReady für Shenmue (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-15",
-      "type": "route-updated",
-      "game": "shadow-of-the-colossus",
-      "text": "3 Community-Berichte von EmuReady für Shadow of the Colossus (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-15",
-      "type": "route-updated",
-      "game": "rogue-galaxy",
-      "text": "1 Community-Berichte von EmuReady für Rogue Galaxy (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-15",
-      "type": "route-updated",
-      "game": "risk-of-rain-2",
-      "text": "4 Community-Berichte von EmuReady für Risk of Rain 2 (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-15",
-      "type": "route-updated",
-      "game": "ridge-racer-2",
-      "text": "1 Community-Berichte von EmuReady für Ridge Racer 2 (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-15",
-      "type": "release",
-      "text": "PrimeRecomp v0.1.0 veröffentlicht.",
-      "project": "primerecomp",
-      "games": [
-        "metroid-prime"
-      ],
-      "url": "https://github.com/gminustwo/primerecomp/releases/tag/v0.1.0"
-    },
-    {
-      "date": "2026-11-15",
-      "type": "release",
-      "text": "Free Riders Recompiled v0.10.61 veröffentlicht.",
-      "project": "free-riders-recompiled",
-      "games": [
-        "sonic-free-riders"
-      ],
-      "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.61"
-    },
-    {
-      "date": "2026-11-15",
-      "type": "release",
-      "text": "Skyrim Androidborn v1.0.0 veröffentlicht.",
-      "project": "skyrim-androidborn",
-      "games": [
-        "the-elder-scrolls-v-skyrim"
-      ],
-      "url": "https://github.com/igortiburcio/skyrim_androidborn/releases/tag/v1.0.0"
-    },
-    {
-      "date": "2026-11-15",
-      "type": "release",
-      "text": "Eden Duo Companions kirbys-return-to-dream-land-deluxe-1.0.0 veröffentlicht.",
-      "project": "eden-companions",
-      "games": [
-        "metroid-dread",
-        "persona-5-royal",
-        "mario-kart-8-deluxe",
-        "super-mario-bros-wonder",
-        "animal-crossing-new-horizons",
-        "fire-emblem-three-houses",
-        "the-binding-of-isaac-rebirth",
-        "pokemon-brilliant-diamond",
-        "pokemon-shining-pearl",
-        "crash-team-racing-nitro-fueled",
-        "dragon-quest-iii-hd-2d-remake",
-        "chained-echoes"
-      ],
-      "url": "https://github.com/igawa6/eden-duo-companions/releases/tag/kirbys-return-to-dream-land-deluxe-1.0.0"
-    },
-    {
-      "date": "2026-11-14",
-      "type": "route-updated",
-      "game": "return-to-castle-wolfenstein",
-      "text": "1 Community-Berichte von EmuReady für Return to Castle Wolfenstein (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-14",
-      "type": "route-updated",
-      "game": "resistance-retribution",
-      "text": "1 Community-Berichte von EmuReady für Resistance: Retribution (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-14",
-      "type": "route-updated",
-      "game": "resident-evil-zero",
-      "text": "1 Community-Berichte von EmuReady für Resident Evil Zero (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-14",
-      "type": "route-updated",
-      "game": "resident-evil-4",
-      "text": "2 Community-Berichte von EmuReady für Resident Evil 4 (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-14",
-      "type": "route-updated",
-      "game": "resident-evil-2",
-      "text": "2 Community-Berichte von EmuReady für Resident Evil 2 (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-14",
-      "type": "route-updated",
-      "game": "rayman-origins",
-      "text": "2 Community-Berichte von EmuReady für Rayman Origins (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-14",
-      "type": "route-updated",
-      "game": "rayman-legends",
-      "text": "1 Community-Berichte von EmuReady für Rayman Legends (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-14",
-      "type": "route-updated",
-      "game": "ratchet-clank-size-matters",
-      "text": "1 Community-Berichte von EmuReady für Ratchet & Clank: Size Matters (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-14",
-      "type": "route-updated",
-      "game": "ratchet-and-clank-up-your-arsenal",
-      "text": "1 Community-Berichte von EmuReady für Ratchet & Clank: Up Your Arsenal (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-14",
-      "type": "route-updated",
-      "game": "ratchet-and-clank-going-commando",
-      "text": "1 Community-Berichte von EmuReady für Ratchet & Clank: Going Commando (Geräte mit dem Chip des AYN Thor)"
     }
   ]
 }
