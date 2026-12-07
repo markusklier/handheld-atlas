@@ -45,6 +45,36 @@
           "caption": "Titelbild",
           "source": "https://github.com/libretro-thumbnails/Nintendo_-_Wii"
         }
+      ],
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/678e3a25-6e61-4d31-881b-82607dbcf553",
+          "device": "AYN Thor Max",
+          "emulator": "Dolphin",
+          "rating": "Nothing",
+          "ratingDe": "Läuft nicht",
+          "rank": 8,
+          "summary": "Disc read issues on the .rvz version, boot loops on the .wbfs version.",
+          "votes": 1,
+          "date": "2026-02-14",
+          "settings": {
+            "Emulator Version": "Dolphin 2512 (Google Play Store on 2/13/26)",
+            "Graphics Backend": "Vulkan",
+            "Internal Resolution": "1",
+            "Enable Dual Core": "True",
+            "DSP Emulator Engine": "HLE (Fast, Default)",
+            "Shader Compilation": "Specialized (Default)",
+            "Anti-Aliasing": "Off",
+            "VSync": "True"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/9436ec4b-f4d8-46b6-9088-2c0126113963"
+        }
       ]
     }
   ],

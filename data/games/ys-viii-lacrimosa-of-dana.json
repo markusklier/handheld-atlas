@@ -42,6 +42,64 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q24861824"
+        },
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/0fad8725-22b7-4c9a-8054-2661884aa682"
+        },
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/47c7fead-9483-4338-a418-a3d918f1ae60"
+        }
+      ],
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/72490ce2-7fd1-48f7-b297-dd3becd8552a",
+          "device": "AYN Odin 2 Pro",
+          "emulator": "GameNative",
+          "rating": "Playable",
+          "ratingDe": "Spielbar",
+          "rank": 3,
+          "summary": "Mostly achieves 60fps, but varies depending on amount occurring on screen. Have experiences dips to ~25fps. This is based on default settings from GameNative and Turnip drivers 26.0.0_R8.",
+          "votes": 0,
+          "date": "2026-02-05",
+          "settings": {
+            "Emulator Version": "0.7",
+            "Graphics Driver": "Turnip (Adreno)",
+            "DX Wrapper": "DXVK",
+            "DXVK Version": "2.4-gplasync",
+            "DX Wrapper Config (Version, Frame Rate, Max Memory)": "Graphics Driver: Wrapper",
+            "Audio Driver": "ALSA",
+            "Box64 Version": "0.3.6",
+            "Box64 Preset": "Intermediate",
+            "Startup Selection": "Aggressive (Stop services on startup)",
+            "Resolution (Screen Size)": "1280x720"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/390f2a20-c299-4e0f-bb66-1d84596216bc",
+          "device": "AYN Odin 2 Pro",
+          "emulator": "GameHub",
+          "rating": "Playable",
+          "ratingDe": "Spielbar",
+          "rank": 3,
+          "summary": "Generally plays fine, achieves 60fps in cut scenes. In open world is variable between 25-50fps depending on amount that is going on.",
+          "votes": 0,
+          "date": "2026-02-03",
+          "settings": {
+            "Emulator Version": "v5.3.5",
+            "Native Rendering+": "Auto",
+            "Game Resolution": "1280 x 720",
+            "Compatibility Layer": "proton10.0-arm64x-2",
+            "Translation Parameters": "Performance",
+            "DInput Library": "Prefer Native",
+            "GPU Driver": "turnip_v25.0.0_R1",
+            "Surface Format": "RGBA8",
+            "Audio Driver": "Pulse",
+            "VKD3D Version": "vkd3d-2.12"
+          }
         }
       ]
     }

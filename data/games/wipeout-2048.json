@@ -12,6 +12,74 @@
       "type": "original",
       "platforms": [
         "PlayStation Vita"
+      ],
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/721fa077-6a8c-4a9b-b712-8357ec51aae6",
+          "device": "AYN Thor Max",
+          "emulator": "Vita3K",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "Stable 30 FPS in game at 2x resolution (1920x1088). Touch menu is a bit nonresponsive at times.",
+          "votes": 1,
+          "date": "2026-04-02",
+          "settings": {
+            "Emulator Version": "3937",
+            "Alternative Version / Fork": "Vita3K/Vita3K-builds",
+            "Backend Renderer": "Vulkan",
+            "GPU Backend": "Dynarmic",
+            "Resolution Multiplier": "2",
+            "Anisotropic Filtering": "16x",
+            "Texture Cache": "True",
+            "Shader Cache": "True",
+            "VSync": "True",
+            "Game Version": "1.04"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/3cb21b79-f828-4810-8643-94bfc2afe536",
+          "device": "AYN Odin 2 Max",
+          "emulator": "Vita3K",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "Firmware: 3.74 / Drivers: Turnip 22 HotFix / Upscale: FSR / Internal Resolution Upscaling: x2 (1980x1088) Very playable! Occasional minor 2D object placement bugs, but nothing major. Screenshot available.",
+          "votes": 1,
+          "date": "2026-01-06",
+          "settings": {
+            "Emulator Version": "0.2.1 (3875-789b78d8)",
+            "Backend Renderer": "Vulkan",
+            "GPU Backend": "Dynarmic",
+            "Resolution Multiplier": "1",
+            "Anisotropic Filtering": "1x",
+            "Texture Cache": "True",
+            "Shader Cache": "True",
+            "VSync": "True",
+            "Game Version": "1.04",
+            "Average FPS": "55+"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/4b808825-5244-45c2-9528-9ab4a6bc98c6",
+          "device": "AYN Thor Pro",
+          "emulator": "Vita3K",
+          "rating": "Ingame",
+          "ratingDe": "Mit Fehlern",
+          "rank": 5,
+          "summary": "Game crashes and freezes the whole device 30 seconds into the first race.",
+          "votes": 0,
+          "date": "2026-03-07"
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/49fcee9d-5468-4497-bd1d-78fe435b76e9"
+        }
       ]
     }
   ],

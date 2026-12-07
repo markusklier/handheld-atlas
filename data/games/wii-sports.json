@@ -45,6 +45,36 @@
           "caption": "Titelbild",
           "source": "https://github.com/libretro-thumbnails/Nintendo_-_Wii"
         }
+      ],
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/6743cc7f-1fb9-42e6-a2e2-bf6909607e82",
+          "device": "Retroid Pocket 6",
+          "emulator": "Dolphin",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Everything runs perfectly, no stuttering whatsoever.",
+          "votes": 2,
+          "date": "2026-04-01",
+          "settings": {
+            "Emulator Version": "2603a",
+            "Graphics Backend": "Vulkan",
+            "Internal Resolution": "1",
+            "Enable Dual Core": "True",
+            "DSP Emulator Engine": "HLE (Fast, Default)",
+            "Shader Compilation": "Specialized (Default)",
+            "Anti-Aliasing": "Off",
+            "Anisotropic Filtering": "1"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/0fc1fbbf-679e-40ff-8651-f5428d7e9e91"
+        }
       ]
     }
   ],

@@ -12,6 +12,38 @@
       "type": "original",
       "platforms": [
         "PlayStation Vita"
+      ],
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/b2303d97-c055-48d3-a88f-de64c4e1d9b6",
+          "device": "AYN Odin 2 Max",
+          "emulator": "Vita3K",
+          "rating": "Poor",
+          "ratingDe": "Schwach",
+          "rank": 4,
+          "summary": "The 3D is poorly implemented, the effects are buggy, and the sound is choppy. Firmware: 3.74 / Drivers: Turnip 22 Hot Fix / Upscale: FSR / Internal Resolution Upscaling: x2 (1980x1088) Screenshot available.",
+          "votes": 1,
+          "date": "2026-01-07",
+          "settings": {
+            "Emulator Version": "0.2.1 (3875-789b78d8)",
+            "Backend Renderer": "Vulkan",
+            "GPU Backend": "Dynarmic",
+            "Resolution Multiplier": "1",
+            "Anisotropic Filtering": "1x",
+            "Texture Cache": "True",
+            "Shader Cache": "True",
+            "VSync": "True",
+            "Game Version": "1.00",
+            "Average FPS": "30"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/02fc6ffe-9c59-45df-a707-17f0aa8e25a3"
+        }
       ]
     }
   ],

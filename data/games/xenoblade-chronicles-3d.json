@@ -21,7 +21,39 @@
       "cover": {
         "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Xenoblade%20Chronicles%203D%20%28USA%29.png",
         "source": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS"
-      }
+      },
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/d5254207-a3cf-40df-855f-573698840925",
+          "device": "AYN Thor Pro",
+          "emulator": "Azahar",
+          "rating": "Playable",
+          "ratingDe": "Spielbar",
+          "rank": 3,
+          "summary": "Xenoblade Chronicles 3D on Azahar 1.7.4 (AYN Thor / SD 8 Gen 2) Performance Check Good: Runs at 3x native resolution using OpenGL ES, and the overworld maintains a clean 30 FPS. Visually, it looks fantastic with zero gli",
+          "votes": 0,
+          "date": "2025-12-16",
+          "settings": {
+            "Delay Start With LLE Modules": "True",
+            "Average FPS": "25",
+            "Game Version": "Rev 1",
+            "Emulator Version": "1.7.4",
+            "Graphics Driver": "[Mr. Purple Turnip] turnip_mrpurple_T22hf-toasted.adpkg|||turnip_mrpurple_T22hf-",
+            "Graphics API": "OpenGLES",
+            "Enable SPIR-V shader generation": "True",
+            "Disable SPIR-V Optimizer": "True",
+            "Enable Async Shader Compilation": "True",
+            "Internal Resolution": "3"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/d002e8af-f1c1-4e4a-a506-cf4675934c04"
+        }
+      ]
     }
   ],
   "routes": [],
