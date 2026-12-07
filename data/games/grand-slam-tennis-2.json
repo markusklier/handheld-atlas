@@ -1,0 +1,79 @@
+{
+  "id": "grand-slam-tennis-2",
+  "title": "Grand Slam Tennis 2",
+  "franchise": "Grand Slam Tennis",
+  "platforms": [
+    "Xbox 360",
+    "PlayStation 3"
+  ],
+  "genre": "Sport",
+  "summary": "Tennisspiel von EA; die Xbox-360-Fassung läuft statisch rekompiliert als native Android-App, getestet auf dem AYN Thor.",
+  "versions": [
+    {
+      "id": "xbox-360",
+      "name": "Xbox 360 (2012)",
+      "type": "original",
+      "year": 2012,
+      "platforms": [
+        "Xbox 360"
+      ],
+      "note": "Grundlage des Android-Recomp-Ports (Disc USA/Europa)."
+    },
+    {
+      "id": "playstation-3",
+      "name": "PlayStation 3 (2012)",
+      "type": "original",
+      "year": 2012,
+      "platforms": [
+        "PlayStation 3"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [
+        "APK aus den GitHub-Releases installieren",
+        "„Load the ISO“ und eigenes Disc-Image wählen",
+        "PLAY – beim ersten Start baut die App das Spiel (laut README ca. 7 Minuten auf dem Thor)"
+      ],
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/camillerobin/gct2-recomp-android"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-07",
+      "id": "gst2-recomp-android",
+      "name": "Grand Slam Tennis 2 Recompiled",
+      "release": "xbox-360",
+      "kind": "recomp",
+      "edition": "Xbox-360-Disc „Grand Slam Tennis 2 (USA, Europe)“",
+      "runtime": "ReXGlue (statisch rekompiliert), Vulkan/Turnip",
+      "projects": [
+        "gst2-recomp-android"
+      ],
+      "features": [
+        "native-arm",
+        "controller"
+      ],
+      "requires": [
+        "Eigenes Disc-Image der Xbox-360-Fassung (USA/Europa) als .iso",
+        "Android (arm64) mit Vulkan",
+        "Kostenloses Paket „recomp build tools“ (lädt die App selbst)"
+      ],
+      "benefit": "Kein Emulator und kein PC nötig: Die App baut den Spielcode einmalig auf dem Gerät. Treiberwahl (System, Turnip, eigener), Pause beim Zuklappen/Home.",
+      "caveat": "Andere Disc-Fassungen werden abgelehnt. Kleines Einzelprojekt in Version 0.4.",
+      "effort": "guided"
+    }
+  ],
+  "updatedAt": "2026-12-07"
+}

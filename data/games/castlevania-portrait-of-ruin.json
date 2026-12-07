@@ -24,7 +24,7 @@
   "versions": [
     {
       "id": "nintendo-ds",
-      "name": "Nintendo DS",
+      "name": "Nintendo DS (2006)",
       "type": "original",
       "platforms": [
         "Nintendo DS"
@@ -44,11 +44,56 @@
           "caption": "Titelbild",
           "source": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_DS"
         }
-      ]
+      ],
+      "year": 2006
     }
   ],
-  "routes": [],
-  "updatedAt": "2026-11-08",
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Nihilspire/Castlevania-PoR-Dual"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-07",
+      "id": "por-dual",
+      "name": "Portrait of Ruin Dual",
+      "release": "nintendo-ds",
+      "kind": "emulator-mod",
+      "edition": "Nintendo DS (USA oder Europa)",
+      "runtime": "eigene App mit eingebautem DS-Kern",
+      "projects": [
+        "portrait-of-ruin-dual"
+      ],
+      "features": [
+        "two-screens",
+        "widescreen",
+        "live-map",
+        "controller"
+      ],
+      "dualScreenType": "native",
+      "dualScreen": "Wahlweise Spiel oben in 16:9 und Karte/Status unten; ausklappbares Panel mit Unterwaffen-Meisterung, Winds Quests, Gegner-Drops mit Chance, Dialog-Log.",
+      "requires": [
+        "Eigene ROM von Castlevania: Portrait of Ruin (USA oder Europa, ungepackte .nds)",
+        "Android 8+ (arm64)"
+      ],
+      "benefit": "Breitbild (16:9) mit mehr Sicht statt Balken, fünf Bildschirm-Layouts (auch Ein-Bildschirm wie die Dominus Collection), Speicherstände, Zurückspulen, RetroAchievements (Europa-ROM).",
+      "caveat": "Laut Autor KI-gestützt entwickelt; getestet auf Retroid Pocket Duo und Surface Duo, nicht auf dem Thor. Deinstallieren löscht Spielstände (noch kein Export).",
+      "effort": "easy"
+    }
+  ],
+  "updatedAt": "2026-12-07",
   "wikidata": "Q2287900",
   "wikipedia": "https://en.wikipedia.org/wiki/Castlevania%3A_Portrait_of_Ruin",
   "genre": "Metroidvania"

@@ -4716,6 +4716,103 @@
         "url": "https://github.com/jzsimcox-pixel/Loadout/releases/tag/test-build",
         "date": "2026-12-03"
       }
+    },
+    {
+      "id": "re3-recomp",
+      "name": "re3-recomp",
+      "kind": "port",
+      "url": "https://github.com/RetroWave64/re3-recomp",
+      "repo": "RetroWave64/re3-recomp",
+      "description": "Statische Rekompilierung der PC-Fassung von Resident Evil 3 (GOG) als Android-App für den AYN Thor, mit Live-Tracker (Karte, Gegenstände, Zustand, Touch-Inventar) auf dem unteren Bildschirm. Baut das Spiel auf dem Gerät aus den eigenen Spieldateien.",
+      "games": [
+        "resident-evil-3-nemesis"
+      ],
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "ffx-dual",
+      "name": "FFX Dual",
+      "kind": "port",
+      "url": "https://github.com/CHADALAK1/FFX-Dual",
+      "repo": "CHADALAK1/FFX-Dual",
+      "description": "Final Fantasy X (PS2, US) nativ nach ARM64 rekompiliert, mit Touch-Companion auf dem unteren Bildschirm des AYN Thor (Menü, Sphärobrett, Karte, Kampf, Blitzball). Baut den Spielcode auf dem Gerät aus dem eigenen Disc-Image.",
+      "games": [
+        "final-fantasy-x"
+      ],
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "cemu-ld-plus",
+      "name": "Cemu LD+",
+      "kind": "emulator-fork",
+      "url": "https://github.com/GawdMode/CemuLDPlus",
+      "repo": "GawdMode/CemuLDPlus",
+      "description": "Inoffizieller Build von SSimcos Cemu für Android, zugeschnitten auf LEGO Dimensions: Lichtkorrektur, Toy Pad auf dem zweiten Bildschirm, besserer Ton, optionale Bildgenerierung. Früher „Cemu Light Fix“.",
+      "games": [
+        "lego-dimensions"
+      ],
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "portrait-of-ruin-dual",
+      "name": "Portrait of Ruin Dual",
+      "kind": "port",
+      "url": "https://github.com/Nihilspire/Castlevania-PoR-Dual",
+      "repo": "Nihilspire/Castlevania-PoR-Dual",
+      "description": "Eigene Android-App für Castlevania: Portrait of Ruin (DS) mit Breitbild, fünf Bildschirm-Layouts und Begleitpanel (Quests, Drops, Meisterung, Dialoge) aus dem RAM des laufenden Spiels.",
+      "games": [
+        "castlevania-portrait-of-ruin"
+      ],
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "bo3-recomp",
+      "name": "BO3 Recompiled",
+      "kind": "port",
+      "url": "https://github.com/yassinsolim/bo3-recomp",
+      "repo": "yassinsolim/bo3-recomp",
+      "description": "Call of Duty: Black Ops III (Xbox 360) mit XenonRecomp statisch nach ARM64 rekompiliert; Mehrspieler und Zombies in einer App, Bau auf dem Gerät aus eigener Disc und Title Update.",
+      "games": [
+        "call-of-duty-black-ops-iii"
+      ],
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "fatal-frame-collection-android",
+      "name": "Fatal Frame Collection for Android",
+      "kind": "port",
+      "url": "https://github.com/PotatoRecomp/Fatal-Frame-Collection-Android",
+      "repo": "PotatoRecomp/Fatal-Frame-Collection-Android",
+      "description": "Inoffizielle native Android-Portierung von Fatal Frame (Xbox) und Fatal Frame II: Crimson Butterfly Director's Cut (Xbox), statisch rekompiliert; Kameramodi, höhere Auflösung, Kantenglättung.",
+      "games": [
+        "fatal-frame",
+        "fatal-frame-ii-crimson-butterfly"
+      ],
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "freedom-unite-recomp",
+      "name": "Monster Hunter: Freedom Unite Recomp",
+      "kind": "port",
+      "url": "https://github.com/PateeerQ/FreedomUniteRecomp",
+      "repo": "PateeerQ/FreedomUniteRecomp",
+      "description": "Monster Hunter Freedom Unite (PSP) statisch rekompiliert für Windows, Linux und Android: Online-Räume plattformübergreifend, 60 FPS, Breitbild, Mods, Touch-Steuerung.",
+      "games": [
+        "monster-hunter-freedom-unite"
+      ],
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "gst2-recomp-android",
+      "name": "Grand Slam Tennis 2 Recompiled",
+      "kind": "port",
+      "url": "https://github.com/camillerobin/gct2-recomp-android",
+      "repo": "camillerobin/gct2-recomp-android",
+      "description": "Grand Slam Tennis 2 (Xbox 360) mit ReXGlue statisch nach ARM64 rekompiliert; die App baut das Spiel auf dem Gerät aus dem eigenen Disc-Image. Auf dem AYN Thor getestet (laut Autor).",
+      "games": [
+        "grand-slam-tennis-2"
+      ],
+      "checkedAt": "2026-12-07"
     }
   ]
 }

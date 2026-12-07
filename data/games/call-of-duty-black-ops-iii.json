@@ -1,0 +1,116 @@
+{
+  "id": "call-of-duty-black-ops-iii",
+  "title": "Call of Duty: Black Ops III",
+  "franchise": "Call of Duty",
+  "platforms": [
+    "PC",
+    "PlayStation 4",
+    "Xbox One",
+    "PlayStation 3",
+    "Xbox 360"
+  ],
+  "genre": "Ego-Shooter",
+  "summary": "Die Xbox-360-Fassung (Mehrspieler und Zombies, ohne Kampagne) läuft als statisch rekompilierte native Android-App – auf dem Thor laut Projekt mit über 100 FPS.",
+  "versions": [
+    {
+      "id": "pc",
+      "name": "PC (2015)",
+      "type": "original",
+      "year": 2015,
+      "platforms": [
+        "PC"
+      ]
+    },
+    {
+      "id": "playstation-4-xbox-one",
+      "name": "PlayStation 4 / Xbox One (2015)",
+      "type": "original",
+      "year": 2015,
+      "platforms": [
+        "PlayStation 4",
+        "Xbox One"
+      ]
+    },
+    {
+      "id": "playstation-3",
+      "name": "PlayStation 3 (2015)",
+      "type": "port",
+      "year": 2015,
+      "platforms": [
+        "PlayStation 3"
+      ],
+      "note": "Last-Gen-Fassung ohne Kampagne."
+    },
+    {
+      "id": "xbox-360",
+      "name": "Xbox 360 (2015)",
+      "type": "port",
+      "year": 2015,
+      "platforms": [
+        "Xbox 360"
+      ],
+      "note": "Last-Gen-Fassung ohne Kampagne; Grundlage des Android-Recomp-Ports."
+    }
+  ],
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/yassinsolim/bo3-recomp"
+        }
+      ],
+      "reports": [],
+      "performance": [
+        {
+          "device": "AYN Thor",
+          "result": "103–118 FPS (Thor 120 Hz)",
+          "settings": "App-Standard",
+          "source": "https://github.com/yassinsolim/bo3-recomp",
+          "date": "2026-12-07"
+        },
+        {
+          "device": "Retroid Pocket Flip 2",
+          "result": "59–60 FPS",
+          "settings": "App-Standard",
+          "source": "https://github.com/yassinsolim/bo3-recomp",
+          "date": "2026-12-07"
+        }
+      ],
+      "checkedAt": "2026-12-07",
+      "id": "bo3-recomp",
+      "name": "BO3 Recompiled",
+      "release": "xbox-360",
+      "kind": "recomp",
+      "edition": "Xbox-360-Disc (USA/Europa) + Title Update 5",
+      "runtime": "XenonRecomp, Vulkan",
+      "projects": [
+        "bo3-recomp"
+      ],
+      "features": [
+        "high-fps",
+        "native-arm",
+        "online",
+        "touch",
+        "controller"
+      ],
+      "requires": [
+        "Eigene Xbox-360-Disc von Black Ops III als .iso (8,7 GB)",
+        "Title Update 5 und Compatibility Packs vom eigenen Konsolen-Laufwerk",
+        "Android 10+ (64 Bit) mit Vulkan"
+      ],
+      "benefit": "Mehrspieler und Zombies als native App ohne Emulator; kein PC nötig, das Spiel wird auf dem Gerät gebaut. Vom selben Autor wie MW2/MW3/CoD4/AW Recompiled.",
+      "caveat": "Erste Veröffentlichung, laut README die am wenigsten gespielte Portierung: Zombies nur bis Runde 1–2 von einem Testlauf gespielt, gelegentliche Grafikstreifen. Online nur über den Server des Projekts oder das eigene Netz, nicht Xbox LIVE.",
+      "effort": "advanced"
+    }
+  ],
+  "updatedAt": "2026-12-07"
+}

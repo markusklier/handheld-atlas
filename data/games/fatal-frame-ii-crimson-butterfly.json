@@ -3,7 +3,8 @@
   "title": "Fatal Frame II: Crimson Butterfly",
   "franchise": "Fatal Frame",
   "platforms": [
-    "PlayStation 2"
+    "PlayStation 2",
+    "Xbox"
   ],
   "cover": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Fatal%20Frame%20II%20-%20Crimson%20Butterfly%20%28USA%29.png",
@@ -24,7 +25,7 @@
   "versions": [
     {
       "id": "playstation-2",
-      "name": "PlayStation 2",
+      "name": "PlayStation 2 (2003)",
       "type": "original",
       "platforms": [
         "PlayStation 2"
@@ -44,11 +45,72 @@
           "caption": "Titelbild",
           "source": "https://github.com/libretro-thumbnails/Sony_-_PlayStation_2"
         }
-      ]
+      ],
+      "year": 2003
+    },
+    {
+      "id": "xbox",
+      "name": "Xbox – Director's Cut (2004)",
+      "type": "port",
+      "year": 2004,
+      "platforms": [
+        "Xbox"
+      ],
+      "note": "Director's Cut mit Ego-Perspektive und zusätzlichen Inhalten; Grundlage der Android-Portierung."
     }
   ],
-  "routes": [],
-  "updatedAt": "2026-11-08",
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/PotatoRecomp/Fatal-Frame-Collection-Android/HEAD/images/fatalframe2.jpg",
+          "caption": "Fatal Frame II auf Android",
+          "source": "https://github.com/PotatoRecomp/Fatal-Frame-Collection-Android",
+          "credit": "Fatal Frame Collection",
+          "check": "source-verified"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/PotatoRecomp/Fatal-Frame-Collection-Android"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-07",
+      "id": "ff-collection-android",
+      "name": "Fatal Frame Collection for Android",
+      "release": "xbox",
+      "kind": "recomp",
+      "edition": "Xbox (NTSC-U)",
+      "runtime": "statische Rekompilierung, Vulkan 1.1",
+      "projects": [
+        "fatal-frame-collection-android"
+      ],
+      "features": [
+        "native-arm",
+        "upscaling",
+        "controller",
+        "high-fps"
+      ],
+      "requires": [
+        "Eigene Xbox-Fassung (NTSC-U) als .iso oder entpackt (default.xbe + Daten)",
+        "Android 10+ (arm64), Vulkan 1.1"
+      ],
+      "benefit": "Optional 60 FPS per Bildinterpolation (Spiel selbst 30), Ego- und Schulterkamera; Auflösungsskalierung, FXAA/SSAA. Eine App für beide Teile.",
+      "caveat": "Inoffizielles Projekt; nur die US-Fassungen werden unterstützt.",
+      "effort": "guided"
+    }
+  ],
+  "updatedAt": "2026-12-07",
   "wikipedia": "https://en.wikipedia.org/wiki/Fatal_Frame_II%3A_Crimson_Butterfly",
   "genre": "survival horror",
   "wikidata": "Q2289776"

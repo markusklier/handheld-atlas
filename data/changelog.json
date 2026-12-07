@@ -2,6 +2,85 @@
   "entries": [
     {
       "date": "2026-12-07",
+      "type": "removed",
+      "by": "agent",
+      "game": "a-link-to-the-past",
+      "text": "RetroDS: 3 Bilder aus anderen Spielen (Yoshi's Island, Super Mario World) entfernt, ebenso bei Castlevania: Symphony of the Night"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "game-added",
+      "by": "agent",
+      "game": "grand-slam-tennis-2",
+      "text": "Neues Spiel: Grand Slam Tennis 2 mit Spielweg – Xbox-360-Fassung nativ rekompiliert (KI-Fund)",
+      "url": "https://github.com/camillerobin/gct2-recomp-android"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "route-added",
+      "by": "agent",
+      "game": "resident-evil-3-nemesis",
+      "text": "Neuer Spielweg: re3-recomp – PC-Fassung nativ rekompiliert, Live-Karte und Touch-Inventar auf dem zweiten Bildschirm (KI-Fund)",
+      "url": "https://github.com/RetroWave64/re3-recomp"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "route-added",
+      "by": "agent",
+      "game": "final-fantasy-x",
+      "text": "Neuer Spielweg: FFX Dual – PS2-Fassung nativ rekompiliert, Live-Menü und Touch-Kampf auf dem zweiten Bildschirm (KI-Fund)",
+      "url": "https://github.com/CHADALAK1/FFX-Dual"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "game-added",
+      "by": "agent",
+      "game": "lego-dimensions",
+      "text": "Neues Spiel: LEGO Dimensions mit Spielweg Cemu LD+ – Wii-U-Fassung mit Lichtkorrektur und Toy Pad auf dem zweiten Bildschirm (KI-Fund)",
+      "url": "https://github.com/GawdMode/CemuLDPlus"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "route-added",
+      "by": "agent",
+      "game": "castlevania-portrait-of-ruin",
+      "text": "Neuer Spielweg: Portrait of Ruin Dual – Breitbild und Begleitpanel für zwei Bildschirme (KI-Fund)",
+      "url": "https://github.com/Nihilspire/Castlevania-PoR-Dual"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "game-added",
+      "by": "agent",
+      "game": "call-of-duty-black-ops-iii",
+      "text": "Neues Spiel: Call of Duty: Black Ops III mit Spielweg BO3 Recompiled – Xbox-360-Fassung nativ auf Android (KI-Fund)",
+      "url": "https://github.com/yassinsolim/bo3-recomp"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "route-added",
+      "by": "agent",
+      "game": "fatal-frame",
+      "text": "Neuer Spielweg: Fatal Frame Collection for Android – Xbox-Fassung nativ rekompiliert (KI-Fund)",
+      "url": "https://github.com/PotatoRecomp/Fatal-Frame-Collection-Android"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "route-added",
+      "by": "agent",
+      "game": "fatal-frame-ii-crimson-butterfly",
+      "text": "Neuer Spielweg: Fatal Frame Collection for Android – Xbox-Fassung nativ rekompiliert (KI-Fund)",
+      "url": "https://github.com/PotatoRecomp/Fatal-Frame-Collection-Android"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "route-added",
+      "by": "agent",
+      "game": "monster-hunter-freedom-unite",
+      "text": "Neuer Spielweg: Freedom Unite Recomp – PSP-Fassung nativ mit plattformübergreifendem Online-Modus (KI-Fund)",
+      "url": "https://github.com/PateeerQ/FreedomUniteRecomp"
+    },
+    {
+      "date": "2026-12-07",
       "type": "route-updated",
       "game": "ace-combat-5-the-unsung-war",
       "text": "2 Community-Berichte von EmuReady für Ace Combat 5: The Unsung War (Geräte mit dem Chip des AYN Thor)"

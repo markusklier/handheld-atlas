@@ -3,7 +3,8 @@
   "title": "Resident Evil 3: Nemesis",
   "franchise": "Resident Evil",
   "platforms": [
-    "PlayStation"
+    "PlayStation",
+    "PC"
   ],
   "cover": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Resident%20Evil%203%20-%20Nemesis%20%28USA%29.png",
@@ -24,7 +25,7 @@
   "versions": [
     {
       "id": "playstation",
-      "name": "PlayStation",
+      "name": "PlayStation (1999)",
       "type": "original",
       "platforms": [
         "PlayStation"
@@ -44,11 +45,90 @@
           "caption": "Titelbild",
           "source": "https://github.com/libretro-thumbnails/Sony_-_PlayStation"
         }
-      ]
+      ],
+      "year": 1999
+    },
+    {
+      "id": "pc",
+      "name": "PC (2000)",
+      "type": "port",
+      "year": 2000,
+      "platforms": [
+        "PC"
+      ],
+      "note": "Windows-Fassung; die heutige GOG-Ausgabe ist Grundlage des Android-Recomps."
     }
   ],
-  "routes": [],
-  "updatedAt": "2026-11-08",
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/RetroWave64/re3-recomp/HEAD/docs/images/dual-screen-main-hall.jpg",
+          "caption": "Haupthalle oben, Karte des Reviers mit Jills Position und Gegenständen unten",
+          "source": "https://github.com/RetroWave64/re3-recomp",
+          "credit": "re3-recomp",
+          "check": "source-verified"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/RetroWave64/re3-recomp/HEAD/docs/images/dual-screen-items.jpg",
+          "caption": "Item-Seite auf dem unteren Bildschirm",
+          "source": "https://github.com/RetroWave64/re3-recomp",
+          "credit": "re3-recomp",
+          "check": "source-verified"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/RetroWave64/re3-recomp/HEAD/docs/images/dual-screen-backyard.jpg",
+          "caption": "Kampf im Hinterhof, Gebietskarte und Munition unten",
+          "source": "https://github.com/RetroWave64/re3-recomp",
+          "credit": "re3-recomp",
+          "check": "source-verified"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/RetroWave64/re3-recomp"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-07",
+      "id": "re3-recomp",
+      "name": "re3-recomp",
+      "release": "pc",
+      "kind": "recomp",
+      "edition": "PC (GOG)",
+      "runtime": "pcrecomp (statisch rekompiliert, nativer ARM64-Code)",
+      "projects": [
+        "re3-recomp"
+      ],
+      "features": [
+        "dual-screen",
+        "live-map",
+        "touch-inventory",
+        "native-arm",
+        "widescreen"
+      ],
+      "dualScreenType": "integrated",
+      "dualScreen": "Live-Karte des Gebiets mit Jills Position, Türen (offen/verschlossen) und verbliebenen Gegenständen, Zustand mit Herzschlag, Munition; Item-Seite zum Ausrüsten, Benutzen und Kombinieren per Touch.",
+      "requires": [
+        "Eigene GOG-Fassung von Resident Evil 3 (Ordner mit ResidentEvil3.exe)",
+        "Android 11+ (arm64)",
+        "ca. 2 GB frei für die Einrichtung"
+      ],
+      "benefit": "Kein Emulator: Die App rekompiliert die eigene GOG-EXE einmalig auf dem Gerät (laut README ca. 2,5 Minuten je EXE auf dem Thor), inklusive „The Mercenaries“. Der untere Bildschirm ersetzt Karten- und Inventarmenü.",
+      "caveat": "Für den AYN Thor gebaut; nur die GOG-Fassung wird erkannt. Neues Projekt, Stand und Plan laut docs/feasibility.md.",
+      "effort": "guided"
+    }
+  ],
+  "updatedAt": "2026-12-07",
   "wikidata": "Q739784",
   "wikipedia": "https://en.wikipedia.org/wiki/Resident_Evil_3%3A_Nemesis",
   "genre": "survival horror"

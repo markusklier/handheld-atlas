@@ -24,7 +24,7 @@
   "versions": [
     {
       "id": "playstation-2",
-      "name": "PlayStation 2",
+      "name": "PlayStation 2 (2001)",
       "type": "original",
       "platforms": [
         "PlayStation 2"
@@ -76,11 +76,79 @@
           "caption": "Titelbild",
           "source": "https://github.com/libretro-thumbnails/Sony_-_PlayStation_2"
         }
-      ]
+      ],
+      "year": 2001
     }
   ],
-  "routes": [],
-  "updatedAt": "2026-11-08",
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/CHADALAK1/FFX-Dual/HEAD/docs/screenshots/dual-field.jpg",
+          "caption": "Spiel oben, Live-Menü auf dem unteren Bildschirm",
+          "source": "https://github.com/CHADALAK1/FFX-Dual",
+          "credit": "FFX Dual",
+          "check": "source-verified"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/CHADALAK1/FFX-Dual/HEAD/docs/screenshots/dual-battle.jpg",
+          "caption": "Kampf: Befehlsmenü oben, Touch-Kampfleiste unten",
+          "source": "https://github.com/CHADALAK1/FFX-Dual",
+          "credit": "FFX Dual",
+          "check": "source-verified"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/CHADALAK1/FFX-Dual/HEAD/docs/screenshots/dual-sphere-grid.jpg",
+          "caption": "Sphärobrett auf dem unteren Bildschirm",
+          "source": "https://github.com/CHADALAK1/FFX-Dual",
+          "credit": "FFX Dual",
+          "check": "source-verified"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/CHADALAK1/FFX-Dual"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-07",
+      "id": "ffx-dual",
+      "name": "FFX Dual",
+      "release": "playstation-2",
+      "kind": "recomp",
+      "edition": "PlayStation 2, US-Disc (SLUS-20312)",
+      "runtime": "ps2-native-recomp (nativer ARM64-Code, Vulkan)",
+      "projects": [
+        "ffx-dual"
+      ],
+      "features": [
+        "dual-screen",
+        "live-map",
+        "touch-inventory",
+        "native-arm",
+        "touch"
+      ],
+      "dualScreenType": "integrated",
+      "dualScreen": "Live-Menü mit Party, Items, Ausrüstung, Sphärobrett, Karte mit Ziel, Kampfbefehle per Touch, Luftschiff-Ziele, Checkliste und Blitzball-Übersicht – ohne das Spiel anzuhalten.",
+      "requires": [
+        "Eigenes Disc-Image der US-Fassung (SLUS-20312) als .iso",
+        "Android 13+ (arm64) mit Vulkan"
+      ],
+      "benefit": "Kein Emulator: Die App baut den Spielcode beim ersten Start aus der eigenen Disc (laut README gut 2 Minuten auf dem Thor). Der untere Bildschirm ersetzt fast alle Menüs.",
+      "caveat": "Nur die US-Disc; PAL- und International-Fassungen werden abgelehnt. Beim ersten Auftreten neuer Kämpfe/Szenen laut README kurz 45–57 statt 60 FPS.",
+      "effort": "guided"
+    }
+  ],
+  "updatedAt": "2026-12-07",
   "wikidata": "Q223381",
   "wikipedia": "https://en.wikipedia.org/wiki/Final_Fantasy_X",
   "genre": "role-playing video game"

@@ -3,7 +3,8 @@
   "title": "Fatal Frame",
   "franchise": "Fatal Frame",
   "platforms": [
-    "PlayStation 2"
+    "PlayStation 2",
+    "Xbox"
   ],
   "cover": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Fatal%20Frame%20%28USA%29.png",
@@ -24,7 +25,7 @@
   "versions": [
     {
       "id": "playstation-2",
-      "name": "PlayStation 2",
+      "name": "PlayStation 2 (2001)",
       "type": "original",
       "platforms": [
         "PlayStation 2"
@@ -76,11 +77,71 @@
           "caption": "Titelbild",
           "source": "https://github.com/libretro-thumbnails/Sony_-_PlayStation_2"
         }
-      ]
+      ],
+      "year": 2001
+    },
+    {
+      "id": "xbox",
+      "name": "Xbox (2002)",
+      "type": "port",
+      "year": 2002,
+      "platforms": [
+        "Xbox"
+      ],
+      "note": "Xbox-Portierung mit zusätzlichen Inhalten; Grundlage der Android-Portierung."
     }
   ],
-  "routes": [],
-  "updatedAt": "2026-11-08",
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/PotatoRecomp/Fatal-Frame-Collection-Android/HEAD/images/fatalframe.jpg",
+          "caption": "Fatal Frame auf Android",
+          "source": "https://github.com/PotatoRecomp/Fatal-Frame-Collection-Android",
+          "credit": "Fatal Frame Collection",
+          "check": "source-verified"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/PotatoRecomp/Fatal-Frame-Collection-Android"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-07",
+      "id": "ff-collection-android",
+      "name": "Fatal Frame Collection for Android",
+      "release": "xbox",
+      "kind": "recomp",
+      "edition": "Xbox (NTSC-U)",
+      "runtime": "statische Rekompilierung, Vulkan 1.1",
+      "projects": [
+        "fatal-frame-collection-android"
+      ],
+      "features": [
+        "native-arm",
+        "upscaling",
+        "controller"
+      ],
+      "requires": [
+        "Eigene Xbox-Fassung (NTSC-U) als .iso oder entpackt (default.xbe + Daten)",
+        "Android 10+ (arm64), Vulkan 1.1"
+      ],
+      "benefit": "Native 60 FPS, wahlweise feste Originalkameras, Schulterkamera; Auflösungsskalierung, FXAA/SSAA. Eine App für beide Teile.",
+      "caveat": "Inoffizielles Projekt; nur die US-Fassungen werden unterstützt.",
+      "effort": "guided"
+    }
+  ],
+  "updatedAt": "2026-12-07",
   "wikidata": "Q2323933",
   "wikipedia": "https://en.wikipedia.org/wiki/Fatal_Frame_%28video_game%29",
   "genre": "psychological horror fiction"

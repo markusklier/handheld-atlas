@@ -1,0 +1,102 @@
+{
+  "id": "lego-dimensions",
+  "title": "LEGO Dimensions",
+  "franchise": "LEGO Dimensions",
+  "platforms": [
+    "Wii U",
+    "PlayStation 3",
+    "Xbox 360",
+    "PlayStation 4",
+    "Xbox One"
+  ],
+  "genre": "Action-Adventure",
+  "summary": "Toys-to-Life-Spiel, dessen Toy Pad auf Android ein angepasster Cemu-Build auf den zweiten Bildschirm legt – samt Lichtkorrektur für die Wii-U-Fassung.",
+  "versions": [
+    {
+      "id": "wii-u",
+      "name": "Wii U (2015)",
+      "type": "original",
+      "year": 2015,
+      "platforms": [
+        "Wii U"
+      ]
+    },
+    {
+      "id": "playstation-3",
+      "name": "PlayStation 3 (2015)",
+      "type": "original",
+      "year": 2015,
+      "platforms": [
+        "PlayStation 3"
+      ]
+    },
+    {
+      "id": "xbox-360",
+      "name": "Xbox 360 (2015)",
+      "type": "original",
+      "year": 2015,
+      "platforms": [
+        "Xbox 360"
+      ]
+    },
+    {
+      "id": "playstation-4-xbox-one",
+      "name": "PlayStation 4 / Xbox One (2015)",
+      "type": "original",
+      "year": 2015,
+      "platforms": [
+        "PlayStation 4",
+        "Xbox One"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [
+        "APK aus den GitHub-Releases installieren (eigene App „Cemu LD+“)",
+        "Spieleordner hinzufügen",
+        "LEGO Dimensions lange drücken → Spielprofil → CPU-Modus „Multi-core recompiler“"
+      ],
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/GawdMode/CemuLDPlus"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-07",
+      "id": "cemu-ld-plus",
+      "name": "Cemu LD+",
+      "release": "wii-u",
+      "kind": "emulator-mod",
+      "edition": "Wii U",
+      "runtime": "Cemu für Android (Community-Build auf Basis von SSimcos Cemu)",
+      "projects": [
+        "cemu-ld-plus"
+      ],
+      "features": [
+        "dual-screen",
+        "touch",
+        "upscaling"
+      ],
+      "dualScreenType": "integrated",
+      "dualScreen": "Emuliertes Toy Pad mit allen Figuren und Fahrzeugen zum Auflegen (Bilder, Toy Tags, Suche, Fähigkeiten).",
+      "requires": [
+        "Eigene Wii-U-Fassung von LEGO Dimensions",
+        "Android 11+ (arm64)"
+      ],
+      "benefit": "Behebt das Licht-Problem des normalen Android-Cemu (nur ein Quadrat um die Figur beleuchtet), besserer Ton mit Lautstärke-Boost, neuere Cemu-Basis. Installiert sich als eigene App neben dem normalen Cemu.",
+      "caveat": "Inoffizieller Community-Build; Grafikfehler laut README oft vom GPU-Treiber (anderen Turnip testen). Im Spielprofil CPU-Modus „Multi-core recompiler“ wählen. Optionale Bildgenerierung braucht eine eigene Lossless-Scaling-Kopie.",
+      "effort": "guided"
+    }
+  ],
+  "updatedAt": "2026-12-07"
+}

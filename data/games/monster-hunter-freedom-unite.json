@@ -24,7 +24,7 @@
   "versions": [
     {
       "id": "psp",
-      "name": "PSP",
+      "name": "PSP (2009)",
       "type": "original",
       "platforms": [
         "PSP"
@@ -88,11 +88,57 @@
           "caption": "Titelbild",
           "source": "https://github.com/libretro-thumbnails/Sony_-_PlayStation_Portable"
         }
-      ]
+      ],
+      "year": 2009
     }
   ],
-  "routes": [],
-  "updatedAt": "2026-11-08",
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/PateeerQ/FreedomUniteRecomp"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-07",
+      "id": "freedom-unite-recomp",
+      "name": "Freedom Unite Recomp",
+      "release": "psp",
+      "kind": "recomp",
+      "edition": "PSP (Europa ULES01213, USA ULUS10391, Japan MHP2G, FUComplete)",
+      "runtime": "statische Rekompilierung (MIPS → C), SDL3",
+      "projects": [
+        "freedom-unite-recomp"
+      ],
+      "features": [
+        "native-arm",
+        "online",
+        "crossplay",
+        "high-fps",
+        "widescreen",
+        "mods",
+        "touch",
+        "controller"
+      ],
+      "requires": [
+        "Eigene PSP-Fassung von Monster Hunter Freedom Unite (oder MHP2G) als Image"
+      ],
+      "benefit": "Kein Emulator: Online-Räume mit Raumcode über Relay (Windows, Linux und Android gemeinsam), 60 FPS per Interpolation (Beta), Breitbild, eingebaute Mods (Zielkamera, Schadenszahlen), PPSSPP-Texturpakete, frei verschiebbare Touch-Tasten.",
+      "caveat": "Inoffizielles Projekt; 60 FPS noch Beta.",
+      "effort": "guided"
+    }
+  ],
+  "updatedAt": "2026-12-07",
   "wikidata": "Q378928",
   "wikipedia": "https://en.wikipedia.org/wiki/Monster_Hunter_Freedom_Unite",
   "genre": "action role-playing game"
