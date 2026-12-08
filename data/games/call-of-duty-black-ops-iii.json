@@ -19,6 +19,38 @@
       "year": 2015,
       "platforms": [
         "PC"
+      ],
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/d2fe47d6-8754-4256-874b-b51d2b85fbb3",
+          "device": "AYN Thor Max",
+          "emulator": "GameNative",
+          "rating": "Playable",
+          "ratingDe": "Spielbar",
+          "rank": 3,
+          "summary": "** If a setting is not listed, it is whatever the default setting is at! ** The linked Youtube video shows different settings than what's listed below as these are updated settings. !!!!IMPORTANT DISCLAIMER!!!! DO NOT IN",
+          "votes": 3,
+          "date": "2026-03-20",
+          "settings": {
+            "Emulator Version": "v.0.8.1",
+            "Container Variant": "bionic",
+            "Wine Version": "proton-9.0-x86_64",
+            "Resolution (Screen Size)": "1280x720 (16:9)",
+            "Audio Driver": "pulse",
+            "Steam Type": "ultra_light",
+            "Graphics Driver": "Turnip (Adreno)",
+            "Dynamic Driver Version": "[KIMCHI Turnip] Mesa Turnip driver v25.0.0 - Revision 1|||turnip_v25.0.0_R1.zip",
+            "DX Wrapper": "DXVK",
+            "DXVK Version": "async-1.10.3"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/dfe4e837-c10d-450b-b335-577c12fefb32"
+        }
       ]
     },
     {
@@ -50,6 +82,21 @@
         "Xbox 360"
       ],
       "note": "Last-Gen-Fassung ohne Kampagne; Grundlage des Android-Recomp-Ports."
+    },
+    {
+      "id": "macintosh-2019",
+      "name": "Macintosh (2019)",
+      "type": "port",
+      "year": 2019,
+      "platforms": [
+        "Macintosh"
+      ],
+      "links": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q19789342"
+        }
+      ]
     }
   ],
   "routes": [
@@ -61,7 +108,43 @@
       "status": "experimental",
       "verification": "ai-unverified",
       "testedOn": [],
-      "screenshots": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/yassinsolim/bo3-recomp/HEAD/docs/images/readme/bo3-setup-1.png",
+          "caption": "Step 1 of the setup: Pick your disc image",
+          "source": "https://github.com/yassinsolim/bo3-recomp",
+          "credit": "BO3 Recompiled",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/yassinsolim/bo3-recomp/HEAD/docs/images/readme/bo3-setup-2.png",
+          "caption": "Step 2 of the setup: Add your title update, with what is still needed",
+          "source": "https://github.com/yassinsolim/bo3-recomp",
+          "credit": "BO3 Recompiled",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/yassinsolim/bo3-recomp/HEAD/docs/images/readme/bo3-setup-3.png",
+          "caption": "Step 3 of the setup: Build the game, with one progress bar",
+          "source": "https://github.com/yassinsolim/bo3-recomp",
+          "credit": "BO3 Recompiled",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/yassinsolim/bo3-recomp/HEAD/docs/images/readme/bo3-setup-4.png",
+          "caption": "Step 4 of the setup: Optional: add your map packs",
+          "source": "https://github.com/yassinsolim/bo3-recomp",
+          "credit": "BO3 Recompiled",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/yassinsolim/bo3-recomp/HEAD/docs/images/readme/bo3-setup-5.png",
+          "caption": "The setup's last screen: Ready to play, with the button Play",
+          "source": "https://github.com/yassinsolim/bo3-recomp",
+          "credit": "BO3 Recompiled",
+          "check": "readme"
+        }
+      ],
       "links": [
         {
           "label": "GitHub",
@@ -112,5 +195,44 @@
       "effort": "advanced"
     }
   ],
-  "updatedAt": "2026-12-07"
+  "updatedAt": "2026-12-07",
+  "wikidata": "Q19789342",
+  "website": "https://www.callofduty.com/blackops3/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Call_of_Duty%3A_Black_Ops_III",
+  "cover": {
+    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/311210/library_600x900_2x.jpg",
+    "source": "https://store.steampowered.com/app/311210/"
+  },
+  "screenshots": [
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311210/ss_ca7376d838d5714f916936f0070824c27c4c5641.1920x1080.jpg?t=1780963650",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/311210/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311210/ss_150874824f4fff0915e63ea2ade5410e576a2b70.1920x1080.jpg?t=1780963650",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/311210/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311210/ss_4b270e7a32d3a93a8119e7bcc3d8dcaa784f84f1.1920x1080.jpg?t=1780963650",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/311210/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311210/ss_c4f8101a3529e2e430641af1e061926b1f57e4e7.1920x1080.jpg?t=1780963650",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/311210/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311210/ss_5f7f870196c956da97f37b066310e963643a63a8.1920x1080.jpg?t=1780963650",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/311210/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311210/ss_3a84113daacead987f549fbc3bd95fa9e66a833b.1920x1080.jpg?t=1780963650",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/311210/"
+    }
+  ]
 }

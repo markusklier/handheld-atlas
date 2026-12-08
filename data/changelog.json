@@ -1,6 +1,393 @@
 {
   "entries": [
     {
+      "date": "2026-12-08",
+      "type": "route-updated",
+      "game": "dragon-quest-iii-hd-2d-remake",
+      "text": "2 Community-Berichte von EmuReady für Dragon Quest III HD-2D Remake (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "route-updated",
+      "game": "dave-the-diver",
+      "text": "13 Community-Berichte von EmuReady für Dave the Diver (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "route-updated",
+      "game": "cyberpunk-2077",
+      "text": "3 Community-Berichte von EmuReady für Cyberpunk 2077 (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "route-updated",
+      "game": "cult-of-the-lamb",
+      "text": "7 Community-Berichte von EmuReady für Cult of the Lamb (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "route-updated",
+      "game": "crash-team-racing-nitro-fueled",
+      "text": "6 Community-Berichte von EmuReady für Crash Team Racing Nitro-Fueled (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "route-updated",
+      "game": "chrono-trigger",
+      "text": "3 Community-Berichte von EmuReady für Chrono Trigger (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "route-updated",
+      "game": "chained-echoes",
+      "text": "3 Community-Berichte von EmuReady für Chained Echoes (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "route-updated",
+      "game": "castlevania-belmont-s-curse",
+      "text": "3 Community-Berichte von EmuReady für Castlevania: Belmont's Curse (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "route-updated",
+      "game": "balatro",
+      "text": "12 Community-Berichte von EmuReady für Balatro (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "route-updated",
+      "game": "animal-crossing-new-horizons",
+      "text": "12 Community-Berichte von EmuReady für Animal Crossing: New Horizons (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "route-updated",
+      "game": "monster-hunter-freedom-unite",
+      "text": "2 Community-Berichte von EmuReady für Monster Hunter Freedom Unite (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "route-updated",
+      "game": "final-fantasy-x",
+      "text": "1 Community-Berichte von EmuReady für Final Fantasy X (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "route-updated",
+      "game": "fatal-frame",
+      "text": "1 Community-Berichte von EmuReady für Fatal Frame (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "route-updated",
+      "game": "call-of-duty-black-ops-iii",
+      "text": "1 Community-Berichte von EmuReady für Call of Duty: Black Ops III (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "release",
+      "text": "Grand Slam Tennis 2 Recompiled v0.4 veröffentlicht.",
+      "project": "gst2-recomp-android",
+      "games": [
+        "grand-slam-tennis-2"
+      ],
+      "url": "https://github.com/camillerobin/gct2-recomp-android/releases/tag/v0.4"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "release",
+      "text": "Monster Hunter: Freedom Unite Recomp v0.5.2 veröffentlicht.",
+      "project": "freedom-unite-recomp",
+      "games": [
+        "monster-hunter-freedom-unite"
+      ],
+      "url": "https://github.com/PateeerQ/FreedomUniteRecomp/releases/tag/v0.5.2"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "release",
+      "text": "Fatal Frame Collection for Android v0.1.4 veröffentlicht.",
+      "project": "fatal-frame-collection-android",
+      "games": [
+        "fatal-frame",
+        "fatal-frame-ii-crimson-butterfly"
+      ],
+      "url": "https://github.com/PotatoRecomp/Fatal-Frame-Collection-Android/releases/tag/v0.1.4"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "release",
+      "text": "BO3 Recompiled v0.1.5 veröffentlicht.",
+      "project": "bo3-recomp",
+      "games": [
+        "call-of-duty-black-ops-iii"
+      ],
+      "url": "https://github.com/yassinsolim/bo3-recomp/releases/tag/v0.1.5"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "release",
+      "text": "Portrait of Ruin Dual v0.35 veröffentlicht.",
+      "project": "portrait-of-ruin-dual",
+      "games": [
+        "castlevania-portrait-of-ruin"
+      ],
+      "url": "https://github.com/Nihilspire/Castlevania-PoR-Dual/releases/tag/v0.35"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "release",
+      "text": "Cemu LD+ build-34 veröffentlicht.",
+      "project": "cemu-ld-plus",
+      "games": [
+        "lego-dimensions"
+      ],
+      "url": "https://github.com/GawdMode/CemuLDPlus/releases/tag/build-34"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "release",
+      "text": "FFX Dual v0.2 veröffentlicht.",
+      "project": "ffx-dual",
+      "games": [
+        "final-fantasy-x"
+      ],
+      "url": "https://github.com/CHADALAK1/FFX-Dual/releases/tag/v0.2"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "release",
+      "text": "re3-recomp v1.1.2 veröffentlicht.",
+      "project": "re3-recomp",
+      "games": [
+        "resident-evil-3-nemesis"
+      ],
+      "url": "https://github.com/RetroWave64/re3-recomp/releases/tag/v1.1.2"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "release",
+      "text": "Loadout work-build (Vorabversion) veröffentlicht.",
+      "project": "loadout",
+      "url": "https://github.com/jzsimcox-pixel/Loadout/releases/tag/work-build"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "release",
+      "text": "Foldcade pre-release (Vorabversion) veröffentlicht.",
+      "project": "foldcade",
+      "url": "https://github.com/predmore/foldcade/releases/tag/pre-release"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "release",
+      "text": "WalkThor v3.1.0 veröffentlicht.",
+      "project": "walkthor",
+      "url": "https://github.com/nerf-herder-29/WalkThor/releases/tag/v3.1.0"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "release",
+      "text": "mafia2-re v0.1.9-test1 (Vorabversion) veröffentlicht.",
+      "project": "mafia2-re",
+      "games": [
+        "mafia-ii"
+      ],
+      "url": "https://github.com/VinTeRuS/mafia2-re/releases/tag/v0.1.9-test1"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "release",
+      "text": "AW Recompiled v0.1.16 veröffentlicht.",
+      "project": "aw-recomp",
+      "games": [
+        "call-of-duty-advanced-warfare"
+      ],
+      "url": "https://github.com/yassinsolim/aw-recomp/releases/tag/v0.1.16"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "release",
+      "text": "HarvestMoonSnesDecomp v1.5.0 veröffentlicht.",
+      "project": "harvestmoonsnesdecomp",
+      "games": [
+        "harvest-moon"
+      ],
+      "url": "https://github.com/RodoLy/HarvestMoonSnesDecomp/releases/tag/v1.5.0"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "release",
+      "text": "ShulkDS v1.0.8 veröffentlicht.",
+      "project": "shulkds",
+      "games": [
+        "minecraft"
+      ],
+      "url": "https://github.com/NaiSenshin/ShulkDS/releases/tag/v1.0.8"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "release",
+      "text": "WhiteRecomp v0.0.34 veröffentlicht.",
+      "project": "whiterecomp",
+      "games": [
+        "final-fantasy-xiii"
+      ],
+      "url": "https://github.com/ps4star/WhiteRecomp/releases/tag/v0.0.34"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "release",
+      "text": "CoD4 Recompiled v0.1.16 veröffentlicht.",
+      "project": "cod4-recomp",
+      "games": [
+        "call-of-duty-4-modern-warfare"
+      ],
+      "url": "https://github.com/yassinsolim/cod4-recomp/releases/tag/v0.1.16"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "release",
+      "text": "MW3 Recompiled v0.1.21 veröffentlicht.",
+      "project": "mw3-recomp",
+      "games": [
+        "call-of-duty-modern-warfare-3"
+      ],
+      "url": "https://github.com/yassinsolim/mw3-recomp/releases/tag/v0.1.21"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "release",
+      "text": "MW2 Recompiled v0.1.21 veröffentlicht.",
+      "project": "mw2-recomp",
+      "games": [
+        "call-of-duty-modern-warfare-2"
+      ],
+      "url": "https://github.com/yassinsolim/mw2-recomp/releases/tag/v0.1.21"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "release",
+      "text": "OpenMW Android (Andiweli) 0.51.0-21 veröffentlicht.",
+      "project": "openmw-android-andiweli",
+      "games": [
+        "morrowind"
+      ],
+      "url": "https://github.com/Andiweli/OpenMW-Android/releases/tag/0.51.0-21"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "release",
+      "text": "SMZ3 Universe v0.18.6 veröffentlicht.",
+      "project": "smz3-universe",
+      "games": [
+        "super-metroid",
+        "a-link-to-the-past"
+      ],
+      "url": "https://github.com/doctor-utsugi/smz3-universe/releases/tag/v0.18.6"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "release",
+      "text": "Obtainium Recomp Pack pack-2026.12.08-1427 veröffentlicht.",
+      "project": "obtainium-recomp-pack",
+      "url": "https://github.com/kyure001/obtainium_recomp_pack/releases/tag/pack-2026.12.08-1427"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "release",
+      "text": "slingshot-animals-recomp v1.3.7 veröffentlicht.",
+      "project": "slingshot-animals-recomp",
+      "games": [
+        "angry-birds"
+      ],
+      "url": "https://github.com/Berny23/slingshot-animals-recomp/releases/tag/v1.3.7"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "release",
+      "text": "Ninja Gaiden Black Recomp v1.1.4 veröffentlicht.",
+      "project": "ngbrecomp",
+      "games": [
+        "ninja-gaiden-2004"
+      ],
+      "url": "https://github.com/gamboozino/ngbrecomp/releases/tag/v1.1.4"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "release",
+      "text": "Knight of Lodis Recomp v1.3.1 veröffentlicht.",
+      "project": "knight-of-lodis-recomp",
+      "games": [
+        "tactics-ogre-the-knight-of-lodis"
+      ],
+      "url": "https://github.com/lucdubois/KnightOfLodisRecomp/releases/tag/v1.3.1"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "release",
+      "text": "FF9Recomp v1.0.16 veröffentlicht.",
+      "project": "ff9-recomp-android",
+      "games": [
+        "final-fantasy-ix"
+      ],
+      "url": "https://github.com/bhuiyah/ff9-recomp-android/releases/tag/v1.0.16"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "release",
+      "text": "SuperMetroidDecomp v1.2.8 veröffentlicht.",
+      "project": "supermetroiddecomp",
+      "games": [
+        "super-metroid"
+      ],
+      "url": "https://github.com/MrJackSpade/SuperMetroidDecomp/releases/tag/v1.2.8"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "release",
+      "text": "nsmbu-recomp v0.13.0 veröffentlicht.",
+      "project": "nsmbu-recomp",
+      "games": [
+        "new-super-mario-bros-u"
+      ],
+      "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/tag/v0.13.0"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "release",
+      "text": "ZeldaWWHDRecomp devel-build (Vorabversion) veröffentlicht.",
+      "project": "zeldawwhdrecomp",
+      "games": [
+        "the-legend-of-zelda-the-wind-waker"
+      ],
+      "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/devel-build"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "release",
+      "text": "DS Forever v1.0.48 veröffentlicht.",
+      "project": "ds-forever",
+      "games": [
+        "world-of-warcraft-forever"
+      ],
+      "url": "https://github.com/Jreese702/DS-Forever/releases/tag/v1.0.48"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "release",
+      "text": "Classic Core Engines / com.mobilerpgpack.phone 4.1.1 veröffentlicht.",
+      "project": "classic-core-engines-com-mobilerpgpack-phone",
+      "games": [
+        "doom-1993",
+        "doom-ii",
+        "final-doom",
+        "doom-64"
+      ],
+      "url": "https://github.com/sandstranger/com.mobilerpgpack.phone/releases/tag/4.1.1"
+    },
+    {
       "date": "2026-12-07",
       "type": "removed",
       "by": "agent",
@@ -8457,428 +8844,6 @@
       "game": "metal-gear-solid-peace-walker",
       "text": "Neue Fassung: Metal Gear Solid HD Collection (2011)",
       "url": "https://en.wikipedia.org/wiki/List_of_Metal_Gear_media"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "route-updated",
-      "by": "agent",
-      "game": "metal-gear-solid-peace-walker",
-      "text": "Neue Fassung: Master Collection Vol. 2 (2026)",
-      "url": "https://www.gematsu.com/games/metal-gear-solid-master-collection-vol-2"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "route-updated",
-      "by": "agent",
-      "game": "metal-gear-solid-the-twin-snakes",
-      "text": "The Twin Snakes als Remake von Metal Gear Solid verknüpft",
-      "url": "https://en.wikipedia.org/wiki/List_of_Metal_Gear_media"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "route-updated",
-      "by": "agent",
-      "game": "silent-hill-2",
-      "text": "Neue Fassung: Restless Dreams / Director's Cut (2001)",
-      "url": "https://en.wikipedia.org/wiki/List_of_Silent_Hill_media"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "route-updated",
-      "by": "agent",
-      "game": "silent-hill-2",
-      "text": "Neue Fassung: Silent Hill HD Collection (2012)",
-      "url": "https://en.wikipedia.org/wiki/List_of_Silent_Hill_media"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "route-updated",
-      "by": "agent",
-      "game": "silent-hill-3",
-      "text": "Neue Fassung: PC (2003)",
-      "url": "https://en.wikipedia.org/wiki/List_of_Silent_Hill_media"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "route-updated",
-      "by": "agent",
-      "game": "silent-hill-3",
-      "text": "Neue Fassung: Silent Hill HD Collection (2012)",
-      "url": "https://en.wikipedia.org/wiki/List_of_Silent_Hill_media"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "game-added",
-      "by": "agent",
-      "game": "silent-hill-origins",
-      "text": "Neues Spiel aus der Reihe Silent Hill: Silent Hill Origins (2007)",
-      "url": "https://en.wikipedia.org/wiki/List_of_Silent_Hill_media"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "game-added",
-      "by": "agent",
-      "game": "silent-hill-homecoming",
-      "text": "Neues Spiel aus der Reihe Silent Hill: Silent Hill: Homecoming (2008)",
-      "url": "https://en.wikipedia.org/wiki/List_of_Silent_Hill_media"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "game-added",
-      "by": "agent",
-      "game": "silent-hill-downpour",
-      "text": "Neues Spiel aus der Reihe Silent Hill: Silent Hill: Downpour (2012)",
-      "url": "https://en.wikipedia.org/wiki/List_of_Silent_Hill_media"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "game-added",
-      "by": "agent",
-      "game": "silent-hill-shattered-memories",
-      "text": "Neues Spiel aus der Reihe Silent Hill: Silent Hill: Shattered Memories (2009) – Remake",
-      "url": "https://en.wikipedia.org/wiki/List_of_Silent_Hill_media"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "game-added",
-      "by": "agent",
-      "game": "silent-hill-book-of-memories",
-      "text": "Neues Spiel aus der Reihe Silent Hill: Silent Hill: Book of Memories (2012)",
-      "url": "https://en.wikipedia.org/wiki/List_of_Silent_Hill_media"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "game-added",
-      "by": "agent",
-      "game": "silent-hill-the-arcade",
-      "text": "Neues Spiel aus der Reihe Silent Hill: Silent Hill: The Arcade (2007)",
-      "url": "https://en.wikipedia.org/wiki/List_of_Silent_Hill_media"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "game-added",
-      "by": "agent",
-      "game": "silent-hill-orphan",
-      "text": "Neues Spiel aus der Reihe Silent Hill: Silent Hill: Orphan (2007)",
-      "url": "https://en.wikipedia.org/wiki/List_of_Silent_Hill_media"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "game-added",
-      "by": "agent",
-      "game": "silent-hill-the-escape",
-      "text": "Neues Spiel aus der Reihe Silent Hill: Silent Hill: The Escape (2008)",
-      "url": "https://en.wikipedia.org/wiki/Silent_Hill:_The_Escape"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "game-added",
-      "by": "agent",
-      "game": "silent-hill-ascension",
-      "text": "Neues Spiel aus der Reihe Silent Hill: Silent Hill: Ascension (2023)",
-      "url": "https://en.wikipedia.org/wiki/List_of_Silent_Hill_media"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "game-added",
-      "by": "agent",
-      "game": "silent-hill-the-short-message",
-      "text": "Neues Spiel aus der Reihe Silent Hill: Silent Hill: The Short Message (2024)",
-      "url": "https://en.wikipedia.org/wiki/List_of_Silent_Hill_media"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "game-added",
-      "by": "agent",
-      "game": "silent-hill-2-remake",
-      "text": "Neues Spiel aus der Reihe Silent Hill: Silent Hill 2 (2024) (2024) – Remake",
-      "url": "https://en.wikipedia.org/wiki/List_of_Silent_Hill_media"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "game-added",
-      "by": "agent",
-      "game": "silent-hill-f",
-      "text": "Neues Spiel aus der Reihe Silent Hill: Silent Hill f (2025)",
-      "url": "https://www.techloy.com/everything-to-know-about-silent-hill-f-release-date-platforms-and-global-launch-times/"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "game-added",
-      "by": "agent",
-      "game": "silent-hill-townfall",
-      "text": "Neues Spiel aus der Reihe Silent Hill: Silent Hill: Townfall (2026)",
-      "url": "https://www.notebookcheck.net/Silent-Hill-Townfall-release-date-platforms-and-price-confirmed.1327945.0.html"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "route-updated",
-      "by": "agent",
-      "game": "tomb-raider-ii",
-      "text": "Neue Fassung: iOS (2014) und Android (2015)",
-      "url": "https://www.pocketgamer.com/tomb-raider-ii/tomb-raider-ii-just-back-flipped-out-of-the-past-and-landed-on-android"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "game-added",
-      "by": "agent",
-      "game": "need-for-speed-underground-2",
-      "text": "Neues Spiel: Need for Speed: Underground 2 mit allen Fassungen (2004/2005) und Widescreen Fix für die PC-Fassung; kein nativer Android-Port bekannt (Anfrage #15)",
-      "url": "https://en.wikipedia.org/wiki/Need_for_Speed:_Underground_2"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "game-added",
-      "by": "agent",
-      "game": "need-for-speed-most-wanted",
-      "text": "Neues Spiel: Need for Speed: Most Wanted (2005) mit nativem Android-Port der Xbox-Fassung (Recomp, Vulkan, bis 120 Hz; KI-Fund)",
-      "url": "https://github.com/bang-ijall/MostWanted-Android"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "game-added",
-      "by": "agent",
-      "game": "command-and-conquer-red-alert-3",
-      "text": "Neues Spiel: Command & Conquer: Red Alert 3 mit RA3 Native – PC-Fassung nativ auf Android ohne Winlator (KI-Fund)",
-      "url": "https://github.com/blackorange-sketch/RA3-Native"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "game-added",
-      "by": "agent",
-      "game": "cyberia",
-      "text": "Neues Spiel: Cyberia (1994) mit nativem Recomp-Port für Android (selbst bauen; KI-Fund)",
-      "url": "https://github.com/mxvisor/cyberia-recomp"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "project-added",
-      "by": "agent",
-      "text": "Neues Projekt: port-launcher – startet N64-Decomp-Ports als Module in einer Android-App (frühe Alpha)",
-      "url": "https://github.com/AlexanderOttenhoff/port-launcher"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "screenshot-added",
-      "by": "agent",
-      "text": "Bildprüfung: 5 Spielweg-Bilder bestätigt (Bayonetta 3, Dave Mirra BMX), 8 unpassende entfernt (andere Spiele bei DOOM, Desktop-Launcher bei Bayonetta 3)"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "game-added",
-      "by": "agent",
-      "game": "the-sims-medieval",
-      "text": "The Sims Medieval: Fassungen ergänzt (PC/Mac 2011, iOS 2011, Java ME 2011, Windows Phone 2013); kein Android-Port, PC-Laufzeiten und J2ME-Emulation infrage (Rechercheanfrage)",
-      "url": "https://en.wikipedia.org/wiki/The_Sims_Medieval"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "route-updated",
-      "by": "agent",
-      "game": "the-legend-of-zelda-the-wind-waker",
-      "text": "ZeldaWWHDRecomp geprüft: nativer Wii-U-Port mit GamePad-Bild auf dem zweiten Bildschirm, Hardware-Tests laut Projekt noch ausstehend (KI-Fund)",
-      "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "route-added",
-      "by": "agent",
-      "game": "the-legend-of-zelda-tears-of-the-kingdom",
-      "text": "Neuer Spielweg: TotK Native – Tears of the Kingdom nativ auf Android mit Karte und Inventar auf dem zweiten Bildschirm (KI-Fund)",
-      "url": "https://github.com/AurelioB/totk-android"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "route-added",
-      "by": "agent",
-      "game": "the-legend-of-zelda-breath-of-the-wild",
-      "text": "Neuer Spielweg: BotW Native – Breath of the Wild nativ auf dem AYN Thor, mit Eden-Duo-Companion (experimentell, KI-Fund)",
-      "url": "https://github.com/P1R4N351/botw-android"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "route-added",
-      "by": "agent",
-      "game": "xenoblade-chronicles-3",
-      "text": "Neuer Spielweg: nativer Xenoblade-Chronicles-3-Port, nur für Retroid Pocket 5/Flip 2 (KI-Fund)",
-      "url": "https://github.com/IamWilmar/xenoblade3-recomp"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "game-added",
-      "by": "agent",
-      "game": "tactics-ogre-the-knight-of-lodis",
-      "text": "Neues Spiel: Tactics Ogre: The Knight of Lodis mit nativem Recomp-Port (Widescreen, zweiter Bildschirm, KI-Fund)",
-      "url": "https://github.com/lucdubois/KnightOfLodisRecomp"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "screenshot-added",
-      "by": "agent",
-      "text": "Bildprüfung: 12 Spielweg-Bilder bestätigt (Project Zomboid, Pokémon Karmesin/Purpur, FF IX, Metroid, Pokémon Smaragd), 2 FireRed-Bilder vom Smaragd-Weg entfernt"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "screenshot-added",
-      "by": "ai-research",
-      "text": "KI-Bildprüfung: 0 Screenshots bestätigt, 0 unpassende entfernt"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "route-updated",
-      "game": "super-mario-galaxy-2",
-      "text": "2 Community-Berichte von EmuReady für Super Mario Galaxy 2 (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "route-updated",
-      "game": "super-mario-64-ds",
-      "text": "1 Community-Berichte von EmuReady für Super Mario 64 DS (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "route-updated",
-      "game": "super-mario-3d-world-bowser-s-fury",
-      "text": "10 Community-Berichte von EmuReady für Super Mario 3D World + Bowser's Fury (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "route-updated",
-      "game": "super-mario-3d-land",
-      "text": "3 Community-Berichte von EmuReady für Super Mario 3D Land (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "route-updated",
-      "game": "suikoden-ii",
-      "text": "1 Community-Berichte von EmuReady für Suikoden II (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "route-updated",
-      "game": "street-fighter-alpha-3-max",
-      "text": "1 Community-Berichte von EmuReady für Street Fighter Alpha 3 MAX (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "release",
-      "text": "MHGU for Android (gu-native) v1.0.1.1 veröffentlicht.",
-      "project": "gu-native",
-      "games": [
-        "monster-hunter-generations"
-      ],
-      "url": "https://github.com/khorne-hub/gu-native/releases/tag/v1.0.1.1"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "release",
-      "text": "FF9Recomp v0.1.25 veröffentlicht.",
-      "project": "ff9-recomp-android",
-      "games": [
-        "final-fantasy-ix"
-      ],
-      "url": "https://github.com/bhuiyah/ff9-recomp-android/releases/tag/v0.1.25"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "release",
-      "text": "Bayonetta 3 Recomp v0.3.11 veröffentlicht.",
-      "project": "bayo3-recomp",
-      "games": [
-        "bayonetta-3"
-      ],
-      "url": "https://github.com/aoxzh/bayo3-recomp/releases/tag/v0.3.11"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "release",
-      "text": "PrimeRecomp v0.1.1 veröffentlicht.",
-      "project": "primerecomp",
-      "games": [
-        "metroid-prime"
-      ],
-      "url": "https://github.com/gminustwo/primerecomp/releases/tag/v0.1.1"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "release",
-      "text": "HollowKnightAndroid v2.0.50 veröffentlicht.",
-      "project": "hollowknightandroid",
-      "games": [
-        "hollow-knight"
-      ],
-      "url": "https://github.com/Darkaxt/HollowKnightAndroid/releases/tag/v2.0.50"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "release",
-      "text": "DS Forever v1.0.34 veröffentlicht.",
-      "project": "ds-forever",
-      "games": [
-        "world-of-warcraft-forever"
-      ],
-      "url": "https://github.com/Jreese702/DS-Forever/releases/tag/v1.0.34"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "release",
-      "text": "Classic Core Engines / com.mobilerpgpack.phone 4.0.3 veröffentlicht.",
-      "project": "classic-core-engines-com-mobilerpgpack-phone",
-      "games": [
-        "doom-1993",
-        "doom-ii",
-        "final-doom",
-        "doom-64"
-      ],
-      "url": "https://github.com/sandstranger/com.mobilerpgpack.phone/releases/tag/4.0.3"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "release",
-      "text": "Skyrim Androidborn v1.1.7 veröffentlicht.",
-      "project": "skyrim-androidborn",
-      "games": [
-        "the-elder-scrolls-v-skyrim"
-      ],
-      "url": "https://github.com/igortiburcio/skyrim_androidborn/releases/tag/v1.1.7"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "release",
-      "text": "DAO-Duo (Dragon Age: Origins Recomp Android) v0.2.3-alpha (Vorabversion) veröffentlicht.",
-      "project": "dao-duo",
-      "games": [
-        "dragon-age-origins"
-      ],
-      "url": "https://github.com/mabencs/Dragon-Age-Origins-Recomp-Android-Duo/releases/tag/v0.2.3-alpha"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "release",
-      "text": "PokeDaisy v1.6.1 veröffentlicht.",
-      "project": "pokedaisy",
-      "games": [
-        "pokemon-emerald"
-      ],
-      "url": "https://github.com/lidor30/pokedaisy/releases/tag/v1.6.1"
-    },
-    {
-      "date": "2026-11-17",
-      "type": "route-updated",
-      "game": "star-ocean-second-evolution",
-      "text": "1 Community-Berichte von EmuReady für Star Ocean: Second Evolution (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-17",
-      "type": "route-updated",
-      "game": "star-ocean-first-departure",
-      "text": "2 Community-Berichte von EmuReady für Star Ocean: First Departure (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-17",
-      "type": "route-updated",
-      "game": "star-fox-assault",
-      "text": "1 Community-Berichte von EmuReady für Star Fox: Assault (Geräte mit dem Chip des AYN Thor)"
     }
   ]
 }

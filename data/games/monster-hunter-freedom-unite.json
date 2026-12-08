@@ -101,7 +101,15 @@
       "status": "experimental",
       "verification": "ai-unverified",
       "testedOn": [],
-      "screenshots": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/PateeerQ/FreedomUniteRecomp/HEAD/MHFU_RecompTitle.png",
+          "caption": "MHFU RecompTitle",
+          "source": "https://github.com/PateeerQ/FreedomUniteRecomp",
+          "credit": "Monster Hunter: Freedom Unite Recomp",
+          "check": "readme"
+        }
+      ],
       "links": [
         {
           "label": "GitHub",
