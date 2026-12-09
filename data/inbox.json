@@ -1,6 +1,430 @@
 {
   "leads": [
     {
+      "url": "https://github.com/Rifat-Rashid/Strategy-Defense-3-Android-Port",
+      "title": "Rifat-Rashid/Strategy-Defense-3-Android-Port",
+      "excerpt": "Strategy Defense 3 (2007 Flash) rebuilt as a native Android game from its decompiled ActionScript: Java + libGDX, no emulator or WebView. Bring your own SWF.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/retrogameworld/ForgottenSands",
+      "title": "retrogameworld/ForgottenSands",
+      "excerpt": "Prince of Persia: The Forgotten Sands - unofficial native PC and Android ports of the Xbox 360 version (static recompilation), a fix for the PC release, and the PC release on Android through Winlator. Bring your own game.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/arlan7m-dot/Mutant-Fridge-Mayhem-Android",
+      "title": "arlan7m-dot/Mutant-Fridge-Mayhem-Android",
+      "excerpt": "This is an Android port of the \"Mutant Fridge Mayhem\" game",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/igame67-ports/wormsultimate",
+      "title": "igame67-ports/wormsultimate",
+      "excerpt": "Experimental Android port of Worms 4: Mayhem, with touchscreen controls and support for your own game data.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/Betax24/Persona-3-FES-Native-Android-Port",
+      "title": "Betax24/Persona-3-FES-Native-Android-Port",
+      "excerpt": "An unofficial, standalone Persona 3 FES Android port project featuring a dedicated native Android frontend, integrated ARM64 PS2 execution core, Vulkan graphics, customizable controls, HD textures, Japanese Undub and game-specific optimizations.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/PixDel/GiantsRecomp-Android",
+      "title": "PixDel/GiantsRecomp-Android",
+      "excerpt": "Skylanders: Giants for Android, played through Core of Light for Android. An Android port of tsapZ's GiantsRecomp.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/PixDel/SwapForceRecomp-Android",
+      "title": "PixDel/SwapForceRecomp-Android",
+      "excerpt": "Skylanders: Swap Force for Android, played through Core of Light for Android. An Android port of tsapZ's SwapForceRecomp.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/PixDel/TrapTeamRecomp-Android",
+      "title": "PixDel/TrapTeamRecomp-Android",
+      "excerpt": "Skylanders: Trap Team for Android, played through Core of Light for Android. An Android port of tsapZ's TrapTeamRecomp.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/Akumi-xu/MHRS-Style-Long-Sword-for-MHGU-Recomp",
+      "title": "Akumi-xu/MHRS-Style-Long-Sword-for-MHGU-Recomp",
+      "excerpt": "崛起风格太刀 V1.0｜Rise-Style Long Sword for MHGU Recomp · Windows / Android",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/dika737-ux/Otogi-XUnchain",
+      "title": "dika737-ux/Otogi-XUnchain",
+      "excerpt": "Otogi: Myth of Demons natively recomp for android. Static recomp of the original Xbox game (no emulator) with widescreen, high frame rates and up to 4x resolution. Bring your own disc",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/davydovdaniil4406-prog/fm4-static-recomp-android",
+      "title": "davydovdaniil4406-prog/fm4-static-recomp-android",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/Karlos-fr/fun-tracks-recomp",
+      "title": "Karlos-fr/fun-tracks-recomp",
+      "excerpt": "Modern cross-platform recompilation of Fun Tracks (Ignition Entertainment, 1997) from reconstructed C code: Windows, Linux, Android, 3D renderer, HD texture pack, split-screen and network play. Game data not included.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/Toxicxs/LS-Recomp-Mali-Edition",
+      "title": "Toxicxs/LS-Recomp-Mali-Edition",
+      "excerpt": "Independent Android ARM64 software adaptation and integration project focused on Mali GPUs.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/kasugaAyumu67/PvZ-Xbox-360-Android",
+      "title": "kasugaAyumu67/PvZ-Xbox-360-Android",
+      "excerpt": "Port of the pc xbox 360 recomp of Plants vs Zombies for android",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/Karlos-fr/fun-tracks-recomp-releases",
+      "title": "Karlos-fr/fun-tracks-recomp-releases",
+      "excerpt": "Multi-platform releases (Windows, Android) of the Fun Tracks (1997) decompilation / recompilation. Original game files required.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/Yotakon/PES6-RECOMP-PSP",
+      "title": "Yotakon/PES6-RECOMP-PSP",
+      "excerpt": "PES6-RECOMP: fork of haveniiii/PES6ANDROIDPORT - original PES 6 (PSP) on Android, clean",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/pingan8787/awesome-ai-tools",
+      "title": "pingan8787/awesome-ai-tools",
+      "excerpt": "Finding the AI tools you need!",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/gbppimentel-dev/legends-za-companion",
+      "title": "gbppimentel-dev/legends-za-companion",
+      "excerpt": "Live Pokémon Legends: Z-A second-screen companion for AYN Thor and Peanuts Native. Living-form dex, team controls, map and mission highlighting.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/gbppimentel-dev/wild-companion",
+      "title": "gbppimentel-dev/wild-companion",
+      "excerpt": "Unofficial Breath of the Wild companion mod for AYN Thor and Peanuts Native, with a live Home Atlas, runes, equipment, quests and guarded map actions.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/Fuck996/San14-Companion",
+      "title": "Fuck996/San14-Companion",
+      "excerpt": "三国志14 威力加强版双屏势力操作辅助组件（Peanuts Native / Eden Duo）",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/immvp2020-source/peanuts-native-community-guide",
+      "title": "immvp2020-source/peanuts-native-community-guide",
+      "excerpt": "Independent community guide, searchable 153-game & Title ID lookup, GPU driver notes (Turnip / PanVK), and changelog index for Peanuts Native.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/xf888999/Full-Chain-Sentinel-System",
+      "title": "xf888999/Full-Chain-Sentinel-System",
+      "excerpt": "【全链哨兵】全流程渗透测试 Agent 系统，支持 Web、小程序、安卓 APP、IOS app(测试中)。安全服务渗透测试辅助工具，禁止用于非法攻击。",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/JorreFog/BananaLinux",
+      "title": "JorreFog/BananaLinux",
+      "excerpt": "A light Linux for the Anbernic RG DS and RG DS Plus: boots to its own menu in seconds, two DS emulators straight onto both screens, RetroArch, and an App Store.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/smartworldarafath/Material-3-Expressive-Screen-UI",
+      "title": "smartworldarafath/Material-3-Expressive-Screen-UI",
+      "excerpt": "Design interactive Material 3 Expressive screens in the browser and transform them into prompts for AI coding tools.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/lucker6/ayn-thor-gki",
+      "title": "lucker6/ayn-thor-gki",
+      "excerpt": "KMI-safe GKI 2.0 kernel (android13-5.15) for the AYN Thor on stock Android 13: KernelSU-Next, NTSync, MGLRU, zstd 1.5.7, zram recompression - tuned for gaming & emulation",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/bigslayerrr/stars-deluxe",
+      "title": "bigslayerrr/stars-deluxe",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/adrigm/avalon-releases",
+      "title": "adrigm/avalon-releases",
+      "excerpt": "Avalon: published releases (signed APK) and the stable and beta update channels",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/popcat19/thorutil",
+      "title": "popcat19/thorutil",
+      "excerpt": "AYN Thor IME pin persist + native mouse emu for Android dual-screen gamepad",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/KisharkGIT/Azahar3DToggle",
+      "title": "KisharkGIT/Azahar3DToggle",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/BrianJr03/save-script",
+      "title": "BrianJr03/save-script",
+      "excerpt": "Versioned snapshots of emulator saves for AYN Thor handhelds (root shell script, managed by ThorSM)",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/s3g/s3g-fizr",
+      "title": "s3g/s3g-fizr",
+      "excerpt": "eight-node feedback instrument for the AYN Thor / Android",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/ShadowESC95/ELI_v3.0",
+      "title": "ShadowESC95/ELI_v3.0",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/nowork-studio/awesome-ai-startups",
+      "title": "nowork-studio/awesome-ai-startups",
+      "excerpt": "A curated list of indie-built AI startups — bootstrapped, pre-seed, and angel-funded products only.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/pjstrid/quizard",
+      "title": "pjstrid/quizard",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/hoodlumasylum/codeaque",
+      "title": "hoodlumasylum/codeaque",
+      "excerpt": "Atari: a console-style, controller-friendly game launcher for Linux (Steam + retro ROMs). Personal project, unaffiliated with Atari.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/zhelon/DualCheevos",
+      "title": "zhelon/DualCheevos",
+      "excerpt": "Free, open-source RetroAchievements companion for the second screen of dual-screen Android handhelds (AYN Thor and more).",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/dzullzulianty-eng/Nds",
+      "title": "dzullzulianty-eng/Nds",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/NunesDanielPT/SPEAK2MUCH",
+      "title": "NunesDanielPT/SPEAK2MUCH",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/vachaspatimishraa/fintrack",
+      "title": "vachaspatimishraa/fintrack",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/wasmcart/wasmcart-libretro",
+      "title": "wasmcart/wasmcart-libretro",
+      "excerpt": "libretro core for RetroArch that runs wasmcart .wasc game carts, with gamepad, audio, save states, shaders and netplay. V8 via libnode.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/zodiacc7/ramesh",
+      "title": "zodiacc7/ramesh",
+      "excerpt": "An SMS app for Iranian users.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/MGS1994/Reelfin",
+      "title": "MGS1994/Reelfin",
+      "excerpt": "ReelFin — Modern Jellyfin & Nova-style SMB2/SMB3 cinema client for Android, Android TV & Google TV",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/Stolly345/kestrel",
+      "title": "Stolly345/kestrel",
+      "excerpt": "Instant whole-disk search, built into a GTK4/libadwaita file manager for GNOME. Everything-style, live via fanotify.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/chenwainuo/qwen4_fast",
+      "title": "chenwainuo/qwen4_fast",
+      "excerpt": "Qwen4-35B-A3B compiled for your machine: native CUDA and Metal engines for 12 to 32 GB NVIDIA GPUs and 16 GB+ Macs, one-line install, works with OpenCode.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/zainkhan435/ResQNet-SOS",
+      "title": "zainkhan435/ResQNet-SOS",
+      "excerpt": "ResQNet: Offline Emergency SOS Communication System (Android Wi-Fi Direct + TCP + AWS Serverless)",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/mitchhymel/dampchat",
+      "title": "mitchhymel/dampchat",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/defcom5-rockchip/pi-desktop",
+      "title": "defcom5-rockchip/pi-desktop",
+      "excerpt": "A clean, fast Linux desktop for the Orange Pi 5 Plus, 5B and 5 (RK3588/RK3588S) — 4K@120, hardware video, Pure Audio, zero snaps, no telemetry of our own. The 5B/5 image is being rebuilt. Sibling of Pi Studio.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/munisp/openhealthOS",
+      "title": "munisp/openhealthOS",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/kulykp47/rgb_bledom_mobile",
+      "title": "kulykp47/rgb_bledom_mobile",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/fcfer21nando-lang/rayo-diecast-pro",
+      "title": "fcfer21nando-lang/rayo-diecast-pro",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/Ironkode787/boox-tabxc-lowlatency",
+      "title": "Ironkode787/boox-tabxc-lowlatency",
+      "excerpt": "Clean-room low-latency display, input, volatile-SRAM TCON, and Kaleido 3 shader stack for the Onyx Boox Tab X C (FW 4.3.1)",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/AyushHarinkhede/Tooler",
+      "title": "AyushHarinkhede/Tooler",
+      "excerpt": "Tooler The Ultimate Doodle Toolkit in short way it's your Doodle Tooler.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
+      "url": "https://github.com/cyboooooorg/unified-mailbox",
+      "title": "cyboooooorg/unified-mailbox",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-09"
+    },
+    {
       "url": "https://github.com/CasaNova5801/melonDS-android",
       "title": "CasaNova5801/melonDS-android (Fork von rafaelvcaetano/melonDS-android)",
       "excerpt": "Android port of melonDS",
@@ -6343,9 +6767,9 @@
     "summary": "Keine offenen Abo-Anfragen, Warteschlange leer. 160 Leads vom 04.–07.12. bearbeitet: 3 neue Spiele (LEGO Dimensions, Call of Duty: Black Ops III, Grand Slam Tennis 2) und 9 neue Spielwege – 4 Dual-Screen (re3-recomp mit Live-Tracker, FFX Dual, Cemu LD+ mit Toy Pad, Portrait of Ruin Dual) sowie BO3 Recompiled, Fatal Frame Collection (2 Spiele), Freedom Unite Recomp, GST2 Recompiled; Fassungen für RE3 (PC), Fatal Frame I/II (Xbox) ergänzt. 152 Funde verworfen (Forks ohne Änderungen, fachfremde Repos, Retro Store/ROM-Downloads, P3-FES-Port wegen ungeklärter Firmware-Weitergabe). Offen gelassen: weitere Recomps (RE5 braucht entfernten Kopierschutz, Gravity Rush privat, Mafia II/TLOU ohne Release u. a.), Launcher/Companions (Diptych, Twin-Launcher, Kokoro, Thor Game Guides), Pokémon-Fangame-Companions, Modrinth-Packs. Bildprüfung: 4 README-Bilder bestätigt, 6 falsche RetroDS-Bilder (Yoshi/Super Mario World) entfernt. Dual-Screen-Suchlauf über die Leads; Websuche ohne neue Treffer."
   },
   "watcher": {
-    "lastRun": "2026-12-08T16:49:09Z",
-    "newLeads": 50,
-    "newEvents": 31
+    "lastRun": "2026-12-09T19:02:34Z",
+    "newLeads": 53,
+    "newEvents": 22
   },
   "aiResearch": {
     "tomb-raider": "2026-11-08",
