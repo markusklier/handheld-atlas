@@ -1,6 +1,310 @@
 {
   "leads": [
     {
+      "url": "https://github.com/GhostScitSMT/Shadow-of-the-Colossus-Android-Port",
+      "title": "GhostScitSMT/Shadow-of-the-Colossus-Android-Port",
+      "excerpt": "Experimental ARM64 Android port, developed and tested primarily on AYN Thor with Qualcomm Snapdragon 8 Gen 2. Graphics, controls, performance, and dual-screen support may vary on other devices. Requires your own supported PS2 game files; no ISO included. Back up saves before updating.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-10"
+    },
+    {
+      "url": "https://github.com/Rifat-Rashid/Raft-Wars-Android-Port",
+      "title": "Rifat-Rashid/Raft-Wars-Android-Port",
+      "excerpt": "Native Android port of the Flash game Raft Wars, reverse-engineered from its AVM1 bytecode. Pure-Java simulation checked against the original in Ruffle, libGDX renderer, no emulation.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-10"
+    },
+    {
+      "url": "https://github.com/cheviman/sunset-port",
+      "title": "cheviman/sunset-port",
+      "excerpt": "A native port of Konami's Sunset Riders (1991 arcade), built on the verified decompilation sunset-decomp: Sunset Riders Arcade, the arcade game 1:1, and Most Wanted Edition, made for home. Windows, Linux, macOS, Raspberry Pi, Android, iOS, Nintendo Switch and Anbernic. Bring your own ROM set.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-10"
+    },
+    {
+      "url": "https://github.com/GenissonEmilio/Futurama-Android",
+      "title": "GenissonEmilio/Futurama-Android",
+      "excerpt": "Port nativo experimental de Futurama Recomp para Android ARM64, OpenGL ES 3 e AAudio. Requer a ISO Xbox do usuario.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-10"
+    },
+    {
+      "url": "https://github.com/Mistermat2/ewj3d-recomp",
+      "title": "Mistermat2/ewj3d-recomp",
+      "excerpt": "Earthworm Jim 3D (N64) static recompilation for Android, with widescreen fixes. Bring your own ROM.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-10"
+    },
+    {
+      "url": "https://github.com/sidihakim744-bot/RecompDeck-Mobile",
+      "title": "sidihakim744-bot/RecompDeck-Mobile",
+      "excerpt": "RecompDeck Mobile — Android fork of RecompDeck: recompilations available on mobile, with mobile-adapted features. GPL-3.0, fork of RecompLauncher.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-10"
+    },
+    {
+      "url": "https://github.com/Xshinchan666/rise-to-honor-android-recomp",
+      "title": "Xshinchan666/rise-to-honor-android-recomp",
+      "excerpt": "Android port for Rise to Honor, reads game ISO and PS2 BIOS from /storage/emulated/0/RiseToHonor",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-10"
+    },
+    {
+      "url": "https://github.com/Pryxo/iiSU-Emulator-Editor",
+      "title": "Pryxo/iiSU-Emulator-Editor",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-10"
+    },
+    {
+      "url": "https://github.com/royshubham305/usb-connect",
+      "title": "royshubham305/usb-connect",
+      "excerpt": "DroidBridge: Android companion + desktop + MCP over phone hotspot (no USB/ADB/router)",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-10"
+    },
+    {
+      "url": "https://github.com/raulshma/adb_helper",
+      "title": "raulshma/adb_helper",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-10"
+    },
+    {
+      "url": "https://github.com/bitesnake3/sparking-zero-thor-companion",
+      "title": "bitesnake3/sparking-zero-thor-companion",
+      "excerpt": "Second-screen companion for DRAGON BALL Sparking! ZERO on Peanuts Native and Eden Duo (AYN Thor). Unofficial fan project.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-10"
+    },
+    {
+      "url": "https://github.com/rupeex/rupeex",
+      "title": "rupeex/rupeex",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-10"
+    },
+    {
+      "url": "https://github.com/Nihilspire/Secret-of-Mana-Dual",
+      "title": "Nihilspire/Secret-of-Mana-Dual",
+      "excerpt": "A collection of ai-assisted dual screen mods for Secret of Mana (USA) SFC.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-10"
+    },
+    {
+      "url": "https://github.com/plungarini/blackjack-even",
+      "title": "plungarini/blackjack-even",
+      "excerpt": "A professional-grade Blackjack strategy trainer and Hi-Lo card-counting assistant built for the Even Realities smart glasses.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-10"
+    },
+    {
+      "url": "https://github.com/Tufein/Twinjay",
+      "title": "Tufein/Twinjay",
+      "excerpt": "Youtube Dualscreen",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-10"
+    },
+    {
+      "url": "https://github.com/VRammos/DockSide",
+      "title": "VRammos/DockSide",
+      "excerpt": "Projeto de menu para controle do Ayn Thor em modo dock através de controle de Xbox One.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-10"
+    },
+    {
+      "url": "https://github.com/markusklier/handheld-atlas",
+      "title": "markusklier/handheld-atlas",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-10"
+    },
+    {
+      "url": "https://github.com/liltbsp/thor404",
+      "title": "liltbsp/thor404",
+      "excerpt": "THOR-404: an SP-404-style dual-screen sampler for the AYN Thor",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-10"
+    },
+    {
+      "url": "https://github.com/Voltagia/dual-screen-patches",
+      "title": "Voltagia/dual-screen-patches",
+      "excerpt": "Morphe patch for YouTube on dual-screen handhelds (AYN Thor): video on the big screen, comments and recommended on the small one",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-10"
+    },
+    {
+      "url": "https://github.com/robertvalentinmol/RooBot",
+      "title": "robertvalentinmol/RooBot",
+      "excerpt": "RooBot, un entrenador táctico para el Pokémon competitivo de dobles (VGC).  Coge posiciones reales de combate y te pregunta qué harías. Después resuelve el turno como un juego de movimientos simultáneos sobre el simulador real de Pokémon Showdown y te explica cuál era la mejor jugada y por qué.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-10"
+    },
+    {
+      "url": "https://github.com/hazarduz/rommdroid",
+      "title": "hazarduz/rommdroid",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-10"
+    },
+    {
+      "url": "https://github.com/Hugoambiehl/Padboard",
+      "title": "Hugoambiehl/Padboard",
+      "excerpt": "Turn an Android tablet into a stream deck for your PC (Windows, Linux): buttons for shortcuts, media, volume, apps and OBS, over USB or Wi-Fi.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-10"
+    },
+    {
+      "url": "https://github.com/Toolvanta/gifdesk",
+      "title": "Toolvanta/gifdesk",
+      "excerpt": "Collage, GIF & Mockup Desk: free browser-only tools",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-10"
+    },
+    {
+      "url": "https://github.com/msoloest1er-lab/bkr",
+      "title": "msoloest1er-lab/bkr",
+      "excerpt": "BKR Robot App",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-10"
+    },
+    {
+      "url": "https://github.com/whatiphmedia/KracKill-Vision-v1.0",
+      "title": "whatiphmedia/KracKill-Vision-v1.0",
+      "excerpt": "making the best free visualizer my money can buy (its not alot lol)",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-10"
+    },
+    {
+      "url": "https://github.com/pedropasinn/Mobilepad",
+      "title": "pedropasinn/Mobilepad",
+      "excerpt": "Android phone as a game controller for PC, Android and Nintendo Switch",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-10"
+    },
+    {
+      "url": "https://github.com/mjrinker/roam",
+      "title": "mjrinker/roam",
+      "excerpt": "Cloud-based personal media server",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-10"
+    },
+    {
+      "url": "https://github.com/neoneye/vibe-coding-lab",
+      "title": "neoneye/vibe-coding-lab",
+      "excerpt": "Experiments, unfinished stuff",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-10"
+    },
+    {
+      "url": "https://github.com/localhost-server/Termon",
+      "title": "localhost-server/Termon",
+      "excerpt": "Fast, 100% offline, browser-style native desktop terminal with persistent Rust PTY daemon, SQLite FTS5 session/split lineage, Live Undo Grace rescue, and Chrome-style cross-window tabs.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-10"
+    },
+    {
+      "url": "https://github.com/yash-srivastava/Overdrive-release",
+      "title": "yash-srivastava/Overdrive-release",
+      "excerpt": "Advanced Sentry Mode for BYD Vehicles",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-10"
+    },
+    {
+      "url": "https://github.com/devopstem/plna_os",
+      "title": "devopstem/plna_os",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-10"
+    },
+    {
+      "url": "https://github.com/CamdenDk/thor-tuner",
+      "title": "CamdenDk/thor-tuner",
+      "excerpt": "All-in-one tuning for the AYN Thor: Game Governor, Thor Manager, sleep saver, speaker, Frosty and more. One app, with a Magisk module or no root at all (alpha).",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-10"
+    },
+    {
+      "url": "https://github.com/google/three-live",
+      "title": "google/three-live",
+      "excerpt": "AI-first Native 3D, CAD & spatial computing. Runtime and JIT compiler for Android (Filament & Jetpack XR), iOS/visionOS (RealityKit), and WebGL2/WebXR.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-10"
+    },
+    {
+      "url": "https://github.com/benabdinadama-hash/mvs-bot",
+      "title": "benabdinadama-hash/mvs-bot",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-10"
+    },
+    {
+      "url": "https://github.com/prasadshirke206-bit/RAW-Plugins",
+      "title": "prasadshirke206-bit/RAW-Plugins",
+      "excerpt": "Official RAW streaming provider plugins",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-10"
+    },
+    {
+      "url": "https://github.com/RJSprod/SD-Neo-ModelSwitchRefiner",
+      "title": "RJSprod/SD-Neo-ModelSwitchRefiner",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-10"
+    },
+    {
+      "url": "https://github.com/nordstjernen-web/nordstjernen-sol-browser",
+      "title": "nordstjernen-web/nordstjernen-sol-browser",
+      "excerpt": "Nordstjernen Sol web browser. A open source web browser with dual GPL 3+ or NSL license, written from scratch in 2026.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-10"
+    },
+    {
+      "url": "https://github.com/johnpuri/Open_Source_RepoHub",
+      "title": "johnpuri/Open_Source_RepoHub",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-10"
+    },
+    {
       "url": "https://github.com/igame67-ports/wormsultimate",
       "title": "igame67-ports/wormsultimate",
       "excerpt": "Experimental Android port of Worms 4: Mayhem, with touchscreen controls and support for your own game data.",
@@ -6120,9 +6424,9 @@
     "summary": "Keine offenen Abo-Anfragen, Warteschlange leer. 90 Leads vom 08.–09.12. bearbeitet: 10 neue Spiele (Gears of War 2, Gears of War: Judgment, Skylanders Giants/Swap Force/Trap Team, Pokémon Legends: Z-A, Halo 4, Forza Motorsport 4, Strategy Defense 3) und 6 Spielwege bei bestehenden Spielen – Dual Screen: re2-recomp (Tracker), Wild Companion (BotW), Legends Z-A Companion, Skylanders-Portal über Core of Light; außerdem Emergence Native (Gears 1/3), Stars Deluxe (Ultra Sun). RE2-Fassungen korrigiert (PS1 Original 1998, N64 Port 1999, PC ergänzt), Forgotten-Sands-Projekt ins neue Sammel-Repo umgezogen; Projekte DualCheevos, Avalon, INTVDS, Peanuts-Native-Community-Guide aufgenommen. 73 Funde verworfen (fachfremd, System-Tools, Forks ohne Änderungen; P3-FES-Port wegen mitgelieferter PS2-Firmware, Pirates!-Port wegen Spieldaten-Mirror, Pocket-Mojave ohne Release). Offen gelassen: Worms Ultimate Mayhem, MHGU-Langschwert-Mod (unklar, welche Recomp), Otogi (README leer), Fun Tracks, PvZ-Xbox-360 (README widersprüchlich), PES6, San14-Companion (Prototyp), RIDE 1/F1 2014 (ohne APK), OpenSacred (Android geplant), Azahar3DToggle, WatermelonDS-Kopie. Bildprüfung: Bildhosts außer GitHub aus der Sitzung gesperrt, daher 9 README-Bilder bestätigt, 3 falsche RetroDS-Bilder entfernt. Dual-Screen-Suchlauf nicht fällig (07.12.)."
   },
   "watcher": {
-    "lastRun": "2026-12-09T19:02:34Z",
-    "newLeads": 53,
-    "newEvents": 22
+    "lastRun": "2026-12-10T20:57:20Z",
+    "newLeads": 38,
+    "newEvents": 36
   },
   "aiResearch": {
     "tomb-raider": "2026-11-08",

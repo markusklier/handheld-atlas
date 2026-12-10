@@ -504,6 +504,41 @@
           "source": "https://github.com/gbppimentel-dev/wild-companion",
           "credit": "Wild Companion",
           "check": "source-verified"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/gbppimentel-dev/wild-companion/HEAD/docs/images/zoom.png",
+          "caption": "The Home map after a real two finger pinch zoom",
+          "source": "https://github.com/gbppimentel-dev/wild-companion",
+          "credit": "Wild Companion (Home Atlas)",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/gbppimentel-dev/wild-companion/HEAD/docs/images/stamps.png",
+          "caption": "The original stamp palette opened from Home",
+          "source": "https://github.com/gbppimentel-dev/wild-companion",
+          "credit": "Wild Companion (Home Atlas)",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/gbppimentel-dev/wild-companion/HEAD/docs/images/layers.png",
+          "caption": "Map layer toggles for shrines, towers, settlements, markers, Koroks, horse and l",
+          "source": "https://github.com/gbppimentel-dev/wild-companion",
+          "credit": "Wild Companion (Home Atlas)",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/gbppimentel-dev/wild-companion/HEAD/docs/images/inventory.png",
+          "caption": "Populated BOTW inventory in the original companion UI",
+          "source": "https://github.com/gbppimentel-dev/wild-companion",
+          "credit": "Wild Companion (Home Atlas)",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/gbppimentel-dev/wild-companion/HEAD/docs/images/travel.png",
+          "caption": "Activated Great Plateau Tower inspection with Travel and Cancel",
+          "source": "https://github.com/gbppimentel-dev/wild-companion",
+          "credit": "Wild Companion (Home Atlas)",
+          "check": "readme"
         }
       ],
       "reports": [],

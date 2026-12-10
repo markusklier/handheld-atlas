@@ -3,7 +3,8 @@
   "title": "Skylanders: Giants",
   "franchise": "Skylanders",
   "platforms": [
-    "Xbox 360"
+    "Xbox 360",
+    "Wii"
   ],
   "genre": "Action-Adventure",
   "summary": "Skylanders: Giants läuft auf Android nativ als Rekompilierung der Xbox-360-Fassung, installiert über den Launcher Core of Light – das Portal-Menü liegt auf dem Thor auf dem zweiten Bildschirm.",
@@ -16,6 +17,25 @@
       "platforms": [
         "Xbox 360"
       ]
+    },
+    {
+      "id": "wii-2012",
+      "name": "Wii (2012)",
+      "type": "original",
+      "year": 2012,
+      "platforms": [
+        "Wii"
+      ],
+      "links": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q2502136"
+        }
+      ],
+      "cover": {
+        "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Skylanders_%20Giants%20%28USA%29.png",
+        "source": "https://github.com/libretro-thumbnails/Nintendo_-_Wii"
+      }
     }
   ],
   "routes": [
@@ -27,7 +47,22 @@
       "status": "experimental",
       "verification": "ai-unverified",
       "testedOn": [],
-      "screenshots": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/PixDel/GiantsRecomp-Android/HEAD/github/images/android/banner.png",
+          "caption": "Skylanders: Giants for Android",
+          "source": "https://github.com/PixDel/GiantsRecomp-Android",
+          "credit": "GiantsRecomp Android",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/PixDel/GiantsRecomp-Android/HEAD/github/images/android/get-col.png",
+          "caption": "Get Core of Light for Android",
+          "source": "https://github.com/PixDel/GiantsRecomp-Android",
+          "credit": "GiantsRecomp Android",
+          "check": "readme"
+        }
+      ],
       "reports": [],
       "performance": [],
       "checkedAt": "2026-12-10",
@@ -70,5 +105,12 @@
     }
   ],
   "mods": [],
-  "updatedAt": "2026-12-10"
+  "updatedAt": "2026-12-10",
+  "wikidata": "Q2502136",
+  "wikipedia": "https://en.wikipedia.org/wiki/Skylanders%3A_Giants",
+  "cover": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Wii/master/Named_Boxarts/Skylanders_%20Giants%20%28USA%29.png",
+    "source": "https://github.com/libretro-thumbnails/Nintendo_-_Wii"
+  },
+  "screenshots": []
 }

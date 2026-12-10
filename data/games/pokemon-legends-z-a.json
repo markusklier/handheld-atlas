@@ -15,6 +15,17 @@
       "year": 2025,
       "platforms": [
         "Nintendo Switch"
+      ],
+      "reports": [],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/0739d39b-9341-4185-b69f-42af8d06aae7"
+        },
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/fa6aaec1-9dd5-4d4c-a849-b4c949aff852"
+        }
       ]
     }
   ],
@@ -80,5 +91,12 @@
     }
   ],
   "mods": [],
-  "updatedAt": "2026-12-10"
+  "updatedAt": "2026-12-10",
+  "wikidata": "Q124672125",
+  "website": "https://legends.pokemon.com/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Legends%3A_Z-A",
+  "cover": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/2d/Pokemon_Legends_Z-A_Key_Art_Logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Legends%3A_Z-A"
+  }
 }

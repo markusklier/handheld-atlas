@@ -27,7 +27,22 @@
       "status": "experimental",
       "verification": "ai-unverified",
       "testedOn": [],
-      "screenshots": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/PixDel/TrapTeamRecomp-Android/HEAD/github/images/android/banner.png",
+          "caption": "Skylanders: Trap Team for Android",
+          "source": "https://github.com/PixDel/TrapTeamRecomp-Android",
+          "credit": "Trap TeamRecomp Android",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/PixDel/TrapTeamRecomp-Android/HEAD/github/images/android/get-col.png",
+          "caption": "Get Core of Light for Android",
+          "source": "https://github.com/PixDel/TrapTeamRecomp-Android",
+          "credit": "Trap TeamRecomp Android",
+          "check": "readme"
+        }
+      ],
       "reports": [],
       "performance": [],
       "checkedAt": "2026-12-10",
@@ -70,5 +85,11 @@
     }
   ],
   "mods": [],
-  "updatedAt": "2026-12-10"
+  "updatedAt": "2026-12-10",
+  "wikidata": "Q16743202",
+  "wikipedia": "https://en.wikipedia.org/wiki/Skylanders%3A_Trap_Team",
+  "cover": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/8f/Skylanders_Trap_Team_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/Skylanders%3A_Trap_Team"
+  }
 }

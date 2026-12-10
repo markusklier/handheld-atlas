@@ -142,6 +142,72 @@
         {
           "label": "GOG",
           "url": "https://www.gog.com/en/game/resident_evil_2"
+        },
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/6a1257e2-516d-4541-adb6-73c9db47062a"
+        }
+      ],
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/c9bddfbb-1c99-498f-a49e-7f30fd392503",
+          "device": "AYN Thor Max",
+          "emulator": "GameHub",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "Please note that this is referring to the original game, via GOG. Loaded via the provided RE2 Launcher. If you launch the game and get no audio after the initial intro, for some reason my audio was set to 0 in-game by de",
+          "votes": 4,
+          "date": "2026-03-02",
+          "settings": {
+            "Emulator Version": "v5.3.3 RC-2",
+            "Using GameHub Lite": "True",
+            "Native Rendering+": "Disabled",
+            "Game Resolution": "1280 x 720",
+            "Compatibility Layer": "proton10.0-arm64x-2",
+            "Translation Parameters": "Game Preset",
+            "DInput Library": "Prefer Native",
+            "GPU Driver": "Turnip_v26.0.0_R8",
+            "Surface Format": "RGBA8",
+            "Audio Driver": "Pulse"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/6f3804d8-80a3-445a-b1ef-0f92c9eadb20",
+          "device": "AYN Odin 2",
+          "emulator": "GameHub",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "- YOU NEED PRE-RTX UPDATE, OTHERWISE IT WILL NOT BOOT!!! 1.0 is RTX and is locked to DX12 only ayn performance mode doesn't really affect performance it works. i've played 1hr and didn't had any crashes with my settings ",
+          "votes": 2,
+          "date": "2026-05-09",
+          "settings": {
+            "Emulator Version": "5.3.5",
+            "Native Rendering+": "Force Enabled",
+            "Game Resolution": "1920 x 1080",
+            "Compatibility Layer": "proton10.0-arm64x-2",
+            "Translation Parameters": "Other/Custom",
+            "DInput Library": "Prefer Native",
+            "GPU Driver": "turnip_v26.1.0_R4",
+            "Surface Format": "BGRA8",
+            "Audio Driver": "Pulse",
+            "DXVK Version": "dxvk-2.3.1-async"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/f780677c-0f21-4f6d-8ba8-d45520074bad",
+          "device": "AYN Thor Base",
+          "emulator": "GameHub",
+          "rating": "Poor",
+          "ratingDe": "Schwach",
+          "rank": 4,
+          "summary": "Got ingame but only 2 FPS on low settings",
+          "votes": 1,
+          "date": "2025-10-29"
         }
       ]
     }
