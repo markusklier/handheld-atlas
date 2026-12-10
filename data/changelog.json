@@ -1,6 +1,142 @@
 {
   "entries": [
     {
+      "date": "2026-12-10",
+      "type": "removed",
+      "by": "agent",
+      "game": "a-link-to-the-past",
+      "text": "3 falsche RetroDS-Bilder (Spieleliste, Symphony of the Night, Super Mario World) vom Zelda-Spielweg entfernt; Einrichtungs-Bilder der CoD-Recomps (CoD4, Advanced Warfare, Black Ops III) geprüft und ans Ende sortiert",
+      "url": "https://github.com/iosue-iulianus/retro-ds"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "route-added",
+      "by": "agent",
+      "text": "Neuer Spielweg: Emergence Native – nativer Android-Port der Xbox-360-Fassung, auf dem AYN Thor entwickelt (KI-Fund)",
+      "url": "https://github.com/Oxide-Shift/EmergenceNative",
+      "game": "gears-of-war"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "route-added",
+      "by": "agent",
+      "text": "Neuer Spielweg: Emergence Native (inkl. RAAM’s Shadow) – nativer Android-Port, auf dem AYN Thor entwickelt (KI-Fund)",
+      "url": "https://github.com/Oxide-Shift/EmergenceNative",
+      "game": "gears-of-war-3"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "game-added",
+      "by": "agent",
+      "text": "Neues Spiel: Gears of War 2 mit Spielweg Emergence Native (KI-Fund)",
+      "url": "https://github.com/Oxide-Shift/EmergenceNative",
+      "game": "gears-of-war-2"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "game-added",
+      "by": "agent",
+      "text": "Neues Spiel: Gears of War: Judgment mit Spielweg Emergence Native (KI-Fund)",
+      "url": "https://github.com/Oxide-Shift/EmergenceNative",
+      "game": "gears-of-war-judgment"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "game-added",
+      "by": "agent",
+      "text": "Neues Spiel: Skylanders: Giants mit nativem Android-Port über Core of Light (Portal auf dem zweiten Bildschirm, KI-Fund)",
+      "url": "https://github.com/PixDel/GiantsRecomp-Android",
+      "game": "skylanders-giants"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "game-added",
+      "by": "agent",
+      "text": "Neues Spiel: Skylanders: Swap Force mit nativem Android-Port über Core of Light (Portal auf dem zweiten Bildschirm, KI-Fund)",
+      "url": "https://github.com/PixDel/SwapForceRecomp-Android",
+      "game": "skylanders-swap-force"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "game-added",
+      "by": "agent",
+      "text": "Neues Spiel: Skylanders: Trap Team mit nativem Android-Port über Core of Light (Portal auf dem zweiten Bildschirm, KI-Fund)",
+      "url": "https://github.com/PixDel/TrapTeamRecomp-Android",
+      "game": "skylanders-trap-team"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "route-updated",
+      "by": "agent",
+      "text": "Forgotten Sands Android Recomp: Projekt in das Sammel-Repository „ForgottenSands“ umgezogen, Links aktualisiert",
+      "url": "https://github.com/retrogameworld/ForgottenSands",
+      "game": "prince-of-persia-the-forgotten-sands"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "route-updated",
+      "by": "agent",
+      "text": "Fassungen korrigiert: PlayStation (1998) ist das Original, Nintendo 64 (1999) die Portierung",
+      "url": "https://en.wikipedia.org/wiki/Resident_Evil_2",
+      "game": "resident-evil-2"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "route-added",
+      "by": "agent",
+      "text": "Neuer Dual-Screen-Spielweg: re2-recomp – native Rekompilierung der PC-Fassung mit Live-Tracker auf dem unteren Bildschirm (KI-Fund)",
+      "url": "https://github.com/RetroWave64/re2-recomp",
+      "game": "resident-evil-2"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "game-added",
+      "by": "agent",
+      "text": "Neues Spiel: Pokémon Legends: Z-A mit Dual-Screen-Weg Peanuts Native + Legends Z-A Companion (KI-Fund)",
+      "url": "https://github.com/gbppimentel-dev/legends-za-companion",
+      "game": "pokemon-legends-z-a"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "route-added",
+      "by": "agent",
+      "text": "Neuer Dual-Screen-Spielweg: Peanuts Native + Wild Companion (Live-Karte „Home Atlas“ auf dem unteren Bildschirm, KI-Fund)",
+      "url": "https://github.com/gbppimentel-dev/wild-companion",
+      "game": "the-legend-of-zelda-breath-of-the-wild"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "route-added",
+      "by": "agent",
+      "text": "Neuer Spielweg: Pokémon Stars Deluxe – Ultra Sun in 16:9 mit HD-Menüs auf einem Bildschirm (KI-Fund)",
+      "url": "https://github.com/bigslayerrr/stars-deluxe",
+      "game": "pokemon-ultra-sun"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "game-added",
+      "by": "agent",
+      "text": "Neues Spiel: Halo 4 mit nativem Android-Port halo4recomp (KI-Fund)",
+      "url": "https://github.com/Jauidev/halo4recomp",
+      "game": "halo-4"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "game-added",
+      "by": "agent",
+      "text": "Neues Spiel: Forza Motorsport 4 mit nativem Android-Port (statische Rekompilierung, KI-Fund)",
+      "url": "https://github.com/davydovdaniil4406-prog/fm4-static-recomp-android",
+      "game": "forza-motorsport-4"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "game-added",
+      "by": "agent",
+      "text": "Neues Spiel: Strategy Defense 3 mit nativem Android-Nachbau aus dem Flash-Original (KI-Fund)",
+      "url": "https://github.com/Rifat-Rashid/Strategy-Defense-3-Android-Port",
+      "game": "strategy-defense-3"
+    },
+    {
       "date": "2026-12-09",
       "type": "route-updated",
       "game": "grand-theft-auto-liberty-city-stories",

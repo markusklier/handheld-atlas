@@ -1,0 +1,65 @@
+{
+  "id": "halo-4",
+  "title": "Halo 4",
+  "franchise": "Halo",
+  "platforms": [
+    "Xbox 360"
+  ],
+  "genre": "Ego-Shooter",
+  "summary": "Halo 4 gibt es als inoffiziellen nativen Android-Port der Xbox-360-Fassung per statischer Rekompilierung – ohne Emulator, mit Touch- und Controllersteuerung.",
+  "versions": [
+    {
+      "id": "xbox-360",
+      "name": "Xbox 360 (2012)",
+      "type": "original",
+      "year": 2012,
+      "platforms": [
+        "Xbox 360"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-10",
+      "id": "halo4recomp",
+      "name": "halo4recomp",
+      "release": "xbox-360",
+      "kind": "recomp",
+      "edition": "Xbox 360 (Disc)",
+      "runtime": "Statische Rekompilierung (PowerPC → C++/ARM64), Vulkan",
+      "projects": [
+        "halo4recomp"
+      ],
+      "features": [
+        "native-arm",
+        "controller",
+        "touch"
+      ],
+      "requires": [
+        "Eigenes Disc-Abbild (ISO) oder extrahierte Disc von Halo 4 (Xbox 360)",
+        "Android 10+ (arm64) mit Vulkan"
+      ],
+      "benefit": "Kein Emulator; eigener Launcher mit Qualitäts-/Leistungsmodus, FPS-Anzeige und Treiberwahl (auf Adreno Mesa Turnip, falls der Systemtreiber nicht reicht).",
+      "caveat": "Laut README 30 FPS (Spiellimit) auf einer Mali-G615-GPU; auf Adreno-Geräten wie dem Thor nicht belegt. Neue Objekte werden beim ersten Shader-Aufbau kurz dunkel gezeichnet.",
+      "effort": "experimental",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Jauidev/halo4recomp"
+        }
+      ]
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-10"
+}

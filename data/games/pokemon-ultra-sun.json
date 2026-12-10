@@ -47,8 +47,53 @@
       ]
     }
   ],
-  "routes": [],
-  "updatedAt": "2026-11-08",
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-10",
+      "id": "stars-deluxe",
+      "name": "Pokémon Stars Deluxe",
+      "release": "nintendo-3ds",
+      "kind": "emulator-mod",
+      "edition": "Nintendo 3DS (USA) mit Update 1.2",
+      "runtime": "Azahar-Fork mit Plugin (auf Basis von USUM One Screen)",
+      "projects": [
+        "stars-deluxe"
+      ],
+      "features": [
+        "widescreen",
+        "controller",
+        "touch"
+      ],
+      "requires": [
+        "Eigener entschlüsselter Dump von Pokémon Ultra Sun (USA) und dessen Update 1.2",
+        "Android 10+"
+      ],
+      "benefit": "Ultra Sun auf einem einzigen 16:9-Bildschirm mit neu gezeichneten HD-Menüs – der Touchscreen-Inhalt wird ins Bild integriert. Laut Autor auf dem AYN Thor gebaut und getestet.",
+      "caveat": "Inoffizielles Fan-Projekt; bewusst Ein-Bildschirm-Fassung. Nur die US-Fassung mit Update 1.2; verschlüsselte Dateien werden nicht unterstützt. Eigener Ordner nötig, damit Speicherstände nicht mit Azahar kollidieren.",
+      "effort": "guided",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/bigslayerrr/stars-deluxe"
+        },
+        {
+          "label": "Anleitung",
+          "url": "https://github.com/bigslayerrr/stars-deluxe/blob/HEAD/docs/PLAYING.md"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-10",
   "wikidata": "Q46049528",
   "genre": "role-playing video game"
 }

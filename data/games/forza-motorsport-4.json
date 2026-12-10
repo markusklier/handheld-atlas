@@ -1,0 +1,70 @@
+{
+  "id": "forza-motorsport-4",
+  "title": "Forza Motorsport 4",
+  "franchise": "Forza",
+  "platforms": [
+    "Xbox 360"
+  ],
+  "genre": "Rennspiel",
+  "summary": "Forza Motorsport 4 läuft als inoffizielle statische Rekompilierung der Xbox-360-Fassung nativ auf Android – mit eigenem Launcher und Grafikoptionen.",
+  "versions": [
+    {
+      "id": "xbox-360",
+      "name": "Xbox 360 (2011)",
+      "type": "original",
+      "year": 2011,
+      "platforms": [
+        "Xbox 360"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-10",
+      "id": "fm4-static-recomp-android",
+      "name": "FM4 Static Recomp (Android)",
+      "release": "xbox-360",
+      "kind": "recomp",
+      "edition": "Xbox 360, Disc 1 (Version 1.0)",
+      "runtime": "Statische Rekompilierung (ReXGlue), Vulkan",
+      "projects": [
+        "fm4-static-recomp-android"
+      ],
+      "features": [
+        "native-arm",
+        "controller",
+        "touch",
+        "high-fps"
+      ],
+      "requires": [
+        "Eigene extrahierte Disc 1 (1.0) von Forza Motorsport 4 mit default.xex und media/ (kein ISO)",
+        "Android 13+ (arm64) mit Vulkan"
+      ],
+      "benefit": "Kein Emulator; FPS-Limit 30/60/120, Auflösungsstufen, Seitenverhältnis, Speicherstand-Sicherung und Treiberwahl (Turnip für Adreno 7xx) direkt im Launcher.",
+      "caveat": "Laut README auf Snapdragon 8s Gen 4 (Adreno 825) getestet; auf dem Thor ungetestet. Disc-2-Inhalte gehören nicht dazu. Asynchrone Shader können HUD-Text verschlucken.",
+      "effort": "experimental",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/davydovdaniil4406-prog/fm4-static-recomp-android"
+        },
+        {
+          "label": "Ursprungsprojekt",
+          "url": "https://github.com/i2kiselev/fm4-static-recomp"
+        }
+      ]
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-10"
+}

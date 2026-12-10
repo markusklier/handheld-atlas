@@ -1,0 +1,74 @@
+{
+  "id": "skylanders-swap-force",
+  "title": "Skylanders: Swap Force",
+  "franchise": "Skylanders",
+  "platforms": [
+    "Xbox 360"
+  ],
+  "genre": "Action-Adventure",
+  "summary": "Skylanders: Swap Force läuft auf Android nativ als Rekompilierung der Xbox-360-Fassung, installiert über den Launcher Core of Light – das Portal-Menü liegt auf dem Thor auf dem zweiten Bildschirm.",
+  "versions": [
+    {
+      "id": "xbox-360",
+      "name": "Xbox 360 (2013)",
+      "type": "original",
+      "year": 2013,
+      "platforms": [
+        "Xbox 360"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-10",
+      "id": "swap-force-recomp-android",
+      "name": "Swap ForceRecomp über Core of Light",
+      "release": "xbox-360",
+      "kind": "recomp",
+      "edition": "Xbox 360 (Disc, NA-Fassung region-free)",
+      "runtime": "Statische Rekompilierung (tsapZ) → ARM64, Vulkan",
+      "projects": [
+        "swap-force-recomp-android",
+        "skylanders-core-of-light-android"
+      ],
+      "features": [
+        "native-arm",
+        "controller",
+        "touch",
+        "dual-screen"
+      ],
+      "dualScreenType": "integrated",
+      "dualScreen": "Virtuelles Portal-Menü (Figuren aufsetzen/tauschen) auf dem zweiten Bildschirm des Thor.",
+      "requires": [
+        "Eigene Xbox-360-Disc von Skylanders: Swap Force (ISO oder entpackter Ordner; geprüft wird die NA-Disc)",
+        "Android 10+ mit Snapdragon/Adreno-GPU",
+        "ca. 8 GB frei"
+      ],
+      "benefit": "Kein Emulator; laut README auf dem AYN Thor getestet, dort gut spielbar mit 30 FPS (mit höherem Limit je nach Szene mehr). Kein echtes USB-Portal nötig – Figuren über das virtuelle Portal.",
+      "caveat": "Inoffizieller Fan-Port eines Fan-Projekts; das Spielpaket lädt Core of Light selbst aus den GitHub-Releases des Ports. Ein echtes USB-Portal wird unter Android noch nicht unterstützt.",
+      "effort": "guided",
+      "links": [
+        {
+          "label": "GitHub (Spiel)",
+          "url": "https://github.com/PixDel/SwapForceRecomp-Android"
+        },
+        {
+          "label": "Core of Light für Android",
+          "url": "https://github.com/PixDel/SkylandersCoreOfLight-Android"
+        }
+      ]
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-10"
+}

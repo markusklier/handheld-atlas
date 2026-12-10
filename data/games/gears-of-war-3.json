@@ -64,9 +64,65 @@
           "url": "https://github.com/Jauidev/Gears3Recomp/releases"
         }
       ]
+    },
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/Oxide-Shift/EmergenceNative/HEAD/docs/screenshots/gears-3-ruins.jpg",
+          "caption": "Marcus und ein Squad-Kamerad vor sonnigen Ruinen",
+          "source": "https://github.com/Oxide-Shift/EmergenceNative",
+          "credit": "Emergence Native",
+          "check": "source-verified"
+        }
+      ],
+      "reports": [],
+      "performance": [
+        {
+          "device": "AYN Thor",
+          "result": "Crater: 29,6 FPS (Messung des Autors)",
+          "source": "https://github.com/Oxide-Shift/EmergenceNative",
+          "date": "2026-12-10"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "id": "emergence-native",
+      "name": "Emergence Native",
+      "release": "xbox-360",
+      "kind": "recomp",
+      "edition": "Xbox 360 (Disc + Title Update)",
+      "runtime": "Statische Rekompilierung (PowerPC → ARM64), Vulkan mit Turnip-Treiber",
+      "projects": [
+        "emergence-native"
+      ],
+      "features": [
+        "native-arm",
+        "controller"
+      ],
+      "requires": [
+        "Eigenes Disc-Abbild (.iso) oder Spielordner der Xbox-360-Fassung und Title Update TU6",
+        "Android 11+ (arm64) mit Snapdragon/Adreno-GPU, ca. 8 GB RAM, Controller",
+        "ca. 8 GB frei je Spiel"
+      ],
+      "benefit": "Kein Emulator: Eine App für alle vier Gears-Kampagnen, auf dem AYN Thor entwickelt; laut Autor typisch 27–30 FPS auf dem Thor (Spiellimit 30 FPS). Der untere Bildschirm zeigt die Spielauswahl und bleibt beim Spielen dunkel.",
+      "caveat": "Öffentliche Testfassung („Experimental build“). Laut README noch: spät ladende Texturen, seltene Grafikfehler an Locust-Stängeln. Bisher nur auf dem Thor getestet.",
+      "effort": "guided",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Oxide-Shift/EmergenceNative"
+        }
+      ],
+      "dualScreen": null
     }
   ],
-  "updatedAt": "2026-11-11",
+  "updatedAt": "2026-12-10",
   "wikidata": "Q1050833",
   "wikipedia": "https://en.wikipedia.org/wiki/Gears_of_War_3",
   "cover": {

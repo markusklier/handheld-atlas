@@ -4340,9 +4340,9 @@
       "id": "forgotten-sands-recomp-android",
       "name": "Forgotten Sands Android Recomp",
       "kind": "port",
-      "url": "https://github.com/retrogameworld/ForgottenSandsRecomp-Android",
-      "repo": "retrogameworld/ForgottenSandsRecomp-Android",
-      "description": "Inoffizieller nativer Android-Port von Prince of Persia: Die vergessene Zeit (Xbox 360) per statischer Recompilation mit Vulkan und SDL. Eigenes Xbox-360-Disc-Abbild nötig.",
+      "url": "https://github.com/retrogameworld/ForgottenSands",
+      "repo": "retrogameworld/ForgottenSands",
+      "description": "Inoffizieller nativer Android-Port von Prince of Persia: Die vergessene Zeit (Xbox 360) per statischer Recompilation mit Vulkan und SDL. Eigenes Xbox-360-Disc-Abbild nötig. Seit Dezember 2026 im Sammel-Repository ForgottenSands (PC-Port, Android-Port, PC-Fix, Odin-Winlator; Release-Tags android-v…).",
       "games": [
         "prince-of-persia-the-forgotten-sands"
       ],
@@ -4534,10 +4534,11 @@
       "repo": "igawa6/peanuts-native",
       "description": "Macht aus dem eigenen Dump eines Switch-Spiels eine native Android-App (ARM64-Code direkt, Grafik über Vulkan, Shader auf dem Gerät übersetzt); auf Dual-Screen-Handhelds wie dem AYN Thor läuft unten ein Live-Companion (Eden-Duo-Format). Laut README über 150 Spiele.",
       "games": [
-        "metroid-dread",
         "mario-kart-8-deluxe",
+        "metroid-dread",
         "persona-5-royal",
         "pokemon-legends-arceus",
+        "pokemon-legends-z-a",
         "the-legend-of-zelda-breath-of-the-wild"
       ],
       "checkedAt": "2026-12-09",
@@ -4862,6 +4863,208 @@
         "url": "https://github.com/camillerobin/gct2-recomp-android/releases/tag/v0.4",
         "date": "2026-12-03"
       }
+    },
+    {
+      "id": "emergence-native",
+      "name": "Emergence Native",
+      "kind": "port",
+      "url": "https://github.com/Oxide-Shift/EmergenceNative",
+      "repo": "Oxide-Shift/EmergenceNative",
+      "description": "Nativer Android-Launcher für die vier Xbox-360-Kampagnen von Gears of War (1, 2, 3 inkl. RAAM’s Shadow, Judgment) per statischer Rekompilierung nach ARM64, Vulkan mit mitgeliefertem Turnip-Treiber; auf dem AYN Thor entwickelt. Eigene Discs nötig.",
+      "games": [
+        "gears-of-war",
+        "gears-of-war-2",
+        "gears-of-war-3",
+        "gears-of-war-judgment"
+      ],
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "skylanders-core-of-light-android",
+      "name": "Core of Light für Android",
+      "kind": "launcher",
+      "url": "https://github.com/PixDel/SkylandersCoreOfLight-Android",
+      "repo": "PixDel/SkylandersCoreOfLight-Android",
+      "description": "Android-Fassung des Skylanders-Launchers Core of Light (tsapZ): installiert die nativ rekompilierten Xbox-360-Fassungen von Spyro’s Adventure, Giants, Swap Force und Trap Team aus den eigenen Discs; virtuelles Portal, Figurensammlung, Sicherungen; auf dem Thor Portal-Menü bzw. Seelenstein-Videos auf dem zweiten Bildschirm.",
+      "games": [
+        "skylanders-giants",
+        "skylanders-swap-force",
+        "skylanders-trap-team"
+      ],
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "giants-recomp-android",
+      "name": "GiantsRecomp Android",
+      "kind": "port",
+      "url": "https://github.com/PixDel/GiantsRecomp-Android",
+      "repo": "PixDel/GiantsRecomp-Android",
+      "description": "Android-Port (ARM64, Vulkan für Adreno, Touch) der nativen Rekompilierung von Skylanders: Giants (Xbox 360) von tsapZ; wird über Core of Light für Android installiert und gestartet.",
+      "games": [
+        "skylanders-giants"
+      ],
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "swap-force-recomp-android",
+      "name": "Swap ForceRecomp Android",
+      "kind": "port",
+      "url": "https://github.com/PixDel/SwapForceRecomp-Android",
+      "repo": "PixDel/SwapForceRecomp-Android",
+      "description": "Android-Port (ARM64, Vulkan für Adreno, Touch) der nativen Rekompilierung von Skylanders: Swap Force (Xbox 360) von tsapZ; wird über Core of Light für Android installiert und gestartet.",
+      "games": [
+        "skylanders-swap-force"
+      ],
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "trap-team-recomp-android",
+      "name": "Trap TeamRecomp Android",
+      "kind": "port",
+      "url": "https://github.com/PixDel/TrapTeamRecomp-Android",
+      "repo": "PixDel/TrapTeamRecomp-Android",
+      "description": "Android-Port (ARM64, Vulkan für Adreno, Touch) der nativen Rekompilierung von Skylanders: Trap Team (Xbox 360) von tsapZ; wird über Core of Light für Android installiert und gestartet.",
+      "games": [
+        "skylanders-trap-team"
+      ],
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "re2-recomp",
+      "name": "re2-recomp",
+      "kind": "port",
+      "url": "https://github.com/RetroWave64/re2-recomp",
+      "repo": "RetroWave64/re2-recomp",
+      "description": "Statische Rekompilierung der PC-Fassung von Resident Evil 2 (GOG) als Android-App für den AYN Thor, mit Tracker (Karte/Status) auf dem unteren Bildschirm. Schwesterprojekt von re3-recomp; baut LeonU.exe und ClaireU.exe auf dem Gerät aus den eigenen Spieldateien.",
+      "games": [
+        "resident-evil-2"
+      ],
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "re-recomp-collection",
+      "name": "re-recomp-collection",
+      "kind": "launcher",
+      "url": "https://github.com/RetroWave64/re-recomp-collection",
+      "repo": "RetroWave64/re-recomp-collection",
+      "description": "Eine Android-App für den AYN Thor, die re2-recomp und re3-recomp (Resident Evil 2 und 3) mit gemeinsamer Spieleliste bündelt; nur Launcher und Paketierung, selbst zu bauen.",
+      "games": [
+        "resident-evil-2",
+        "resident-evil-3-nemesis"
+      ],
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "legends-za-companion",
+      "name": "Legends Z-A Companion",
+      "kind": "companion",
+      "url": "https://github.com/gbppimentel-dev/legends-za-companion",
+      "repo": "gbppimentel-dev/legends-za-companion",
+      "description": "Live-Companion für Pokémon Legends: Z-A auf dem unteren Bildschirm des AYN Thor (Team, Pokédex, Boxen, Karte, Beutel, Missionen); .dsmod.zip-Paket für Peanuts Native.",
+      "games": [
+        "pokemon-legends-z-a"
+      ],
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "wild-companion",
+      "name": "Wild Companion (Home Atlas)",
+      "kind": "companion",
+      "url": "https://github.com/gbppimentel-dev/wild-companion",
+      "repo": "gbppimentel-dev/wild-companion",
+      "description": "Inoffizieller Second-Screen-Companion für Breath of the Wild in Peanuts Native auf dem AYN Thor: Live-Karte mit Ebenen, Pins und Stempeln, Ausrüstung, Runen, Quests, abgesicherte Schnellreise; .dsmod.zip-Paket.",
+      "games": [
+        "the-legend-of-zelda-breath-of-the-wild"
+      ],
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "stars-deluxe",
+      "name": "Pokémon Stars Deluxe",
+      "kind": "emulator-fork",
+      "url": "https://github.com/bigslayerrr/stars-deluxe",
+      "repo": "bigslayerrr/stars-deluxe",
+      "description": "Angepasstes Azahar mit Plugin: Pokémon Ultra Sun auf einem 16:9-Bildschirm mit HD-Menüs, als eigene Android-App (auch Mac, Windows-Community-Build); auf dem AYN Thor gebaut.",
+      "games": [
+        "pokemon-ultra-sun"
+      ],
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "halo4recomp",
+      "name": "halo4recomp",
+      "kind": "port",
+      "url": "https://github.com/Jauidev/halo4recomp",
+      "repo": "Jauidev/halo4recomp",
+      "description": "Inoffizieller Port von Halo 4 (Xbox 360) nach Android per statischer Rekompilierung (PowerPC → C++/ARM64) mit nativem Vulkan-Renderer; Nachfolger von halo3recomp. Eigene Disc nötig.",
+      "games": [
+        "halo-4"
+      ],
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "fm4-static-recomp-android",
+      "name": "Forza Motorsport 4 Static Recomp (Android)",
+      "kind": "port",
+      "url": "https://github.com/davydovdaniil4406-prog/fm4-static-recomp-android",
+      "repo": "davydovdaniil4406-prog/fm4-static-recomp-android",
+      "description": "Android-Port (arm64, Vulkan) der statischen Rekompilierung von Forza Motorsport 4 (i2kiselev/fm4-static-recomp) mit eingebautem Launcher, Grafik-/FPS-Optionen, Treiberverwaltung und Touch-Steuerung.",
+      "games": [
+        "forza-motorsport-4"
+      ],
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "strategy-defense-3-android",
+      "name": "Strategy Defense 3 – Native Android Port",
+      "kind": "port",
+      "url": "https://github.com/Rifat-Rashid/Strategy-Defense-3-Android-Port",
+      "repo": "Rifat-Rashid/Strategy-Defense-3-Android-Port",
+      "description": "Flash-Spiel von 2007 aus dem dekompilierten ActionScript als native Android-App neu gebaut (Java, libGDX, OpenGL ES) – ohne Emulator, WebView oder Ruffle. Eigene SWF-Datei nötig.",
+      "games": [
+        "strategy-defense-3"
+      ],
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "dualcheevos",
+      "name": "DualCheevos",
+      "kind": "companion",
+      "url": "https://github.com/zhelon/DualCheevos",
+      "repo": "zhelon/DualCheevos",
+      "description": "Open-Source-Companion für Dual-Screen-Handhelds wie den AYN Thor: zeigt auf dem zweiten Bildschirm die RetroAchievements des gerade gespielten Spiels (offene, frisch freigeschaltete, Fortschritt) – erkennt das Spiel über Rich Presence, funktioniert mit jedem Emulator mit RA-Anmeldung.",
+      "games": [],
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "avalon-launcher",
+      "name": "Avalon",
+      "kind": "launcher",
+      "url": "https://github.com/adrigm/avalon-releases",
+      "repo": "adrigm/avalon-releases",
+      "description": "Frontend (Launcher) für Android-Handhelds ab Android 13, für den Dual-Screen-AYN-Thor gemacht, auch für Ein-Bildschirm-Geräte; Code nicht öffentlich, aktualisiert sich selbst (stabiler und Beta-Kanal).",
+      "games": [],
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "intvds",
+      "name": "INTVDS",
+      "kind": "emulator",
+      "url": "https://github.com/revmojo/INTVDS",
+      "repo": "revmojo/INTVDS",
+      "description": "Dual-Screen-Intellivision-Emulator (FreeIntv-Kern) für den AYN Thor: Spiel oben, 12-Tasten-Keypad auf dem unteren Bildschirm. Eigene BIOS-Dateien (exec.bin, grom.bin) und Spiele nötig; derzeit aus dem Quellcode zu bauen.",
+      "games": [],
+      "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "peanuts-native-community-guide",
+      "name": "Peanuts Native Community Guide",
+      "kind": "directory",
+      "url": "https://github.com/immvp2020-source/peanuts-native-community-guide",
+      "repo": "immvp2020-source/peanuts-native-community-guide",
+      "description": "Unabhängige Community-Übersicht zu Peanuts Native (peanutsnative.org): durchsuchbare Liste von über 150 Spielen mit Title-IDs, Hinweise zu GPU-Treibern (Turnip/PanVK) und Changelog-Index.",
+      "games": [],
+      "checkedAt": "2026-12-10"
     }
   ]
 }

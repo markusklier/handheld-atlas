@@ -488,9 +488,68 @@
       "benefit": "Kein Switch-Emulator: Das Spiel wird einmalig auf dem Gerät umgebaut (laut README auf dem Thor meist 5–40 Minuten) und startet dann als eigene App, der Companion automatisch auf dem unteren Bildschirm.",
       "caveat": "Projekt in Entwicklung; laut README auf dem AYN Thor entwickelt und getestet. Unterstützte Spielversion steht in der Spieleliste des README – andere Updates werden ggf. nicht gebaut. Keine unabhängigen Leistungswerte.",
       "effort": "advanced"
+    },
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/gbppimentel-dev/wild-companion/HEAD/docs/images/home.png",
+          "caption": "Home Atlas auf dem unteren Bildschirm: Live-Karte mit Runen und Zielen",
+          "source": "https://github.com/gbppimentel-dev/wild-companion",
+          "credit": "Wild Companion",
+          "check": "source-verified"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-10",
+      "id": "peanuts-native-wild-companion",
+      "name": "Peanuts Native + Wild Companion",
+      "release": "nintendo-switch",
+      "kind": "recomp",
+      "edition": "Switch, Spielversion 1.6.0",
+      "runtime": "Peanuts Native 0.1.8 (nativer ARM64-Code, NVN → Vulkan)",
+      "projects": [
+        "peanuts-native",
+        "wild-companion"
+      ],
+      "features": [
+        "dual-screen",
+        "live-map",
+        "touch-inventory",
+        "native-arm",
+        "controller"
+      ],
+      "dualScreenType": "integrated",
+      "dualScreen": "„Home Atlas“: Live-Karte mit Links Position (Zoomen, Verschieben, Ebenen für Schreine, Türme, Krogs), Pins und Stempel, Ausrüstung und Runen, Quests, Fortschritt, abgesicherte Schnellreise.",
+      "requires": [
+        "Eigener Dump von Breath of the Wild, Version 1.6.0",
+        "Eigene prod.keys und eigener Firmware-Dump",
+        "Peanuts Native auf Android 13+ (Snapdragon)",
+        "Companion-Paket (.dsmod.zip) aus den Releases, in Peanuts Native installiert"
+      ],
+      "benefit": "Umfangreicherer Companion als die Standard-Seiten: eine echte, touchbare Karte auf dem unteren Bildschirm. Laut README auf dem AYN Thor getestet (Peanuts Native 0.1.8).",
+      "caveat": "Vorabversion (0.4.0-peanuts.1); laut README mit Tutorial-Spielstand geprüft. Schnellreise greift ins Spiel ein – vorher Spielstand sichern.",
+      "effort": "advanced",
+      "links": [
+        {
+          "label": "Companion (GitHub)",
+          "url": "https://github.com/gbppimentel-dev/wild-companion"
+        },
+        {
+          "label": "Peanuts Native",
+          "url": "https://github.com/igawa6/peanuts-native"
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-10",
   "cover": {
     "url": "https://upload.wikimedia.org/wikipedia/en/c/c6/The_Legend_of_Zelda_Breath_of_the_Wild.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "source": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Breath_of_the_Wild"

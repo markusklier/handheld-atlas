@@ -1,0 +1,84 @@
+{
+  "id": "pokemon-legends-z-a",
+  "title": "Pokémon Legends: Z-A",
+  "franchise": "Pokémon",
+  "platforms": [
+    "Nintendo Switch"
+  ],
+  "genre": "Action-Rollenspiel",
+  "summary": "Pokémon Legends: Z-A läuft über Peanuts Native als native Android-App aus dem eigenen Dump; ein Companion zeigt Team, Pokédex, Karte und Missionen live auf dem unteren Bildschirm des Thor.",
+  "versions": [
+    {
+      "id": "nintendo-switch",
+      "name": "Nintendo Switch (2025)",
+      "type": "original",
+      "year": 2025,
+      "platforms": [
+        "Nintendo Switch"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/gbppimentel-dev/legends-za-companion/HEAD/docs/images/missions-device.png",
+          "caption": "Companion auf dem unteren Bildschirm: acht Reiter, aktuelles Missionsziel hervorgehoben",
+          "source": "https://github.com/gbppimentel-dev/legends-za-companion",
+          "credit": "Legends Z-A Companion",
+          "check": "source-verified"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-10",
+      "id": "peanuts-native-za-companion",
+      "name": "Peanuts Native + Legends Z-A Companion",
+      "release": "nintendo-switch",
+      "kind": "recomp",
+      "edition": "Nintendo Switch, Spielversion 2.0.2",
+      "runtime": "Peanuts Native 0.1.10 (nativer ARM64-Code, NVN → Vulkan)",
+      "projects": [
+        "peanuts-native",
+        "legends-za-companion"
+      ],
+      "features": [
+        "dual-screen",
+        "live-map",
+        "touch-inventory",
+        "native-arm",
+        "controller"
+      ],
+      "dualScreenType": "integrated",
+      "dualScreen": "Team mit Attacken, lebender Pokédex aus Team und Boxen, Boxen, Beutel, Karte mit Live-Position, aktuelles Missionsziel hervorgehoben, Notizbuch – per Touch bedienbar.",
+      "requires": [
+        "Eigener Dump von Pokémon Legends: Z-A mit Update 2.0.2",
+        "Eigene prod.keys und eigener Firmware-Dump",
+        "Peanuts Native 0.1.10 auf Android 13+ (Snapdragon)",
+        "Companion-Paket (.dsmod.zip) aus den Releases, in Peanuts Native installiert"
+      ],
+      "benefit": "Kein Switch-Emulator; der Companion ersetzt Menüwechsel für Team, Boxen und Karte. Laut README auf einem AYN Thor geprüft.",
+      "caveat": "Vorabversion (1.1.4-nav.5); laut README nur mit einem Thor und einem frühen Spielstand validiert. Der Companion ist nicht nur lesend (einige Aktionen greifen ins Spiel ein) – vorher Spielstand sichern.",
+      "effort": "advanced",
+      "links": [
+        {
+          "label": "Companion (GitHub)",
+          "url": "https://github.com/gbppimentel-dev/legends-za-companion"
+        },
+        {
+          "label": "Peanuts Native",
+          "url": "https://github.com/igawa6/peanuts-native"
+        }
+      ]
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-10"
+}

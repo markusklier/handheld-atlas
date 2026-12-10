@@ -4,7 +4,8 @@
   "franchise": "Resident Evil",
   "platforms": [
     "Nintendo 64",
-    "PlayStation"
+    "PlayStation",
+    "PC"
   ],
   "cover": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Resident%20Evil%202%20%28USA%29.png",
@@ -25,8 +26,8 @@
   "versions": [
     {
       "id": "nintendo-64",
-      "name": "Nintendo 64",
-      "type": "original",
+      "name": "Nintendo 64 (1999)",
+      "type": "port",
       "platforms": [
         "Nintendo 64"
       ],
@@ -45,12 +46,13 @@
           "caption": "Titelbild",
           "source": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64"
         }
-      ]
+      ],
+      "year": 1999
     },
     {
       "id": "playstation",
-      "name": "PlayStation",
-      "type": "release",
+      "name": "PlayStation (1998)",
+      "type": "original",
       "platforms": [
         "PlayStation"
       ],
@@ -125,11 +127,74 @@
           "caption": "Titelbild",
           "source": "https://github.com/libretro-thumbnails/Sony_-_PlayStation"
         }
+      ],
+      "year": 1998
+    },
+    {
+      "id": "pc",
+      "name": "PC",
+      "type": "port",
+      "platforms": [
+        "PC"
+      ],
+      "note": "Windows-Fassung, heute bei GOG erhältlich; Grundlage von re2-recomp.",
+      "links": [
+        {
+          "label": "GOG",
+          "url": "https://www.gog.com/en/game/resident_evil_2"
+        }
       ]
     }
   ],
-  "routes": [],
-  "updatedAt": "2026-11-08",
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-10",
+      "id": "re2-recomp",
+      "name": "re2-recomp",
+      "release": "pc",
+      "kind": "recomp",
+      "edition": "PC (GOG)",
+      "runtime": "pcrecomp (statisch rekompiliert, nativer ARM64-Code)",
+      "projects": [
+        "re2-recomp"
+      ],
+      "features": [
+        "dual-screen",
+        "live-map",
+        "native-arm"
+      ],
+      "dualScreenType": "integrated",
+      "dualScreen": "Tracker auf dem unteren Bildschirm: Stockwerkskarte live aus dem Spiel mit Position als Pfeil, alternativ Statusseite mit Zustand und Waffe/Munition; Karte per Touch verschiebbar und zoombar.",
+      "requires": [
+        "Eigene GOG-Fassung von Resident Evil 2 (Ordner mit LeonU.exe und ClaireU.exe)",
+        "Android 11+ (arm64)"
+      ],
+      "benefit": "Kein Emulator: Die App rekompiliert die eigenen EXE-Dateien einmalig auf dem Gerät (laut README einige Minuten je EXE auf dem Thor). Zwischensequenzen, Speichern an der Schreibmaschine und Bildoptionen (gestreckt, 4:3, Zoom) laut README vorhanden.",
+      "caveat": "Laut README „Status: early“ – Stand in docs/feasibility.md. Nur die GOG-Fassung. Mit re-recomp-collection lassen sich RE2 und RE3 in einer App bündeln (selbst bauen).",
+      "effort": "guided",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/RetroWave64/re2-recomp"
+        },
+        {
+          "label": "re-recomp-collection",
+          "url": "https://github.com/RetroWave64/re-recomp-collection"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-10",
   "wikidata": "Q733992",
   "wikipedia": "https://en.wikipedia.org/wiki/Resident_Evil_2",
   "genre": "survival horror"

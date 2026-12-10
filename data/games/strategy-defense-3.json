@@ -1,0 +1,73 @@
+{
+  "id": "strategy-defense-3",
+  "title": "Strategy Defense 3",
+  "franchise": "Strategy Defense",
+  "platforms": [
+    "PC"
+  ],
+  "genre": "Tower Defense",
+  "summary": "Das Flash-Tower-Defense-Spiel von 2007 wurde aus seinem Bytecode als native Android-App nachgebaut – breitbildtauglich und für Touch angepasst.",
+  "versions": [
+    {
+      "id": "pc",
+      "name": "Flash/Browser (2007)",
+      "type": "original",
+      "year": 2007,
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "status": "active",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/Rifat-Rashid/Strategy-Defense-3-Android-Port/HEAD/docs/images/battle.jpg",
+          "caption": "Gefecht im Breitbild-Nachbau",
+          "source": "https://github.com/Rifat-Rashid/Strategy-Defense-3-Android-Port",
+          "credit": "Strategy Defense 3 Android Port",
+          "check": "source-verified"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-10",
+      "id": "strategy-defense-3-android",
+      "name": "Strategy Defense 3 – Native Android Port",
+      "release": "pc",
+      "kind": "source-port",
+      "edition": "Flash (SWF)",
+      "runtime": "Java + libGDX (OpenGL ES), Nachbau aus dekompiliertem ActionScript",
+      "projects": [
+        "strategy-defense-3-android"
+      ],
+      "features": [
+        "native-arm",
+        "widescreen",
+        "touch"
+      ],
+      "requires": [
+        "Eigene SWF-Datei des Spiels",
+        "Android 7.0+"
+      ],
+      "benefit": "Kein Flash-Emulator: Szenen auf 20:9 verbreitert, Bedienelemente für Touch vergrößert, Einstellungen im Pausemenü; offline ohne Berechtigungen.",
+      "caveat": "Beta; Controller-Unterstützung laut README nicht erwähnt.",
+      "effort": "easy",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Rifat-Rashid/Strategy-Defense-3-Android-Port"
+        }
+      ]
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-10"
+}

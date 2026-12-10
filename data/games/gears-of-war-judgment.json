@@ -1,0 +1,80 @@
+{
+  "id": "gears-of-war-judgment",
+  "title": "Gears of War: Judgment",
+  "franchise": "Gears of War",
+  "platforms": [
+    "Xbox 360"
+  ],
+  "genre": "Third-Person-Shooter",
+  "summary": "Gears of War: Judgment läuft über Emergence Native als inoffizieller nativer Android-Port der Xbox-360-Fassung – ohne Emulator, auf dem AYN Thor entwickelt.",
+  "versions": [
+    {
+      "id": "xbox-360",
+      "name": "Xbox 360 (2013)",
+      "type": "original",
+      "year": 2013,
+      "platforms": [
+        "Xbox 360"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/Oxide-Shift/EmergenceNative/HEAD/docs/screenshots/judgment-gates.jpg",
+          "caption": "Kilo-Squad-Soldat vor einem Eisentor im Abendlicht",
+          "source": "https://github.com/Oxide-Shift/EmergenceNative",
+          "credit": "Emergence Native",
+          "check": "source-verified"
+        }
+      ],
+      "reports": [],
+      "performance": [
+        {
+          "device": "AYN Thor",
+          "result": "Plaza: 25,6 FPS (Messung des Autors)",
+          "source": "https://github.com/Oxide-Shift/EmergenceNative",
+          "date": "2026-12-10"
+        }
+      ],
+      "checkedAt": "2026-12-10",
+      "id": "emergence-native",
+      "name": "Emergence Native",
+      "release": "xbox-360",
+      "kind": "recomp",
+      "edition": "Xbox 360 (Disc + Title Update)",
+      "runtime": "Statische Rekompilierung (PowerPC → ARM64), Vulkan mit Turnip-Treiber",
+      "projects": [
+        "emergence-native"
+      ],
+      "features": [
+        "native-arm",
+        "controller"
+      ],
+      "requires": [
+        "Eigenes Disc-Abbild (.iso) oder Spielordner der Xbox-360-Fassung und Title Update TU4",
+        "Android 11+ (arm64) mit Snapdragon/Adreno-GPU, ca. 8 GB RAM, Controller",
+        "ca. 8 GB frei je Spiel"
+      ],
+      "benefit": "Kein Emulator: Eine App für alle vier Gears-Kampagnen, auf dem AYN Thor entwickelt; laut Autor typisch 25–30 FPS auf dem Thor (Spiellimit 30 FPS). Der untere Bildschirm zeigt die Spielauswahl und bleibt beim Spielen dunkel.",
+      "caveat": "Öffentliche Testfassung („Experimental build“). Laut README noch: schwarze Flächen in Akt III, Pop-in nach manchen Kameraschnitten. Bisher nur auf dem Thor getestet.",
+      "effort": "guided",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Oxide-Shift/EmergenceNative"
+        }
+      ]
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-10"
+}

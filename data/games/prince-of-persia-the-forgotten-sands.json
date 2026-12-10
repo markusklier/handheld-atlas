@@ -56,7 +56,11 @@
       "links": [
         {
           "label": "GitHub",
-          "url": "https://github.com/retrogameworld/ForgottenSandsRecomp-Android"
+          "url": "https://github.com/retrogameworld/ForgottenSands"
+        },
+        {
+          "label": "Android-Port (Doku)",
+          "url": "https://github.com/retrogameworld/ForgottenSands/tree/HEAD/android-port"
         }
       ],
       "reports": [],
@@ -68,7 +72,7 @@
           "date": "2026-11-30"
         }
       ],
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-10",
       "id": "forgotten-sands-recomp-android",
       "name": "Forgotten Sands Android Recomp",
       "release": "xbox-360",
@@ -92,7 +96,7 @@
       "effort": "advanced"
     }
   ],
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-10",
   "wikidata": "Q917588",
   "wikipedia": "https://en.wikipedia.org/wiki/Prince_of_Persia%3A_The_Forgotten_Sands",
   "cover": {
