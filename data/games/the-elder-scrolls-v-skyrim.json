@@ -155,6 +155,30 @@
       "year": 2011,
       "traits": [
         "controller"
+      ],
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/15af7dad-fa88-4348-bb15-9c3dd7f6e2bd",
+          "device": "Retroid Pocket 6",
+          "emulator": "Xenia",
+          "rating": "Ingame",
+          "ratingDe": "Mit Fehlern",
+          "rank": 5,
+          "summary": "XENDROID+ (not regular Xendroid) Retroid Pocket 6 (SD8 Gen2 Adreno 740 12gb) Graphics Driver: T30 Toasted Resolution: Native 1280x720 Significant graphical glitches. Glowing/bulging eyes with missing eyelids on NPCs. Dis",
+          "votes": 0,
+          "date": "2026-12-06",
+          "settings": {
+            "Emulator Version": "0.5.0",
+            "Average FPS": "25-30 FPS"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/b47dd4f5-6d54-40d0-b58c-3b88502eb751"
+        }
       ]
     },
     {
