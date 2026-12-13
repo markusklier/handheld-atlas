@@ -1,6 +1,344 @@
 {
   "entries": [
     {
+      "date": "2026-12-13",
+      "type": "route-updated",
+      "game": "metal-gear-rising-revengeance",
+      "text": "4 Community-Berichte von EmuReady für Metal Gear Rising: Revengeance (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "route-updated",
+      "game": "gears-of-war",
+      "text": "1 Community-Berichte von EmuReady für Gears of War (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "route-updated",
+      "game": "bayonetta-3",
+      "text": "4 Community-Berichte von EmuReady für Bayonetta 3 (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "route-updated",
+      "game": "xenogears",
+      "text": "1 Community-Berichte von EmuReady für Xenogears (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "route-updated",
+      "game": "tomba-2-the-evil-swine-return",
+      "text": "1 Community-Berichte von EmuReady für Tomba! 2: The Evil Swine Return (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "route-updated",
+      "game": "tomb-raider",
+      "text": "2 Community-Berichte von EmuReady für Tomb Raider (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "route-updated",
+      "game": "tomb-raider-iii-adventures-of-lara-croft",
+      "text": "1 Community-Berichte von EmuReady für Tomb Raider III: Adventures of Lara Croft (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "route-updated",
+      "game": "the-legend-of-zelda-twilight-princess",
+      "text": "1 Community-Berichte von EmuReady für The Legend of Zelda: Twilight Princess (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "route-updated",
+      "game": "new-super-mario-bros-u",
+      "text": "1 Community-Berichte von EmuReady für New Super Mario Bros. U (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "release",
+      "text": "Forza Motorsport 4 Static Recomp (Android) v0.5-android veröffentlicht.",
+      "project": "fm4-static-recomp-android",
+      "games": [
+        "forza-motorsport-4"
+      ],
+      "url": "https://github.com/davydovdaniil4406-prog/fm4-static-recomp-android/releases/tag/v0.5-android"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "release",
+      "text": "Trap TeamRecomp Android v0.2.4 (Vorabversion) veröffentlicht.",
+      "project": "trap-team-recomp-android",
+      "games": [
+        "skylanders-trap-team"
+      ],
+      "url": "https://github.com/PixDel/TrapTeamRecomp-Android/releases/tag/v0.2.4"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "release",
+      "text": "Swap ForceRecomp Android v0.2.4 (Vorabversion) veröffentlicht.",
+      "project": "swap-force-recomp-android",
+      "games": [
+        "skylanders-swap-force"
+      ],
+      "url": "https://github.com/PixDel/SwapForceRecomp-Android/releases/tag/v0.2.4"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "release",
+      "text": "GiantsRecomp Android v0.2.4 (Vorabversion) veröffentlicht.",
+      "project": "giants-recomp-android",
+      "games": [
+        "skylanders-giants"
+      ],
+      "url": "https://github.com/PixDel/GiantsRecomp-Android/releases/tag/v0.2.4"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "release",
+      "text": "Core of Light für Android v0.2.8 (Vorabversion) veröffentlicht.",
+      "project": "skylanders-core-of-light-android",
+      "games": [
+        "skylanders-giants",
+        "skylanders-swap-force",
+        "skylanders-trap-team"
+      ],
+      "url": "https://github.com/PixDel/SkylandersCoreOfLight-Android/releases/tag/v0.2.8"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "release",
+      "text": "Foldcade v0.1.30 veröffentlicht.",
+      "project": "foldcade",
+      "url": "https://github.com/predmore/foldcade/releases/tag/v0.1.30"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "release",
+      "text": "msr2ds v2.5.8 veröffentlicht.",
+      "project": "msr2ds",
+      "games": [
+        "metroid-samus-returns"
+      ],
+      "url": "https://github.com/gminustwo/msr2ds/releases/tag/v2.5.8"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "release",
+      "text": "Brawl Recompiled for Android builder-v0.5.10-raw-test.1 (Vorabversion) veröffentlicht.",
+      "project": "brawl-recompiled-android",
+      "games": [
+        "super-smash-bros-brawl"
+      ],
+      "url": "https://github.com/RenaeTheRaven/BrawlRecompiled-Android/releases/tag/builder-v0.5.10-raw-test.1"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "release",
+      "text": "WalkThor v3.6.0 veröffentlicht.",
+      "project": "walkthor",
+      "url": "https://github.com/nerf-herder-29/WalkThor/releases/tag/v3.6.0"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "release",
+      "text": "LittleRecomp v0.6.0-beta (Vorabversion) veröffentlicht.",
+      "project": "littlerecomp",
+      "games": [
+        "scarface-the-world-is-yours"
+      ],
+      "url": "https://github.com/erickgxbriel/littlerecomp/releases/tag/v0.6.0-beta"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "release",
+      "text": "mafia2-re v0.2.0 veröffentlicht.",
+      "project": "mafia2-re",
+      "games": [
+        "mafia-ii"
+      ],
+      "url": "https://github.com/VinTeRuS/mafia2-re/releases/tag/v0.2.0"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "release",
+      "text": "Schoolbag v0.5.1-test.90 (Vorabversion) veröffentlicht.",
+      "project": "schoolbag",
+      "games": [
+        "the-binding-of-isaac-rebirth"
+      ],
+      "url": "https://github.com/seandettmann/schoolbag/releases/tag/v0.5.1-test.90"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "release",
+      "text": "WhiteRecomp v0.0.39 veröffentlicht.",
+      "project": "whiterecomp",
+      "games": [
+        "final-fantasy-xiii"
+      ],
+      "url": "https://github.com/ps4star/WhiteRecomp/releases/tag/v0.0.39"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "release",
+      "text": "Underground 2 for Android v1.2.0 veröffentlicht.",
+      "project": "underground-2-android",
+      "games": [
+        "need-for-speed-underground-2"
+      ],
+      "url": "https://github.com/PotatoRecomp/Underground-2-Android/releases/tag/v1.2.0"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "release",
+      "text": "BioShock 1 Native ReComp v0.0.8.3.2-experimental veröffentlicht.",
+      "project": "bioshock1-native-recomp",
+      "games": [
+        "bioshock"
+      ],
+      "url": "https://github.com/EddyGameDev/bioshock1-native-recomp/releases/tag/v0.0.8.3.2-experimental"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "release",
+      "text": "Dark Souls II: SotFS Android (Recomp) v0.6.3 veröffentlicht.",
+      "project": "ds2-sotfs-recomp",
+      "games": [
+        "dark-souls-ii"
+      ],
+      "url": "https://github.com/Lazaer-YZY/ds2-sotfs-recomp/releases/tag/v0.6.3"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "release",
+      "text": "ss-delta v0.8.2 veröffentlicht.",
+      "project": "ss-delta",
+      "games": [
+        "soul-sacrifice-delta"
+      ],
+      "url": "https://github.com/vita-recomps/ss-delta/releases/tag/v0.8.2"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "release",
+      "text": "OpenMW Android (Andiweli) 0.51.0-23 veröffentlicht.",
+      "project": "openmw-android-andiweli",
+      "games": [
+        "morrowind"
+      ],
+      "url": "https://github.com/Andiweli/OpenMW-Android/releases/tag/0.51.0-23"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "release",
+      "text": "Obtainium Recomp Pack pack-2026.12.13-1744 veröffentlicht.",
+      "project": "obtainium-recomp-pack",
+      "url": "https://github.com/kyure001/obtainium_recomp_pack/releases/tag/pack-2026.12.13-1744"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "release",
+      "text": "ME1Recomp profile-me1-12 veröffentlicht.",
+      "project": "me1recomp",
+      "games": [
+        "mass-effect"
+      ],
+      "url": "https://github.com/udarmolota/ME1Recomp/releases/tag/profile-me1-12"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "release",
+      "text": "MHGU for Android (gu-native) v1.2 veröffentlicht.",
+      "project": "gu-native",
+      "games": [
+        "monster-hunter-generations"
+      ],
+      "url": "https://github.com/khorne-hub/gu-native/releases/tag/v1.2"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "release",
+      "text": "FF9Recomp v1.0.36 veröffentlicht.",
+      "project": "ff9-recomp-android",
+      "games": [
+        "final-fantasy-ix"
+      ],
+      "url": "https://github.com/bhuiyah/ff9-recomp-android/releases/tag/v1.0.36"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "release",
+      "text": "SuperMetroidDecomp v1.6.0-test.2 (Vorabversion) veröffentlicht.",
+      "project": "supermetroiddecomp",
+      "games": [
+        "super-metroid"
+      ],
+      "url": "https://github.com/MrJackSpade/SuperMetroidDecomp/releases/tag/v1.6.0-test.2"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "release",
+      "text": "ducvd89/Bloodborne-Android turnip-android-stevenmxz-v41 veröffentlicht.",
+      "project": "ducvd89-bloodborne-android",
+      "games": [
+        "bloodborne"
+      ],
+      "url": "https://github.com/ducvd89/Bloodborne-Android/releases/tag/turnip-android-stevenmxz-v41"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "release",
+      "text": "Silksong Android v2.5.0 veröffentlicht.",
+      "project": "silksong-android",
+      "games": [
+        "hollow-knight-silksong"
+      ],
+      "url": "https://github.com/jakobkhansen/SilksongAndroid/releases/tag/v2.5.0"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "release",
+      "text": "DS Forever v1.0.54 veröffentlicht.",
+      "project": "ds-forever",
+      "games": [
+        "world-of-warcraft-forever"
+      ],
+      "url": "https://github.com/Jreese702/DS-Forever/releases/tag/v1.0.54"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "release",
+      "text": "Skyrim_Android 0.60.1 veröffentlicht.",
+      "project": "skyrim-android",
+      "games": [
+        "the-elder-scrolls-v-skyrim"
+      ],
+      "url": "https://github.com/ttom795/Skyrim_Android/releases/tag/0.60.1"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "release",
+      "text": "Eden Duo Companions pokemon-mystery-dungeon-rescue-team-dx-1.0.1 veröffentlicht.",
+      "project": "eden-companions",
+      "games": [
+        "metroid-dread",
+        "persona-5-royal",
+        "mario-kart-8-deluxe",
+        "super-mario-bros-wonder",
+        "animal-crossing-new-horizons",
+        "fire-emblem-three-houses",
+        "the-binding-of-isaac-rebirth",
+        "pokemon-brilliant-diamond",
+        "pokemon-shining-pearl",
+        "crash-team-racing-nitro-fueled",
+        "dragon-quest-iii-hd-2d-remake",
+        "chained-echoes"
+      ],
+      "url": "https://github.com/igawa6/eden-duo-companions/releases/tag/pokemon-mystery-dungeon-rescue-team-dx-1.0.1"
+    },
+    {
       "date": "2026-12-12",
       "type": "route-updated",
       "game": "tony-hawk-s-pro-skater-2",
@@ -8582,339 +8920,6 @@
       "game": "grand-theft-auto-v",
       "text": "Neuer Spielweg: XHYN V – GTA V (PC-Legacy-Daten) auf Android, Entwicklungs-Vorschau (KI-Fund)",
       "url": "https://github.com/XHYN-PH/XHYN-V-reborn"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "removed",
-      "by": "agent",
-      "game": "doom-1993",
-      "text": "Zwei Bilder anderer Spiele (Enemy Territory: Quake Wars, Quake 4) vom Weg idTech4a entfernt"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "verified",
-      "by": "agent",
-      "game": "the-legend-of-zelda-breath-of-the-wild",
-      "text": "7 README-Bilder geprüft (BotW Native, TotK Native, SRW64, Take No Prisoners) und deutsch beschriftet"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "game-added",
-      "by": "agent",
-      "game": "call-of-duty-modern-warfare-3",
-      "text": "Neues Spiel: Call of Duty: Modern Warfare 3 (KI-Fund)",
-      "url": "https://github.com/yassinsolim/mw3-recomp"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "route-added",
-      "by": "agent",
-      "game": "call-of-duty-modern-warfare-3",
-      "text": "Neuer Spielweg: MW3 Recompiled – nativer Android-Port der Xbox-360-Fassung, laut Projekt ca. 58–60 FPS auf dem AYN Thor (KI-Fund)",
-      "url": "https://github.com/yassinsolim/mw3-recomp"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "game-added",
-      "by": "agent",
-      "game": "dark-souls-ii",
-      "text": "Neues Spiel: Dark Souls II mit Fassungen inkl. Scholar of the First Sin (KI-Fund)",
-      "url": "https://github.com/Lazaer-YZY/ds2-sotfs-recomp"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "route-added",
-      "by": "agent",
-      "game": "dark-souls-ii",
-      "text": "Neuer Spielweg: Dark Souls II SotFS nativ auf Android (Xbox-360-Recomp, auf dem AYN Thor entwickelt, 60 FPS im Schnitt laut Projekt) (KI-Fund)",
-      "url": "https://github.com/Lazaer-YZY/ds2-sotfs-recomp"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "game-added",
-      "by": "agent",
-      "game": "bioshock",
-      "text": "Neues Spiel: BioShock (KI-Fund)",
-      "url": "https://github.com/EddyGameDev/bioshock1-native-recomp"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "route-added",
-      "by": "agent",
-      "game": "bioshock",
-      "text": "Neuer Spielweg: BioShock 1 Native ReComp – experimenteller Android-Port der Xbox-360-Fassung (KI-Fund)",
-      "url": "https://github.com/EddyGameDev/bioshock1-native-recomp"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "game-added",
-      "by": "agent",
-      "game": "darkwatch",
-      "text": "Neues Spiel: Darkwatch (KI-Fund)",
-      "url": "https://github.com/CowKillers/darkwatch-android"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "route-added",
-      "by": "agent",
-      "game": "darkwatch",
-      "text": "Neuer Spielweg: Darkwatch: Darker Edition – nativer Android-Port der Xbox-Fassung (KI-Fund)",
-      "url": "https://github.com/CowKillers/darkwatch-android"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "game-added",
-      "by": "agent",
-      "game": "caves-of-qud",
-      "text": "Neues Spiel: Caves of Qud (KI-Fund)",
-      "url": "https://github.com/UncookedNoodle/QudLink"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "route-added",
-      "by": "agent",
-      "game": "caves-of-qud",
-      "text": "Neuer Dual-Screen-Weg: QudLink – Bedienfeld mit Fähigkeiten, Inventar, Gegnern und Quests auf dem unteren Bildschirm (KI-Fund)",
-      "url": "https://github.com/UncookedNoodle/QudLink"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "game-added",
-      "by": "agent",
-      "game": "the-legend-of-zelda-ocarina-of-time-2026",
-      "text": "Neues Spiel: The Legend of Zelda: Ocarina of Time (2026), Remake für Switch 2 (KI-Fund)",
-      "url": "https://www.gematsu.com/games/the-legend-of-zelda-ocarina-of-time-2026"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "route-added",
-      "by": "agent",
-      "game": "the-legend-of-zelda-ocarina-of-time-2026",
-      "text": "Neuer Spielweg: OoT Native – früher nativer Android-Port der Switch-2-Fassung für den AYN Thor, Begleitbildschirm geplant (KI-Fund)",
-      "url": "https://github.com/P1R4N351/oot-android"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "screenshot-added",
-      "by": "agent",
-      "game": "morrowind",
-      "text": "Bilder geprüft: OpenMW-DS-Bild bestätigt, Banner bei OpenMW Android entfernt, Bildunterschriften auf Deutsch; Pressebericht verlinkt",
-      "url": "https://github.com/Josh-Daniels/OpenMW-DS"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "verified",
-      "by": "agent",
-      "game": "super-metroid",
-      "text": "Bildprüfung: 10 README-Bilder in 9 Spielen gesichtet – 8 bestätigt, 2 Logos (Ninja Gaiden Black Recompiled, Marchwind64) entfernt"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "screenshot-added",
-      "by": "device",
-      "game": "mighty-doom",
-      "text": "1 Bilder aus Reddit für Mighty DOOM Server – eigenes Backend (vom AYN Thor geladen, Prüfung folgt)",
-      "url": "https://www.reddit.com/r/MightyDoom/comments/1litbsb/"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "screenshot-added",
-      "by": "device",
-      "game": "doom-64",
-      "text": "1 Bilder aus Reddit für Delta Touch mit DOOM64EX+ (vom AYN Thor geladen, Prüfung folgt)",
-      "url": "https://www.reddit.com/r/EmulationOnAndroid/comments/1lah8qt/"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "screenshot-added",
-      "by": "device",
-      "game": "metroid-prime-2-echoes",
-      "text": "2 Bilder aus Reddit für GameCube-Fassung mit EchoesWidescreenHUD und 16:9-Code (vom AYN Thor geladen, Prüfung folgt)",
-      "url": "https://www.reddit.com/r/DolphinEmulator/comments/1ee1533/"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "screenshot-added",
-      "by": "device",
-      "game": "grand-theft-auto-iv",
-      "text": "1 Bilder aus Reddit für Grand Theft Companion (PC via Winlator/GameNative) (vom AYN Thor geladen, Prüfung folgt)",
-      "url": "https://www.reddit.com/r/EmulationOnAndroid/comments/1xbgmrm/"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "screenshot-added",
-      "by": "device",
-      "game": "silent-hill",
-      "text": "2 Bilder aus Reddit für Silent Hill – Dualscreen (vom AYN Thor geladen, Prüfung folgt)",
-      "url": "https://www.reddit.com/r/SBCGaming/comments/1xkssjq/"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "screenshot-added",
-      "by": "device",
-      "game": "am2r",
-      "text": "2 Bilder aus Reddit für AM2R Autopatcher (Dual-Screen-Edition) (vom AYN Thor geladen, Prüfung folgt)",
-      "url": "https://www.reddit.com/r/AM2R/comments/1wzi4mu/"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "screenshot-added",
-      "by": "device",
-      "game": "crash-team-racing",
-      "text": "2 Bilder aus Reddit für CTR-DS, CTR Mobile (vom AYN Thor geladen, Prüfung folgt)",
-      "url": "https://www.reddit.com/r/AynThor/comments/1w2mw0s/"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "screenshot-added",
-      "by": "device",
-      "game": "the-elder-scrolls-v-skyrim",
-      "text": "4 Bilder aus Reddit für Skyrim SE mit ProfMags' DualScreen Launcher, Special Edition über GameHub mit dokumentiertem Odin-2-Profil (vom AYN Thor geladen, Prüfung folgt)",
-      "url": "https://www.reddit.com/r/AynThor/comments/1w0z4tq/"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "screenshot-added",
-      "by": "device",
-      "game": "hollow-knight",
-      "text": "6 Bilder aus Reddit für HK: Dual Souls (vom AYN Thor geladen, Prüfung folgt)",
-      "url": "https://www.reddit.com/r/AynThor/comments/1vv1adg/"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "screenshot-added",
-      "by": "device",
-      "game": "doom-ii",
-      "text": "2 Bilder aus Reddit für UZDoom mit echter Zweitbildschirm-Automap (vom AYN Thor geladen, Prüfung folgt)",
-      "url": "https://www.reddit.com/r/Doom/comments/1vim9bm/"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "screenshot-added",
-      "by": "device",
-      "game": "final-doom",
-      "text": "2 Bilder aus Reddit für UZDoom mit echter Dual-Screen-Automap (vom AYN Thor geladen, Prüfung folgt)",
-      "url": "https://www.reddit.com/r/Doom/comments/1vim9bm/"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "screenshot-added",
-      "by": "device",
-      "game": "master-levels-for-doom-ii",
-      "text": "2 Bilder aus Reddit für UZDoom-Dual-Screen-Fork mit WadFusion (vom AYN Thor geladen, Prüfung folgt)",
-      "url": "https://www.reddit.com/r/Doom/comments/1vim9bm/"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "screenshot-added",
-      "by": "device",
-      "game": "fallout-4",
-      "text": "1 Bilder aus Reddit für Pip-Boy-App auf dem unteren Bildschirm (vom AYN Thor geladen, Prüfung folgt)",
-      "url": "https://www.reddit.com/r/Fallout/comments/1qgj3yr/"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "screenshot-added",
-      "by": "device",
-      "game": "metroid-prime-remastered",
-      "text": "4 Bilder aus Reddit für MP Checklist – manuelle Zweitbildschirm-Begleitung (vom AYN Thor geladen, Prüfung folgt)",
-      "url": "https://www.reddit.com/r/Metroid/comments/11h1ooa/"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "route-added",
-      "by": "agent",
-      "game": "the-legend-of-zelda-the-wind-waker",
-      "text": "Neuer Spielweg: TWW HD Recompiled – Android (GreenNaugahyde) mit GamePad-Bild auf dem unteren Bildschirm (KI-Fund)",
-      "url": "https://github.com/GreenNaugahyde/ZeldaWWHDRecompAndroid"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "route-updated",
-      "by": "agent",
-      "game": "morrowind",
-      "text": "OpenMW-DS auf v1.4.0 aktualisiert; Xbox-Fassung ergänzt",
-      "url": "https://github.com/Josh-Daniels/OpenMW-DS"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "route-added",
-      "by": "agent",
-      "game": "morrowind",
-      "text": "Neuer Spielweg: OpenMW Android (Andiweli, OpenMW 0.51) – bisher fälschlich als Mod geführt (KI-Fund)",
-      "url": "https://github.com/Andiweli/OpenMW-Android"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "game-added",
-      "by": "agent",
-      "game": "call-of-duty-modern-warfare-2",
-      "text": "Neues Spiel: Call of Duty: Modern Warfare 2 (KI-Fund)",
-      "url": "https://github.com/yassinsolim/mw2-recomp"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "route-added",
-      "by": "agent",
-      "game": "call-of-duty-modern-warfare-2",
-      "text": "Neuer Spielweg: MW2 Recompiled – nativer Android-Port der Xbox-360-Fassung, laut Projekt fast 60 FPS auf dem AYN Thor (KI-Fund)",
-      "url": "https://github.com/yassinsolim/mw2-recomp"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "route-added",
-      "by": "agent",
-      "game": "ftl-faster-than-light",
-      "text": "Neuer Spielweg: FTLDS – FTL mit Dual Screen für den AYN Thor, auch mit Multiverse (KI-Fund)",
-      "url": "https://github.com/mrmushrooms11/FTLDS"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "route-added",
-      "by": "agent",
-      "game": "soul-sacrifice-delta",
-      "text": "Neuer Spielweg: ss-delta – nativer Recomp-Port der Vita-Fassung mit 60 FPS (KI-Fund)",
-      "url": "https://github.com/vita-recomps/ss-delta"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "route-added",
-      "by": "agent",
-      "game": "xenoblade-chronicles-2",
-      "text": "Neuer Spielweg: XC2 Recomp (Android) – selbst zu bauender nativer Port (KI-Fund)",
-      "url": "https://github.com/famiclone/xc2-recomp-android"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "route-added",
-      "by": "agent",
-      "game": "fallout-4",
-      "text": "Neuer Spielweg: Pip-Boy-App auf dem unteren Bildschirm mit Winlator/GameHub (KI-Fund)",
-      "url": "https://www.reddit.com/r/Fallout/comments/1qgj3yr/fallout_4_on_the_ayn_thor/"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "screenshot-added",
-      "by": "agent",
-      "text": "Bildprüfung: 12 Screenshots geprüft (SMZ3 Universe, NFS III Android, Grand Theft Companion); 5 Bilder anderer Plattformen bzw. des falschen Spiels entfernt"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "route-updated",
-      "game": "mass-effect-2",
-      "text": "2 Community-Berichte von EmuReady für Mass Effect 2 (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "route-updated",
-      "game": "dead-space",
-      "text": "4 Community-Berichte von EmuReady für Dead Space (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "route-updated",
-      "game": "tomb-raider-ii",
-      "text": "1 Community-Berichte von EmuReady für Tomb Raider II (Geräte mit dem Chip des AYN Thor)"
     }
   ]
 }
