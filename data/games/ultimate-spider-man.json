@@ -1,0 +1,94 @@
+{
+  "id": "ultimate-spider-man",
+  "title": "Ultimate Spider-Man",
+  "franchise": "Spider-Man",
+  "platforms": [
+    "PlayStation 2",
+    "Xbox",
+    "Nintendo GameCube",
+    "PC"
+  ],
+  "genre": "Action-Adventure",
+  "summary": "Die Xbox-Fassung gibt es als inoffizielle statische Recompilation für Android – mit Breitbild und freier Auflösung.",
+  "versions": [
+    {
+      "id": "playstation-2",
+      "name": "PlayStation 2 (2005)",
+      "type": "original",
+      "platforms": [
+        "PlayStation 2"
+      ],
+      "year": 2005
+    },
+    {
+      "id": "xbox",
+      "name": "Xbox (2005)",
+      "type": "original",
+      "platforms": [
+        "Xbox"
+      ],
+      "year": 2005
+    },
+    {
+      "id": "nintendo-gamecube",
+      "name": "Nintendo GameCube (2005)",
+      "type": "original",
+      "platforms": [
+        "Nintendo GameCube"
+      ],
+      "year": 2005
+    },
+    {
+      "id": "pc",
+      "name": "PC (2005)",
+      "type": "port",
+      "platforms": [
+        "PC"
+      ],
+      "year": 2005
+    }
+  ],
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-14",
+      "id": "usm-recomp",
+      "name": "Ultimate Spider-Man Recompilation",
+      "release": "xbox",
+      "kind": "recomp",
+      "edition": "Xbox US-Retail (default.xbe SHA-1 b28f66da…)",
+      "runtime": "Statische Recompilation (x86 → C++), OpenGL ES auf Android",
+      "projects": [
+        "usm-recomp"
+      ],
+      "features": [
+        "native-arm",
+        "widescreen",
+        "upscaling"
+      ],
+      "requires": [
+        "Eigene US-Xbox-Disc von Ultimate Spider-Man (nur diese Version)"
+      ],
+      "benefit": "Kein Emulator; Breitbild mit korrekt platzierter Oberfläche, freie Auflösung und Render-Skalierung.",
+      "caveat": "Inoffiziell; Android-APK laut docs/ANDROID.md selbst bauen und installieren. Leistung auf Handhelds nicht belegt.",
+      "effort": "advanced",
+      "status": "experimental",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/kivi-man/usm-recomp"
+        }
+      ]
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-14"
+}

@@ -668,9 +668,58 @@
       "benefit": "Das Spiel läuft unverändert im genauen Emulator; RetroDS liest den Spielspeicher und zeichnet den zweiten Bildschirm live im Stil des Spiels. Speicherstände und Cheats funktionieren normal.",
       "caveat": "Gebaut und getestet für den Retroid Pocket Duo; auf dem AYN Thor laut Projekt nicht ausprobiert. Nur die USA-Fassung bekommt den zweiten Bildschirm.",
       "effort": "easy"
+    },
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/zhelon/DSnes/HEAD/docs/images/dual-screen-super-metroid.jpg",
+          "caption": "Super Metroid ohne HUD oben, Energie, Munition und erkundete Karte unten",
+          "source": "https://github.com/zhelon/DSnes",
+          "credit": "DSnes",
+          "check": "source-verified",
+          "dual": true
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-14",
+      "id": "dsnes",
+      "name": "DSnes",
+      "release": "snes",
+      "kind": "emulator-mod",
+      "edition": "SNES",
+      "runtime": "DSnes (eingebauter bsnes) oder RetroArch über Netzwerkbefehle",
+      "projects": [
+        "dsnes"
+      ],
+      "features": [
+        "dual-screen",
+        "live-map"
+      ],
+      "dualScreen": "Erkundete Karte des Gebiets mit Samus-Position (antippbar, zoombar), kompaktes HUD; erweiterte Ansicht ohne HUD oben",
+      "dualScreenType": "integrated",
+      "requires": [
+        "Eigene SNES-ROM"
+      ],
+      "benefit": "Für den AYN Thor gebaut: liest den Spielspeicher live und zeigt die Infos sauber auf dem unteren Bildschirm; Vorspulen mit R2 im eingebauten Emulator.",
+      "caveat": "Inoffiziell; welche Panels es je Spiel gibt, steht in der Liste „Supported games“ im README.",
+      "effort": "easy",
+      "status": "active",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/zhelon/DSnes"
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-14",
   "wikidata": "Q1194825",
   "wikipedia": "https://en.wikipedia.org/wiki/Super_Metroid",
   "mods": [

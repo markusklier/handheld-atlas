@@ -1,0 +1,90 @@
+{
+  "id": "dragon-ball-sparking-zero",
+  "title": "Dragon Ball: Sparking! Zero",
+  "franchise": "Budokai Tenkaichi",
+  "platforms": [
+    "PlayStation 5",
+    "Xbox Series",
+    "PC",
+    "Nintendo Switch"
+  ],
+  "genre": "Kampfspiel",
+  "summary": "Die Switch-Fassung hat in Peanuts Native/Eden Duo einen Companion für den zweiten Bildschirm: HUD, Kampfaktionen per Touch, Ziele und Statistiken.",
+  "versions": [
+    {
+      "id": "playstation-5",
+      "name": "PlayStation 5 / Xbox Series (2024)",
+      "type": "original",
+      "platforms": [
+        "PlayStation 5",
+        "Xbox Series"
+      ],
+      "year": 2024
+    },
+    {
+      "id": "pc",
+      "name": "PC (2024)",
+      "type": "original",
+      "platforms": [
+        "PC"
+      ],
+      "year": 2024
+    },
+    {
+      "id": "nintendo-switch",
+      "name": "Nintendo Switch (2025)",
+      "type": "port",
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "year": 2025
+    }
+  ],
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-14",
+      "id": "sparking-zero-thor-companion",
+      "name": "Sparking! ZERO Thor Companion",
+      "release": "nintendo-switch",
+      "kind": "companion",
+      "edition": "Switch, Update 2.0.76 (Title-ID 010035F022078000)",
+      "runtime": "Peanuts Native oder Eden Duo (.dsmod)",
+      "projects": [
+        "sparking-zero-thor-companion",
+        "peanuts-native",
+        "eden"
+      ],
+      "features": [
+        "dual-screen",
+        "touch-inventory"
+      ],
+      "dualScreen": "HUD beider Kämpfer (das Spiel-HUD oben wird ausgeblendet), Blasts/Ultimate/Skills/Verwandlungen als Touch-Tasten, Ziele, Statistiken",
+      "dualScreenType": "integrated",
+      "requires": [
+        "Eigenes DRAGON BALL Sparking! ZERO (Switch) mit Update 2.0.76",
+        "Peanuts Native oder Eden Duo"
+      ],
+      "benefit": "Laut README auf einem AYN Thor mit Peanuts Native entwickelt und gespielt.",
+      "caveat": "Andere Spielversionen werden nicht unterstützt. Inoffizielles Fanprojekt.",
+      "effort": "guided",
+      "status": "experimental",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/bitesnake3/sparking-zero-thor-companion"
+        }
+      ]
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-14"
+}

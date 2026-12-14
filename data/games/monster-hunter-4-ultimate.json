@@ -79,8 +79,53 @@
       ]
     }
   ],
-  "routes": [],
-  "updatedAt": "2026-11-08",
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-14",
+      "id": "heavenfall-android",
+      "name": "Heavenfall for Android (4u-native + Mod)",
+      "release": "nintendo-3ds",
+      "kind": "recomp",
+      "edition": "3DS, eigene entschlüsselte Dumps (Spiel + Update)",
+      "runtime": "Abwandlung von 4u-native (khorne-hub), Vulkan",
+      "projects": [
+        "heavenfall-android"
+      ],
+      "features": [
+        "native-arm",
+        "mods",
+        "controller",
+        "touch"
+      ],
+      "requires": [
+        "Eigene entschlüsselte Dumps von Monster Hunter 4 Ultimate (z. B. mit GodMode9)"
+      ],
+      "benefit": "Richtet die Gameplay-Mod Heavenfall ein, hält sie aktuell und baut den Spielcode nativ auf dem Gerät; Einzelbildschirm-Modus und HUD-Größe einstellbar.",
+      "caveat": "Nicht das Original 4u-native und nicht von dessen Autor unterstützt. Der Build auf dem Gerät dauert beim ersten Mal länger.",
+      "effort": "guided",
+      "status": "experimental",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/popzol/Heavenfall-Ports-recomp"
+        },
+        {
+          "label": "4u-native",
+          "url": "https://github.com/khorne-hub/4u-native"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-14",
   "wikidata": "Q30897883",
   "genre": "action game"
 }

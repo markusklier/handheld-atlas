@@ -1,0 +1,74 @@
+{
+  "id": "zone-of-the-enders",
+  "title": "Zone of the Enders",
+  "franchise": "Zone of the Enders",
+  "platforms": [
+    "PlayStation 2"
+  ],
+  "genre": "Action",
+  "summary": "Die PS2-Fassung wird auf dem Gerät aus dem eigenen Disc-Abbild zu einer nativen Android-App übersetzt.",
+  "versions": [
+    {
+      "id": "playstation-2",
+      "name": "PlayStation 2 (2001)",
+      "type": "original",
+      "platforms": [
+        "PlayStation 2"
+      ],
+      "year": 2001
+    }
+  ],
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "reports": [],
+      "performance": [
+        {
+          "device": "AYN Odin 2 Portal",
+          "result": "läuft; Bosskampf ca. 59 FPS (Angabe des Projekts)",
+          "settings": "purple-turnip T30",
+          "source": "https://github.com/almost-drowned-rat/ZOE-Recompiled-Android",
+          "date": "2026-12-14"
+        }
+      ],
+      "checkedAt": "2026-12-14",
+      "id": "zoe-recompiled-android",
+      "name": "Zone of the Enders Recompiled (Android)",
+      "release": "playstation-2",
+      "kind": "recomp",
+      "edition": "PS2 USA (SLUS-20148)",
+      "runtime": "Statische Recompilation, auf dem Gerät gebaut",
+      "projects": [
+        "zoe-recompiled-android"
+      ],
+      "features": [
+        "native-arm",
+        "controller",
+        "touch"
+      ],
+      "requires": [
+        "Eigenes Disc-Abbild von Zone of the Enders (USA)",
+        "Android 10+ (arm64)",
+        "Empfohlen: Turnip-Treiber (getestet mit purple-turnip T30)"
+      ],
+      "benefit": "Kein Emulator; die Optionen der PC-Fassung (Nachbearbeitung, Anzeige, Leistung) im Spielmenü.",
+      "caveat": "Frühe Version, laut README nur auf einem AYN Odin 2 Portal getestet; erster Start dauert dort etwa 12 Minuten.",
+      "effort": "guided",
+      "status": "experimental",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/almost-drowned-rat/ZOE-Recompiled-Android"
+        }
+      ]
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-14"
+}

@@ -1,0 +1,74 @@
+{
+  "id": "futurama",
+  "title": "Futurama",
+  "franchise": "Futurama",
+  "platforms": [
+    "PlayStation 2",
+    "Xbox"
+  ],
+  "genre": "Action-Adventure",
+  "summary": "Die Xbox-Fassung läuft experimentell als native Android-App auf Basis einer statischen Recompilation.",
+  "versions": [
+    {
+      "id": "playstation-2",
+      "name": "PlayStation 2 (2003)",
+      "type": "original",
+      "platforms": [
+        "PlayStation 2"
+      ],
+      "year": 2003
+    },
+    {
+      "id": "xbox",
+      "name": "Xbox (2003)",
+      "type": "original",
+      "platforms": [
+        "Xbox"
+      ],
+      "year": 2003
+    }
+  ],
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-14",
+      "id": "futurama-android",
+      "name": "Futurama Android",
+      "release": "xbox",
+      "kind": "recomp",
+      "edition": "Xbox NTSC-U oder PAL (die PS2-Fassung passt nicht)",
+      "runtime": "Futurama: The Game: The Recomp, OpenGL ES 3, AAudio",
+      "projects": [
+        "futurama-android"
+      ],
+      "features": [
+        "native-arm",
+        "controller",
+        "touch"
+      ],
+      "requires": [
+        "Eigenes Xbox-Abbild von Futurama (NTSC-U oder PAL)"
+      ],
+      "benefit": "Kein Emulator; Launcher mit ISO-Auswahl, Touch- und Controller-Steuerung.",
+      "caveat": "Experimentell (0.3.0): Start bis Planet Express geprüft, die ganze Kampagne laut README noch nicht.",
+      "effort": "guided",
+      "status": "experimental",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/GenissonEmilio/Futurama-Android"
+        }
+      ]
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-14"
+}

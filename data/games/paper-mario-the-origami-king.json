@@ -1,0 +1,68 @@
+{
+  "id": "paper-mario-the-origami-king",
+  "title": "Paper Mario: The Origami King",
+  "franchise": "Paper Mario",
+  "platforms": [
+    "Nintendo Switch"
+  ],
+  "genre": "Rollenspiel",
+  "summary": "Für Eden Duo und Peanuts Native gibt es einen Dual-Screen-Companion mit Live-HUD, Partnern und Sammelobjekten auf dem zweiten Bildschirm.",
+  "versions": [
+    {
+      "id": "nintendo-switch",
+      "name": "Nintendo Switch (2020)",
+      "type": "original",
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "year": 2020
+    }
+  ],
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-14",
+      "id": "origami-king-duo",
+      "name": "OrigamiKing Dual-Screen Companion",
+      "release": "nintendo-switch",
+      "kind": "companion",
+      "edition": "Switch 1.0.1 (Title-ID 0100A3900C3E2000)",
+      "runtime": "Eden Duo oder Peanuts Native (.dsmod)",
+      "projects": [
+        "origami-king-duo",
+        "eden",
+        "peanuts-native"
+      ],
+      "features": [
+        "dual-screen",
+        "touch-inventory"
+      ],
+      "dualScreen": "Feld-HUD mit HP, Konfetti, Münzen, Partnern und Sammelobjekten des Gebiets; im Kampf eigenes Kampf-HUD",
+      "dualScreenType": "integrated",
+      "requires": [
+        "Eigenes Paper Mario: The Origami King (Version 1.0.1)",
+        "Eden Duo oder Peanuts Native"
+      ],
+      "benefit": "Live-Daten aus dem Spiel auf dem zweiten Bildschirm, wechselt automatisch zwischen Ruhe-, Feld- und Kampfansicht.",
+      "caveat": "Nur für Spielversion 1.0.1 (bestimmte Build-ID).",
+      "effort": "guided",
+      "status": "experimental",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Sauce4117/Eden-Duo-PaperMarioOrigamiKing"
+        }
+      ]
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-14"
+}

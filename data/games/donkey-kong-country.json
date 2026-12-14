@@ -124,8 +124,48 @@
       ]
     }
   ],
-  "routes": [],
-  "updatedAt": "2026-11-08",
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-14",
+      "id": "dsnes",
+      "name": "DSnes",
+      "release": "snes",
+      "kind": "emulator-mod",
+      "edition": "SNES",
+      "runtime": "DSnes (eingebauter bsnes) oder RetroArch über Netzwerkbefehle",
+      "projects": [
+        "dsnes"
+      ],
+      "features": [
+        "dual-screen"
+      ],
+      "dualScreen": "Fortschritt je Welt/Level: Bonusräume, KONG-Buchstaben, Tier-Token, Leben",
+      "dualScreenType": "integrated",
+      "requires": [
+        "Eigene SNES-ROM"
+      ],
+      "benefit": "Für den AYN Thor gebaut: liest den Spielspeicher live und zeigt die Infos sauber auf dem unteren Bildschirm; Vorspulen mit R2 im eingebauten Emulator.",
+      "caveat": "Inoffiziell; welche Panels es je Spiel gibt, steht in der Liste „Supported games“ im README.",
+      "effort": "easy",
+      "status": "active",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/zhelon/DSnes"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-14",
   "wikipedia": "https://en.wikipedia.org/wiki/Donkey_Kong_Country",
   "genre": "2D platform game",
   "wikidata": "Q518987"

@@ -127,8 +127,50 @@
       ]
     }
   ],
-  "routes": [],
-  "updatedAt": "2026-11-08",
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-14",
+      "id": "colossus-recomp",
+      "name": "Colossus Recomp (SOTC Handheld Edition)",
+      "release": "playstation-2",
+      "kind": "recomp",
+      "edition": "PS2 USA (SCUS-97472) oder PAL (SCES-53326, v1.00)",
+      "runtime": "Nativer ARM64-Port mit eigenem Launcher",
+      "projects": [
+        "colossus-recomp"
+      ],
+      "features": [
+        "native-arm",
+        "controller",
+        "touch",
+        "upscaling"
+      ],
+      "requires": [
+        "Eigenes PS2-Abbild von Shadow of the Colossus (USA SCUS-97472 oder PAL SCES-53326 v1.00)",
+        "Android 9+ (arm64)"
+      ],
+      "benefit": "Kein Emulator; anpassbare Steuerung, Touch-Steuerung, lokale Trophäen und optionale HD-Texturen (USA/PAL). Laut README vorwiegend auf dem AYN Thor entwickelt und getestet.",
+      "caveat": "Inoffiziell; schwächere Geräte brauchen laut README noch Optimierung, PAL-HD-Texturen nur kurz getestet, Touch-Steuerung noch unfertig.",
+      "effort": "guided",
+      "status": "experimental",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/GhostScitSMT/Shadow-of-the-Colossus-Android-Port"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-14",
   "wikidata": "Q846051",
   "wikipedia": "https://en.wikipedia.org/wiki/Shadow_of_the_Colossus",
   "genre": "action-adventure game"

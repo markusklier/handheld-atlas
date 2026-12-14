@@ -1,0 +1,75 @@
+{
+  "id": "risen",
+  "title": "Risen",
+  "franchise": "Risen",
+  "platforms": [
+    "PC",
+    "Xbox 360"
+  ],
+  "genre": "Rollenspiel",
+  "summary": "Die PC-Fassung (Steam) läuft als statische Recompilation nativ auf Android-Handhelds – ohne x86-Emulator.",
+  "versions": [
+    {
+      "id": "pc",
+      "name": "PC (2009)",
+      "type": "original",
+      "platforms": [
+        "PC"
+      ],
+      "year": 2009
+    },
+    {
+      "id": "xbox-360",
+      "name": "Xbox 360 (2009)",
+      "type": "port",
+      "platforms": [
+        "Xbox 360"
+      ],
+      "year": 2009
+    }
+  ],
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-14",
+      "id": "risen-recomp",
+      "name": "Risen for Android",
+      "release": "pc",
+      "kind": "recomp",
+      "edition": "PC, Steam-Fassung (App-ID 40300)",
+      "runtime": "Statische Recompilation (x86-64 → AArch64), Direct3D 9 über DXVK oder OpenGL ES",
+      "projects": [
+        "risen-recomp"
+      ],
+      "features": [
+        "native-arm",
+        "controller",
+        "fps-cap"
+      ],
+      "requires": [
+        "Eigene Steam-Fassung von Risen",
+        "Android-Gerät mit aktiver Kühlung empfohlen"
+      ],
+      "benefit": "Kein x86-Emulator; wählbare Bildrate (30/40/45/60), FPS-Anzeige und Treiberwahl (Systemtreiber oder Mesa Turnip).",
+      "caveat": "In Arbeit, Fehler zu erwarten. Laut README auf einem Retroid Pocket 5 (Snapdragon 865) getestet; offizielle Builds nur auf der Releases-Seite des Originalprojekts.",
+      "effort": "advanced",
+      "status": "experimental",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Plastiquewind/RisenRecomp"
+        }
+      ]
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-14"
+}

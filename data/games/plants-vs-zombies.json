@@ -1,0 +1,81 @@
+{
+  "id": "plants-vs-zombies",
+  "title": "Plants vs. Zombies",
+  "franchise": "Plants vs. Zombies",
+  "platforms": [
+    "PC"
+  ],
+  "genre": "Tower Defense",
+  "summary": "Offiziell auf Android erschienen; zusätzlich läuft die umfangreichere Xbox-360-Konsolenfassung (Versus, Koop) als native Recompilation.",
+  "versions": [
+    {
+      "id": "pc",
+      "name": "PC (2009)",
+      "type": "original",
+      "platforms": [
+        "PC"
+      ],
+      "year": 2009
+    },
+    {
+      "id": "xbox-360",
+      "name": "Xbox 360 (2010)",
+      "type": "port",
+      "platforms": [
+        "Xbox 360"
+      ],
+      "year": 2010
+    },
+    {
+      "id": "android",
+      "name": "Android (2011)",
+      "type": "android",
+      "platforms": [
+        "Android"
+      ],
+      "year": 2011
+    }
+  ],
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-14",
+      "id": "pvz-console-android",
+      "name": "PvZ: Console Edition for Android",
+      "release": "xbox-360",
+      "kind": "recomp",
+      "edition": "Xbox 360 (XBLA-Paket oder Disc-ISO)",
+      "runtime": "Statische Recompilation (ReXGlue)",
+      "projects": [
+        "pvz-console-android"
+      ],
+      "features": [
+        "native-arm",
+        "controller"
+      ],
+      "requires": [
+        "Eigene Xbox-360-Fassung von Plants vs. Zombies (XBLA-Paket oder Disc-Abbild)"
+      ],
+      "benefit": "Die Konsolenfassung mit lokalem Versus, Zwei-Spieler-Koop und Zusatz-Minispielen; laut README Beta 0.7.0, von Anfang bis Ende spielbar.",
+      "caveat": "Beta mit bekannten Problemen (siehe README). Die offizielle Android-Fassung bietet diese Konsolen-Modi nicht.",
+      "effort": "guided",
+      "status": "experimental",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/kasugaAyumu67/PvZ-Console-Edition-Android"
+        }
+      ]
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-14"
+}

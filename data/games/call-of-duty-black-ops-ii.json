@@ -1,0 +1,108 @@
+{
+  "id": "call-of-duty-black-ops-ii",
+  "title": "Call of Duty: Black Ops II",
+  "franchise": "Call of Duty",
+  "platforms": [
+    "PC",
+    "PlayStation 3",
+    "Xbox 360",
+    "Wii U"
+  ],
+  "genre": "Ego-Shooter",
+  "summary": "Die Xbox-360-Fassung läuft als statische Recompilation nativ auf Android – Kampagne, Mehrspieler mit Bots und Zombies, laut Projekt auf dem AYN Thor erprobt.",
+  "versions": [
+    {
+      "id": "pc",
+      "name": "PC (2012)",
+      "type": "original",
+      "platforms": [
+        "PC"
+      ],
+      "year": 2012
+    },
+    {
+      "id": "playstation-3",
+      "name": "PlayStation 3 (2012)",
+      "type": "original",
+      "platforms": [
+        "PlayStation 3"
+      ],
+      "year": 2012
+    },
+    {
+      "id": "xbox-360",
+      "name": "Xbox 360 (2012)",
+      "type": "original",
+      "platforms": [
+        "Xbox 360"
+      ],
+      "year": 2012
+    },
+    {
+      "id": "wii-u",
+      "name": "Wii U (2012)",
+      "type": "port",
+      "platforms": [
+        "Wii U"
+      ],
+      "year": 2012
+    }
+  ],
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "reports": [],
+      "performance": [
+        {
+          "device": "AYN Thor",
+          "result": "96–111 FPS über ganze Durchläufe, 60 FPS mit Begrenzung (Messung des Projekts)",
+          "source": "https://github.com/yassinsolim/bo2-recomp",
+          "date": "2026-12-05"
+        },
+        {
+          "device": "Retroid Pocket Flip 2",
+          "result": "56–59 FPS, auf 60 Hz begrenzt (Messung des Projekts)",
+          "source": "https://github.com/yassinsolim/bo2-recomp",
+          "date": "2026-12-05"
+        }
+      ],
+      "checkedAt": "2026-12-14",
+      "id": "bo2-recomp",
+      "name": "BO2 Recompiled",
+      "release": "xbox-360",
+      "kind": "recomp",
+      "edition": "Xbox 360 (Disc-ISO, ca. 8,7 GB)",
+      "runtime": "XenonRecomp + eigene Laufzeit (Vulkan)",
+      "projects": [
+        "bo2-recomp"
+      ],
+      "features": [
+        "native-arm",
+        "controller",
+        "high-fps"
+      ],
+      "requires": [
+        "Eigenes Xbox-360-Disc-Abbild von Black Ops II (.iso)",
+        "Android 10+; laut README mindestens etwa Snapdragon-865-Klasse"
+      ],
+      "benefit": "Kampagne, Mehrspieler mit Bots und Zombies in einer App, ohne Emulator und ohne PC; aktualisiert sich selbst über GitHub-Releases.",
+      "caveat": "Erste Version, wenig gespielt – „Known limits“ im README beachten. Erster Start baut das Programm auf dem Gerät.",
+      "effort": "guided",
+      "status": "experimental",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/yassinsolim/bo2-recomp"
+        }
+      ]
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-14"
+}

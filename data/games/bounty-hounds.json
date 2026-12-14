@@ -1,0 +1,64 @@
+{
+  "id": "bounty-hounds",
+  "title": "Bounty Hounds",
+  "franchise": "Bounty Hounds",
+  "platforms": [
+    "PSP"
+  ],
+  "genre": "Action-Rollenspiel",
+  "summary": "Das PSP-Actionspiel läuft als statische Recompilation nativ auf Android – ohne Emulator, mit bis zu 4× Auflösung.",
+  "versions": [
+    {
+      "id": "psp",
+      "name": "PSP (2006)",
+      "type": "original",
+      "platforms": [
+        "PSP"
+      ],
+      "year": 2006
+    }
+  ],
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-14",
+      "id": "bounty-hounds-recomp",
+      "name": "Bounty Hounds Android Recomp",
+      "release": "psp",
+      "kind": "recomp",
+      "edition": "PSP USA (ULUS10161)",
+      "runtime": "Statische Recompilation (MIPS → C/ARM64), Vulkan, AAudio",
+      "projects": [
+        "bounty-hounds-recomp"
+      ],
+      "features": [
+        "native-arm",
+        "upscaling",
+        "touch"
+      ],
+      "requires": [
+        "Eigener Dump von Bounty Hounds (USA, ULUS10161)"
+      ],
+      "benefit": "Kein Emulator; bis zu 4× Auflösung (1920×1088) mit optionaler Textur-/UI-Hochskalierung, Musik, Sprache und Videos laufen.",
+      "caveat": "Experimentell; Touch-Steuerung noch verbesserungsbedürftig. Laut README auf einem Snapdragon-8-Gen-2-Smartphone mit 60 FPS spielbar – auf dem Thor nicht belegt.",
+      "effort": "advanced",
+      "status": "experimental",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/stiben7/Bounty-Hounds-Android-Recomp"
+        }
+      ]
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-14"
+}

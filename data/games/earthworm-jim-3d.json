@@ -1,0 +1,74 @@
+{
+  "id": "earthworm-jim-3d",
+  "title": "Earthworm Jim 3D",
+  "franchise": "Earthworm Jim",
+  "platforms": [
+    "Nintendo 64",
+    "PC"
+  ],
+  "genre": "Jump ’n’ Run",
+  "summary": "Die N64-Fassung gibt es als statische Recompilation (N64Recomp/RT64) für Android, mit Breitbild-Korrekturen.",
+  "versions": [
+    {
+      "id": "nintendo-64",
+      "name": "Nintendo 64 (1999)",
+      "type": "original",
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "year": 1999
+    },
+    {
+      "id": "pc",
+      "name": "PC (1999)",
+      "type": "port",
+      "platforms": [
+        "PC"
+      ],
+      "year": 1999
+    }
+  ],
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-14",
+      "id": "ewj3d-recomp",
+      "name": "Earthworm Jim 3D: Recompiled",
+      "release": "nintendo-64",
+      "kind": "recomp",
+      "edition": "N64 USA (Rev 0)",
+      "runtime": "N64Recomp + N64ModernRuntime + RT64",
+      "projects": [
+        "ewj3d-recomp"
+      ],
+      "features": [
+        "native-arm",
+        "widescreen",
+        "upscaling"
+      ],
+      "requires": [
+        "Eigene ROM von Earthworm Jim 3D (USA, Revision 0)"
+      ],
+      "benefit": "Kein Emulator; Breitbild-Korrekturen und höhere Auflösung über RT64.",
+      "caveat": "Laut README nur auf einem Kinhank K56 (Unisoc T620) getestet; andere arm64-Geräte mit Vulkan ungetestet.",
+      "effort": "guided",
+      "status": "experimental",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Mistermat2/ewj3d-recomp"
+        }
+      ]
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-14"
+}

@@ -1,6 +1,279 @@
 {
   "entries": [
     {
+      "date": "2026-12-14",
+      "type": "removed",
+      "by": "agent",
+      "game": "a-link-to-the-past",
+      "text": "Bildprüfung: 2 Yoshi’s-Island-Bilder vom RetroDS-Weg bei Zelda und 2 fremde RetroDS-Bilder (Spieleliste, Super Mario World) bei Symphony of the Night entfernt",
+      "url": "https://github.com/iosue-iulianus/retro-ds"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "screenshot-added",
+      "by": "agent",
+      "game": "final-fantasy-x",
+      "text": "Bildprüfung: FFX-Dual-, GTA-Stories- und Fatal-Frame-Bilder bestätigt; vertauschte Bilder bei Fatal Frame I/II korrigiert; DSnes-Bilder für Super Metroid und Super Mario Kart",
+      "url": "https://github.com/CHADALAK1/FFX-Dual"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "game-added",
+      "by": "agent",
+      "game": "bounty-hounds",
+      "text": "Neues Spiel: Bounty Hounds"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "game-added",
+      "by": "agent",
+      "game": "ultimate-spider-man",
+      "text": "Neues Spiel: Ultimate Spider-Man"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "game-added",
+      "by": "agent",
+      "game": "plants-vs-zombies",
+      "text": "Neues Spiel: Plants vs. Zombies"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "game-added",
+      "by": "agent",
+      "game": "call-of-duty-black-ops-ii",
+      "text": "Neues Spiel: Call of Duty: Black Ops II"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "game-added",
+      "by": "agent",
+      "game": "risen",
+      "text": "Neues Spiel: Risen"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "game-added",
+      "by": "agent",
+      "game": "zone-of-the-enders",
+      "text": "Neues Spiel: Zone of the Enders"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "game-added",
+      "by": "agent",
+      "game": "earthworm-jim-3d",
+      "text": "Neues Spiel: Earthworm Jim 3D"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "game-added",
+      "by": "agent",
+      "game": "futurama",
+      "text": "Neues Spiel: Futurama"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "game-added",
+      "by": "agent",
+      "game": "paper-mario-the-origami-king",
+      "text": "Neues Spiel: Paper Mario: The Origami King"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "game-added",
+      "by": "agent",
+      "game": "dragon-ball-sparking-zero",
+      "text": "Neues Spiel: Dragon Ball: Sparking! Zero"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "route-added",
+      "by": "agent",
+      "game": "shadow-of-the-colossus",
+      "text": "Neuer Spielweg: Colossus Recomp – nativer Android-Port aus dem eigenen PS2-Abbild, auf dem AYN Thor entwickelt (KI-Fund)",
+      "url": "https://github.com/GhostScitSMT/Shadow-of-the-Colossus-Android-Port"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "route-added",
+      "by": "agent",
+      "game": "bounty-hounds",
+      "text": "Neuer Spielweg: Bounty Hounds als native Recompilation für Android (KI-Fund)",
+      "url": "https://github.com/stiben7/Bounty-Hounds-Android-Recomp"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "route-added",
+      "by": "agent",
+      "game": "ultimate-spider-man",
+      "text": "Neuer Spielweg: Ultimate Spider-Man (Xbox) als statische Recompilation für Android (KI-Fund)",
+      "url": "https://github.com/kivi-man/usm-recomp"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "route-added",
+      "by": "agent",
+      "game": "plants-vs-zombies",
+      "text": "Neuer Spielweg: Plants vs. Zombies – Xbox-360-Konsolenfassung nativ auf Android (KI-Fund)",
+      "url": "https://github.com/kasugaAyumu67/PvZ-Console-Edition-Android"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "route-added",
+      "by": "agent",
+      "game": "call-of-duty-black-ops-ii",
+      "text": "Neuer Spielweg: BO2 Recompiled – Black Ops II nativ auf Android, laut Projekt 96–111 FPS auf dem AYN Thor (KI-Fund)",
+      "url": "https://github.com/yassinsolim/bo2-recomp"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "route-added",
+      "by": "agent",
+      "game": "risen",
+      "text": "Neuer Spielweg: Risen als native ARM64-Recompilation der Steam-Fassung (KI-Fund)",
+      "url": "https://github.com/Plastiquewind/RisenRecomp"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "route-added",
+      "by": "agent",
+      "game": "zone-of-the-enders",
+      "text": "Neuer Spielweg: Zone of the Enders Recompiled – auf dem Gerät aus der eigenen Disc gebaut (KI-Fund)",
+      "url": "https://github.com/almost-drowned-rat/ZOE-Recompiled-Android"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "route-added",
+      "by": "agent",
+      "game": "earthworm-jim-3d",
+      "text": "Neuer Spielweg: Earthworm Jim 3D: Recompiled für Android (KI-Fund)",
+      "url": "https://github.com/Mistermat2/ewj3d-recomp"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "route-added",
+      "by": "agent",
+      "game": "futurama",
+      "text": "Neuer Spielweg: Futurama (Xbox) experimentell nativ auf Android (KI-Fund)",
+      "url": "https://github.com/GenissonEmilio/Futurama-Android"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "route-added",
+      "by": "agent",
+      "game": "secret-of-mana",
+      "text": "Neuer Dual-Screen-Spielweg: Secret of Mana Dual – Breitbild plus Live-Karte und Monster-HP auf dem zweiten Bildschirm (KI-Fund)",
+      "url": "https://github.com/Nihilspire/Secret-of-Mana-Dual"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "route-added",
+      "by": "agent",
+      "game": "paper-mario-the-origami-king",
+      "text": "Neuer Dual-Screen-Spielweg: Origami-King-Companion für Eden Duo/Peanuts Native (KI-Fund)",
+      "url": "https://github.com/Sauce4117/Eden-Duo-PaperMarioOrigamiKing"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "route-added",
+      "by": "agent",
+      "game": "dragon-ball-sparking-zero",
+      "text": "Neuer Dual-Screen-Spielweg: Sparking! ZERO Thor Companion (KI-Fund)",
+      "url": "https://github.com/bitesnake3/sparking-zero-thor-companion"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "route-added",
+      "by": "agent",
+      "game": "monster-hunter-4-ultimate",
+      "text": "Neuer Spielweg: Heavenfall for Android – MH4U nativ mit der Mod Heavenfall (KI-Fund)",
+      "url": "https://github.com/popzol/Heavenfall-Ports-recomp"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "route-added",
+      "by": "agent",
+      "game": "super-metroid",
+      "text": "Neuer Dual-Screen-Spielweg: DSnes – Live-Infos auf dem zweiten Bildschirm (KI-Fund)",
+      "url": "https://github.com/zhelon/DSnes"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "route-added",
+      "by": "agent",
+      "game": "super-mario-kart",
+      "text": "Neuer Dual-Screen-Spielweg: DSnes – Live-Infos auf dem zweiten Bildschirm (KI-Fund)",
+      "url": "https://github.com/zhelon/DSnes"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "route-added",
+      "by": "agent",
+      "game": "super-mario-rpg",
+      "text": "Neuer Dual-Screen-Spielweg: DSnes – Live-Infos auf dem zweiten Bildschirm (KI-Fund)",
+      "url": "https://github.com/zhelon/DSnes"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "route-added",
+      "by": "agent",
+      "game": "donkey-kong-country",
+      "text": "Neuer Dual-Screen-Spielweg: DSnes – Live-Infos auf dem zweiten Bildschirm (KI-Fund)",
+      "url": "https://github.com/zhelon/DSnes"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "route-added",
+      "by": "agent",
+      "game": "donkey-kong-country-2",
+      "text": "Neuer Dual-Screen-Spielweg: DSnes – Live-Infos auf dem zweiten Bildschirm (KI-Fund)",
+      "url": "https://github.com/zhelon/DSnes"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "route-added",
+      "by": "agent",
+      "game": "donkey-kong-country-3",
+      "text": "Neuer Dual-Screen-Spielweg: DSnes – Live-Infos auf dem zweiten Bildschirm (KI-Fund)",
+      "url": "https://github.com/zhelon/DSnes"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "project-added",
+      "by": "agent",
+      "text": "Neues Projekt: DroidDeck Companions (Katalog) (KI-Fund)",
+      "url": "https://github.com/Droid-Deck/DroidDeck-Companions"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "project-added",
+      "by": "agent",
+      "text": "Neues Projekt: Twinstall (Katalog für den Retroid Pocket Duo) (KI-Fund)",
+      "url": "https://github.com/poudigne/Twinstall"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "project-added",
+      "by": "agent",
+      "text": "Neues Projekt: RecompDeck Mobile (Recomp-Katalog) (KI-Fund)",
+      "url": "https://github.com/sidihakim744-bot/RecompDeck-Mobile"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "project-added",
+      "by": "agent",
+      "text": "Neues Projekt: Retro Companions (KI-Fund)",
+      "url": "https://github.com/PlasmoMage/Retro-Companions"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "project-added",
+      "by": "agent",
+      "text": "Neues Projekt: KiraKira (Dual-Screen-Launcher) (KI-Fund)",
+      "url": "https://github.com/alyraffauf/kirakira"
+    },
+    {
       "date": "2026-12-13",
       "type": "route-updated",
       "game": "metal-gear-rising-revengeance",

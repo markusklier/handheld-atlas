@@ -5152,6 +5152,229 @@
       "games": [],
       "checkedAt": "2026-12-13",
       "pushedAt": "2026-12-09"
+    },
+    {
+      "id": "colossus-recomp",
+      "name": "Colossus Recomp (SOTC Handheld Edition)",
+      "kind": "port",
+      "url": "https://github.com/GhostScitSMT/Shadow-of-the-Colossus-Android-Port",
+      "repo": "GhostScitSMT/Shadow-of-the-Colossus-Android-Port",
+      "description": "Inoffizieller Android-Port (ARM64) von Shadow of the Colossus aus dem eigenen PS2-Abbild (USA/PAL), mit Touch-Steuerung, lokalen Trophäen und optionalen HD-Texturen; vorwiegend auf dem AYN Thor entwickelt.",
+      "games": [
+        "shadow-of-the-colossus"
+      ],
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "bounty-hounds-recomp",
+      "name": "Bounty Hounds Android Recomp",
+      "kind": "port",
+      "url": "https://github.com/stiben7/Bounty-Hounds-Android-Recomp",
+      "repo": "stiben7/Bounty-Hounds-Android-Recomp",
+      "description": "Statische Recompilation des PSP-Spiels Bounty Hounds zu nativem ARM64-Android (Vulkan, AAudio), ohne Emulator; Spielcode wird lokal aus dem eigenen Dump erzeugt.",
+      "games": [
+        "bounty-hounds"
+      ],
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "usm-recomp",
+      "name": "Ultimate Spider-Man – Xbox Recompilation",
+      "kind": "port",
+      "url": "https://github.com/kivi-man/usm-recomp",
+      "repo": "kivi-man/usm-recomp",
+      "description": "Inoffizielle statische Recompilation der Xbox-Fassung von Ultimate Spider-Man (2005) für Windows und Android (OpenGL ES), mit Breitbild und freier Auflösung.",
+      "games": [
+        "ultimate-spider-man"
+      ],
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "pvz-console-android",
+      "name": "Plants vs. Zombies: Console Edition for Android",
+      "kind": "port",
+      "url": "https://github.com/kasugaAyumu67/PvZ-Console-Edition-Android",
+      "repo": "kasugaAyumu67/PvZ-Console-Edition-Android",
+      "description": "Statische Recompilation (ReXGlue) der Xbox-360-/XBLA-Fassung von Plants vs. Zombies als native Android-App, mit Versus, Koop und Zusatz-Minispielen der Konsolenfassung.",
+      "games": [
+        "plants-vs-zombies"
+      ],
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "bo2-recomp",
+      "name": "BO2 Recompiled",
+      "kind": "port",
+      "url": "https://github.com/yassinsolim/bo2-recomp",
+      "repo": "yassinsolim/bo2-recomp",
+      "description": "Nativer Android-Port von Call of Duty: Black Ops II aus der eigenen Xbox-360-Disc (XenonRecomp): Kampagne, Mehrspieler mit Bots und Zombies in einer App.",
+      "games": [
+        "call-of-duty-black-ops-ii"
+      ],
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "risen-recomp",
+      "name": "Risen for Android (RisenRecomp)",
+      "kind": "port",
+      "url": "https://github.com/Plastiquewind/RisenRecomp",
+      "repo": "Plastiquewind/RisenRecomp",
+      "description": "Nativer ARM64-Android-Port von Risen: statische Recompilation der Steam-Fassung (x86-64) mit Win32/Direct3D-9-Kompatibilitätsschicht (DXVK oder OpenGL ES).",
+      "games": [
+        "risen"
+      ],
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "zoe-recompiled-android",
+      "name": "Zone of the Enders Recompiled – Android",
+      "kind": "port",
+      "url": "https://github.com/almost-drowned-rat/ZOE-Recompiled-Android",
+      "repo": "almost-drowned-rat/ZOE-Recompiled-Android",
+      "description": "Android-Fassung von Zone of the Enders Recompiled: die PS2-Fassung (USA) wird einmalig auf dem Gerät aus dem eigenen Disc-Abbild übersetzt und kompiliert.",
+      "games": [
+        "zone-of-the-enders"
+      ],
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "ewj3d-recomp",
+      "name": "Earthworm Jim 3D: Recompiled",
+      "kind": "port",
+      "url": "https://github.com/Mistermat2/ewj3d-recomp",
+      "repo": "Mistermat2/ewj3d-recomp",
+      "description": "Statische Recompilation von Earthworm Jim 3D (N64, USA) mit N64Recomp und RT64; erstes Ziel ist Android (arm64), mit Breitbild-Korrekturen.",
+      "games": [
+        "earthworm-jim-3d"
+      ],
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "futurama-android",
+      "name": "Futurama Android",
+      "kind": "port",
+      "url": "https://github.com/GenissonEmilio/Futurama-Android",
+      "repo": "GenissonEmilio/Futurama-Android",
+      "description": "Experimenteller nativer Android-Port (ARM64, OpenGL ES 3) von „Futurama: The Game: The Recomp“ (hiburn8) für die Xbox-Fassung von Futurama.",
+      "games": [
+        "futurama"
+      ],
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "secret-of-mana-dual",
+      "name": "Secret of Mana Dual",
+      "kind": "companion",
+      "url": "https://github.com/Nihilspire/Secret-of-Mana-Dual",
+      "repo": "Nihilspire/Secret-of-Mana-Dual",
+      "description": "Android-App mit eingebautem bsnes-hd-Kern: Secret of Mana (SNES, USA) in Breitbild auf dem Hauptbildschirm, Link-Bildschirm mit Live-Karte, Monster-HP, Werten, KI-Einstellungen und Zaubern auf dem zweiten.",
+      "games": [
+        "secret-of-mana"
+      ],
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "origami-king-duo",
+      "name": "OrigamiKing Dual-Screen Companion",
+      "kind": "companion",
+      "url": "https://github.com/Sauce4117/Eden-Duo-PaperMarioOrigamiKing",
+      "repo": "Sauce4117/Eden-Duo-PaperMarioOrigamiKing",
+      "description": "Dual-Screen-Companion-Mod (.dsmod) für Paper Mario: The Origami King (1.0.1) in Eden Duo und Peanuts Native: Live-HP, Konfetti, Münzen, Partner, Sammelobjekte und Kampf-HUD.",
+      "games": [
+        "paper-mario-the-origami-king"
+      ],
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "sparking-zero-thor-companion",
+      "name": "Sparking! ZERO Thor Companion",
+      "kind": "companion",
+      "url": "https://github.com/bitesnake3/sparking-zero-thor-companion",
+      "repo": "bitesnake3/sparking-zero-thor-companion",
+      "description": "Companion für den zweiten Bildschirm zu DRAGON BALL Sparking! ZERO (Switch, Update 2.0.76) in Peanuts Native und Eden Duo: HUD, Kampf-Aktionen per Touch, Ziele und Statistiken.",
+      "games": [
+        "dragon-ball-sparking-zero"
+      ],
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "heavenfall-android",
+      "name": "Heavenfall for Android",
+      "kind": "port",
+      "url": "https://github.com/popzol/Heavenfall-Ports-recomp",
+      "repo": "popzol/Heavenfall-Ports-recomp",
+      "description": "Abwandlung von 4u-native (MH4U für Android/PC per Recompilation): richtet die Mod Heavenfall für Monster Hunter 4 Ultimate ein, hält sie aktuell und startet das Spiel nativ.",
+      "games": [
+        "monster-hunter-4-ultimate"
+      ],
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "dsnes",
+      "name": "DSnes",
+      "kind": "companion",
+      "url": "https://github.com/zhelon/DSnes",
+      "repo": "zhelon/DSnes",
+      "description": "Zweiter Bildschirm für SNES-Spiele auf Dual-Screen-Handhelds (für den AYN Thor gebaut): liest den Spielspeicher live (eingebauter bsnes oder RetroArch über Netzwerkbefehle) und zeigt Karten, Inventar und Fortschritt.",
+      "games": [
+        "super-metroid",
+        "super-mario-kart",
+        "super-mario-rpg",
+        "donkey-kong-country",
+        "donkey-kong-country-2",
+        "donkey-kong-country-3"
+      ],
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "droiddeck-companions",
+      "name": "DroidDeck Companions",
+      "kind": "directory",
+      "url": "https://github.com/Droid-Deck/DroidDeck-Companions",
+      "repo": "Droid-Deck/DroidDeck-Companions",
+      "description": "Kuratierter Katalog von Companion-Paketen für den unteren Bildschirm in DroidDeck (PC-Spiele auf AYN Thor/Retroid Pocket Duo), z. B. Isaac Duo und Source Console für Portal 2.",
+      "games": [],
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "twinstall",
+      "name": "Twinstall",
+      "kind": "directory",
+      "url": "https://github.com/poudigne/Twinstall",
+      "repo": "poudigne/Twinstall",
+      "description": "Kuratierter Downloader/Installer für Recomps und Apps mit Dual-Screen-Unterstützung für den Retroid Pocket Duo (wie Obtainium, mit Controller-Bedienung).",
+      "games": [],
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "recompdeck-mobile",
+      "name": "RecompDeck Mobile",
+      "kind": "directory",
+      "url": "https://github.com/sidihakim744-bot/RecompDeck-Mobile",
+      "repo": "sidihakim744-bot/RecompDeck-Mobile",
+      "description": "Android-Fork des RecompDeck-Launchers: Katalog von Recompilations/Decomps mit Android-Fassung (laut README rund 384 Einträge), Einrichtung aus dem Manifest des jeweiligen Projekts.",
+      "games": [],
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "retro-companions",
+      "name": "Retro Companions",
+      "kind": "companion",
+      "url": "https://github.com/PlasmoMage/Retro-Companions",
+      "repo": "PlasmoMage/Retro-Companions",
+      "description": "Companion-Apps für Retro-Spiele mit eingebautem Emulator: Inventar, Karten und Live-Tracking auf dem zweiten Bildschirm (Retroid Pocket Duo) oder eingeblendet (Retroid Pocket 5). Mit KI-Unterstützung entwickelt.",
+      "games": [],
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "kirakira",
+      "name": "KiraKira",
+      "kind": "launcher",
+      "url": "https://github.com/alyraffauf/kirakira",
+      "repo": "alyraffauf/kirakira",
+      "description": "Schlanker Launcher für Dual-Screen-Handhelds (Retroid Pocket Duo Lite, AYN Thor): Bibliothek aus ES-DE auf dem unteren, Artwork und Erfolge auf dem oberen Bildschirm.",
+      "games": [],
+      "checkedAt": "2026-12-14"
     }
   ]
 }

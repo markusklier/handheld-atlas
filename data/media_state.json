@@ -779,7 +779,9 @@
       "https://raw.githubusercontent.com/iosue-iulianus/retro-ds/HEAD/docs/media/super-metroid-samus.webp",
       "https://raw.githubusercontent.com/iosue-iulianus/retro-ds/HEAD/docs/media/game-list-art.webp",
       "https://raw.githubusercontent.com/iosue-iulianus/retro-ds/HEAD/docs/media/sotn-clip.webp",
-      "https://raw.githubusercontent.com/iosue-iulianus/retro-ds/HEAD/docs/media/smw-clip.webp"
+      "https://raw.githubusercontent.com/iosue-iulianus/retro-ds/HEAD/docs/media/smw-clip.webp",
+      "https://raw.githubusercontent.com/iosue-iulianus/retro-ds/HEAD/docs/media/yi-map.webp",
+      "https://raw.githubusercontent.com/iosue-iulianus/retro-ds/HEAD/docs/media/yi-level.webp"
     ],
     "super-metroid/retrods": [
       "https://raw.githubusercontent.com/iosue-iulianus/retro-ds/HEAD/docs/media/alttp-dungeon-map.webp",
@@ -798,11 +800,71 @@
       "https://raw.githubusercontent.com/iosue-iulianus/retro-ds/HEAD/docs/media/smw-level.webp",
       "https://raw.githubusercontent.com/iosue-iulianus/retro-ds/HEAD/docs/media/smw-world.webp",
       "https://raw.githubusercontent.com/iosue-iulianus/retro-ds/HEAD/docs/media/super-metroid-map.webp",
-      "https://raw.githubusercontent.com/iosue-iulianus/retro-ds/HEAD/docs/media/super-metroid-samus.webp"
+      "https://raw.githubusercontent.com/iosue-iulianus/retro-ds/HEAD/docs/media/super-metroid-samus.webp",
+      "https://raw.githubusercontent.com/iosue-iulianus/retro-ds/HEAD/docs/media/game-list-art.webp",
+      "https://raw.githubusercontent.com/iosue-iulianus/retro-ds/HEAD/docs/media/smw-clip.webp"
     ],
     "hollow-knight/ai-hollow-knight-android-experimenteller-arm64-neuaufbau": [
       "https://raw.githubusercontent.com/Darkaxt/HollowKnightAndroid/HEAD/docs/screenshots/ss-lower.webp",
       "https://raw.githubusercontent.com/Darkaxt/HollowKnightAndroid/HEAD/docs/screenshots/ss-play.webp"
+    ],
+    "super-metroid/dsnes": [
+      "https://raw.githubusercontent.com/zhelon/DSnes/HEAD/docs/images/icon.png",
+      "https://raw.githubusercontent.com/zhelon/DSnes/HEAD/docs/images/dual-screen-issd.jpg",
+      "https://raw.githubusercontent.com/zhelon/DSnes/HEAD/docs/images/dual-screen-smk.jpg",
+      "https://raw.githubusercontent.com/zhelon/DSnes/HEAD/docs/images/library.jpg",
+      "https://raw.githubusercontent.com/zhelon/DSnes/HEAD/docs/images/supported-games.jpg",
+      "https://raw.githubusercontent.com/zhelon/DSnes/HEAD/docs/images/settings.jpg",
+      "https://raw.githubusercontent.com/zhelon/DSnes/HEAD/docs/images/controls.jpg"
+    ],
+    "super-mario-kart/dsnes": [
+      "https://raw.githubusercontent.com/zhelon/DSnes/HEAD/docs/images/icon.png",
+      "https://raw.githubusercontent.com/zhelon/DSnes/HEAD/docs/images/dual-screen-issd.jpg",
+      "https://raw.githubusercontent.com/zhelon/DSnes/HEAD/docs/images/dual-screen-super-metroid.jpg",
+      "https://raw.githubusercontent.com/zhelon/DSnes/HEAD/docs/images/library.jpg",
+      "https://raw.githubusercontent.com/zhelon/DSnes/HEAD/docs/images/supported-games.jpg",
+      "https://raw.githubusercontent.com/zhelon/DSnes/HEAD/docs/images/settings.jpg",
+      "https://raw.githubusercontent.com/zhelon/DSnes/HEAD/docs/images/controls.jpg"
+    ],
+    "super-mario-rpg/dsnes": [
+      "https://raw.githubusercontent.com/zhelon/DSnes/HEAD/docs/images/icon.png",
+      "https://raw.githubusercontent.com/zhelon/DSnes/HEAD/docs/images/dual-screen-issd.jpg",
+      "https://raw.githubusercontent.com/zhelon/DSnes/HEAD/docs/images/dual-screen-super-metroid.jpg",
+      "https://raw.githubusercontent.com/zhelon/DSnes/HEAD/docs/images/dual-screen-smk.jpg",
+      "https://raw.githubusercontent.com/zhelon/DSnes/HEAD/docs/images/library.jpg",
+      "https://raw.githubusercontent.com/zhelon/DSnes/HEAD/docs/images/supported-games.jpg",
+      "https://raw.githubusercontent.com/zhelon/DSnes/HEAD/docs/images/settings.jpg",
+      "https://raw.githubusercontent.com/zhelon/DSnes/HEAD/docs/images/controls.jpg"
+    ],
+    "donkey-kong-country/dsnes": [
+      "https://raw.githubusercontent.com/zhelon/DSnes/HEAD/docs/images/icon.png",
+      "https://raw.githubusercontent.com/zhelon/DSnes/HEAD/docs/images/dual-screen-issd.jpg",
+      "https://raw.githubusercontent.com/zhelon/DSnes/HEAD/docs/images/dual-screen-super-metroid.jpg",
+      "https://raw.githubusercontent.com/zhelon/DSnes/HEAD/docs/images/dual-screen-smk.jpg",
+      "https://raw.githubusercontent.com/zhelon/DSnes/HEAD/docs/images/library.jpg",
+      "https://raw.githubusercontent.com/zhelon/DSnes/HEAD/docs/images/supported-games.jpg",
+      "https://raw.githubusercontent.com/zhelon/DSnes/HEAD/docs/images/settings.jpg",
+      "https://raw.githubusercontent.com/zhelon/DSnes/HEAD/docs/images/controls.jpg"
+    ],
+    "donkey-kong-country-2/dsnes": [
+      "https://raw.githubusercontent.com/zhelon/DSnes/HEAD/docs/images/icon.png",
+      "https://raw.githubusercontent.com/zhelon/DSnes/HEAD/docs/images/dual-screen-issd.jpg",
+      "https://raw.githubusercontent.com/zhelon/DSnes/HEAD/docs/images/dual-screen-super-metroid.jpg",
+      "https://raw.githubusercontent.com/zhelon/DSnes/HEAD/docs/images/dual-screen-smk.jpg",
+      "https://raw.githubusercontent.com/zhelon/DSnes/HEAD/docs/images/library.jpg",
+      "https://raw.githubusercontent.com/zhelon/DSnes/HEAD/docs/images/supported-games.jpg",
+      "https://raw.githubusercontent.com/zhelon/DSnes/HEAD/docs/images/settings.jpg",
+      "https://raw.githubusercontent.com/zhelon/DSnes/HEAD/docs/images/controls.jpg"
+    ],
+    "donkey-kong-country-3/dsnes": [
+      "https://raw.githubusercontent.com/zhelon/DSnes/HEAD/docs/images/icon.png",
+      "https://raw.githubusercontent.com/zhelon/DSnes/HEAD/docs/images/dual-screen-issd.jpg",
+      "https://raw.githubusercontent.com/zhelon/DSnes/HEAD/docs/images/dual-screen-super-metroid.jpg",
+      "https://raw.githubusercontent.com/zhelon/DSnes/HEAD/docs/images/dual-screen-smk.jpg",
+      "https://raw.githubusercontent.com/zhelon/DSnes/HEAD/docs/images/library.jpg",
+      "https://raw.githubusercontent.com/zhelon/DSnes/HEAD/docs/images/supported-games.jpg",
+      "https://raw.githubusercontent.com/zhelon/DSnes/HEAD/docs/images/settings.jpg",
+      "https://raw.githubusercontent.com/zhelon/DSnes/HEAD/docs/images/controls.jpg"
     ]
   }
 }
