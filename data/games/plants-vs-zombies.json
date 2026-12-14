@@ -44,7 +44,36 @@
       "steps": [],
       "verification": "ai-unverified",
       "testedOn": [],
-      "screenshots": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/kasugaAyumu67/PvZ-Console-Edition-Android/HEAD/docs/images/screenshots/main-menu.jpg",
+          "caption": "Main menu",
+          "source": "https://github.com/kasugaAyumu67/PvZ-Console-Edition-Android",
+          "credit": "Plants vs. Zombies: Console Edition for Android",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/kasugaAyumu67/PvZ-Console-Edition-Android/HEAD/docs/images/screenshots/survival-pool.jpg",
+          "caption": "Survival: Pool",
+          "source": "https://github.com/kasugaAyumu67/PvZ-Console-Edition-Android",
+          "credit": "Plants vs. Zombies: Console Edition for Android",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/kasugaAyumu67/PvZ-Console-Edition-Android/HEAD/docs/images/screenshots/raining-seeds.jpg",
+          "caption": "It",
+          "source": "https://github.com/kasugaAyumu67/PvZ-Console-Edition-Android",
+          "credit": "Plants vs. Zombies: Console Edition for Android",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/kasugaAyumu67/PvZ-Console-Edition-Android/HEAD/docs/images/screenshots/heavy-weapon.jpg",
+          "caption": "Heavy Weapon",
+          "source": "https://github.com/kasugaAyumu67/PvZ-Console-Edition-Android",
+          "credit": "Plants vs. Zombies: Console Edition for Android",
+          "check": "readme"
+        }
+      ],
       "reports": [],
       "performance": [],
       "checkedAt": "2026-12-14",
@@ -77,5 +106,13 @@
     }
   ],
   "mods": [],
-  "updatedAt": "2026-12-14"
+  "updatedAt": "2026-12-14",
+  "wikidata": "Q379128",
+  "website": "https://www.ea.com/ru-ru/games/plants-vs-zombies/plants-vs-zombies",
+  "playStore": "https://play.google.com/store/apps/details?id=com.ea.game.pvzfree_row",
+  "wikipedia": "https://en.wikipedia.org/wiki/Plants_vs._Zombies_%28video_game%29",
+  "cover": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/9c/PlantsvsZombiesCoverArt.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/Plants_vs._Zombies_%28video_game%29"
+  }
 }

@@ -1,6 +1,390 @@
 {
   "leads": [
     {
+      "url": "https://github.com/regardranger-coder/Jediwind",
+      "title": "regardranger-coder/Jediwind (Fork von OpenMW/openmw)",
+      "excerpt": "A full gameplay overhaul for Morrowind and Starwind featuring Jedi Knight Jedi Academy's gameplay and combat mechanics inside of OpenMW",
+      "game": null,
+      "source": "github-fork",
+      "foundAt": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/ealvim07-gif/melonDS-android",
+      "title": "ealvim07-gif/melonDS-android (Fork von rafaelvcaetano/melonDS-android)",
+      "excerpt": "Android port of melonDS",
+      "game": null,
+      "source": "github-fork",
+      "foundAt": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/junjikiyo085-bot/Field-of-mistria-androit",
+      "title": "junjikiyo085-bot/Field-of-mistria-androit",
+      "excerpt": "An Android porting project for Fields of Mistria. Exploring ways to bring the PC game experience to Android devices through native builds, compatibility improvements, and performance optimization.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/GUPRON98/Hawx-Android",
+      "title": "GUPRON98/Hawx-Android",
+      "excerpt": "Tom Clancy's H.A.W.X (480x800 X1i) Native Android Port + In-Game Cheat Engine",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/voyevoda-atelier/fate-stay-night-hollow-ataraxia",
+      "title": "voyevoda-atelier/fate-stay-night-hollow-ataraxia",
+      "excerpt": "Fate/stay night & Fate/hollow ataraxia on phones: unofficial Android port built on the krkr2 (Kirikiri) engine. Bring your own game files.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/voyevoda-atelier/white-album-2",
+      "title": "voyevoda-atelier/white-album-2",
+      "excerpt": "WHITE ALBUM 2 in English on phones: unofficial Android port, a fork of wa2port that reads the Todokanai fan translation. Bring your own game files.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/hidayat077/XenithDroid",
+      "title": "hidayat077/XenithDroid",
+      "excerpt": "Android port of Xenith: multi-game launcher and host for statically recompiled Xbox 360 titles (SDL3 + Vulkan)",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/octavioCuatrochio/tenchu-port",
+      "title": "octavioCuatrochio/tenchu-port",
+      "excerpt": "Native PC/Android port of Tenchu: Stealth Assassins (PS1): decompiled game code, no assets",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/lihuichang/hex-a-hop-android",
+      "title": "lihuichang/hex-a-hop-android",
+      "excerpt": "Android port of Hex-A-Hop (2005) — SDL2 + NDK, touch D-pad, Chinese UI. Game code GPLv2; music/sounds keep their original CC licences. （Hex-A-Hop 的安卓移植：SDL2 + NDK，触屏方向键、中文界面）",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/SomeComputerGuy/paintsplash",
+      "title": "SomeComputerGuy/paintsplash",
+      "excerpt": "Work-in-progress Android port of Paper Mario: Color Splash for dual-screen handhelds (static recompilation). No game files included.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/RayluanSilva/ufc3-recomp",
+      "title": "RayluanSilva/ufc3-recomp",
+      "excerpt": "UFC Undisputed 3 (Xbox 360) port to Android via ReXGlue static recompilation - source only, no game files",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/zwaetschge/bioshock-infinite-android-recomp",
+      "title": "zwaetschge/bioshock-infinite-android-recomp",
+      "excerpt": "Clean-room Android (arm64-v8a) Lazy-JIT & Self-Build AOT recompilation port for BioShock Infinite (Direct3D 11 -> DXVK Vulkan)",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/zwaetschge/bioshock-2-android-recomp",
+      "title": "zwaetschge/bioshock-2-android-recomp",
+      "excerpt": "Clean-room Dual-Mode Android (arm64-v8a) static recompilation & Lazy-JIT port of BioShock 2 Remastered (DX11/DXGI 1.2 -> DXVK Vulkan, FMOD Ex -> AAudio, Gyro Aiming, On-Demand Turnip)",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/davydovdaniil4406-prog/sm3-android-staticrecomp",
+      "title": "davydovdaniil4406-prog/sm3-android-staticrecomp",
+      "excerpt": "Spider man 3 recomp static android",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/maledict741-source/DoveZ-The-Second-Wave-REMASTERED-4K-Port-Recompiled-Android-Switch-PC",
+      "title": "maledict741-source/DoveZ-The-Second-Wave-REMASTERED-4K-Port-Recompiled-Android-Switch-PC",
+      "excerpt": "A sequência do shmup DOVE (1999), agora rodando no PC, Android e Nintendo Switch",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/luhaouyu/NBAStreetV3-Port",
+      "title": "luhaouyu/NBAStreetV3-Port",
+      "excerpt": "Native Android ARM64 (Vulkan 1.1+) port of NBA Street V3 (USA) via XboxXBE-Recomp",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/Kanin-020/twinpad",
+      "title": "Kanin-020/twinpad",
+      "excerpt": "Segunda pantalla y gamepad HID para PC, controlados desde un celular Android.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/rhys2118/PokeLab-Mobile-Reborn",
+      "title": "rhys2118/PokeLab-Mobile-Reborn",
+      "excerpt": "PokéLab Mobile Reborn: Fearow source code only, no APK or bundled game assets",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/TrotskoStan/droid-bridge",
+      "title": "TrotskoStan/droid-bridge",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/pcmv-dev/droidbridge-ha",
+      "title": "pcmv-dev/droidbridge-ha",
+      "excerpt": "Broker-free Home Assistant custom integration for DroidBridge Android panels and phones",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/pcmv-dev/droidbridge",
+      "title": "pcmv-dev/droidbridge",
+      "excerpt": "Android background bridge and status app for Home Assistant (DroidBridge)",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/zephyr7030/DroidBridge",
+      "title": "zephyr7030/DroidBridge",
+      "excerpt": "On-device MCP server for Android. Connect ChatGPT through OpenAI's official secure tunnel, let AI agents operate your phone and run scheduled automations on it — App edition (Accessibility/Shizuku) or root edition (Magisk/KernelSU/APatch). No PC, no ADB. 卓爱桥",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/aziib/runefactory4special-androidport",
+      "title": "aziib/runefactory4special-androidport",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/ZallaxDev/emerald-3ds",
+      "title": "ZallaxDev/emerald-3ds",
+      "excerpt": "Native Pokémon Emerald port for Nintendo 3DS, featuring dual-screen gameplay, stereoscopic 3D, and a fully 3D world.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/retroforge-linux/os-build",
+      "title": "retroforge-linux/os-build",
+      "excerpt": "RetroForge: retro-emulation OS for Snapdragon handhelds",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/nikalbazu24/Diptico-frontend",
+      "title": "nikalbazu24/Diptico-frontend",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/GodFist-MAX/AYN-Thor-Projects",
+      "title": "GodFist-MAX/AYN-Thor-Projects",
+      "excerpt": "Projects made for my AYN Thor",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/VintDeck/vintdeck",
+      "title": "VintDeck/vintdeck",
+      "excerpt": "VintDeck community: feedback, bugs, ideas, compatibility and design. VintDeck Core is private.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/Alafedoyinsola/sky-gauntlet",
+      "title": "Alafedoyinsola/sky-gauntlet",
+      "excerpt": "A 60-second reflex gauntlet for esports event booths: Peek, Track, Last Hit. Offline second-screen leaderboard. Built for Cloud9 x JetBrains Sky's The Limit 2026.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/alanjade/monopoly",
+      "title": "alanjade/monopoly",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/xXJSONDeruloXx/fliwheel",
+      "title": "xXJSONDeruloXx/fliwheel",
+      "excerpt": "HLE iPod clickwheel games emulator",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/Kristianesp/kos-game-launcher",
+      "title": "Kristianesp/kos-game-launcher",
+      "excerpt": "Lightweight, controller-first game launcher for Android retro handhelds: box art, 3D carousel, CRT/LCD filters and music player",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/SillyCrap/SillyPad",
+      "title": "SillyCrap/SillyPad",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/FrogletApps/RoboRef",
+      "title": "FrogletApps/RoboRef",
+      "excerpt": "RoboRef is an anomaly log for Head Referees at VEX robotics competitions.  This is built from the ground up as an improved replacement to referee.fyi",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/sandsrobotics/biobuzz27050",
+      "title": "sandsrobotics/biobuzz27050",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/TheCleaners/inktex",
+      "title": "TheCleaners/inktex",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/leeerickson/StreamScope",
+      "title": "leeerickson/StreamScope",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/VoidedKN0X/ContactCtrl",
+      "title": "VoidedKN0X/ContactCtrl",
+      "excerpt": "Private, offline contacts app for Android: view, search, add and edit contacts from the phone and your accounts, vCard import/export and pickers for other apps. No internet permission, Google-free and telemetry-free. Part of the Ctrl series by VKNXWorks.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/VoidedKN0X/FilesCtrl",
+      "title": "VoidedKN0X/FilesCtrl",
+      "excerpt": "File manager with NFS, SMB, SFTP, FTP and WebDAV built in. Google-free, telemetry-free Android app, part of the VKNXWorks Ctrl series.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/alexhack235-code/NEXCHAT",
+      "title": "alexhack235-code/NEXCHAT",
+      "excerpt": "NEXCHAT by Nexo Technologies is back and fully reconstructed. Designed as a superior alternative to WhatsApp, our messaging system has undergone a total code overhaul. Enjoy zero-lag communication, upgraded encryption, and next-level speed. The ultimate chat experience has been refined, fixed, and built for high-performance scale.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/horndogcop/HordeSlop-Studio",
+      "title": "horndogcop/HordeSlop-Studio",
+      "excerpt": "Native Kotlin & Jetpack Compose Android client for aihorde.net (100% vibeslopped by AI models/gemini-4-hydrogen)",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/VoidedKN0X/TextCtrl",
+      "title": "VoidedKN0X/TextCtrl",
+      "excerpt": "Private SMS and MMS app that replaces your phone's messaging app: group chats, scheduled texts, dual SIM, hidden chats and encrypted backups. Google-free and telemetry-free. Part of the VKNXWorks Ctrl series.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/genoryn/genoryn",
+      "title": "genoryn/genoryn",
+      "excerpt": "Genoryn Krypton (GNR): quantum-resistant (post-quantum), private-by-default proof-of-work cryptocurrency. Bitcoin's 21M cap and halvings, zk-STARK shielded transfers, ML-KEM encryption, fair GPU/CPU mining without pools, atomic swaps with bitcoin.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/xevrion/hatchzip",
+      "title": "xevrion/hatchzip",
+      "excerpt": "HatchZip is a free, open-source archive extractor for Windows, macOS and Linux that extracts ZIP, 7z, RAR, tar and split archives in place, so it needs free space for the extracted files only. Desktop app and CLI.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/tahtah2020/science-island",
+      "title": "tahtah2020/science-island",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/deveshry03/student-expense-tracker-py",
+      "title": "deveshry03/student-expense-tracker-py",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/hagvalfar/PortalOS",
+      "title": "hagvalfar/PortalOS",
+      "excerpt": "PSP-style XMB frontend for the Trimui Smart Pro S (TG5050): PPSSPP 1.19.3 & 2.0 editions, media players, VSH menu, PSP color themes, Theme & App Store, USB file transfer (MTP), Wi-Fi OTA updates, NTP time sync, SD auto-resize.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-14"
+    },
+    {
+      "url": "https://github.com/mohammadfirmansyah/mohammadfirmansyah",
+      "title": "mohammadfirmansyah/mohammadfirmansyah",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-14"
+    },
+    {
       "url": "https://github.com/sfn101/illusion-island-android-port-builder",
       "title": "sfn101/illusion-island-android-port-builder",
       "excerpt": "Windows tool that turns your own PC copy of Disney Illusion Island into an Android game (ARM64, GLES3). Unofficial fan tool, no game files included.",
@@ -5944,9 +6328,9 @@
     "summary": "Keine offenen Abo-Anfragen, Warteschlange leer. 185 Leads vom 10.–13.12. bearbeitet: 10 neue Spiele (Bounty Hounds, Ultimate Spider-Man, Plants vs. Zombies, Call of Duty: Black Ops II, Risen, Zone of the Enders, Earthworm Jim 3D, Futurama, Paper Mario: The Origami King, Dragon Ball: Sparking! Zero) und 19 neue Spielwege – Recomps (Colossus Recomp für Shadow of the Colossus, BO2 Recompiled mit belegten Thor-FPS, PvZ Konsolenfassung, USM, Risen, ZOE, EWJ3D, Futurama, Heavenfall für MH4U), Dual Screen (Secret of Mana Dual, DSnes für 6 SNES-Spiele, Origami-King- und Sparking-Zero-Companion). Projekte/Kataloge aufgenommen: DroidDeck Companions, Twinstall, RecompDeck Mobile, Retro Companions, KiraKira. 158 Funde verworfen (fachfremd, Setup-/System-Tools, Prototypen ohne spielbaren Stand wie Rise to Honor, Armored Core VD, NASCAR Rumble; GTA-VI-„Ports“ und SMAS-Recomp als Malware-Verdacht; Tokyo-Xanadu-Port wegen „Data Links“ per Telegram; PSOBB wegen Client eines inoffiziellen Servers; YgoMaster; Minecraft-Dungeons-Shell ohne eigene Basis; bolt-native ohne Release; FFDimensions-Recomp, da Android-Fassung offiziell). Offen gelassen: Illusion-Island-Port-Builder, Fight Night Champion/Round 4, CoD Zombies (iOS) Recomp, NFS The Run (10–12 FPS), DMC4 SE (PS4-Port), Dead Island Riptide (Android früh), XD:DS (noch kein Download), Sunset Riders Port. Bildprüfung: 10 Bilder geprüft (FFX Dual, GTA Stories, Fatal Frame bestätigt, Fatal-Frame-Bilder vertauscht → korrigiert, 4 fremde RetroDS-Bilder entfernt); user-attachments-Bilder aus der Sitzung nicht abrufbar. Wikidata aus der Sitzung gesperrt – Basisprofile der neuen Spiele ergänzt der Watcher. Dual-Screen-Suchlauf nicht fällig (07.12.)."
   },
   "watcher": {
-    "lastRun": "2026-12-13T20:00:31Z",
-    "newLeads": 47,
-    "newEvents": 28
+    "lastRun": "2026-12-14T22:45:34Z",
+    "newLeads": 48,
+    "newEvents": 39
   },
   "aiResearch": {
     "tomb-raider": "2026-11-08",

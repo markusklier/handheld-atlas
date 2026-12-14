@@ -15,7 +15,55 @@
       "platforms": [
         "PlayStation 2"
       ],
-      "year": 2001
+      "year": 2001,
+      "cover": {
+        "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Zone%20of%20the%20Enders%20%28USA%29.png",
+        "source": "https://github.com/libretro-thumbnails/Sony_-_PlayStation_2"
+      },
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Zone%20of%20the%20Enders%20%28USA%29.png",
+          "caption": "PlayStation 2-Fassung",
+          "source": "https://github.com/libretro-thumbnails/Sony_-_PlayStation_2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Titles/Zone%20of%20the%20Enders%20%28USA%29.png",
+          "caption": "Titelbild",
+          "source": "https://github.com/libretro-thumbnails/Sony_-_PlayStation_2"
+        }
+      ],
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/2443bbe2-5878-4915-b814-c292f3ca58ec",
+          "device": "AYN Thor Pro",
+          "emulator": "ARMSX2",
+          "rating": "Playable",
+          "ratingDe": "Spielbar",
+          "rank": 3,
+          "summary": "Tested with mr. purple drivers t28 and t30, and kimchi 26.3.0 r5, it have major slowdowns in some parts of the game travelling the world and in some fights with more demanding scenarios. Disable clusterTune for reducing ",
+          "votes": 1,
+          "date": "2026-11-12",
+          "settings": {
+            "Emulator Version": "2.9.3",
+            "Custom FPS Limit": "60",
+            "Aspect Ratio": "4:3",
+            "Fast Boot": "True",
+            "Renderer": "Vulkan",
+            "Upscale": "2",
+            "Texture Filtering": "PS2 (default)",
+            "Interlace Mode": "Automatic",
+            "Texture Preloading": "Full",
+            "Blending Accuracy": "High"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/83de9324-8703-41b6-8de6-46c039a2dea5"
+        }
+      ]
     }
   ],
   "routes": [
@@ -70,5 +118,24 @@
     }
   ],
   "mods": [],
-  "updatedAt": "2026-12-14"
+  "updatedAt": "2026-12-14",
+  "wikidata": "Q2711870",
+  "website": "https://www.konami.com/games/zoe/japanese/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Zone_of_the_Enders_%28video_game%29",
+  "cover": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Zone%20of%20the%20Enders%20%28USA%29.png",
+    "source": "https://github.com/libretro-thumbnails/Sony_-_PlayStation_2"
+  },
+  "screenshots": [
+    {
+      "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Zone%20of%20the%20Enders%20%28USA%29.png",
+      "caption": "Originalspiel",
+      "source": "https://github.com/libretro-thumbnails/Sony_-_PlayStation_2"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Titles/Zone%20of%20the%20Enders%20%28USA%29.png",
+      "caption": "Titelbild",
+      "source": "https://github.com/libretro-thumbnails/Sony_-_PlayStation_2"
+    }
+  ]
 }

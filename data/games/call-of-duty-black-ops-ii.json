@@ -18,7 +18,39 @@
       "platforms": [
         "PC"
       ],
-      "year": 2012
+      "year": 2012,
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/72f5c7ce-603f-47c0-bb24-2d9cf1673d3d",
+          "device": "Samsung Galaxy S23 Ultra (SD)",
+          "emulator": "GameHub",
+          "rating": "Nothing",
+          "ratingDe": "Läuft nicht",
+          "rank": 8,
+          "summary": "",
+          "votes": 1,
+          "date": "2026-04-17",
+          "settings": {
+            "Emulator Version": "v5.3.5",
+            "Native Rendering+": "Disabled",
+            "Game Resolution": "1280 x 720",
+            "Compatibility Layer": "proton9.0-x64-3",
+            "Translation Parameters": "Game Preset",
+            "DInput Library": "Prefer Native",
+            "GPU Driver": "turnip_v25.0.0_R8",
+            "Surface Format": "RGBA8",
+            "Audio Driver": "Pulse",
+            "VKD3D Version": "vkd3d-2.12"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/ff5223ce-f5ab-4e9c-8ba9-02ec3c1abb75"
+        }
+      ]
     },
     {
       "id": "playstation-3",
@@ -36,7 +68,14 @@
       "platforms": [
         "Xbox 360"
       ],
-      "year": 2012
+      "year": 2012,
+      "reports": [],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/73e6e2ba-951f-4cd1-b4d8-d028b243de27"
+        }
+      ]
     },
     {
       "id": "wii-u",
@@ -104,5 +143,43 @@
     }
   ],
   "mods": [],
-  "updatedAt": "2026-12-14"
+  "updatedAt": "2026-12-14",
+  "wikidata": "Q380918",
+  "wikipedia": "https://en.wikipedia.org/wiki/Call_of_Duty%3A_Black_Ops_II",
+  "cover": {
+    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/202970/library_600x900_2x.jpg",
+    "source": "https://store.steampowered.com/app/202970/"
+  },
+  "screenshots": [
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/202970/ss_ac2194dfb623d65003f54450fb1824e5f181b27e.1920x1080.jpg?t=1780962925",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/202970/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/202970/ss_aa5f28d5d5fb0956c5de65b0a3e2a115b8283321.1920x1080.jpg?t=1780962925",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/202970/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/202970/ss_0cd41677a068a20478f96200d9775dedcba88d38.1920x1080.jpg?t=1780962925",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/202970/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/202970/ss_222702efa413c2d5c3068526910ea7d851e8aea1.1920x1080.jpg?t=1780962925",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/202970/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/202970/ss_0f03487cfbad1a33d5a5a1717da70d9c5c6c516f.1920x1080.jpg?t=1780962925",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/202970/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/202970/ss_c8dbd43d5eaaf11241d6a8afcec24bc51608b615.1920x1080.jpg?t=1780962925",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/202970/"
+    }
+  ]
 }

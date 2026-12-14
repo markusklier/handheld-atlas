@@ -28,7 +28,39 @@
       "platforms": [
         "PC"
       ],
-      "year": 2024
+      "year": 2024,
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/2126c38a-e3a5-4eb5-9b18-1e57f3d9c2ae",
+          "device": "AYN Odin 2 Portal Max",
+          "emulator": "GameHub",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "Nearly perfect but you have to adjust the config file so it runs at 30fps with no slowmo. Native Rendering set to forced. Here the script but just look up Lock 30fps Dbz Sparking Zero and it will tell you where to add th",
+          "votes": 0,
+          "date": "2026-03-03",
+          "settings": {
+            "Emulator Version": "v5.3.5",
+            "Native Rendering+": "Force Enabled",
+            "Game Resolution": "960x544",
+            "Compatibility Layer": "proton10.0-x64x-1",
+            "Translation Parameters": "Game Preset",
+            "DInput Library": "Prefer Native",
+            "GPU Driver": "turnip v25.0.0.1_R1",
+            "Surface Format": "RGBA8",
+            "Audio Driver": "Pulse",
+            "VKD3D Version": "vkd3d-2.12"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/d1e68f03-4e83-47c1-b519-9fdee918d9be"
+        }
+      ]
     },
     {
       "id": "nintendo-switch",
@@ -37,7 +69,18 @@
       "platforms": [
         "Nintendo Switch"
       ],
-      "year": 2025
+      "year": 2025,
+      "reports": [],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/920dfb12-7a59-4994-ae3d-16b1adbc725a"
+        },
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/ca15631b-2017-4847-bedb-81c1611e1ba0"
+        }
+      ]
     }
   ],
   "routes": [
@@ -48,7 +91,50 @@
       "steps": [],
       "verification": "ai-unverified",
       "testedOn": [],
-      "screenshots": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/bitesnake3/sparking-zero-thor-companion/HEAD/screenshots/hud.jpg",
+          "caption": "HUD",
+          "source": "https://github.com/bitesnake3/sparking-zero-thor-companion",
+          "credit": "Sparking! ZERO Thor Companion",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/bitesnake3/sparking-zero-thor-companion/HEAD/screenshots/battle.jpg",
+          "caption": "Battle",
+          "source": "https://github.com/bitesnake3/sparking-zero-thor-companion",
+          "credit": "Sparking! ZERO Thor Companion",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/bitesnake3/sparking-zero-thor-companion/HEAD/screenshots/objectives.jpg",
+          "caption": "Objectives",
+          "source": "https://github.com/bitesnake3/sparking-zero-thor-companion",
+          "credit": "Sparking! ZERO Thor Companion",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/bitesnake3/sparking-zero-thor-companion/HEAD/screenshots/stats.jpg",
+          "caption": "Stats",
+          "source": "https://github.com/bitesnake3/sparking-zero-thor-companion",
+          "credit": "Sparking! ZERO Thor Companion",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/bitesnake3/sparking-zero-thor-companion/HEAD/screenshots/objectives-my-fighters.jpg",
+          "caption": "My fighters",
+          "source": "https://github.com/bitesnake3/sparking-zero-thor-companion",
+          "credit": "Sparking! ZERO Thor Companion",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/bitesnake3/sparking-zero-thor-companion/HEAD/screenshots/stats-global.jpg",
+          "caption": "Global",
+          "source": "https://github.com/bitesnake3/sparking-zero-thor-companion",
+          "credit": "Sparking! ZERO Thor Companion",
+          "check": "readme"
+        }
+      ],
       "reports": [],
       "performance": [],
       "checkedAt": "2026-12-14",
@@ -86,5 +172,44 @@
     }
   ],
   "mods": [],
-  "updatedAt": "2026-12-14"
+  "updatedAt": "2026-12-14",
+  "wikidata": "Q123698967",
+  "website": "https://dragonballsparkingzero.com",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dragon_Ball%3A_Sparking%21_Zero",
+  "cover": {
+    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1790600/library_600x900_2x.jpg",
+    "source": "https://store.steampowered.com/app/1790600/"
+  },
+  "screenshots": [
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1790600/ss_11942c933c595bf0188d5ee22f6f6a7ed3cdf7d9.1920x1080.jpg?t=1785726916",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1790600/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1790600/ss_edf6973923cb0d2ad72acecc014262a6de55a608.1920x1080.jpg?t=1785726916",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1790600/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1790600/ss_f4ec953421c54bf74bdca77ceed361ad7b509858.1920x1080.jpg?t=1785726916",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1790600/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1790600/ss_90f5785f89a9882a7f33fd5a812a7e7384720afd.1920x1080.jpg?t=1785726916",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1790600/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1790600/ss_72cb10fb8f0c7554e932257450b19189534a846d.1920x1080.jpg?t=1785726916",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1790600/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1790600/ss_80d442d735c80a31c78696aeaaae08c0bf843a0f.1920x1080.jpg?t=1785726916",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1790600/"
+    }
+  ]
 }

@@ -26,6 +26,21 @@
         "Xbox 360"
       ],
       "year": 2009
+    },
+    {
+      "id": "xbox-series-2023",
+      "name": "Xbox Series (2023)",
+      "type": "port",
+      "year": 2023,
+      "platforms": [
+        "Xbox Series"
+      ],
+      "links": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1513013"
+        }
+      ]
     }
   ],
   "routes": [
@@ -71,5 +86,43 @@
     }
   ],
   "mods": [],
-  "updatedAt": "2026-12-14"
+  "updatedAt": "2026-12-14",
+  "wikidata": "Q1513013",
+  "wikipedia": "https://en.wikipedia.org/wiki/Risen_%28video_game%29",
+  "cover": {
+    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/40300/library_600x900_2x.jpg",
+    "source": "https://store.steampowered.com/app/40300/"
+  },
+  "screenshots": [
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/40300/ss_9d8d438861fff98497b69f36aa5f8498689f5fdf.1920x1080.jpg?t=1674662941",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/40300/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/40300/ss_61d8dff6910567b4395f605b219438870350f516.1920x1080.jpg?t=1674662941",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/40300/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/40300/ss_a5d6ad79c5e2bb723c62c2804470880e12212ed7.1920x1080.jpg?t=1674662941",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/40300/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/40300/ss_cff3a9ae9bb59c1f66499e7d3bdda0789a9ce405.1920x1080.jpg?t=1674662941",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/40300/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/40300/ss_7180e7d8df4a4ba543db523f4ad5179bb52b58f5.1920x1080.jpg?t=1674662941",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/40300/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/40300/ss_7dced26b0648e918ad8a47521df9dc1bb50abaea.1920x1080.jpg?t=1674662941",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/40300/"
+    }
+  ]
 }

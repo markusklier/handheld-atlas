@@ -47,7 +47,7 @@
             "Graphics API": "Vulkan",
             "Enable SPIR-V shader generation": "True",
             "Disable SPIR-V Optimizer": "True",
-            "Enable Async Shader Compilation": "True",
+            "Enable Asynchronous Shader Compilation": "True",
             "Internal Resolution": "3",
             "Linear Filtering": "True",
             "Disk Shader Cache": "True",
