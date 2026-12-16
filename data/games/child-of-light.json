@@ -68,7 +68,8 @@
           "label": "EmuReady",
           "url": "https://www.emuready.com/games/44a5c9de-3d4a-462d-8fd1-64596cdf5dd3"
         }
-      ]
+      ],
+      "reports": []
     },
     {
       "id": "pc-2014-playstation-3",
@@ -98,6 +99,36 @@
         {
           "label": "Wikidata",
           "url": "https://www.wikidata.org/wiki/Q16319370"
+        },
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/531fbb02-15a0-423c-bd1d-f232bef2acb3"
+        }
+      ],
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/952b67d4-7bf8-4a60-8dc6-58df3a2fbdd6",
+          "device": "AYN Odin 2 Max",
+          "emulator": "Cemu",
+          "rating": "Playable",
+          "ratingDe": "Spielbar",
+          "rank": 3,
+          "summary": "Big sound bug that makes the game almost unplayable, at least with the sound ON...",
+          "votes": 2,
+          "date": "2025-08-29",
+          "settings": {
+            "Emulator Version": "0.2",
+            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T21-AYANEO.adpkg|||turnip_mrpurple_T21-AYANE",
+            "Resolution": "1280x720",
+            "Graphics API": "Vulkan (Recommended)",
+            "VSync": "Match Emulated Display (Experimental)",
+            "Async Shader Compiler": "True",
+            "GPU Buffer Cache Accuracy": "Medium (Default)",
+            "Console Region": "Auto (Default)",
+            "Upscale Filter": "Bilinear",
+            "Audio API (PC)": "XAudio2 (Windows)"
+          }
         }
       ]
     }

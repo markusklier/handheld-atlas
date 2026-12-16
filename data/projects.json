@@ -83,7 +83,7 @@
       "description": "An open-source 3DS emulator project based on Citra.",
       "games": [],
       "checkedAt": "2026-12-16",
-      "pushedAt": "2026-12-15",
+      "pushedAt": "2026-12-16",
       "latestRelease": {
         "tag": "2128.0-alpha1",
         "url": "https://github.com/azahar-emu/azahar/releases/tag/2128.0-alpha1",
@@ -251,11 +251,11 @@
       "description": "Fast PlayStation 1 emulator for x86-64/AArch32/AArch64/RV64",
       "games": [],
       "checkedAt": "2026-12-16",
-      "pushedAt": "2026-12-15",
+      "pushedAt": "2026-12-16",
       "latestRelease": {
         "tag": "preview",
         "url": "https://github.com/stenzek/duckstation/releases/tag/preview",
-        "date": "2026-12-15"
+        "date": "2026-12-16"
       }
     },
     {
@@ -399,7 +399,7 @@
       "description": "Flycast is a multiplatform Sega Dreamcast, Naomi, Naomi 2 and Atomiswave emulator",
       "games": [],
       "checkedAt": "2026-12-16",
-      "pushedAt": "2026-12-15",
+      "pushedAt": "2026-12-16",
       "latestRelease": {
         "tag": "v2.7",
         "url": "https://github.com/flyinghead/flycast/releases/tag/v2.7",
@@ -415,7 +415,7 @@
       "description": "A curated collection of games and apps that truly shine on the AYN Thor dual-screen handheld console",
       "games": [],
       "checkedAt": "2026-12-16",
-      "pushedAt": "2026-12-15"
+      "pushedAt": "2026-12-16"
     },
     {
       "id": "gamenative",
@@ -777,7 +777,7 @@
         "url": "https://github.com/ZalithLauncher/ZalithLauncher2/releases/tag/2.9.3",
         "date": "2026-12-12"
       },
-      "pushedAt": "2026-12-13"
+      "pushedAt": "2026-12-16"
     },
     {
       "id": "zelda64",
@@ -1194,7 +1194,7 @@
         "tomb-raider"
       ],
       "checkedAt": "2026-12-16",
-      "pushedAt": "2026-12-15",
+      "pushedAt": "2026-12-16",
       "latestRelease": {
         "tag": "continous",
         "url": "https://github.com/EKA2L1/EKA2L1/releases/tag/continous",
@@ -1326,7 +1326,7 @@
         "the-elder-scrolls-v-skyrim"
       ],
       "checkedAt": "2026-12-16",
-      "pushedAt": "2026-12-14",
+      "pushedAt": "2026-12-16",
       "latestRelease": {
         "tag": "0.60.2",
         "url": "https://github.com/ttom795/Skyrim_Android/releases/tag/0.60.2",
@@ -1416,7 +1416,7 @@
         "doom-64"
       ],
       "checkedAt": "2026-12-16",
-      "pushedAt": "2026-12-15",
+      "pushedAt": "2026-12-16",
       "latestRelease": {
         "tag": "4.3.0",
         "url": "https://github.com/sandstranger/com.mobilerpgpack.phone/releases/tag/4.3.0",
@@ -1435,7 +1435,7 @@
         "doom-1993"
       ],
       "checkedAt": "2026-12-16",
-      "pushedAt": "2026-12-11",
+      "pushedAt": "2026-12-16",
       "latestRelease": {
         "tag": "v1.1.0harmattan73",
         "url": "https://github.com/glKarin/com.n0n3m4.diii4a/releases/tag/v1.1.0harmattan73",
@@ -1543,7 +1543,7 @@
         "xenogears"
       ],
       "checkedAt": "2026-12-16",
-      "pushedAt": "2026-12-15",
+      "pushedAt": "2026-12-16",
       "latestRelease": {
         "tag": "dual-v0.57",
         "url": "https://github.com/Nihilspire/Xenogears-Link/releases/tag/dual-v0.57",
@@ -1561,11 +1561,11 @@
         "world-of-warcraft-forever"
       ],
       "checkedAt": "2026-12-16",
-      "pushedAt": "2026-12-15",
+      "pushedAt": "2026-12-16",
       "latestRelease": {
-        "tag": "v1.0.57",
-        "url": "https://github.com/Jreese702/DS-Forever/releases/tag/v1.0.57",
-        "date": "2026-12-15"
+        "tag": "v1.0.58",
+        "url": "https://github.com/Jreese702/DS-Forever/releases/tag/v1.0.58",
+        "date": "2026-12-16"
       }
     },
     {
@@ -1967,7 +1967,7 @@
         "star-wars-rogue-squadron"
       ],
       "checkedAt": "2026-12-16",
-      "pushedAt": "2026-12-15",
+      "pushedAt": "2026-12-16",
       "latestRelease": {
         "tag": "v1.0.4",
         "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/tag/v1.0.4",
@@ -1985,7 +1985,7 @@
         "new-super-mario-bros-u"
       ],
       "checkedAt": "2026-12-16",
-      "pushedAt": "2026-12-15",
+      "pushedAt": "2026-12-16",
       "latestRelease": {
         "tag": "v0.15.1",
         "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/tag/v0.15.1",
@@ -2089,8 +2089,8 @@
       "checkedAt": "2026-12-16",
       "pushedAt": "2026-12-16",
       "latestRelease": {
-        "tag": "v2.0.0-unstable.9",
-        "url": "https://github.com/MrJackSpade/SuperMetroidDecomp/releases/tag/v2.0.0-unstable.9",
+        "tag": "v2.0.0-unstable.17",
+        "url": "https://github.com/MrJackSpade/SuperMetroidDecomp/releases/tag/v2.0.0-unstable.17",
         "date": "2026-12-16"
       }
     },
@@ -2399,11 +2399,11 @@
         "final-fantasy-ix"
       ],
       "checkedAt": "2026-12-16",
-      "pushedAt": "2026-12-15",
+      "pushedAt": "2026-12-16",
       "latestRelease": {
-        "tag": "v1.0.48",
-        "url": "https://github.com/bhuiyah/ff9-recomp-android/releases/tag/v1.0.48",
-        "date": "2026-12-15"
+        "tag": "v1.0.49",
+        "url": "https://github.com/bhuiyah/ff9-recomp-android/releases/tag/v1.0.49",
+        "date": "2026-12-16"
       }
     },
     {
@@ -2575,11 +2575,11 @@
         "command-and-conquer-red-alert-3"
       ],
       "checkedAt": "2026-12-16",
-      "pushedAt": "2026-12-10",
+      "pushedAt": "2026-12-16",
       "latestRelease": {
-        "tag": "v0.4.2",
-        "url": "https://github.com/blackorange-sketch/RA3-Native/releases/tag/v0.4.2",
-        "date": "2026-12-10"
+        "tag": "nightly",
+        "url": "https://github.com/blackorange-sketch/RA3-Native/releases/tag/nightly",
+        "date": "2026-11-18"
       }
     },
     {
@@ -2617,7 +2617,7 @@
         "silent-hill"
       ],
       "checkedAt": "2026-12-16",
-      "pushedAt": "2026-12-15",
+      "pushedAt": "2026-12-16",
       "latestRelease": {
         "tag": "uwp-alpha-3",
         "url": "https://github.com/SlickAmogus/sh1pc/releases/tag/uwp-alpha-3",
@@ -3069,11 +3069,11 @@
       "description": "Obtainium-Importpaket für den AYN Thor: Dual-Screen-Ports, Thor-Werkzeuge und Decomp-/Recomp-Ports, die nicht im Recompa-Katalog stehen (Liste in STATUS.md).",
       "games": [],
       "checkedAt": "2026-12-16",
-      "pushedAt": "2026-12-15",
+      "pushedAt": "2026-12-16",
       "latestRelease": {
-        "tag": "pack-2026.12.15-2308",
-        "url": "https://github.com/kyure001/obtainium_recomp_pack/releases/tag/pack-2026.12.15-2308",
-        "date": "2026-12-15"
+        "tag": "pack-2026.12.16-1424",
+        "url": "https://github.com/kyure001/obtainium_recomp_pack/releases/tag/pack-2026.12.16-1424",
+        "date": "2026-12-16"
       }
     },
     {
@@ -3137,11 +3137,11 @@
         "need-for-speed-iii-hot-pursuit"
       ],
       "checkedAt": "2026-12-16",
-      "pushedAt": "2026-12-15",
+      "pushedAt": "2026-12-16",
       "latestRelease": {
-        "tag": "v0.81",
-        "url": "https://github.com/ZloiKILLER/nfs3recompiled-android/releases/tag/v0.81",
-        "date": "2026-12-15"
+        "tag": "v0.821",
+        "url": "https://github.com/ZloiKILLER/nfs3recompiled-android/releases/tag/v0.821",
+        "date": "2026-12-16"
       }
     },
     {
@@ -3506,7 +3506,7 @@
       "games": [
         "tokyo-ghoul-jail"
       ],
-      "pushedAt": "2026-12-15",
+      "pushedAt": "2026-12-16",
       "latestRelease": {
         "tag": "v0.1.4",
         "url": "https://github.com/ch1ppyone/jail-recomp/releases/tag/v0.1.4",
@@ -3542,11 +3542,11 @@
       "games": [
         "hyrule-warriors-age-of-imprisonment"
       ],
-      "pushedAt": "2026-11-26",
+      "pushedAt": "2026-12-16",
       "latestRelease": {
-        "tag": "v0.1.0-beta.2",
-        "url": "https://github.com/P1R4N351/hwaoi-android/releases/tag/v0.1.0-beta.2",
-        "date": "2026-11-26"
+        "tag": "perf86-map-alert",
+        "url": "https://github.com/P1R4N351/hwaoi-android/releases/tag/perf86-map-alert",
+        "date": "2026-12-16"
       },
       "checkedAt": "2026-12-16"
     },
@@ -3694,7 +3694,7 @@
         "sonic-shuffle"
       ],
       "checkedAt": "2026-12-16",
-      "pushedAt": "2026-12-15",
+      "pushedAt": "2026-12-16",
       "latestRelease": {
         "tag": "v0.2.0",
         "url": "https://github.com/ch1ppyone/shuffle-recomp/releases/tag/v0.2.0",
@@ -4159,7 +4159,7 @@
         "castlevania-symphony-of-the-night"
       ],
       "checkedAt": "2026-12-16",
-      "pushedAt": "2026-12-15",
+      "pushedAt": "2026-12-16",
       "latestRelease": {
         "tag": "v1.2.0",
         "url": "https://github.com/iosue-iulianus/retro-ds/releases/tag/v1.2.0",
@@ -4177,7 +4177,7 @@
         "minecraft"
       ],
       "checkedAt": "2026-12-16",
-      "pushedAt": "2026-12-15",
+      "pushedAt": "2026-12-16",
       "latestRelease": {
         "tag": "v1.0.9",
         "url": "https://github.com/NaiSenshin/ShulkDS/releases/tag/v1.0.9",
@@ -4334,7 +4334,7 @@
         "warcraft-iii-reign-of-chaos"
       ],
       "checkedAt": "2026-12-16",
-      "pushedAt": "2026-12-15"
+      "pushedAt": "2026-12-16"
     },
     {
       "id": "forgotten-sands-recomp-android",
@@ -4417,7 +4417,7 @@
       "description": "Zwei-Bildschirm-Startbildschirm und Frontend für den AYN Thor: Spiele unten, Auswahl oben; während des Spiels zeigt der untere Bildschirm eigene Lösungen (PDF/TXT), eine gespiegelte Minikarte und Leistungswerte.",
       "games": [],
       "checkedAt": "2026-12-16",
-      "pushedAt": "2026-12-15",
+      "pushedAt": "2026-12-16",
       "latestRelease": {
         "tag": "v3.7.0",
         "url": "https://github.com/nerf-herder-29/WalkThor/releases/tag/v3.7.0",
@@ -4562,8 +4562,8 @@
       "checkedAt": "2026-12-16",
       "pushedAt": "2026-12-16",
       "latestRelease": {
-        "tag": "v2.4",
-        "url": "https://github.com/james2doyle/ffta-recomp/releases/tag/v2.4",
+        "tag": "v2.4.1",
+        "url": "https://github.com/james2doyle/ffta-recomp/releases/tag/v2.4.1",
         "date": "2026-12-16"
       }
     },
@@ -4596,11 +4596,11 @@
         "final-fantasy-vi"
       ],
       "checkedAt": "2026-12-16",
-      "pushedAt": "2026-12-15",
+      "pushedAt": "2026-12-16",
       "latestRelease": {
-        "tag": "v0.4.2",
-        "url": "https://github.com/GeigeeTech/AtmaRecomp/releases/tag/v0.4.2",
-        "date": "2026-12-15"
+        "tag": "v0.5.0",
+        "url": "https://github.com/GeigeeTech/AtmaRecomp/releases/tag/v0.5.0",
+        "date": "2026-12-16"
       }
     },
     {
@@ -4650,11 +4650,11 @@
         "dark-souls"
       ],
       "checkedAt": "2026-12-16",
-      "pushedAt": "2026-12-11",
+      "pushedAt": "2026-12-16",
       "latestRelease": {
-        "tag": "v0.7.0",
-        "url": "https://github.com/kvse/dsr-native/releases/tag/v0.7.0",
-        "date": "2026-12-09"
+        "tag": "v0.7.1",
+        "url": "https://github.com/kvse/dsr-native/releases/tag/v0.7.1",
+        "date": "2026-12-16"
       }
     },
     {
@@ -4687,9 +4687,9 @@
       "checkedAt": "2026-12-16",
       "pushedAt": "2026-12-16",
       "latestRelease": {
-        "tag": "pre-release",
-        "url": "https://github.com/predmore/foldcade/releases/tag/pre-release",
-        "date": "2026-10-26"
+        "tag": "v0.1.32",
+        "url": "https://github.com/predmore/foldcade/releases/tag/v0.1.32",
+        "date": "2026-12-16"
       }
     },
     {
@@ -4701,7 +4701,7 @@
       "description": "Gamepad-Startbildschirm für AYN Odin 3 und Thor: ROMs, RomM, PC-Streaming und Android-Apps in einer Oberfläche, mit Companion auf dem unteren OLED des Thor (Artwork, Leistungswerte, RetroAchievements).",
       "games": [],
       "checkedAt": "2026-12-16",
-      "pushedAt": "2026-12-15"
+      "pushedAt": "2026-12-16"
     },
     {
       "id": "loadout",
@@ -5038,11 +5038,11 @@
         "pokemon-ultra-sun"
       ],
       "checkedAt": "2026-12-16",
-      "pushedAt": "2026-12-15",
+      "pushedAt": "2026-12-16",
       "latestRelease": {
-        "tag": "v0.1.0-beta.26",
-        "url": "https://github.com/bigslayerrr/stars-deluxe/releases/tag/v0.1.0-beta.26",
-        "date": "2026-12-15"
+        "tag": "v0.1.0-beta.27",
+        "url": "https://github.com/bigslayerrr/stars-deluxe/releases/tag/v0.1.0-beta.27",
+        "date": "2026-12-16"
       }
     },
     {
@@ -5119,7 +5119,7 @@
       "description": "Frontend (Launcher) für Android-Handhelds ab Android 13, für den Dual-Screen-AYN-Thor gemacht, auch für Ein-Bildschirm-Geräte; Code nicht öffentlich, aktualisiert sich selbst (stabiler und Beta-Kanal).",
       "games": [],
       "checkedAt": "2026-12-16",
-      "pushedAt": "2026-12-15",
+      "pushedAt": "2026-12-16",
       "latestRelease": {
         "tag": "v0.9.0-beta.19",
         "url": "https://github.com/adrigm/avalon-releases/releases/tag/v0.9.0-beta.19",
@@ -5239,7 +5239,7 @@
         "risen"
       ],
       "checkedAt": "2026-12-16",
-      "pushedAt": "2026-12-15",
+      "pushedAt": "2026-12-16",
       "latestRelease": {
         "tag": "v0.1.1",
         "url": "https://github.com/Plastiquewind/RisenRecomp/releases/tag/v0.1.1",
@@ -5388,11 +5388,11 @@
         "donkey-kong-country-3"
       ],
       "checkedAt": "2026-12-16",
-      "pushedAt": "2026-12-15",
+      "pushedAt": "2026-12-16",
       "latestRelease": {
-        "tag": "v0.11.0",
-        "url": "https://github.com/zhelon/DSnes/releases/tag/v0.11.0",
-        "date": "2026-12-15"
+        "tag": "v0.11.1",
+        "url": "https://github.com/zhelon/DSnes/releases/tag/v0.11.1",
+        "date": "2026-12-16"
       }
     },
     {
@@ -5452,7 +5452,7 @@
       "description": "Companion-Apps für Retro-Spiele mit eingebautem Emulator: Inventar, Karten und Live-Tracking auf dem zweiten Bildschirm (Retroid Pocket Duo) oder eingeblendet (Retroid Pocket 5). Mit KI-Unterstützung entwickelt.",
       "games": [],
       "checkedAt": "2026-12-16",
-      "pushedAt": "2026-12-15",
+      "pushedAt": "2026-12-16",
       "latestRelease": {
         "tag": "retro-companions-v0.8",
         "url": "https://github.com/PlasmoMage/Retro-Companions/releases/tag/retro-companions-v0.8",
@@ -5470,9 +5470,9 @@
       "checkedAt": "2026-12-16",
       "pushedAt": "2026-12-16",
       "latestRelease": {
-        "tag": "v0.8.0",
-        "url": "https://github.com/alyraffauf/kirakira/releases/tag/v0.8.0",
-        "date": "2026-12-15"
+        "tag": "v0.9.1",
+        "url": "https://github.com/alyraffauf/kirakira/releases/tag/v0.9.1",
+        "date": "2026-12-16"
       }
     }
   ]

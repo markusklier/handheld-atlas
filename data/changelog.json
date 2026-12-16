@@ -3,6 +3,190 @@
     {
       "date": "2026-12-16",
       "type": "route-updated",
+      "game": "crash-bandicoot",
+      "text": "3 Community-Berichte von EmuReady für Crash Bandicoot (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "route-updated",
+      "game": "chrono-cross",
+      "text": "1 Community-Berichte von EmuReady für Chrono Cross (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "route-updated",
+      "game": "child-of-light",
+      "text": "1 Community-Berichte von EmuReady für Child of Light (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "route-updated",
+      "game": "chibi-robo",
+      "text": "2 Community-Berichte von EmuReady für Chibi-Robo! (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "route-updated",
+      "game": "castlevania-the-dracula-x-chronicles",
+      "text": "1 Community-Berichte von EmuReady für Castlevania: The Dracula X Chronicles (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "route-updated",
+      "game": "burnout-legends",
+      "text": "3 Community-Berichte von EmuReady für Burnout Legends (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "route-updated",
+      "game": "burnout-3-takedown",
+      "text": "1 Community-Berichte von EmuReady für Burnout 3: Takedown (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "route-updated",
+      "game": "bully",
+      "text": "2 Community-Berichte von EmuReady für Bully (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "release",
+      "text": "KiraKira v0.9.1 veröffentlicht.",
+      "project": "kirakira",
+      "url": "https://github.com/alyraffauf/kirakira/releases/tag/v0.9.1"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "release",
+      "text": "DSnes v0.11.1 veröffentlicht.",
+      "project": "dsnes",
+      "games": [
+        "super-metroid",
+        "super-mario-kart",
+        "super-mario-rpg",
+        "donkey-kong-country",
+        "donkey-kong-country-2",
+        "donkey-kong-country-3"
+      ],
+      "url": "https://github.com/zhelon/DSnes/releases/tag/v0.11.1"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "release",
+      "text": "Pokémon Stars Deluxe v0.1.0-beta.27 (Vorabversion) veröffentlicht.",
+      "project": "stars-deluxe",
+      "games": [
+        "pokemon-ultra-sun"
+      ],
+      "url": "https://github.com/bigslayerrr/stars-deluxe/releases/tag/v0.1.0-beta.27"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "release",
+      "text": "Foldcade v0.1.32 veröffentlicht.",
+      "project": "foldcade",
+      "url": "https://github.com/predmore/foldcade/releases/tag/v0.1.32"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "release",
+      "text": "dsr-native v0.7.1 veröffentlicht.",
+      "project": "dsr-native",
+      "games": [
+        "dark-souls"
+      ],
+      "url": "https://github.com/kvse/dsr-native/releases/tag/v0.7.1"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "release",
+      "text": "AtmaRecomp v0.5.0 veröffentlicht.",
+      "project": "atmarecomp",
+      "games": [
+        "final-fantasy-vi"
+      ],
+      "url": "https://github.com/GeigeeTech/AtmaRecomp/releases/tag/v0.5.0"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "release",
+      "text": "Final Fantasy Tactics Advance Recomp v2.4.1 veröffentlicht.",
+      "project": "ffta-recomp",
+      "games": [
+        "final-fantasy-tactics-advance"
+      ],
+      "url": "https://github.com/james2doyle/ffta-recomp/releases/tag/v2.4.1"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "release",
+      "text": "AoI Native perf86-map-alert (Vorabversion) veröffentlicht.",
+      "project": "aoi-native",
+      "games": [
+        "hyrule-warriors-age-of-imprisonment"
+      ],
+      "url": "https://github.com/P1R4N351/hwaoi-android/releases/tag/perf86-map-alert"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "release",
+      "text": "NFS III: Hot Pursuit – Android v0.821 veröffentlicht.",
+      "project": "nfs3-android",
+      "games": [
+        "need-for-speed-iii-hot-pursuit"
+      ],
+      "url": "https://github.com/ZloiKILLER/nfs3recompiled-android/releases/tag/v0.821"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "release",
+      "text": "Obtainium Recomp Pack pack-2026.12.16-1424 veröffentlicht.",
+      "project": "obtainium-recomp-pack",
+      "url": "https://github.com/kyure001/obtainium_recomp_pack/releases/tag/pack-2026.12.16-1424"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "release",
+      "text": "RA3 Native nightly (Vorabversion) veröffentlicht.",
+      "project": "ra3-native",
+      "games": [
+        "command-and-conquer-red-alert-3"
+      ],
+      "url": "https://github.com/blackorange-sketch/RA3-Native/releases/tag/nightly"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "release",
+      "text": "FF9Recomp v1.0.49 veröffentlicht.",
+      "project": "ff9-recomp-android",
+      "games": [
+        "final-fantasy-ix"
+      ],
+      "url": "https://github.com/bhuiyah/ff9-recomp-android/releases/tag/v1.0.49"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "release",
+      "text": "SuperMetroidDecomp v2.0.0-unstable.17 (Vorabversion) veröffentlicht.",
+      "project": "supermetroiddecomp",
+      "games": [
+        "super-metroid"
+      ],
+      "url": "https://github.com/MrJackSpade/SuperMetroidDecomp/releases/tag/v2.0.0-unstable.17"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "release",
+      "text": "DS Forever v1.0.58 veröffentlicht.",
+      "project": "ds-forever",
+      "games": [
+        "world-of-warcraft-forever"
+      ],
+      "url": "https://github.com/Jreese702/DS-Forever/releases/tag/v1.0.58"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "route-updated",
       "game": "blazblue-continuum-shift-ii",
       "text": "1 Community-Berichte von EmuReady für BlazBlue: Continuum Shift II (Geräte mit dem Chip des AYN Thor)"
     },
@@ -8714,165 +8898,6 @@
       "text": "Azahar 2127.0 veröffentlicht.",
       "project": "azahar",
       "url": "https://github.com/azahar-emu/azahar/releases/tag/2127.0"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "route-updated",
-      "by": "agent",
-      "game": "warioware-twisted",
-      "text": "Reihe korrigiert: WarioWare-Spiele bilden eine eigene Reihe „WarioWare“ statt „Wario“",
-      "url": "https://en.wikipedia.org/wiki/WarioWare"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "route-added",
-      "by": "agent",
-      "game": "grand-theft-auto-vice-city-stories",
-      "text": "Neuer Spielweg: GTA Stories Recompiled – PS2-Fassungen von LCS und VCS nativ auf Android (KI-Fund)",
-      "url": "https://github.com/batinium/gta-stories-recompiled"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "route-added",
-      "by": "agent",
-      "game": "comix-zone",
-      "text": "Neuer Spielweg: nativer Android-Port der Windows-95-Fassung von Comix Zone (KI-Fund)",
-      "url": "https://github.com/mxvisor/comix_zone-recomp"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "route-added",
-      "by": "agent",
-      "game": "onimusha-warlords",
-      "text": "Neue Fassung Genma Onimusha (Xbox) mit experimentellem nativem Android-Port (KI-Fund)",
-      "url": "https://github.com/EkoSaputro14/genma-recomp-android"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "route-added",
-      "by": "agent",
-      "game": "warioware-twisted",
-      "text": "Neuer Spielweg: WarioWare: Twisted! Recomp mit Gyro-Steuerung auf Android (KI-Fund)",
-      "url": "https://github.com/mstan/WarioWareTwistedRecomp"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "game-added",
-      "by": "agent",
-      "game": "sonic-r",
-      "text": "Neues Spiel: Sonic R – nativer Android-Port der PC-Dekompilation (KI-Fund)",
-      "url": "https://github.com/ZinexDa/sonic-r-android"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "game-added",
-      "by": "agent",
-      "game": "spider-man-2",
-      "text": "Neues Spiel: Spider-Man 2 (2004) – Xbox-Fassung als selbst gebauter nativer Android-Port (KI-Fund)",
-      "url": "https://github.com/kivi-man/SpiderMan2-2004-PC-Android"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "game-added",
-      "by": "agent",
-      "game": "need-for-speed-carbon",
-      "text": "Neues Spiel: Need for Speed: Carbon – Xbox-Fassung als nativer Android-Port (KI-Fund)",
-      "url": "https://github.com/Chizuui/Carbon-Android"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "game-added",
-      "by": "agent",
-      "game": "dungeon-keeper",
-      "text": "Neues Spiel: Dungeon Keeper – KeeperFX nativ auf Android (Keeper Recomped, archiviert) (KI-Fund)",
-      "url": "https://github.com/K11MCH1/Keeper-Recomped"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "route-added",
-      "by": "agent",
-      "game": "persona-5-royal",
-      "text": "Neuer Spielweg: P5R-Port für Retroid Pocket 5/Flip 2 – nativer Android-Port der Switch-Fassung, nur Snapdragon 865 (KI-Fund)",
-      "url": "https://github.com/IamWilmar/p5r-recomp"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "route-added",
-      "by": "agent",
-      "game": "need-for-speed-underground-2",
-      "text": "Neuer Spielweg: Underground 2 for Android – Xbox-Fassung statisch rekompiliert (früher Stand, KI-Fund)",
-      "url": "https://github.com/PotatoRecomp/Underground-2-Android"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "game-added",
-      "by": "agent",
-      "game": "carmageddon-ii-carpocalypse-now",
-      "text": "Neues Spiel: Carmageddon II – nativer Android-Port per APK-Builder aus der GOG-Fassung (KI-Fund)",
-      "url": "https://github.com/afrowebster/Carmageddon-2-Android-port"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "game-added",
-      "by": "agent",
-      "game": "sea-dogs-to-each-his-own",
-      "text": "Neues Spiel: Sea Dogs: To Each His Own – Android-Port Seawolves auf der Storm Engine (KI-Fund)",
-      "url": "https://github.com/maxyo/seawolves"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "route-added",
-      "by": "agent",
-      "game": "new-super-mario-bros-wii",
-      "text": "Neuer Spielweg: NSMB Wii Recompilation – nativer Android-Port, auch für Newer SMBW (KI-Fund)",
-      "url": "https://github.com/WitherBlitz/NSMB-Wii-Recompilation"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "route-added",
-      "by": "agent",
-      "game": "sonic-shuffle",
-      "text": "Neuer Spielweg: Sonic Shuffle Recompiled – nativer Android-Port der Dreamcast-Fassung (KI-Fund)",
-      "url": "https://github.com/ch1ppyone/shuffle-recomp"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "game-added",
-      "by": "agent",
-      "game": "super-mario-rpg-2023",
-      "text": "Neues Spiel: Super Mario RPG (2023) – Remake als nativer Recomp-Port, laut Projekt 60 FPS auf dem AYN Thor (KI-Fund)",
-      "url": "https://github.com/ElKiro1311/smrpg-recompiled-android"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "game-added",
-      "by": "agent",
-      "game": "fight-night-round-3",
-      "text": "Neues Spiel: Fight Night Round 3 – Xbox-Fassung nativ auf Android, Kampfstatistik auf dem zweiten Bildschirm (KI-Fund)",
-      "url": "https://github.com/Oxide-Shift/FightNight3OGX"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "game-added",
-      "by": "agent",
-      "game": "call-of-duty-4-modern-warfare",
-      "text": "Neues Spiel: Call of Duty 4: Modern Warfare – Xbox-360-Recomp, laut Projekt ~119 FPS auf dem AYN Thor (KI-Fund)",
-      "url": "https://github.com/yassinsolim/cod4-recomp"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "route-added",
-      "by": "agent",
-      "game": "castlevania-symphony-of-the-night",
-      "text": "Neue Spielwege: SymphonyRecomp für Android und Dual-Screen-Erweiterung mit Live-Karte (KI-Fund)",
-      "url": "https://github.com/pettersdark/SymphonyRecomp-DUAL"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "project-added",
-      "by": "agent",
-      "text": "Neue Launcher für Dual-Screen-Handhelds: Járngreipr und Genkan (KI-Fund)",
-      "url": "https://github.com/BrianJr03/Jarngreipr"
     }
   ]
 }
