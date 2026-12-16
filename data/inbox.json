@@ -1,6 +1,310 @@
 {
   "leads": [
     {
+      "url": "https://github.com/Thesoim/Zelda-Time-to-Triumph---Port-Android-",
+      "title": "Thesoim/Zelda-Time-to-Triumph---Port-Android-",
+      "excerpt": "Independent Android port of Zelda: Time to Triumph with touch controls, gamepad support, and configurable on-screen controls. Original game by Vincent Jouillat; Android adaptation by The Soim, building on prior Vita and 3DS ports.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/voyevoda-atelier/the-house-in-fata-morgana",
+      "title": "voyevoda-atelier/the-house-in-fata-morgana",
+      "excerpt": "The House in Fata Morgana on phones: unofficial Android port built on the krkr2 (Kirikiri) engine. Bring your own game files.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/voyevoda-atelier/marco-and-the-galaxy-dragon",
+      "title": "voyevoda-atelier/marco-and-the-galaxy-dragon",
+      "excerpt": "Marco & The Galaxy Dragon on phones: unofficial Android port built on the krkr2 (Kirikiri) engine. Bring your own game files.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/roxas458/DeadAir-Android",
+      "title": "roxas458/DeadAir-Android",
+      "excerpt": "Native Android port of S.T.A.L.K.E.R. Dead Air, targeting ARM64 devices with Vulkan rendering, touchscreen controls and original game asset compatibility.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/arlan7m-dot/TAWOG-Battle-Bowlers-Android",
+      "title": "arlan7m-dot/TAWOG-Battle-Bowlers-Android",
+      "excerpt": "TAWOG:Battle Bowlers Android is an Android port of the game created by AI assistance",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/Rifat-Rashid/Super-Drift-3D",
+      "title": "Rifat-Rashid/Super-Drift-3D",
+      "excerpt": "android port of the 3d flash game super drift.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/0xm3trix/elden-native",
+      "title": "0xm3trix/elden-native",
+      "excerpt": "Elden Native is an unofficial Android port of Elden Ring Tarnished Edition for Nintendo Switch 2, built on Banana Native. Features on-device game preparation, shader precompilation, bundled Turnip drivers, and Vulkan rendering optimizations. Requires your own game files.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/SomeComputerGuy/paintsplash-decomp",
+      "title": "SomeComputerGuy/paintsplash-decomp",
+      "excerpt": "Decompilation of Paper Mario: Color Splash (Wii U) for the Paint Splash Android port",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/hcc35980-ai/FASTFusion-Recomp",
+      "title": "hcc35980-ai/FASTFusion-Recomp",
+      "excerpt": "FAST Fusion Recomp for Windows and Android, with Linux (Experimental). Build your Android pack in the Windows launcher. Touch zones, gyro controls, ultrawide and FSR.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/CarloMiguel2002/RE1-Remake-Recomp-Android",
+      "title": "CarloMiguel2002/RE1-Remake-Recomp-Android",
+      "excerpt": "Native ARM64 static recompilation of Resident Evil HD Remaster for Android, powered by a custom Vulkan backend and SDL2.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/Jhonllz/FIFA14Recomp",
+      "title": "Jhonllz/FIFA14Recomp",
+      "excerpt": "A project to bring FIFA 14 from the PS Vita to Android through native recompilation, keeping the original gameplay intact.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/ducvd89/p3r-android",
+      "title": "ducvd89/p3r-android",
+      "excerpt": "Persona 3 Reload on Android (Snapdragon/Adreno), Bring your own game. GPL-3.0-or-later.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/Sauce4117/Eden-Duo-DKCTropicalFreeze",
+      "title": "Sauce4117/Eden-Duo-DKCTropicalFreeze",
+      "excerpt": "A dual screen companion pack for Donkey Kong Country Tropical Freeze",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/bayshier/awesome-decomp-games-zh",
+      "title": "bayshier/awesome-decomp-games-zh",
+      "excerpt": "Awesome Decomp Games 非官方中文版 · 2118 个经典游戏反编译/重编译项目评分榜（1829 款游戏）· 由生成器中文化，可跟随上游每日刷新 · 数据 CC0 / 代码 MIT",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/ukeme02/kogg-os",
+      "title": "ukeme02/kogg-os",
+      "excerpt": "KOGG-OS • A dual-screen Android launcher for the HONOR Play20C, with Clock Studio, notification previews, media controls and pocket tools.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/Raxcoms/decky-waydroid-manager",
+      "title": "Raxcoms/decky-waydroid-manager",
+      "excerpt": "A Decky plugin to manage waydroid apps on Armada installs",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/Jous99/simpsons-recomp",
+      "title": "Jous99/simpsons-recomp",
+      "excerpt": "Static recompilation of The Simpsons Game (PS3) into a native Windows program, with Android planned.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/1738cordless/Flip-Native",
+      "title": "1738cordless/Flip-Native",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/0sour/uuremote-duo",
+      "title": "0sour/uuremote-duo",
+      "excerpt": "非官方 UU 远程客户端，面向 Retroid Pocket Duo / AYN Thor 双屏 Android 掌机。Unofficial UU Remote client for dual-screen Android handhelds.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/joshhiie25/hive-cells",
+      "title": "joshhiie25/hive-cells",
+      "excerpt": "hive-cells (Hive/Comb emulator platform)",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/predmore/foldcade-thor",
+      "title": "predmore/foldcade-thor",
+      "excerpt": "Foldcade device-controls plugin for the AYN Thor: fan, stick lights, per-screen brightness and screen power, driven by thor-features' root CLIs.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/gheitmann/mp1-139-compatibility",
+      "title": "gheitmann/mp1-139-compatibility",
+      "excerpt": "MediaPortal 1.39 plugin and skin compatibility overview (x86 + x64): status, effort, dead ends",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/GeneraBlack/VR-Video",
+      "title": "GeneraBlack/VR-Video",
+      "excerpt": "Update-stable VRChat Video Player (VCC/VPM + optional NethServer 8 Relay) — Zero-Reupload yt-dlp, Fast Sync, 8 3D Prefabs, PWA Remote, Karaoke, 24/7 Radio & DJ Live-HLS",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/DabDavis/eqoa-rust-client-vanilla",
+      "title": "DabDavis/eqoa-rust-client-vanilla",
+      "excerpt": "EverQuest Online Adventures: Frontiers client in Rust, ported from the matching decomp, without mods. No game data included.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/timerloggedout-spec/termux-monorepo",
+      "title": "timerloggedout-spec/termux-monorepo",
+      "excerpt": "Engineering 🧫 🥼 Sciences 🔭 🧪 Applied Research",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/blackcatpaco/winlator-thor-dualscreen",
+      "title": "blackcatpaco/winlator-thor-dualscreen",
+      "excerpt": "dualscreen base for thor",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/aziib/SoSAWL-androidport",
+      "title": "aziib/SoSAWL-androidport",
+      "excerpt": "Story Of Seasons A Wonderful Life Android Port (recompiled from Steam PC)",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/kodera-hq/kodera",
+      "title": "kodera-hq/kodera",
+      "excerpt": "Temple for sovereign human organizations & AI.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/zDarkChoco/DuoParlo",
+      "title": "zDarkChoco/DuoParlo",
+      "excerpt": "AI Live translator specific for travelling.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/TheMoorePaul/intext",
+      "title": "TheMoorePaul/intext",
+      "excerpt": "Writing software, designed by humans for humans, written by robots.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/daniel-h-0/thor-npu-kit",
+      "title": "daniel-h-0/thor-npu-kit",
+      "excerpt": "Unlock, verify, and benchmark the AYN Thor's Snapdragon 8 Gen 2 Hexagon NPU at runtime—no flashing, no PC required.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/jiangjin1999/awesome-multimodal-agentic-coding",
+      "title": "jiangjin1999/awesome-multimodal-agentic-coding",
+      "excerpt": "A curated list of 640+ papers and tools on multimodal coding agents: visual feedback → models as tools → bridging digital and physical worlds. Towards physical AGI.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/holo-collab/holo-manga",
+      "title": "holo-collab/holo-manga",
+      "excerpt": "Pure Rust OpenGL ES 3.0 Android manga reader with Mihon extension host and Qualcomm NPU 4x AI super-resolution",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/rather-not/pokerogue-duo",
+      "title": "rather-not/pokerogue-duo",
+      "excerpt": "Dual-screen Android wrapper and live companion UI for PokéRogue (Retroid Pocket Duo)",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/JadzAdCo/shoutout-demo",
+      "title": "JadzAdCo/shoutout-demo",
+      "excerpt": "ShoutOut Demo",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/BreezCom31/polychord-fm1",
+      "title": "BreezCom31/polychord-fm1",
+      "excerpt": "POLYCHORD: chord-key firmware for the M-VAVE FM-1, with a 3D oscilloscope. Pick the chord with one hand, play it with the other. A personal fork of SLOOP 2.8.5 (GPL-3.0).",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/ManUtopiK/awesome-stars",
+      "title": "ManUtopiK/awesome-stars",
+      "excerpt": "⭑ A curated list of my GitHub stars! ⭑",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-16"
+    },
+    {
+      "url": "https://github.com/gostudio-ai/curated-black-friday-cyber-monday-deals",
+      "title": "gostudio-ai/curated-black-friday-cyber-monday-deals",
+      "excerpt": "🟢 2026 Deals Live - Curated Black Friday & Cyber Monday, Christmas & Holiday Deals on SaaS, AI Tools, Mac Apps & Courses for Creators, Developers & Entrepreneurs",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-16"
+    },
+    {
       "url": "https://github.com/regardranger-coder/Jediwind",
       "title": "regardranger-coder/Jediwind (Fork von OpenMW/openmw)",
       "excerpt": "A full gameplay overhaul for Morrowind and Starwind featuring Jedi Knight Jedi Academy's gameplay and combat mechanics inside of OpenMW",
@@ -6328,9 +6632,9 @@
     "summary": "Keine offenen Abo-Anfragen, Warteschlange leer. 185 Leads vom 10.–13.12. bearbeitet: 10 neue Spiele (Bounty Hounds, Ultimate Spider-Man, Plants vs. Zombies, Call of Duty: Black Ops II, Risen, Zone of the Enders, Earthworm Jim 3D, Futurama, Paper Mario: The Origami King, Dragon Ball: Sparking! Zero) und 19 neue Spielwege – Recomps (Colossus Recomp für Shadow of the Colossus, BO2 Recompiled mit belegten Thor-FPS, PvZ Konsolenfassung, USM, Risen, ZOE, EWJ3D, Futurama, Heavenfall für MH4U), Dual Screen (Secret of Mana Dual, DSnes für 6 SNES-Spiele, Origami-King- und Sparking-Zero-Companion). Projekte/Kataloge aufgenommen: DroidDeck Companions, Twinstall, RecompDeck Mobile, Retro Companions, KiraKira. 158 Funde verworfen (fachfremd, Setup-/System-Tools, Prototypen ohne spielbaren Stand wie Rise to Honor, Armored Core VD, NASCAR Rumble; GTA-VI-„Ports“ und SMAS-Recomp als Malware-Verdacht; Tokyo-Xanadu-Port wegen „Data Links“ per Telegram; PSOBB wegen Client eines inoffiziellen Servers; YgoMaster; Minecraft-Dungeons-Shell ohne eigene Basis; bolt-native ohne Release; FFDimensions-Recomp, da Android-Fassung offiziell). Offen gelassen: Illusion-Island-Port-Builder, Fight Night Champion/Round 4, CoD Zombies (iOS) Recomp, NFS The Run (10–12 FPS), DMC4 SE (PS4-Port), Dead Island Riptide (Android früh), XD:DS (noch kein Download), Sunset Riders Port. Bildprüfung: 10 Bilder geprüft (FFX Dual, GTA Stories, Fatal Frame bestätigt, Fatal-Frame-Bilder vertauscht → korrigiert, 4 fremde RetroDS-Bilder entfernt); user-attachments-Bilder aus der Sitzung nicht abrufbar. Wikidata aus der Sitzung gesperrt – Basisprofile der neuen Spiele ergänzt der Watcher. Dual-Screen-Suchlauf nicht fällig (07.12.)."
   },
   "watcher": {
-    "lastRun": "2026-12-14T22:45:34Z",
-    "newLeads": 48,
-    "newEvents": 39
+    "lastRun": "2026-12-16T01:16:47Z",
+    "newLeads": 38,
+    "newEvents": 36
   },
   "aiResearch": {
     "tomb-raider": "2026-11-08",

@@ -60,7 +60,11 @@
           "label": "EmuReady",
           "url": "https://www.emuready.com/games/d1e68f03-4e83-47c1-b519-9fdee918d9be"
         }
-      ]
+      ],
+      "cover": {
+        "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1790600/library_600x900_2x.jpg",
+        "source": "https://store.steampowered.com/app/1790600/"
+      }
     },
     {
       "id": "nintendo-switch",
