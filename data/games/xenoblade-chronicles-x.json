@@ -1,0 +1,87 @@
+{
+  "id": "xenoblade-chronicles-x",
+  "title": "Xenoblade Chronicles X",
+  "franchise": "Xenoblade Chronicles",
+  "platforms": [
+    "Wii U",
+    "Nintendo Switch"
+  ],
+  "genre": "Rollenspiel",
+  "summary": "Die Definitive Edition zeigt mit Eden Duo die FrontierNav-Karte, Gruppe und Skell auf dem unteren Bildschirm – wie einst das Wii-U-GamePad.",
+  "versions": [
+    {
+      "id": "wii-u",
+      "name": "Wii U (2015)",
+      "type": "original",
+      "platforms": [
+        "Wii U"
+      ],
+      "year": 2015
+    },
+    {
+      "id": "definitive-edition-nintendo-switch",
+      "name": "Definitive Edition – Nintendo Switch (2025)",
+      "type": "remaster",
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "year": 2025
+    }
+  ],
+  "routes": [
+    {
+      "id": "eden-duo-companion",
+      "name": "Eden Duo + Companion",
+      "release": "definitive-edition-nintendo-switch",
+      "kind": "emulator-mod",
+      "projects": [
+        "eden-companions",
+        "eden"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "live-map"
+      ],
+      "requires": [
+        "Eigener Dump von Xenoblade Chronicles X: Definitive Edition, Spielversion 1.0.2",
+        "Eigene Schlüssel und Firmware der eigenen Switch",
+        "Eden Duo 1.4.0 oder neuer und das passende Companion-Paket (.dsmod.zip)"
+      ],
+      "steps": [],
+      "effort": "advanced",
+      "status": "active",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/igawa6/eden-duo-companions/HEAD/screenshots/xenoblade-chronicles-x-definitive-edition/map.png",
+          "caption": "Unten die FrontierNav-Karte mit Gruppe und Skell",
+          "source": "https://github.com/igawa6/eden-duo-companions",
+          "credit": "eden-duo-companions",
+          "check": "source-verified",
+          "dual": true
+        }
+      ],
+      "links": [
+        {
+          "label": "Eden Duo Companions",
+          "url": "https://github.com/igawa6/eden-duo-companions"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "Nintendo Switch, Spielversion 1.0.2",
+      "runtime": "Eden Duo (Switch-Emulator mit Companion-Schnittstelle)",
+      "dualScreenType": "integrated",
+      "dualScreen": "FrontierNav-Karte von Mira mit Live-Position, Gruppe mit KP/TP, Kampf und Skell mit Treibstoff.",
+      "benefit": "Der obere Bildschirm bleibt beim Spiel, Karte und Menüs liegen live auf dem unteren.",
+      "caveat": "Nur die genannte Spielversion wird unterstützt; Companion 1.0.0. Der Companion greift ins Spiel ein – vorher Spielstand sichern."
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-17"
+}

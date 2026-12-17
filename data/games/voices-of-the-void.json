@@ -1,0 +1,69 @@
+{
+  "id": "voices-of-the-void",
+  "title": "Voices of the Void",
+  "franchise": "Voices of the Void",
+  "platforms": [
+    "PC"
+  ],
+  "genre": "Horror",
+  "summary": "Kostenloses Horrorspiel von MrDrNose; eine eigene App legt die Konsolen der Basis auf den unteren Bildschirm des Thor.",
+  "versions": [
+    {
+      "id": "pc",
+      "name": "PC",
+      "type": "original",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "votv-dual-screen",
+      "name": "Voices of the Void Dual Screen",
+      "release": "pc",
+      "kind": "pc-runtime",
+      "projects": [
+        "votv-dual-screen"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "live-map",
+        "controller"
+      ],
+      "requires": [
+        "Voices of the Void von der itch.io-Seite des Entwicklers"
+      ],
+      "steps": [],
+      "effort": "guided",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/blackcatpaco/winlator-thor-dualscreen"
+        },
+        {
+          "label": "Spiel (itch.io)",
+          "url": "https://mrdrnose.itch.io/votv"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "PC (itch.io)",
+      "runtime": "Winlator Ludashi (Wine, FEX/Box64, DXVK, Turnip)",
+      "dualScreenType": "integrated",
+      "dualScreen": "Bedienpult mit Download-Reglern, Koordinaten, Karte, Basisstatus und Konsolenbefehlen.",
+      "benefit": "Nur auf dieses Spiel zugeschnitten: Controller-Belegung und Tastenhinweise sind fertig eingerichtet.",
+      "caveat": "Früh und im Test auf dem Thor Max; die Stabilität ist laut Projekt noch in Arbeit. Winlator Ludashi muss vorher deinstalliert werden (gleicher Paketname)."
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-17"
+}

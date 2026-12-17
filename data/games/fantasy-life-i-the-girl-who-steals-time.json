@@ -1,0 +1,99 @@
+{
+  "id": "fantasy-life-i-the-girl-who-steals-time",
+  "title": "Fantasy Life i: The Girl Who Steals Time",
+  "franchise": "Fantasy Life",
+  "platforms": [
+    "PC",
+    "Nintendo Switch",
+    "PlayStation 5",
+    "Xbox Series"
+  ],
+  "genre": "Rollenspiel",
+  "summary": "Nachfolger des 3DS-Spiels; mit Eden Duo kehren Karte und Aufträge auf einen zweiten Bildschirm zurück.",
+  "versions": [
+    {
+      "id": "nintendo-switch",
+      "name": "Nintendo Switch (2025)",
+      "type": "original",
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "year": 2025
+    },
+    {
+      "id": "pc",
+      "name": "PC (2025)",
+      "type": "original",
+      "platforms": [
+        "PC"
+      ],
+      "year": 2025
+    },
+    {
+      "id": "playstation-5",
+      "name": "PlayStation 5, Xbox Series (2025)",
+      "type": "original",
+      "platforms": [
+        "PlayStation 5",
+        "Xbox Series"
+      ],
+      "year": 2025
+    }
+  ],
+  "routes": [
+    {
+      "id": "eden-duo-companion",
+      "name": "Eden Duo + Companion",
+      "release": "nintendo-switch",
+      "kind": "emulator-mod",
+      "projects": [
+        "eden-companions",
+        "eden"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "live-map"
+      ],
+      "requires": [
+        "Eigener Dump von Fantasy Life i, Spielversion 2.2.0",
+        "Eigene Schlüssel und Firmware der eigenen Switch",
+        "Eden Duo und das passende Companion-Paket (.dsmod.zip)"
+      ],
+      "steps": [],
+      "effort": "advanced",
+      "status": "active",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/igawa6/eden-duo-companions/HEAD/screenshots/fantasy-life-i/map.png",
+          "caption": "Unten die Karte von Ginormosia",
+          "source": "https://github.com/igawa6/eden-duo-companions",
+          "credit": "eden-duo-companions",
+          "check": "source-verified",
+          "dual": true
+        }
+      ],
+      "links": [
+        {
+          "label": "Eden Duo Companions",
+          "url": "https://github.com/igawa6/eden-duo-companions"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "Nintendo Switch, Spielversion 2.2.0",
+      "runtime": "Eden Duo (Switch-Emulator mit Companion-Schnittstelle)",
+      "dualScreenType": "integrated",
+      "dualScreen": "Status mit Begleitern, große Karte, Aufträge und alle Berufe mit Rang und Fortschritt.",
+      "benefit": "Der obere Bildschirm bleibt beim Spiel, Karte und Menüs liegen live auf dem unteren.",
+      "caveat": "Nur die genannte Spielversion wird unterstützt; Companion 1.0.0. Der Companion greift ins Spiel ein – vorher Spielstand sichern."
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-17"
+}

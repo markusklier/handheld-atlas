@@ -48,9 +48,69 @@
       ]
     }
   ],
-  "routes": [],
-  "updatedAt": "2026-11-08",
+  "routes": [
+    {
+      "id": "retrods",
+      "name": "RetroDS",
+      "release": "snes",
+      "kind": "emulator-mod",
+      "edition": "SNES, USA",
+      "runtime": "RetroDS (bsnes)",
+      "projects": [
+        "retrods"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "controller",
+        "touch-inventory"
+      ],
+      "dualScreenType": "integrated",
+      "dualScreen": "Levelauswahl per Antippen, beste Ergebnisse je Level, Live-Zähler für Sterne, rote Münzen und Blumen sowie alle Gegenstände zum Benutzen.",
+      "requires": [
+        "Eigene SNES-ROM der USA-Fassung"
+      ],
+      "benefit": "Das unveränderte Original läuft im genauen Emulator; der zweite Bildschirm entsteht live aus den Grafiken des Spiels.",
+      "caveat": "Entwickelt auf dem Retroid Pocket Duo; laut README auch auf dem AYN Thor lauffähig. Nur die USA-Fassung bekommt den zweiten Bildschirm.",
+      "steps": [],
+      "effort": "easy",
+      "status": "active",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/iosue-iulianus/retro-ds/HEAD/docs/media/yi-map.webp",
+          "caption": "Oben die Levelauswahl, unten die Weltkarte",
+          "source": "https://github.com/iosue-iulianus/retro-ds",
+          "credit": "RetroDS",
+          "check": "source-verified",
+          "dual": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/iosue-iulianus/retro-ds/HEAD/docs/media/yi-level.webp",
+          "caption": "Oben der Punktestand, unten das laufende Level",
+          "source": "https://github.com/iosue-iulianus/retro-ds",
+          "credit": "RetroDS",
+          "check": "source-verified",
+          "dual": true
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/iosue-iulianus/retro-ds"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17"
+    }
+  ],
+  "updatedAt": "2026-12-17",
   "wikidata": "Q1045765",
   "wikipedia": "https://en.wikipedia.org/wiki/Yoshi%27s_Island",
-  "genre": "platform game"
+  "genre": "platform game",
+  "summary": "RetroDS legt Levelauswahl, Punktestand und Gegenstände live auf den zweiten Bildschirm."
 }

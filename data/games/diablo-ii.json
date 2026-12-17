@@ -19,10 +19,63 @@
       ]
     }
   ],
-  "routes": [],
-  "updatedAt": "2026-11-08",
+  "routes": [
+    {
+      "id": "thor-d2",
+      "name": "Thor D2",
+      "release": "pc",
+      "kind": "native-mod",
+      "projects": [
+        "thor-d2"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "live-map",
+        "touch-inventory",
+        "controller"
+      ],
+      "requires": [
+        "Eigene Kopie von Diablo II und Lord of Destruction (Battle.net-Schlüssel oder vorhandene 1.13d-Installation)"
+      ],
+      "steps": [],
+      "effort": "guided",
+      "status": "active",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/harmssi/thor-d2/HEAD/docs/screenshots/ingame-camp.jpg",
+          "caption": "Oben das Lager der Jägerinnen, unten das Charakter-Deck",
+          "source": "https://github.com/harmssi/thor-d2",
+          "credit": "thor-d2",
+          "check": "source-verified",
+          "dual": true
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/harmssi/thor-d2"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "PC, Lord of Destruction 1.13d",
+      "runtime": "D2Android 1.5.2 (Fork)",
+      "dualScreenType": "integrated",
+      "dualScreen": "Deck mit Leben, Mana, Resistenzen, Fertigkeiten, Inventar und Aufträgen.",
+      "benefit": "Oben das Spiel ohne Touch-Knöpfe, unten alle Werte; Screenshots stammen von einem AYN Thor.",
+      "caveat": "Inoffizieller Fork, nicht von Blizzard unterstützt."
+    }
+  ],
+  "updatedAt": "2026-12-17",
   "wikidata": "Q244033",
   "wikipedia": "https://en.wikipedia.org/wiki/Diablo_II",
   "genre": "action role-playing game",
-  "website": "https://diablo2.blizzard.com/"
+  "website": "https://diablo2.blizzard.com/",
+  "summary": "Diablo II läuft mit Thor D2 auf dem AYN Thor mit Charakter, Inventar und Aufträgen live auf dem unteren Bildschirm."
 }

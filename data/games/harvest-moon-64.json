@@ -47,9 +47,57 @@
       ]
     }
   ],
-  "routes": [],
-  "updatedAt": "2026-11-08",
+  "routes": [
+    {
+      "id": "hm64-recomp-android",
+      "name": "Harvest Moon 64: Recompiled – Android",
+      "release": "nintendo-64",
+      "kind": "recomp",
+      "projects": [
+        "hm64-recomp-android"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "touch-inventory",
+        "native-arm",
+        "touch",
+        "mods",
+        "widescreen",
+        "high-fps"
+      ],
+      "requires": [
+        "Eigene Harvest-Moon-64-ROM (NTSC-U)",
+        "Android 9+, ARM64"
+      ],
+      "steps": [],
+      "effort": "guided",
+      "status": "active",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/igawa6/HarvestMoon64Recomp"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "Nintendo 64, NTSC-U",
+      "runtime": "N64: Recompiled + RT64",
+      "dualScreenType": "integrated",
+      "dualScreen": "Uhr und Kalender, Geld, Ausdauer und Müdigkeit, Hofübersicht, Werkzeuge und Rucksack – Antippen rüstet aus.",
+      "benefit": "Hohe Bildraten, Breitbild, Mods und kaum Ladezeiten; Werkzeugwechsel ohne Pause.",
+      "caveat": "Nur die nordamerikanische Fassung wird unterstützt."
+    }
+  ],
+  "updatedAt": "2026-12-17",
   "wikidata": "Q2702506",
   "wikipedia": "https://en.wikipedia.org/wiki/Harvest_Moon_64",
-  "genre": "construction and management simulation"
+  "genre": "construction and management simulation",
+  "summary": "Läuft als native Recompilation; der untere Bildschirm zeigt Uhr, Kalender, Hofübersicht und Rucksack."
 }

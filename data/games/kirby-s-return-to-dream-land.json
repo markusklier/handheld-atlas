@@ -46,11 +46,74 @@
           "source": "https://github.com/libretro-thumbnails/Nintendo_-_Wii"
         }
       ]
+    },
+    {
+      "id": "deluxe-switch",
+      "name": "Kirby's Return to Dream Land Deluxe – Nintendo Switch (2023)",
+      "type": "remaster",
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "year": 2023
     }
   ],
-  "routes": [],
-  "updatedAt": "2026-11-08",
+  "routes": [
+    {
+      "id": "eden-duo-companion",
+      "name": "Eden Duo + Companion",
+      "release": "deluxe-switch",
+      "kind": "emulator-mod",
+      "projects": [
+        "eden-companions",
+        "eden"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "live-map"
+      ],
+      "requires": [
+        "Eigener Dump von Kirby's Return to Dream Land Deluxe, Spielversion 1.0.0",
+        "Eigene Schlüssel und Firmware der eigenen Switch",
+        "Eden Duo 1.1.0 oder neuer und das passende Companion-Paket (.dsmod.zip)"
+      ],
+      "steps": [],
+      "effort": "advanced",
+      "status": "active",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/igawa6/eden-duo-companions/HEAD/screenshots/kirbys-return-to-dream-land-deluxe/stage.png",
+          "caption": "Oben das Level, unten Fähigkeit, Sterne und Pause-Knopf",
+          "source": "https://github.com/igawa6/eden-duo-companions",
+          "credit": "eden-duo-companions",
+          "check": "source-verified",
+          "dual": true
+        }
+      ],
+      "links": [
+        {
+          "label": "Eden Duo Companions",
+          "url": "https://github.com/igawa6/eden-duo-companions"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "Nintendo Switch, Spielversion 1.0.0",
+      "runtime": "Eden Duo (Switch-Emulator mit Companion-Schnittstelle)",
+      "dualScreenType": "integrated",
+      "dualScreen": "Titelmenü, Weltkarte zum Antippen, im Level Leben, Sterne, Energiesphären und Fähigkeitsbeschreibung.",
+      "benefit": "Der obere Bildschirm bleibt beim Spiel, Karte und Menüs liegen live auf dem unteren.",
+      "caveat": "Nur die genannte Spielversion wird unterstützt; Companion 1.0.0."
+    }
+  ],
+  "updatedAt": "2026-12-17",
   "wikidata": "Q1370609",
   "wikipedia": "https://en.wikipedia.org/wiki/Kirby%27s_Return_to_Dream_Land",
-  "genre": "platform game"
+  "genre": "platform game",
+  "summary": "Die Switch-Fassung „Deluxe“ zeigt mit Eden Duo Weltkarte, Levelstatus und Fähigkeiten auf dem zweiten Bildschirm."
 }

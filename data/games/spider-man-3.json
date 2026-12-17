@@ -1,0 +1,105 @@
+{
+  "id": "spider-man-3",
+  "title": "Spider-Man 3",
+  "franchise": "Spider-Man",
+  "platforms": [
+    "PC",
+    "PlayStation 2",
+    "PlayStation 3",
+    "Xbox 360",
+    "Wii"
+  ],
+  "genre": "Action-Adventure",
+  "summary": "Für die Xbox-360-Fassung entsteht ein früher nativer Android-Port.",
+  "versions": [
+    {
+      "id": "xbox-360",
+      "name": "Xbox 360 (2007)",
+      "type": "original",
+      "platforms": [
+        "Xbox 360"
+      ],
+      "year": 2007
+    },
+    {
+      "id": "pc",
+      "name": "PC (2007)",
+      "type": "original",
+      "platforms": [
+        "PC"
+      ],
+      "year": 2007
+    },
+    {
+      "id": "playstation-2",
+      "name": "PlayStation 2 (2007)",
+      "type": "original",
+      "platforms": [
+        "PlayStation 2"
+      ],
+      "year": 2007
+    },
+    {
+      "id": "playstation-3",
+      "name": "PlayStation 3 (2007)",
+      "type": "original",
+      "platforms": [
+        "PlayStation 3"
+      ],
+      "year": 2007
+    },
+    {
+      "id": "wii",
+      "name": "Wii (2007)",
+      "type": "original",
+      "platforms": [
+        "Wii"
+      ],
+      "year": 2007
+    }
+  ],
+  "routes": [
+    {
+      "id": "spider-man-3-recomp-android",
+      "name": "Spider-Man 3 Recomp (Android)",
+      "release": "xbox-360",
+      "kind": "recomp",
+      "projects": [
+        "spider-man-3-recomp-android"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "native-arm",
+        "controller",
+        "touch"
+      ],
+      "requires": [
+        "Eigener Xbox-360-Dump von Spider-Man 3 (entpackt)",
+        "Android 10+"
+      ],
+      "steps": [],
+      "effort": "experimental",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/davydovdaniil4406-prog/sm3-android-staticrecomp"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "Xbox 360",
+      "runtime": "ReXGlue, Vulkan",
+      "benefit": "Startprogramm mit Treiberwahl und Datei-Import.",
+      "caveat": "Sehr früher Stand: Laut Projekt funktionieren Start, Ton und Hauptmenü; ob das Spiel selbst durchläuft, ist nicht belegt. Getestet auf Snapdragon 8s Gen 4."
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-17"
+}

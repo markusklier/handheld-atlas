@@ -1,0 +1,101 @@
+{
+  "id": "dark-souls-iii",
+  "title": "Dark Souls III",
+  "franchise": "Dark Souls",
+  "platforms": [
+    "PlayStation 4",
+    "Xbox One",
+    "PC"
+  ],
+  "genre": "Action-Rollenspiel",
+  "summary": "Die PS4-Fassung läuft als statische Recompilation nativ auf Android; der AYN Thor ist das Hauptgerät des Projekts.",
+  "versions": [
+    {
+      "id": "playstation-4",
+      "name": "PlayStation 4, Xbox One (2016)",
+      "type": "original",
+      "platforms": [
+        "PlayStation 4",
+        "Xbox One"
+      ],
+      "year": 2016
+    },
+    {
+      "id": "pc",
+      "name": "PC (2016)",
+      "type": "original",
+      "platforms": [
+        "PC"
+      ],
+      "year": 2016
+    }
+  ],
+  "routes": [
+    {
+      "id": "ds3-recomp",
+      "name": "DS3 Recomp",
+      "release": "playstation-4",
+      "kind": "recomp",
+      "projects": [
+        "ds3-recomp"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "native-arm",
+        "fps-cap",
+        "upscaling"
+      ],
+      "requires": [
+        "Eigener PS4-Dump von Dark Souls III (CUSA07439)",
+        "Snapdragon mit Adreno-GPU"
+      ],
+      "steps": [],
+      "effort": "advanced",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/Lazaer-YZY/ds3-recomp/HEAD/media/thor_lothric_castle.jpg",
+          "caption": "Schloss Lothric auf dem AYN Thor",
+          "source": "https://github.com/Lazaer-YZY/ds3-recomp",
+          "credit": "ds3-recomp",
+          "check": "source-verified"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Lazaer-YZY/ds3-recomp"
+        },
+        {
+          "label": "Dual-Screen-Games (Verzeichnis)",
+          "url": "https://github.com/codm2000/Dual-Screen-Games"
+        }
+      ],
+      "reports": [],
+      "performance": [
+        {
+          "device": "AYN Thor",
+          "result": "stabile 30 FPS; 40–58 FPS mit 60-FPS-Grenze",
+          "settings": "Preset Medium, 960×540 mit Snapdragon GSR 2",
+          "source": "https://github.com/Lazaer-YZY/ds3-recomp",
+          "date": "2026-12-08"
+        }
+      ],
+      "checkedAt": "2026-12-17",
+      "edition": "PS4, CUSA07439, Version 01.00 oder 1.15",
+      "runtime": "Statische Recompilation (x86-64 → ARM64), Vulkan mit Turnip",
+      "version": "v0.4",
+      "dualScreenType": "integrated",
+      "dualScreen": "Gesundheit, FP, Ausdauer, Ausrüstung, Statuseffekte, Estus und Seelen (laut Verzeichnis „Dual-Screen-Games“).",
+      "benefit": "Kein Emulator: Der Code wird einmalig auf dem Gerät übersetzt, Shader werden beim ersten Start vorbereitet.",
+      "caveat": "Frühe Fassung. Der erste Start dauert 15–20 Minuten; bei 60-FPS-Grenze wird die CPU laut Projekt rund 94 °C heiß, mit 30 FPS etwa 15 °C kühler."
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-17"
+}

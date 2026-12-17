@@ -326,10 +326,68 @@
       "benefit": "Der Mod blendet das HUD oben aus und überträgt den Spielstand lokal an die App unten – der Hauptbildschirm bleibt frei.",
       "caveat": "Frühes Stadium: Mod 0.1.0 nur gegen eine Test-Attrappe geprüft, die Begleit-App ist noch nicht erschienen. --luadebug gibt allen Lua-Mods Datei- und Netzzugriff.",
       "effort": "experimental"
+    },
+    {
+      "id": "isaac-duo",
+      "name": "isaacDuo",
+      "release": "pc",
+      "kind": "companion",
+      "projects": [
+        "isaac-duo",
+        "droiddeck"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "live-map",
+        "touch-inventory",
+        "mods"
+      ],
+      "requires": [
+        "Eigene Steam-Fassung von The Binding of Isaac: Rebirth mit Repentance(+)",
+        "DroidDeck"
+      ],
+      "steps": [
+        "isaacDuo.apk aus den Releases installieren, Overlay und Dateizugriff erlauben",
+        "„Install / Update Isaac Mod“ tippen",
+        "Startoption kopieren und in DroidDeck bei Isaac eintragen"
+      ],
+      "effort": "guided",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/Kyss007/isaacDuo/HEAD/screenshots/flooded-caves.png",
+          "caption": "Unten Karte, Werte und Gegenstände",
+          "source": "https://github.com/Kyss007/isaacDuo",
+          "credit": "isaacDuo",
+          "check": "source-verified",
+          "dual": true
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Kyss007/isaacDuo"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "PC (Steam) mit Repentance oder Repentance+",
+      "runtime": "DroidDeck + Lua-Mod (REPENTOGON)",
+      "dualScreenType": "integrated",
+      "dualScreen": "Karte, Münzen/Bomben/Schlüssel, aktiver Gegenstand und Taschengegenstand zum Antippen, Werte und Gegenstandsbeschreibung.",
+      "benefit": "Öffnet und schließt sich automatisch mit dem Spiel; Gegenstände lassen sich per Touch benutzen.",
+      "caveat": "Auf dem Retroid Pocket Duo entwickelt; laut Autor von einer KI geschrieben und von ihm auf echter Hardware getestet."
     }
   ],
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-17",
   "wikidata": "Q16267631",
   "wikipedia": "https://en.wikipedia.org/wiki/The_Binding_of_Isaac%3A_Rebirth",
-  "genre": "action-adventure game"
+  "genre": "action-adventure game",
+  "remakeOf": "the-binding-of-isaac"
 }

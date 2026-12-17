@@ -46,12 +46,150 @@
           "source": "https://github.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System"
         }
       ]
+    },
+    {
+      "id": "pixel-remaster-pc",
+      "name": "Pixel Remaster – PC (2021)",
+      "type": "remaster",
+      "platforms": [
+        "PC"
+      ],
+      "year": 2021
+    },
+    {
+      "id": "pixel-remaster-android",
+      "name": "Pixel Remaster – Android (2021)",
+      "type": "remaster",
+      "platforms": [
+        "Android"
+      ],
+      "year": 2021
+    },
+    {
+      "id": "pixel-remaster-nintendo-switch",
+      "name": "Pixel Remaster – Nintendo Switch (2023)",
+      "type": "remaster",
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "year": 2023
     }
   ],
-  "routes": [],
-  "updatedAt": "2026-11-08",
+  "routes": [
+    {
+      "id": "ffpr-recomp",
+      "name": "FFPR Recomp",
+      "release": "pixel-remaster-pc",
+      "kind": "recomp",
+      "projects": [
+        "ffpr-recomp"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "live-map",
+        "native-arm",
+        "controller",
+        "touch"
+      ],
+      "requires": [
+        "Eigene Steam-Fassung von Final Fantasy V (Pixel Remaster)",
+        "Android 10+, ARM64, Vulkan 1.1",
+        "0,4–1 GB Speicher je Spiel"
+      ],
+      "steps": [
+        "APK aus den GitHub-Releases installieren",
+        "PC-Installationsordner des Spiels auf das Gerät kopieren",
+        "In der App „Add a game“ wählen; der erste Start dauert länger",
+        "Dual-Screen-Schalter über der Spieleliste einschalten"
+      ],
+      "effort": "guided",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ElKiro1311/ffpr-recompiled"
+        }
+      ],
+      "reports": [],
+      "performance": [
+        {
+          "device": "AYN Thor",
+          "result": "60 FPS in 1080p (Angabe des Projekts)",
+          "source": "https://github.com/ElKiro1311/ffpr-recompiled",
+          "date": "2026-12-17"
+        }
+      ],
+      "checkedAt": "2026-12-17",
+      "edition": "Pixel Remaster, Steam-Fassung 1.2.0",
+      "runtime": "Übersetzung auf dem Gerät (x86-64 → ARM64), Direct3D 11 über Vulkan",
+      "dualScreenType": "integrated",
+      "dualScreen": "Karte des Ortes mit Türen und Läden, Gruppe, Gegenstände mit Wirkung, Gegner und deren KP im Kampf sowie Boosts zum Antippen. Standardmäßig aus.",
+      "benefit": "Läuft ohne Windows, Wine oder Box64; eine App für alle sechs Spiele, Spielstände vom PC lassen sich übernehmen.",
+      "caveat": "Alpha, nur auf einem AYN Thor getestet; laut Projekt hat noch niemand ein Spiel komplett durchgespielt. Vor dem Deinstallieren Spielstände sichern."
+    },
+    {
+      "id": "eden-duo-companion",
+      "name": "Eden Duo + Companion",
+      "release": "pixel-remaster-nintendo-switch",
+      "kind": "emulator-mod",
+      "projects": [
+        "eden-companions",
+        "eden"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "live-map"
+      ],
+      "requires": [
+        "Eigener Dump von Final Fantasy V Pixel Remaster, Update v327680",
+        "Eigene Schlüssel und Firmware der eigenen Switch",
+        "Eden Duo und das passende Companion-Paket (.dsmod.zip)"
+      ],
+      "steps": [],
+      "effort": "advanced",
+      "status": "active",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/igawa6/eden-duo-companions/HEAD/screenshots/final-fantasy-i-v/ff5-battle.png",
+          "caption": "Kampfansicht mit Gegnern und Gruppe auf dem unteren Bildschirm",
+          "source": "https://github.com/igawa6/eden-duo-companions",
+          "credit": "eden-duo-companions",
+          "check": "source-verified",
+          "dual": true
+        }
+      ],
+      "links": [
+        {
+          "label": "Eden Duo Companions",
+          "url": "https://github.com/igawa6/eden-duo-companions"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "Nintendo Switch, Update v327680",
+      "runtime": "Eden Duo (Switch-Emulator mit Companion-Schnittstelle)",
+      "dualScreenType": "integrated",
+      "dualScreen": "Feldseite mit Karte und Gruppe, Kampfseite mit Gegnern, Gegenstände, Verlauf und Optionen.",
+      "benefit": "Der obere Bildschirm bleibt beim Spiel, Karte und Menüs liegen live auf dem unteren.",
+      "caveat": "Nur die genannte Spielversion wird unterstützt; Companion 1.0.0."
+    }
+  ],
+  "updatedAt": "2026-12-17",
   "wikidata": "Q900305",
   "wikipedia": "https://en.wikipedia.org/wiki/Final_Fantasy_V",
   "genre": "role-playing video game",
-  "playStore": "https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFV_GP"
+  "playStore": "https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFV_GP",
+  "summary": "Der Pixel Remaster läuft als native Recompilation auf dem AYN Thor – mit Karte, Gruppe und Gegnern auf dem unteren Bildschirm."
 }

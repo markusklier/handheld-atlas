@@ -1,0 +1,95 @@
+{
+  "id": "batman-arkham-origins",
+  "title": "Batman: Arkham Origins",
+  "franchise": "Batman: Arkham",
+  "platforms": [
+    "PC",
+    "PlayStation 3",
+    "Xbox 360",
+    "Wii U"
+  ],
+  "genre": "Action-Adventure",
+  "summary": "Die Steam-Fassung wird als statische Recompilation nativ auf Android portiert.",
+  "versions": [
+    {
+      "id": "pc",
+      "name": "PC (2013)",
+      "type": "original",
+      "platforms": [
+        "PC"
+      ],
+      "year": 2013
+    },
+    {
+      "id": "playstation-3",
+      "name": "PlayStation 3 (2013)",
+      "type": "original",
+      "platforms": [
+        "PlayStation 3"
+      ],
+      "year": 2013
+    },
+    {
+      "id": "xbox-360",
+      "name": "Xbox 360 (2013)",
+      "type": "original",
+      "platforms": [
+        "Xbox 360"
+      ],
+      "year": 2013
+    },
+    {
+      "id": "wii-u",
+      "name": "Wii U (2013)",
+      "type": "original",
+      "platforms": [
+        "Wii U"
+      ],
+      "year": 2013
+    }
+  ],
+  "routes": [
+    {
+      "id": "arkham-origins-recomp",
+      "name": "Batman: Arkham Origins for Android",
+      "release": "pc",
+      "kind": "recomp",
+      "projects": [
+        "arkham-origins-recomp"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "native-arm",
+        "controller",
+        "touch"
+      ],
+      "requires": [
+        "Eigene Steam-Fassung von Batman: Arkham Origins",
+        "Adreno-GPU, aktive Kühlung empfohlen"
+      ],
+      "steps": [],
+      "effort": "advanced",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Plastiquewind/BatmanArkhamOriginsRecomp"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "PC (Steam), nur Einzelspieler",
+      "runtime": "Statische Recompilation (x86 → ARM64), Direct3D 9 über DXVK",
+      "benefit": "Kein x86-Emulator; Menüs, Spielverlauf, Speichern, Ton und Controller funktionieren laut Projekt auf dem Retroid Pocket 5.",
+      "caveat": "Frühe Entwicklungsphase, Fehler zu erwarten; nur Adreno wird unterstützt. Offizielle Builds gibt es nur auf der Releases-Seite des Originalprojekts."
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-17"
+}

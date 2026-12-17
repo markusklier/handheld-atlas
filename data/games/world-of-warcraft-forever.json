@@ -97,10 +97,60 @@
       "reports": [],
       "performance": [],
       "checkedAt": "2026-11-08"
+    },
+    {
+      "id": "thor-wow-launcher",
+      "name": "AYN Thor WoW Launcher",
+      "release": "pc",
+      "kind": "pc-runtime",
+      "projects": [
+        "thor-wow-launcher"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "controller",
+        "online",
+        "native-arm",
+        "touch"
+      ],
+      "requires": [
+        "Eigenes Battle.net-Konto mit Zugang zum jeweiligen Client",
+        "Snapdragon der 8er-Reihe, Android 10+",
+        "Rund 80 GB Speicher",
+        "PC oder Mac, um die Spieldaten einmalig zu kopieren"
+      ],
+      "steps": [
+        "WoWLauncher.apk aus den Releases installieren",
+        "Ordner „Data“ und Datei „.build.info“ vom PC auf das Gerät kopieren",
+        "In der App „Locate Game Files“ wählen und starten"
+      ],
+      "effort": "guided",
+      "status": "active",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/wyattabuntjer/AYN-Thor-WoW-Launcher"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "Windows-ARM64-Client (Forever, Beta)",
+      "runtime": "GameNative-Fork mit Wine, DXVK und Turnip",
+      "dualScreenType": "integrated",
+      "dualScreen": "Anpassbares Tastenfeld mit Trackpad, Aktionsleisten, drei Seiten Kurzbefehlen und Tastatur.",
+      "benefit": "Der Spielcode läuft nativ als ARM64; laut Projekt auf dem AYN Thor mit Controller und Tastenfeld getestet.",
+      "caveat": "Inoffiziell. Ob Blizzard die Nutzung über Wine duldet, ist nicht geklärt; Zugangsdaten nur eintragen, wenn man dem Projekt vertraut (Auto-Login ist abschaltbar)."
     }
   ],
   "mods": [],
-  "updatedAt": "2026-11-19",
+  "updatedAt": "2026-12-17",
   "cover": {
     "url": "https://upload.wikimedia.org/wikipedia/en/b/be/World_of_Warcraft_Forever_logo.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "source": "https://en.wikipedia.org/wiki/World_of_Warcraft%3A_Forever"

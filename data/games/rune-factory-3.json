@@ -1,0 +1,107 @@
+{
+  "id": "rune-factory-3",
+  "title": "Rune Factory 3",
+  "franchise": "Rune Factory",
+  "platforms": [
+    "Nintendo DS"
+  ],
+  "genre": "Rollenspiel",
+  "summary": "Die Special-Fassung läuft als nativer Android-Port; der untere Bildschirm bringt die Idee des DS-Originals zurück.",
+  "versions": [
+    {
+      "id": "nintendo-ds",
+      "name": "Nintendo DS (2009)",
+      "type": "original",
+      "platforms": [
+        "Nintendo DS"
+      ],
+      "year": 2009
+    },
+    {
+      "id": "special-nintendo-switch",
+      "name": "Rune Factory 3 Special – Nintendo Switch (2023)",
+      "type": "remaster",
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "year": 2023
+    },
+    {
+      "id": "special-pc",
+      "name": "Rune Factory 3 Special – PC (2023)",
+      "type": "remaster",
+      "platforms": [
+        "PC"
+      ],
+      "year": 2023
+    }
+  ],
+  "routes": [
+    {
+      "id": "rf3s-android",
+      "name": "Rune Factory 3 Special Android-Port",
+      "release": "special-pc",
+      "kind": "recomp",
+      "projects": [
+        "rf3s-android"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "live-map",
+        "native-arm",
+        "controller",
+        "touch"
+      ],
+      "requires": [
+        "Eigene Steam-Fassung von Rune Factory 3 Special",
+        "Android 10+, ARM64, OpenGL ES 3.2"
+      ],
+      "steps": [
+        "Steam-Spielordner auf das Gerät kopieren",
+        "APK aus den Releases installieren und den Ordner auswählen",
+        "„Second screen“ einschalten und starten"
+      ],
+      "effort": "guided",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/aziib/runefactory3special-androidport/HEAD/docs/images/second-screen.png",
+          "caption": "Zweiter Bildschirm: Live-Karte, Gegenstandsinfo und Titelbild",
+          "source": "https://github.com/aziib/runefactory3special-androidport",
+          "credit": "runefactory3special-androidport",
+          "check": "source-verified",
+          "dual": true
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/aziib/runefactory3special-androidport"
+        }
+      ],
+      "reports": [],
+      "performance": [
+        {
+          "device": "Retroid Pocket Duo",
+          "result": "rund 60 FPS (Angabe des Autors)",
+          "source": "https://github.com/aziib/runefactory3special-androidport",
+          "date": "2026-12-17"
+        }
+      ],
+      "checkedAt": "2026-12-17",
+      "edition": "PC (Steam)",
+      "runtime": "Recompilation x86-64 → ARM64, OpenGL ES 3.2",
+      "dualScreenType": "integrated",
+      "dualScreen": "Live-Karte mit Bewohnern, Werte, Schnellleiste für Werkzeuge und Fähigkeiten, Beschreibungen mit Bild und Wertänderungen.",
+      "benefit": "Kein Windows-Emulator; Spielstände lassen sich als ZIP mit der PC-Fassung tauschen, Tastensymbole passen zum Controller.",
+      "caveat": "Entwickelt und getestet auf dem Retroid Pocket Duo; auf dem AYN Thor laut Autor noch ungetestet. Deinstallieren kann Spielstände löschen. "
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-17"
+}

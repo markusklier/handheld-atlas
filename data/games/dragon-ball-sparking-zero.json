@@ -98,38 +98,43 @@
       "screenshots": [
         {
           "url": "https://raw.githubusercontent.com/bitesnake3/sparking-zero-thor-companion/HEAD/screenshots/hud.jpg",
-          "caption": "HUD",
+          "caption": "Unten die Anzeigen beider Kämpfer",
           "source": "https://github.com/bitesnake3/sparking-zero-thor-companion",
           "credit": "Sparking! ZERO Thor Companion",
-          "check": "readme"
+          "check": "source-verified",
+          "dual": true
         },
         {
           "url": "https://raw.githubusercontent.com/bitesnake3/sparking-zero-thor-companion/HEAD/screenshots/battle.jpg",
-          "caption": "Battle",
+          "caption": "Unten Attacken und Verwandlungen als Touch-Tasten",
           "source": "https://github.com/bitesnake3/sparking-zero-thor-companion",
           "credit": "Sparking! ZERO Thor Companion",
-          "check": "readme"
+          "check": "source-verified",
+          "dual": true
         },
         {
           "url": "https://raw.githubusercontent.com/bitesnake3/sparking-zero-thor-companion/HEAD/screenshots/objectives.jpg",
-          "caption": "Objectives",
+          "caption": "Unten die Ziele von Zen-Oh",
           "source": "https://github.com/bitesnake3/sparking-zero-thor-companion",
           "credit": "Sparking! ZERO Thor Companion",
-          "check": "readme"
+          "check": "source-verified",
+          "dual": true
         },
         {
           "url": "https://raw.githubusercontent.com/bitesnake3/sparking-zero-thor-companion/HEAD/screenshots/stats.jpg",
-          "caption": "Stats",
+          "caption": "Unten die Kampfstatistik",
           "source": "https://github.com/bitesnake3/sparking-zero-thor-companion",
           "credit": "Sparking! ZERO Thor Companion",
-          "check": "readme"
+          "check": "source-verified",
+          "dual": true
         },
         {
           "url": "https://raw.githubusercontent.com/bitesnake3/sparking-zero-thor-companion/HEAD/screenshots/objectives-my-fighters.jpg",
-          "caption": "My fighters",
+          "caption": "Ziele der eigenen Kämpfer",
           "source": "https://github.com/bitesnake3/sparking-zero-thor-companion",
           "credit": "Sparking! ZERO Thor Companion",
-          "check": "readme"
+          "check": "source-verified",
+          "dual": true
         },
         {
           "url": "https://raw.githubusercontent.com/bitesnake3/sparking-zero-thor-companion/HEAD/screenshots/stats-global.jpg",
@@ -141,7 +146,7 @@
       ],
       "reports": [],
       "performance": [],
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-17",
       "id": "sparking-zero-thor-companion",
       "name": "Sparking! ZERO Thor Companion",
       "release": "nintendo-switch",
@@ -151,7 +156,8 @@
       "projects": [
         "sparking-zero-thor-companion",
         "peanuts-native",
-        "eden"
+        "eden",
+        "eden-companions"
       ],
       "features": [
         "dual-screen",
@@ -171,12 +177,16 @@
         {
           "label": "GitHub",
           "url": "https://github.com/bitesnake3/sparking-zero-thor-companion"
+        },
+        {
+          "label": "Eden Duo Companions",
+          "url": "https://github.com/igawa6/eden-duo-companions"
         }
       ]
     }
   ],
   "mods": [],
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-17",
   "wikidata": "Q123698967",
   "website": "https://dragonballsparkingzero.com",
   "wikipedia": "https://en.wikipedia.org/wiki/Dragon_Ball%3A_Sparking%21_Zero",

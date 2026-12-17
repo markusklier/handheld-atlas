@@ -1,0 +1,87 @@
+{
+  "id": "my-time-at-sandrock",
+  "title": "My Time at Sandrock",
+  "franchise": "My Time",
+  "platforms": [
+    "PC",
+    "Nintendo Switch"
+  ],
+  "genre": "Simulation",
+  "summary": "Aufbau- und Lebenssimulation; mit Eden Duo liegen Kalender, Aufträge, Inventar und Werkstatt auf dem zweiten Bildschirm.",
+  "versions": [
+    {
+      "id": "pc",
+      "name": "PC (2023)",
+      "type": "original",
+      "platforms": [
+        "PC"
+      ],
+      "year": 2023
+    },
+    {
+      "id": "nintendo-switch",
+      "name": "Nintendo Switch (2023)",
+      "type": "original",
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "year": 2023
+    }
+  ],
+  "routes": [
+    {
+      "id": "eden-duo-companion",
+      "name": "Eden Duo + Companion",
+      "release": "nintendo-switch",
+      "kind": "emulator-mod",
+      "projects": [
+        "eden-companions",
+        "eden"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "touch-inventory"
+      ],
+      "requires": [
+        "Eigener Dump von My Time at Sandrock, Spielversion 1.4.2",
+        "Eigene Schlüssel und Firmware der eigenen Switch",
+        "Eden Duo 1.4.0 oder neuer und das passende Companion-Paket (.dsmod.zip)"
+      ],
+      "steps": [],
+      "effort": "advanced",
+      "status": "active",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/igawa6/eden-duo-companions/HEAD/screenshots/my-time-at-sandrock/today.png",
+          "caption": "Unten Tagesübersicht mit Kalender und Auftrag",
+          "source": "https://github.com/igawa6/eden-duo-companions",
+          "credit": "eden-duo-companions",
+          "check": "source-verified",
+          "dual": true
+        }
+      ],
+      "links": [
+        {
+          "label": "Eden Duo Companions",
+          "url": "https://github.com/igawa6/eden-duo-companions"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "Nintendo Switch, Spielversion 1.4.2",
+      "runtime": "Eden Duo (Switch-Emulator mit Companion-Schnittstelle)",
+      "dualScreenType": "integrated",
+      "dualScreen": "Tagesübersicht, Kalender, Aufträge, Inventar, Kochrezepte, Beziehungen und Werkstattfortschritt.",
+      "benefit": "Der obere Bildschirm bleibt beim Spiel, Karte und Menüs liegen live auf dem unteren.",
+      "caveat": "Nur die genannte Spielversion wird unterstützt; Companion 1.0.0."
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-17"
+}

@@ -1,0 +1,90 @@
+{
+  "id": "bioshock-infinite",
+  "title": "BioShock Infinite",
+  "franchise": "BioShock",
+  "platforms": [
+    "PC",
+    "Xbox 360",
+    "PlayStation 3"
+  ],
+  "genre": "Ego-Shooter",
+  "summary": "BioShock Infinite läuft über einen fertigen Android-Port, der den PC-Code auf dem Gerät nach ARM64 übersetzt.",
+  "versions": [
+    {
+      "id": "pc",
+      "name": "PC (2013)",
+      "type": "original",
+      "platforms": [
+        "PC"
+      ],
+      "year": 2013
+    },
+    {
+      "id": "xbox-360",
+      "name": "Xbox 360 (2013)",
+      "type": "original",
+      "platforms": [
+        "Xbox 360"
+      ],
+      "year": 2013
+    },
+    {
+      "id": "playstation-3",
+      "name": "PlayStation 3 (2013)",
+      "type": "original",
+      "platforms": [
+        "PlayStation 3"
+      ],
+      "year": 2013
+    }
+  ],
+  "routes": [
+    {
+      "id": "bioshock-infinite-recomp-android",
+      "name": "BioShock Infinite für Android",
+      "release": "pc",
+      "kind": "recomp",
+      "projects": [
+        "bioshock-infinite-recomp-android"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "native-arm",
+        "controller",
+        "touch"
+      ],
+      "requires": [
+        "Eigene PC-Fassung von BioShock Infinite",
+        "Android 10+, ARM64"
+      ],
+      "steps": [
+        "„lazy“-APK aus den Releases installieren",
+        "Eigenen PC-Spielordner oder ZIP importieren",
+        "Auf Adreno: Einstellungen → Vulkan Driver → DD-Turnip laden"
+      ],
+      "effort": "guided",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/zwaetschge/bioshock-infinite-android-recomp"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "PC (Windows)",
+      "runtime": "Übersetzung x86 → ARM64 auf dem Gerät, Direct3D 11 über DXVK",
+      "version": "0.1.1",
+      "benefit": "Deutsche Oberfläche, Gyro-Zielen, 4:3 bis Ultrabreit; Spielstände liegen zugänglich auf dem Gerät.",
+      "caveat": "Frühe Fassung. Auf Adreno-Geräten empfiehlt das Projekt den Turnip-Treiber (Download in der App). Keine belegten Leistungswerte für den Thor."
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-17"
+}

@@ -47,9 +47,63 @@
       ]
     }
   ],
-  "routes": [],
-  "updatedAt": "2026-11-08",
+  "routes": [
+    {
+      "id": "dk64-recomp-android",
+      "name": "Donkey Kong 64: Recompiled – Android & Dual Screen",
+      "release": "nintendo-64",
+      "kind": "recomp",
+      "projects": [
+        "dk64-recomp-android"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "native-arm",
+        "controller",
+        "touch"
+      ],
+      "requires": [
+        "Eigene Donkey-Kong-64-ROM (NTSC-U 1.0)",
+        "Android 9+, Vulkan 1.1"
+      ],
+      "steps": [],
+      "effort": "guided",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/Bownz/Donkey-Kong-64-Recompiled-Android-DS/HEAD/docs/screenshots/thor-gameplay.png",
+          "caption": "Oben Jungle Japes, unten die Sammelobjekte von DK",
+          "source": "https://github.com/Bownz/Donkey-Kong-64-Recompiled-Android-DS",
+          "credit": "Donkey-Kong-64-Recompiled-Android-DS",
+          "check": "source-verified",
+          "dual": true
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Bownz/Donkey-Kong-64-Recompiled-Android-DS"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "Nintendo 64, NTSC-U 1.0",
+      "runtime": "N64: Recompiled, Vulkan",
+      "dualScreenType": "integrated",
+      "dualScreen": "Gesundheit, Munition, Sammelobjekte des aktuellen Kongs je Level und Touch-Knöpfe für Moves.",
+      "benefit": "Auf AYN Thor und Galaxy Z Fold 7 getestet; Gyro-Zielen und moderne Steuerung.",
+      "caveat": "Beta; andere Geräte sind laut Projekt ungetestet."
+    }
+  ],
+  "updatedAt": "2026-12-17",
   "wikidata": "Q774773",
   "wikipedia": "https://en.wikipedia.org/wiki/Donkey_Kong_64",
-  "genre": "platform game"
+  "genre": "platform game",
+  "summary": "Läuft als native Recompilation auf dem AYN Thor; unten stehen Sammelobjekte je Kong und Touch-Knöpfe für Moves."
 }

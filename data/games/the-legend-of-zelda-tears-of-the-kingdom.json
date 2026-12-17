@@ -302,9 +302,114 @@
           "date": "2026-11-18"
         }
       ]
+    },
+    {
+      "id": "eden-duo-companion",
+      "name": "Eden Duo + Companion",
+      "release": "nintendo-switch",
+      "kind": "emulator-mod",
+      "projects": [
+        "eden-companions",
+        "eden"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "live-map"
+      ],
+      "requires": [
+        "Eigener Dump von The Legend of Zelda: Tears of the Kingdom, Spielversion 1.4.3",
+        "Eigene Schlüssel und Firmware der eigenen Switch",
+        "Eden Duo und das passende Companion-Paket (.dsmod.zip)"
+      ],
+      "steps": [],
+      "effort": "advanced",
+      "status": "active",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/igawa6/eden-duo-companions/HEAD/screenshots/tears-of-the-kingdom/map.png",
+          "caption": "Unten die Karte mit Links Position",
+          "source": "https://github.com/igawa6/eden-duo-companions",
+          "credit": "eden-duo-companions",
+          "check": "source-verified",
+          "dual": true
+        }
+      ],
+      "links": [
+        {
+          "label": "Eden Duo Companions",
+          "url": "https://github.com/igawa6/eden-duo-companions"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "Nintendo Switch, Spielversion 1.4.3",
+      "runtime": "Eden Duo (Switch-Emulator mit Companion-Schnittstelle)",
+      "dualScreenType": "integrated",
+      "dualScreen": "Nur lesend: Status mit Herzen und Ausrüstung, Karten von Himmel, Oberwelt und Untergrund mit Live-Position, Taschen.",
+      "benefit": "Der obere Bildschirm bleibt beim Spiel, Karte und Menüs liegen live auf dem unteren.",
+      "caveat": "Nur die genannte Spielversion wird unterstützt; Companion 1.0.1."
+    },
+    {
+      "id": "eden-duo-companion-purah",
+      "name": "Eden Duo + Companion „Purah Pad“",
+      "release": "nintendo-switch",
+      "kind": "emulator-mod",
+      "projects": [
+        "eden-companions",
+        "eden"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "live-map",
+        "touch-inventory"
+      ],
+      "requires": [
+        "Eigener Dump von The Legend of Zelda: Tears of the Kingdom, Spielversion 1.2.0 oder 1.4.3",
+        "Eigene Schlüssel und Firmware der eigenen Switch",
+        "Eden Duo und das passende Companion-Paket (.dsmod.zip)"
+      ],
+      "steps": [],
+      "effort": "advanced",
+      "status": "active",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/igawa6/eden-duo-companions/HEAD/screenshots/tears-of-the-kingdom-purah-pad/02-carte.png",
+          "caption": "Karte des Purah Pads auf dem unteren Bildschirm",
+          "source": "https://github.com/igawa6/eden-duo-companions",
+          "credit": "eden-duo-companions",
+          "check": "source-verified",
+          "dual": true
+        }
+      ],
+      "links": [
+        {
+          "label": "Eden Duo Companions",
+          "url": "https://github.com/igawa6/eden-duo-companions"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "Nintendo Switch, Spielversion 1.2.0 oder 1.4.3",
+      "runtime": "Eden Duo (Switch-Emulator mit Companion-Schnittstelle)",
+      "dualScreenType": "integrated",
+      "dualScreen": "Interaktives Purah Pad: Karte mit drei Ebenen, Tasche, Kompendium, Abenteuerlog, Rüstungssets, Rezepte und Synthese-Simulator.",
+      "benefit": "Der obere Bildschirm bleibt beim Spiel, Karte und Menüs liegen live auf dem unteren.",
+      "caveat": "Nur die genannte Spielversion wird unterstützt; Companion 1.0.0-sickops.3. Der Companion greift ins Spiel ein – vorher Spielstand sichern."
     }
   ],
-  "updatedAt": "2026-11-18",
+  "updatedAt": "2026-12-17",
   "cover": {
     "url": "https://upload.wikimedia.org/wikipedia/en/f/fb/The_Legend_of_Zelda_Tears_of_the_Kingdom_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "source": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Tears_of_the_Kingdom"

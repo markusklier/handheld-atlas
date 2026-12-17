@@ -46,12 +46,78 @@
           "source": "https://github.com/libretro-thumbnails/Nintendo_-_Wii"
         }
       ]
+    },
+    {
+      "id": "hd-nintendo-switch",
+      "name": "Skyward Sword HD – Nintendo Switch (2021)",
+      "type": "remaster",
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "year": 2021,
+      "note": "Steuerung wahlweise ohne Bewegungssteuerung, flüssigere Bildrate."
     }
   ],
-  "routes": [],
-  "updatedAt": "2026-11-08",
+  "routes": [
+    {
+      "id": "eden-duo-companion",
+      "name": "Eden Duo + Companion",
+      "release": "hd-nintendo-switch",
+      "kind": "emulator-mod",
+      "projects": [
+        "eden-companions",
+        "eden"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "live-map",
+        "touch-inventory",
+        "touch"
+      ],
+      "requires": [
+        "Eigener Dump von The Legend of Zelda: Skyward Sword HD, Spielversion 1.0.1",
+        "Eigene Schlüssel und Firmware der eigenen Switch",
+        "Eden Duo 1.3.3 oder neuer und das passende Companion-Paket (.dsmod.zip)"
+      ],
+      "steps": [],
+      "effort": "advanced",
+      "status": "active",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/igawa6/eden-duo-companions/HEAD/screenshots/skyward-sword-hd/map.png",
+          "caption": "Unten die Dungeonkarte der Alten Zisterne",
+          "source": "https://github.com/igawa6/eden-duo-companions",
+          "credit": "eden-duo-companions",
+          "check": "source-verified",
+          "dual": true
+        }
+      ],
+      "links": [
+        {
+          "label": "Eden Duo Companions",
+          "url": "https://github.com/igawa6/eden-duo-companions"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "Nintendo Switch, Spielversion 1.0.1",
+      "runtime": "Eden Duo (Switch-Emulator mit Companion-Schnittstelle)",
+      "dualScreenType": "integrated",
+      "dualScreen": "Rundkarte, Ausrüstung, Abenteuertasche und Dungeonkarten; das Schwert lässt sich per Wischfläche führen.",
+      "benefit": "Der obere Bildschirm bleibt beim Spiel, Karte und Menüs liegen live auf dem unteren.",
+      "caveat": "Nur die genannte Spielversion wird unterstützt; Companion 1.0.2. Der Companion greift ins Spiel ein – vorher Spielstand sichern."
+    }
+  ],
+  "updatedAt": "2026-12-17",
   "wikidata": "Q861205",
   "wikipedia": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Skyward_Sword",
   "genre": "action-adventure game",
-  "website": "https://www.nintendo.co.jp/wii/souj/index.html"
+  "website": "https://www.nintendo.co.jp/wii/souj/index.html",
+  "summary": "Skyward Sword HD lässt sich mit Eden Duo auf zwei Bildschirmen spielen: Karten und Ausrüstung unten, Schwertführung per Touch."
 }

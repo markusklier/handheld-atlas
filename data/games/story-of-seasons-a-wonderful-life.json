@@ -1,0 +1,105 @@
+{
+  "id": "story-of-seasons-a-wonderful-life",
+  "title": "Story of Seasons: A Wonderful Life",
+  "franchise": "Harvest Moon",
+  "platforms": [
+    "PC",
+    "Nintendo Switch",
+    "PlayStation 5",
+    "Xbox Series"
+  ],
+  "genre": "Simulation",
+  "summary": "Remake von Harvest Moon: A Wonderful Life; als nativer Android-Port mit Live-Karte des Tals auf dem unteren Bildschirm.",
+  "versions": [
+    {
+      "id": "pc",
+      "name": "PC (2023)",
+      "type": "original",
+      "platforms": [
+        "PC"
+      ],
+      "year": 2023
+    },
+    {
+      "id": "nintendo-switch",
+      "name": "Nintendo Switch (2023)",
+      "type": "original",
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "year": 2023
+    },
+    {
+      "id": "playstation-5",
+      "name": "PlayStation 5, Xbox Series (2023)",
+      "type": "original",
+      "platforms": [
+        "PlayStation 5",
+        "Xbox Series"
+      ],
+      "year": 2023
+    }
+  ],
+  "routes": [
+    {
+      "id": "sosawl-android",
+      "name": "Story of Seasons: A Wonderful Life Android-Port",
+      "release": "pc",
+      "kind": "recomp",
+      "projects": [
+        "sosawl-android"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "live-map",
+        "native-arm",
+        "controller",
+        "touch"
+      ],
+      "requires": [
+        "Eigene Steam-Fassung von Story of Seasons: A Wonderful Life",
+        "Android 10+, ARM64, OpenGL ES 3.2"
+      ],
+      "steps": [
+        "Steam-Spielordner auf das Gerät kopieren",
+        "APK aus den Releases installieren und den Ordner auswählen",
+        "„Second screen“ einschalten und starten"
+      ],
+      "effort": "guided",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/aziib/SoSAWL-androidport/HEAD/docs/images/second-screen.png",
+          "caption": "Zweiter Bildschirm: Live-Karte, Gegenstandsinfo und Titelbild",
+          "source": "https://github.com/aziib/SoSAWL-androidport",
+          "credit": "SoSAWL-androidport",
+          "check": "source-verified",
+          "dual": true
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/aziib/SoSAWL-androidport"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "PC (Steam)",
+      "runtime": "Recompilation x86-64 → ARM64, OpenGL ES 3.2",
+      "dualScreenType": "integrated",
+      "dualScreen": "Live-Karte mit Bewohnern und Tieren, Jahreszeit, Uhrzeit, Wetter, Geld und Ausdauer sowie Beschreibungen.",
+      "benefit": "Kein Windows-Emulator; Spielstände lassen sich als ZIP mit der PC-Fassung tauschen, Tastensymbole passen zum Controller.",
+      "caveat": "Entwickelt und getestet auf dem Retroid Pocket Duo; auf dem AYN Thor laut Autor noch ungetestet. Deinstallieren kann Spielstände löschen. Bei langsamen Außenbereichen Sichtweite und Auflösung senken; FSR/SGSR sind eingebaut."
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-17",
+  "remakeOf": "harvest-moon-a-wonderful-life"
+}

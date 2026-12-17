@@ -1,0 +1,91 @@
+{
+  "id": "omori",
+  "title": "Omori",
+  "franchise": "Omori",
+  "platforms": [
+    "PC",
+    "Nintendo Switch"
+  ],
+  "genre": "Rollenspiel",
+  "summary": "OmoriDS führt die eigene Steam-Fassung nativ auf dem AYN Thor aus – mit Gruppe, Karte und Tasche auf dem unteren Bildschirm.",
+  "versions": [
+    {
+      "id": "pc",
+      "name": "PC (2020)",
+      "type": "original",
+      "platforms": [
+        "PC"
+      ],
+      "year": 2020
+    },
+    {
+      "id": "nintendo-switch",
+      "name": "Nintendo Switch (2022)",
+      "type": "port",
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "year": 2022
+    }
+  ],
+  "routes": [
+    {
+      "id": "omori-ds",
+      "name": "OmoriDS",
+      "release": "pc",
+      "kind": "native",
+      "projects": [
+        "omori-ds"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "live-map",
+        "touch-inventory",
+        "native-arm",
+        "controller",
+        "touch",
+        "widescreen"
+      ],
+      "requires": [
+        "Eigene Steam-Fassung von OMORI",
+        "AYN Thor (andere Dual-Screen-Geräte ab Android 10 ungetestet)",
+        "Rund 2,5 GB Speicher"
+      ],
+      "steps": [],
+      "effort": "easy",
+      "status": "active",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/Plus-Cloud/OmoriDS/HEAD/docs/screenshots/overworld-map.jpg",
+          "caption": "Foto: oben Othermart, unten die Karte",
+          "source": "https://github.com/Plus-Cloud/OmoriDS",
+          "credit": "OmoriDS",
+          "check": "source-verified",
+          "dual": true
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Plus-Cloud/OmoriDS"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "PC (Steam)",
+      "runtime": "Native App (kein Windows-Container)",
+      "dualScreenType": "integrated",
+      "dualScreen": "Gruppe mit Porträts und Werten, Live-Karte, Fähigkeiten und Tasche; im Kampf die Befehle.",
+      "benefit": "16:9 mit exakt doppelter Pixelgröße, Kamerazoom, Touch auf beiden Bildschirmen und Aktualisierung in der App.",
+      "caveat": "Inoffizielles Fanprojekt."
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-17"
+}

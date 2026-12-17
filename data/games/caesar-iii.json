@@ -1,0 +1,88 @@
+{
+  "id": "caesar-iii",
+  "title": "Caesar III",
+  "franchise": "Caesar",
+  "platforms": [
+    "PC"
+  ],
+  "genre": "Aufbaustrategie",
+  "summary": "Der Städtebau-Klassiker läuft über einen Augustus-Fork auf dem AYN Thor: oben die Stadt, unten Minikarte und Baumenü.",
+  "versions": [
+    {
+      "id": "pc",
+      "name": "PC (1998)",
+      "type": "original",
+      "platforms": [
+        "PC"
+      ],
+      "year": 1998
+    }
+  ],
+  "routes": [
+    {
+      "id": "augustus-thor",
+      "name": "Caesar III Thor (Augustus)",
+      "release": "pc",
+      "kind": "source-port",
+      "projects": [
+        "augustus-thor"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "native-arm",
+        "controller",
+        "touch"
+      ],
+      "requires": [
+        "Eigene Caesar-III-Installation (Version 1.0.1.0)",
+        "AYN Thor"
+      ],
+      "steps": [
+        "APK aus den Releases installieren",
+        "Caesar-III-Ordner auf den Thor kopieren",
+        "App öffnen und den Ordner auswählen"
+      ],
+      "effort": "easy",
+      "status": "active",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/simonbrtrnd/augustus-thor/HEAD/doc/thor/bottom-screen.png",
+          "caption": "Unterer Bildschirm: Werte, Minikarte und Baumenü",
+          "source": "https://github.com/simonbrtrnd/augustus-thor",
+          "credit": "augustus-thor",
+          "check": "source-verified",
+          "dual": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/simonbrtrnd/augustus-thor/HEAD/doc/thor/top-screen.png",
+          "caption": "Oberer Bildschirm: nur die Stadt",
+          "source": "https://github.com/simonbrtrnd/augustus-thor",
+          "credit": "augustus-thor",
+          "check": "source-verified"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/simonbrtrnd/augustus-thor"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "PC, Version 1.0.1.0 (CD, GOG oder Steam)",
+      "runtime": "Augustus",
+      "dualScreenType": "integrated",
+      "dualScreen": "Datum, Geld, Bewertungen, Minikarte, Bauknöpfe, Meldungen und Gebäudeinfos in HD.",
+      "benefit": "Oben nur die Stadt; Controller und Touch frei kombinierbar, Select schaltet auf das Original-Layout.",
+      "caveat": "Laut Autor vollständig mit KI-Hilfe gebaut, jede Änderung auf seinem Thor ausprobiert."
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-17"
+}

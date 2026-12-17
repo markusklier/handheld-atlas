@@ -1,0 +1,97 @@
+{
+  "id": "digimon-story-time-stranger",
+  "title": "Digimon Story: Time Stranger",
+  "franchise": "Digimon Story",
+  "platforms": [
+    "PC",
+    "PlayStation 5",
+    "Xbox Series",
+    "Nintendo Switch"
+  ],
+  "genre": "Rollenspiel",
+  "summary": "Mit Eden Duo zeigt der untere Bildschirm einen Spielbegleiter mit Gruppe, Aufträgen und Digimon-Lexikon.",
+  "versions": [
+    {
+      "id": "pc",
+      "name": "PC (2025)",
+      "type": "original",
+      "platforms": [
+        "PC"
+      ],
+      "year": 2025
+    },
+    {
+      "id": "playstation-5",
+      "name": "PlayStation 5, Xbox Series (2025)",
+      "type": "original",
+      "platforms": [
+        "PlayStation 5",
+        "Xbox Series"
+      ],
+      "year": 2025
+    },
+    {
+      "id": "nintendo-switch",
+      "name": "Nintendo Switch",
+      "type": "port",
+      "platforms": [
+        "Nintendo Switch"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "eden-duo-companion",
+      "name": "Eden Duo + Companion",
+      "release": "nintendo-switch",
+      "kind": "emulator-mod",
+      "projects": [
+        "eden-companions",
+        "eden"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen"
+      ],
+      "requires": [
+        "Eigener Dump von Digimon Story: Time Stranger, Spielversion 1.2.2",
+        "Eigene Schlüssel und Firmware der eigenen Switch",
+        "Eden Duo und das passende Companion-Paket (.dsmod.zip)"
+      ],
+      "steps": [],
+      "effort": "advanced",
+      "status": "active",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/igawa6/eden-duo-companions/HEAD/screenshots/digimon-story-time-stranger/now.png",
+          "caption": "Unten Gebiet, Gruppe und aktuelle Mission",
+          "source": "https://github.com/igawa6/eden-duo-companions",
+          "credit": "eden-duo-companions",
+          "check": "source-verified",
+          "dual": true
+        }
+      ],
+      "links": [
+        {
+          "label": "Eden Duo Companions",
+          "url": "https://github.com/igawa6/eden-duo-companions"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "Nintendo Switch, Spielversion 1.2.2",
+      "runtime": "Eden Duo (Switch-Emulator mit Companion-Schnittstelle)",
+      "dualScreenType": "integrated",
+      "dualScreen": "Nur lesend: aktuelles Gebiet mit Gruppe und Tipps, alle Hauptmissionen mit Zielen, Digimon-Lexikon und Truhen.",
+      "benefit": "Der obere Bildschirm bleibt beim Spiel, Karte und Menüs liegen live auf dem unteren.",
+      "caveat": "Nur die genannte Spielversion wird unterstützt; Companion 1.0.0."
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-17"
+}

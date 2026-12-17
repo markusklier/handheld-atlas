@@ -145,9 +145,62 @@
           "date": "2026-11-18"
         }
       ]
+    },
+    {
+      "id": "eden-duo-companion",
+      "name": "Eden Duo + Companion",
+      "release": "nintendo-switch",
+      "kind": "emulator-mod",
+      "projects": [
+        "eden-companions",
+        "eden"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "live-map",
+        "touch-inventory"
+      ],
+      "requires": [
+        "Eigener Dump von Xenoblade Chronicles 3, Spielversion 2.2.0",
+        "Eigene Schlüssel und Firmware der eigenen Switch",
+        "Eden Duo 1.4.0 oder neuer und das passende Companion-Paket (.dsmod.zip)"
+      ],
+      "steps": [],
+      "effort": "advanced",
+      "status": "active",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/igawa6/eden-duo-companions/HEAD/screenshots/xenoblade-chronicles-3/map.png",
+          "caption": "Unten die Gebietskarte der Aetia-Region",
+          "source": "https://github.com/igawa6/eden-duo-companions",
+          "credit": "eden-duo-companions",
+          "check": "source-verified",
+          "dual": true
+        }
+      ],
+      "links": [
+        {
+          "label": "Eden Duo Companions",
+          "url": "https://github.com/igawa6/eden-duo-companions"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "Nintendo Switch, Spielversion 2.2.0",
+      "runtime": "Eden Duo (Switch-Emulator mit Companion-Schnittstelle)",
+      "dualScreenType": "integrated",
+      "dualScreen": "Gebietskarte mit Schnellreise und Markierung, Gruppe, Charakterwerte, Aufträge und Gegenstände.",
+      "benefit": "Der obere Bildschirm bleibt beim Spiel, Karte und Menüs liegen live auf dem unteren.",
+      "caveat": "Nur die genannte Spielversion wird unterstützt; Companion 1.0.1. Der Companion greift ins Spiel ein – vorher Spielstand sichern."
     }
   ],
-  "updatedAt": "2026-11-18",
+  "updatedAt": "2026-12-17",
   "cover": {
     "url": "https://upload.wikimedia.org/wikipedia/en/7/76/Xenoblade_3.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "source": "https://en.wikipedia.org/wiki/Xenoblade_Chronicles_3"

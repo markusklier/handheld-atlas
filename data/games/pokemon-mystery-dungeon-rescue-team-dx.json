@@ -1,0 +1,77 @@
+{
+  "id": "pokemon-mystery-dungeon-rescue-team-dx",
+  "title": "Pokémon Mystery Dungeon: Rescue Team DX",
+  "franchise": "Pokémon",
+  "platforms": [
+    "Nintendo Switch"
+  ],
+  "genre": "Rollenspiel",
+  "summary": "Remake von Team Rot/Blau; mit Eden Duo führt ein Entdecker-Tagebuch auf dem unteren Bildschirm durch Camps und Dungeons.",
+  "versions": [
+    {
+      "id": "nintendo-switch",
+      "name": "Nintendo Switch (2020)",
+      "type": "original",
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "year": 2020
+    }
+  ],
+  "routes": [
+    {
+      "id": "eden-duo-companion",
+      "name": "Eden Duo + Companion",
+      "release": "nintendo-switch",
+      "kind": "emulator-mod",
+      "projects": [
+        "eden-companions",
+        "eden"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen"
+      ],
+      "requires": [
+        "Eigener Dump von Pokémon Mystery Dungeon: Rescue Team DX, Spielversion 1.0.0 bis 1.0.2",
+        "Eigene Schlüssel und Firmware der eigenen Switch",
+        "Eden Duo und das passende Companion-Paket (.dsmod.zip)"
+      ],
+      "steps": [],
+      "effort": "advanced",
+      "status": "active",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/igawa6/eden-duo-companions/HEAD/screenshots/pokemon-mystery-dungeon-rescue-team-dx/home.png",
+          "caption": "Unten Team, Beutel, Camps und Dungeon-Führer",
+          "source": "https://github.com/igawa6/eden-duo-companions",
+          "credit": "eden-duo-companions",
+          "check": "source-verified",
+          "dual": true
+        }
+      ],
+      "links": [
+        {
+          "label": "Eden Duo Companions",
+          "url": "https://github.com/igawa6/eden-duo-companions"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "Nintendo Switch, Spielversion 1.0.0 bis 1.0.2",
+      "runtime": "Eden Duo (Switch-Emulator mit Companion-Schnittstelle)",
+      "dualScreenType": "integrated",
+      "dualScreen": "Nur lesend: Team und Beutel, Rettungscamps, Dungeon-Führer mit Pokémon je Ebene, Rekrutierungsliste, Wunderbriefe.",
+      "benefit": "Der obere Bildschirm bleibt beim Spiel, Karte und Menüs liegen live auf dem unteren.",
+      "caveat": "Nur die genannte Spielversion wird unterstützt; Companion 1.0.2."
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-17",
+  "remakeOf": "pokemon-mystery-dungeon-red-rescue-team"
+}

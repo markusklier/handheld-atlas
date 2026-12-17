@@ -93,9 +93,54 @@
       ]
     }
   ],
-  "routes": [],
-  "updatedAt": "2026-11-08",
+  "routes": [
+    {
+      "id": "earthbound-ds",
+      "name": "Earthbound DS",
+      "release": "snes",
+      "kind": "emulator-mod",
+      "projects": [
+        "earthbound-ds"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "live-map",
+        "touch-inventory",
+        "widescreen"
+      ],
+      "requires": [
+        "Eigene EarthBound-ROM (USA, unverändert)"
+      ],
+      "steps": [],
+      "effort": "guided",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/dylosama/EarthboundDS"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "SNES, EarthBound (USA)",
+      "runtime": "Eigene App mit Patches nur im Arbeitsspeicher",
+      "version": "Beta 0.1",
+      "dualScreenType": "integrated",
+      "dualScreen": "Live-Karte, Gruppe, Inventar, aktuelles Ziel und Spielfortschritt.",
+      "benefit": "Hilft Erstspielern ohne Spoiler; Schriften, Grafiken und Karten kommen aus der eigenen ROM.",
+      "caveat": "Beta. Nur die US-ROM funktioniert, Mother 2, Hacks und Übersetzungen werden abgelehnt."
+    }
+  ],
+  "updatedAt": "2026-12-17",
   "wikidata": "Q2529000",
   "wikipedia": "https://en.wikipedia.org/wiki/EarthBound",
-  "genre": "role-playing video game"
+  "genre": "role-playing video game",
+  "summary": "Mit Earthbound DS läuft das SNES-Original in Widescreen, der untere Bildschirm hilft spoilerfrei mit Karte und nächstem Ziel."
 }

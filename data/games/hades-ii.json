@@ -1,0 +1,96 @@
+{
+  "id": "hades-ii",
+  "title": "Hades II",
+  "franchise": "Hades",
+  "platforms": [
+    "PC",
+    "Nintendo Switch",
+    "Nintendo Switch 2"
+  ],
+  "genre": "Roguelike",
+  "summary": "Mit Eden Duo zeigt der untere Bildschirm ein Grimoire mit aktueller Nacht, Segen und Altar.",
+  "versions": [
+    {
+      "id": "pc",
+      "name": "PC (2025)",
+      "type": "original",
+      "platforms": [
+        "PC"
+      ],
+      "year": 2025
+    },
+    {
+      "id": "nintendo-switch",
+      "name": "Nintendo Switch (2025)",
+      "type": "original",
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "year": 2025
+    },
+    {
+      "id": "nintendo-switch-2",
+      "name": "Nintendo Switch 2 (2025)",
+      "type": "original",
+      "platforms": [
+        "Nintendo Switch 2"
+      ],
+      "year": 2025
+    }
+  ],
+  "routes": [
+    {
+      "id": "eden-duo-companion",
+      "name": "Eden Duo + Companion",
+      "release": "nintendo-switch",
+      "kind": "emulator-mod",
+      "projects": [
+        "eden-companions",
+        "eden"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen"
+      ],
+      "requires": [
+        "Eigener Dump von Hades II, Spielversion Basis oder Update v655360",
+        "Eigene Schlüssel und Firmware der eigenen Switch",
+        "Eden Duo und das passende Companion-Paket (.dsmod.zip)"
+      ],
+      "steps": [],
+      "effort": "advanced",
+      "status": "active",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/igawa6/eden-duo-companions/HEAD/screenshots/hades-ii/01-run.png",
+          "caption": "Seite „Current Night“ auf dem unteren Bildschirm",
+          "source": "https://github.com/igawa6/eden-duo-companions",
+          "credit": "eden-duo-companions",
+          "check": "source-verified",
+          "dual": true
+        }
+      ],
+      "links": [
+        {
+          "label": "Eden Duo Companions",
+          "url": "https://github.com/igawa6/eden-duo-companions"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "Nintendo Switch, Spielversion Basis oder Update v655360",
+      "runtime": "Eden Duo (Switch-Emulator mit Companion-Schnittstelle)",
+      "dualScreenType": "integrated",
+      "dualScreen": "Aktueller Lauf mit Leben, Magie und Raumfortschritt, aktive Segen mit Auswahlhilfe, Altar der Asche, Buch der Schatten.",
+      "benefit": "Der obere Bildschirm bleibt beim Spiel, Karte und Menüs liegen live auf dem unteren.",
+      "caveat": "Nur die genannte Spielversion wird unterstützt; Companion 1.0.0. Laut Projekt auf einem AYANEO Pocket DS getestet."
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-17"
+}

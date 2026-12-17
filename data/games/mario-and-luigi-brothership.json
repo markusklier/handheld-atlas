@@ -1,0 +1,78 @@
+{
+  "id": "mario-and-luigi-brothership",
+  "title": "Mario & Luigi: Brothership",
+  "franchise": "Mario & Luigi",
+  "platforms": [
+    "Nintendo Switch"
+  ],
+  "genre": "Rollenspiel",
+  "summary": "Mit Eden Duo liegen Insel- und Seekarte, Gegenstände und Kampfbuch wieder auf einem zweiten Bildschirm wie bei den DS-Teilen.",
+  "versions": [
+    {
+      "id": "nintendo-switch",
+      "name": "Nintendo Switch (2024)",
+      "type": "original",
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "year": 2024
+    }
+  ],
+  "routes": [
+    {
+      "id": "eden-duo-companion",
+      "name": "Eden Duo + Companion",
+      "release": "nintendo-switch",
+      "kind": "emulator-mod",
+      "projects": [
+        "eden-companions",
+        "eden"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "live-map",
+        "touch-inventory"
+      ],
+      "requires": [
+        "Eigener Dump von Mario & Luigi: Brothership, Spielversion 1.0.1",
+        "Eigene Schlüssel und Firmware der eigenen Switch",
+        "Eden Duo 1.3.0 oder neuer und das passende Companion-Paket (.dsmod.zip)"
+      ],
+      "steps": [],
+      "effort": "advanced",
+      "status": "active",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/igawa6/eden-duo-companions/HEAD/screenshots/mario-and-luigi-brothership/map.png",
+          "caption": "Unten die Inselkarte von Rumble Island",
+          "source": "https://github.com/igawa6/eden-duo-companions",
+          "credit": "eden-duo-companions",
+          "check": "source-verified",
+          "dual": true
+        }
+      ],
+      "links": [
+        {
+          "label": "Eden Duo Companions",
+          "url": "https://github.com/igawa6/eden-duo-companions"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "Nintendo Switch, Spielversion 1.0.1",
+      "runtime": "Eden Duo (Switch-Emulator mit Companion-Schnittstelle)",
+      "dualScreenType": "integrated",
+      "dualScreen": "Inselkarte, Seekarte mit Reiseziel, Gegenstände, Ausrüstung, Kampfstecker und Kampfprotokoll.",
+      "benefit": "Der obere Bildschirm bleibt beim Spiel, Karte und Menüs liegen live auf dem unteren.",
+      "caveat": "Nur die genannte Spielversion wird unterstützt; Companion 1.0.1. Der Companion greift ins Spiel ein – vorher Spielstand sichern. Enthält laut Projekt eine Anpassung auf 60 FPS."
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-17"
+}

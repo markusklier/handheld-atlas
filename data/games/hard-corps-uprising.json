@@ -1,0 +1,78 @@
+{
+  "id": "hard-corps-uprising",
+  "title": "Hard Corps: Uprising",
+  "franchise": "Contra",
+  "platforms": [
+    "Xbox 360",
+    "PlayStation 3"
+  ],
+  "genre": "Action",
+  "summary": "Das Contra-Spiel von Arc System Works läuft als Recompilation auf Android, mit Figurenwechsel und Leistungsanzeige auf dem zweiten Bildschirm.",
+  "versions": [
+    {
+      "id": "xbox-360",
+      "name": "Xbox 360 (2011)",
+      "type": "original",
+      "platforms": [
+        "Xbox 360"
+      ],
+      "year": 2011
+    },
+    {
+      "id": "playstation-3",
+      "name": "PlayStation 3 (2011)",
+      "type": "original",
+      "platforms": [
+        "PlayStation 3"
+      ],
+      "year": 2011
+    }
+  ],
+  "routes": [
+    {
+      "id": "hard-corps-uprising-android",
+      "name": "Hard Corps: Uprising Android-Port",
+      "release": "xbox-360",
+      "kind": "recomp",
+      "projects": [
+        "hard-corps-uprising-android"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "native-arm",
+        "controller",
+        "touch",
+        "upscaling"
+      ],
+      "requires": [
+        "Eigener Xbox-360-Dump von Hard Corps: Uprising (entpackt)"
+      ],
+      "steps": [],
+      "effort": "advanced",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/081944/HardCorpsURPort"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "Xbox 360",
+      "runtime": "Statische Recompilation, nativer Vulkan-Renderer",
+      "dualScreenType": "integrated",
+      "dualScreen": "Bildratenkurve und Leistungsdaten sowie Schnellwahl für Figur und Farbvariante.",
+      "benefit": "Der Rising-Modus wurde laut Projekt auf echter Hardware durchgespielt; Auflösung bis 1080p, Figurenwechsel im Level.",
+      "caveat": "README nur auf Chinesisch. Lokaler Mehrspielermodus über WLAN ist experimentell."
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-17"
+}

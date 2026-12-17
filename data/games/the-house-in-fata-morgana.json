@@ -13,15 +13,66 @@
       "platforms": [
         "PlayStation Vita"
       ]
+    },
+    {
+      "id": "pc",
+      "name": "PC (2016)",
+      "type": "port",
+      "platforms": [
+        "PC"
+      ],
+      "year": 2016
     }
   ],
-  "routes": [],
-  "updatedAt": "2026-11-08",
+  "routes": [
+    {
+      "id": "krkr2-fata",
+      "name": "krkr2-Port (selbst bauen)",
+      "release": "pc",
+      "kind": "source-port",
+      "projects": [
+        "fata-morgana-krkr2"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "native-arm",
+        "touch"
+      ],
+      "requires": [
+        "Eigene Steam-Fassung von The House in Fata Morgana",
+        "Computer mit Android-SDK zum Bauen der App",
+        "Rund 0,9 GB Speicher"
+      ],
+      "steps": [],
+      "effort": "advanced",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/voyevoda-atelier/the-house-in-fata-morgana"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "PC (Steam)",
+      "runtime": "krkr2 (Kirikiri 2)",
+      "benefit": "Alle Sprachen der Steam-Fassung, Menüs für Touch angepasst.",
+      "caveat": "Keine fertige APK; laut Projekt nur im Emulator geprüft und bisher nur unter macOS gebaut. Eine offizielle Mobilfassung gibt es im Crunchyroll Game Vault (Abo)."
+    }
+  ],
+  "updatedAt": "2026-12-17",
   "cover": {
     "url": "https://upload.wikimedia.org/wikipedia/en/f/f8/The_House_in_Fata_Morgana_cover.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "source": "https://en.wikipedia.org/wiki/The_House_in_Fata_Morgana"
   },
   "wikidata": "Q22129090",
   "wikipedia": "https://en.wikipedia.org/wiki/The_House_in_Fata_Morgana",
-  "genre": "visual novel"
+  "genre": "visual novel",
+  "summary": "Die Steam-Fassung lässt sich über die offene Kirikiri-Engine nativ auf Android spielen – die App muss man selbst bauen."
 }

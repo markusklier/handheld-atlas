@@ -1,0 +1,78 @@
+{
+  "id": "donkey-kong-country-tropical-freeze",
+  "title": "Donkey Kong Country: Tropical Freeze",
+  "franchise": "Donkey Kong",
+  "platforms": [
+    "Wii U",
+    "Nintendo Switch"
+  ],
+  "genre": "Jump ’n’ Run",
+  "summary": "Mit Eden Duo zeigt der untere Bildschirm gesammelte KONG-Buchstaben, Puzzleteile und den Levelfortschritt.",
+  "versions": [
+    {
+      "id": "wii-u",
+      "name": "Wii U (2014)",
+      "type": "original",
+      "platforms": [
+        "Wii U"
+      ],
+      "year": 2014
+    },
+    {
+      "id": "nintendo-switch",
+      "name": "Nintendo Switch (2018)",
+      "type": "port",
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "year": 2018
+    }
+  ],
+  "routes": [
+    {
+      "id": "eden-duo-tropical-freeze",
+      "name": "Eden Duo + Tropical-Freeze-Companion",
+      "release": "nintendo-switch",
+      "kind": "emulator-mod",
+      "projects": [
+        "eden-duo-tropical-freeze",
+        "eden"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen"
+      ],
+      "requires": [
+        "Eigener Dump von Donkey Kong Country: Tropical Freeze",
+        "Eigene Schlüssel und Firmware der eigenen Switch",
+        "Eden Duo und das Companion-Paket aus den Releases"
+      ],
+      "steps": [],
+      "effort": "advanced",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Sauce4117/Eden-Duo-DKCTropicalFreeze"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "Nintendo Switch (Basis oder Update v131072)",
+      "runtime": "Eden Duo",
+      "version": "Companion 0.5.0",
+      "dualScreenType": "integrated",
+      "dualScreen": "KONG-Buchstaben, Puzzleteile, Bonusräume, Bananenmünzen und Ballons; Levelverlauf mit Live-Position und Weltübersicht.",
+      "benefit": "Sammelobjekte und Fortschritt ohne Pausenmenü im Blick.",
+      "caveat": "Vorabversion; die Positionsanzeige im Level ist laut Projekt experimentell. Optionale Cheats sind standardmäßig aus."
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-17"
+}

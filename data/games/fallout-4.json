@@ -260,9 +260,75 @@
       ],
       "performance": [],
       "checkedAt": "2026-11-20"
+    },
+    {
+      "id": "thor-pipboy",
+      "name": "Thor Pip-Boy",
+      "release": "pc",
+      "kind": "companion",
+      "projects": [
+        "thor-pipboy",
+        "droiddeck"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "live-map",
+        "touch-inventory"
+      ],
+      "requires": [
+        "Eigene Steam-Fassung von Fallout 4",
+        "DroidDeck",
+        "AYN Thor"
+      ],
+      "steps": [],
+      "effort": "guided",
+      "status": "active",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/harmssi/thor-pipboy/HEAD/docs/screenshots/inv.jpg",
+          "caption": "Oben Fallout 4, unten das Pip-Boy-Inventar auf Deutsch",
+          "source": "https://github.com/harmssi/thor-pipboy",
+          "credit": "thor-pipboy",
+          "check": "source-verified",
+          "dual": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/harmssi/thor-pipboy/HEAD/docs/screenshots/map.jpg",
+          "caption": "Lokale Karte des Museums der Freiheit unten",
+          "source": "https://github.com/harmssi/thor-pipboy",
+          "credit": "thor-pipboy",
+          "check": "source-verified",
+          "dual": true
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/harmssi/thor-pipboy"
+        },
+        {
+          "label": "Video",
+          "url": "https://youtu.be/dQ_Nsl6ExDk"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "PC (Steam), aktuelle Version 1.11.240",
+      "runtime": "DroidDeck + F4SE-Plugin",
+      "version": "0.2.0",
+      "dualScreenType": "integrated",
+      "dualScreen": "Werte, Inventar, Aufträge, lokale Karte, Radio und Favoriten im grünen Pip-Boy-Stil; Antippen rüstet aus oder benutzt.",
+      "benefit": "Ersetzt die offizielle Pip-Boy-App, die mit der aktuellen Spielversion nicht mehr funktioniert. Screenshots stammen von einem AYN Thor, Sprache folgt dem Spiel (auch Deutsch).",
+      "caveat": "Inoffizielles Fanprojekt; braucht das F4SE-Plugin im Spielordner."
     }
   ],
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-12-17",
   "wikidata": "Q10493813",
   "wikipedia": "https://en.wikipedia.org/wiki/Fallout_4",
   "genre": "action role-playing game",

@@ -1,0 +1,78 @@
+{
+  "id": "theme-hospital",
+  "title": "Theme Hospital",
+  "franchise": "Theme Hospital",
+  "platforms": [
+    "PC",
+    "PlayStation"
+  ],
+  "genre": "Aufbaustrategie",
+  "summary": "CorsixTH bringt den Klassiker nativ auf Android; die Thor Edition legt Bau, Personal und Statistik auf den unteren Bildschirm.",
+  "versions": [
+    {
+      "id": "pc",
+      "name": "PC (1997)",
+      "type": "original",
+      "platforms": [
+        "PC"
+      ],
+      "year": 1997
+    },
+    {
+      "id": "playstation",
+      "name": "PlayStation (1998)",
+      "type": "port",
+      "platforms": [
+        "PlayStation"
+      ],
+      "year": 1998
+    }
+  ],
+  "routes": [
+    {
+      "id": "theme-hospital-thor",
+      "name": "Theme Hospital – Thor Edition",
+      "release": "pc",
+      "kind": "source-port",
+      "projects": [
+        "theme-hospital-thor"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "native-arm",
+        "controller",
+        "touch"
+      ],
+      "requires": [
+        "Eigene installierte PC-Vollversion von Theme Hospital",
+        "AYN Thor als Hauptzielgerät"
+      ],
+      "steps": [],
+      "effort": "guided",
+      "status": "active",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/mrmushrooms11/themehospitalthor"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "PC-Vollversion",
+      "runtime": "CorsixTH",
+      "dualScreenType": "integrated",
+      "dualScreen": "Bauen, Einrichten, Räume bearbeiten, Personal, Finanzen, Ruf und Behandlungsfortschritt.",
+      "benefit": "Oben bleibt das Krankenhaus frei; Videos laufen oben, Verwaltung und Dialoge vergrößert unten.",
+      "caveat": "Inoffizielle Anpassung; HD-Grafik- und Musikpakete sind optional."
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-17"
+}

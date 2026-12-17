@@ -41,10 +41,10 @@
         },
         {
           "url": "https://raw.githubusercontent.com/monizb/locomotion-android/HEAD/docs/screenshots/title.png",
-          "caption": "Locomotion running on an Android phone: title screen",
+          "caption": "Titelbild auf einem Android-Telefon",
           "source": "https://github.com/monizb/locomotion-android",
           "credit": "Locomotion for Android",
-          "check": "readme"
+          "check": "source-verified"
         },
         {
           "url": "https://raw.githubusercontent.com/monizb/locomotion-android/HEAD/docs/screenshots/construction.png",
@@ -55,24 +55,17 @@
         },
         {
           "url": "https://raw.githubusercontent.com/monizb/locomotion-android/HEAD/docs/screenshots/build-trains.png",
-          "caption": "Build Trains window on a phone",
+          "caption": "Fenster zum Bauen von Zügen",
           "source": "https://github.com/monizb/locomotion-android",
           "credit": "Locomotion for Android",
-          "check": "readme"
+          "check": "source-verified"
         },
         {
           "url": "https://raw.githubusercontent.com/monizb/locomotion-android/HEAD/docs/screenshots/scenarios.png",
-          "caption": "Scenario selection",
+          "caption": "Szenarioauswahl",
           "source": "https://github.com/monizb/locomotion-android",
           "credit": "Locomotion for Android",
-          "check": "readme"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/monizb/locomotion-android/HEAD/docs/screenshots/import.png",
-          "caption": "First launch: import your Locomotion files",
-          "source": "https://github.com/monizb/locomotion-android",
-          "credit": "Locomotion for Android",
-          "check": "readme"
+          "check": "source-verified"
         }
       ],
       "links": [

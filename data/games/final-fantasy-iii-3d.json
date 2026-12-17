@@ -1,0 +1,89 @@
+{
+  "id": "final-fantasy-iii-3d",
+  "title": "Final Fantasy III (3D Remake)",
+  "franchise": "Final Fantasy",
+  "platforms": [
+    "Nintendo DS",
+    "Android",
+    "PC"
+  ],
+  "genre": "Rollenspiel",
+  "summary": "Das 3D-Remake gibt es offiziell für Android; OpenFF3 Enhanced bringt die PC-Fassung nativ auf den AYN Thor, mit Karte und Kampfmenü unten.",
+  "versions": [
+    {
+      "id": "nintendo-ds",
+      "name": "Nintendo DS (2006)",
+      "type": "original",
+      "platforms": [
+        "Nintendo DS"
+      ],
+      "year": 2006
+    },
+    {
+      "id": "android",
+      "name": "Android (2012)",
+      "type": "android",
+      "platforms": [
+        "Android"
+      ],
+      "year": 2012
+    },
+    {
+      "id": "pc",
+      "name": "PC (2014)",
+      "type": "port",
+      "platforms": [
+        "PC"
+      ],
+      "year": 2014
+    }
+  ],
+  "routes": [
+    {
+      "id": "openff3-enhanced",
+      "name": "OpenFF3 Enhanced",
+      "release": "pc",
+      "kind": "decomp",
+      "projects": [
+        "openff3-enhanced"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "live-map",
+        "native-arm",
+        "controller"
+      ],
+      "requires": [
+        "Eigene Steam- oder GOG-Fassung von Final Fantasy III",
+        "Android-Handheld mit Tasten"
+      ],
+      "steps": [],
+      "effort": "guided",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ausnick2001/OpenFF3-Enhanced"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "PC (Steam oder GOG)",
+      "runtime": "OpenFF (native Engine)",
+      "dualScreenType": "integrated",
+      "dualScreen": "Gruppe, Minikarte und Kampfmenüs; dazu Knöpfe für Menü, Speichern, Tempo und Begegnungen.",
+      "benefit": "Wahlweise rundenweise Kämpfe, Dungeonkarte, einstellbare Begegnungsrate und hochskalierte Texturen.",
+      "caveat": "Android-Fassung experimentell und laut Projekt bisher nur auf einem AYN Thor getestet; außer der Knopfreihe keine Touch-Steuerung."
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-17",
+  "remakeOf": "final-fantasy-iii"
+}

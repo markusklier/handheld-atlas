@@ -1,0 +1,75 @@
+{
+  "id": "fast-fusion",
+  "title": "FAST Fusion",
+  "franchise": "FAST",
+  "platforms": [
+    "Nintendo Switch 2"
+  ],
+  "genre": "Rennspiel",
+  "summary": "Das Switch-2-Rennspiel läuft als Recompilation auf Android, auf Wunsch mit Gyro-Lenkung.",
+  "versions": [
+    {
+      "id": "nintendo-switch-2",
+      "name": "Nintendo Switch 2 (2025)",
+      "type": "original",
+      "platforms": [
+        "Nintendo Switch 2"
+      ],
+      "year": 2025
+    }
+  ],
+  "routes": [
+    {
+      "id": "fast-fusion-recomp",
+      "name": "FAST Fusion Recomp",
+      "release": "nintendo-switch-2",
+      "kind": "recomp",
+      "projects": [
+        "fast-fusion-recomp"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "native-arm",
+        "touch",
+        "widescreen"
+      ],
+      "requires": [
+        "Eigene Kopie von FAST Fusion 1.4",
+        "Windows-PC zum Erstellen des Spielpakets",
+        "Android 11+, Vulkan 1.3, Mittel- bis Oberklasse"
+      ],
+      "steps": [],
+      "effort": "advanced",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/hcc35980-ai/FASTFusion-Recomp/HEAD/docs/fusion/android/port-genkai.jpg",
+          "caption": "Port Genkai auf Android mit Touch-Knöpfen",
+          "source": "https://github.com/hcc35980-ai/FASTFusion-Recomp",
+          "credit": "FASTFusion-Recomp",
+          "check": "source-verified"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hcc35980-ai/FASTFusion-Recomp"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "Nintendo Switch 2, Version 1.4",
+      "runtime": "Recompilation, Vulkan 1.3",
+      "version": "Android 1.0.0",
+      "benefit": "Grafikvoreinstellungen für Mobilgeräte und Gyro-Lenkung.",
+      "caveat": "Auf einem Snapdragon-8-Elite-Telefon gezeigt; für den AYN Thor gibt es keine Angaben. Das Spielpaket lässt sich nur unter Windows bauen."
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-17"
+}

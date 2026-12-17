@@ -120,9 +120,64 @@
       "release": "pc",
       "reports": [],
       "performance": []
+    },
+    {
+      "id": "thor-half-life",
+      "name": "Thor Half-Life",
+      "release": "pc",
+      "kind": "source-port",
+      "projects": [
+        "thor-half-life"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "touch-inventory",
+        "native-arm",
+        "controller"
+      ],
+      "requires": [
+        "Eigene Kopie von Half-Life (Ordner „valve“)"
+      ],
+      "steps": [
+        "APK aus den Releases installieren",
+        "Ordner steamapps/common/Half-Life/valve nach /sdcard/xash/valve kopieren"
+      ],
+      "effort": "easy",
+      "status": "active",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/harmssi/thor-halflife/HEAD/thor/screenshots/ingame-arsenal.jpg",
+          "caption": "Oben Half-Life, unten das HEV-Deck mit Waffen",
+          "source": "https://github.com/harmssi/thor-halflife",
+          "credit": "thor-halflife",
+          "check": "source-verified",
+          "dual": true
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/harmssi/thor-halflife"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "PC (Steam), auch Opposing Force und Blue Shift",
+      "runtime": "Xash3D FWGS",
+      "version": "0.2.0",
+      "dualScreenType": "integrated",
+      "dualScreen": "HEV-Deck mit Gesundheit, Rüstung, Waffenarsenal mit Munition, Gefahren und Spielständen mit Vorschaubild.",
+      "benefit": "Waffenwechsel und Speichern per Touch; Screenshots stammen von einem AYN Thor.",
+      "caveat": "Inoffizieller Fork."
     }
   ],
-  "updatedAt": "2026-11-08",
+  "updatedAt": "2026-12-17",
   "wikidata": "Q279744",
   "wikipedia": "https://en.wikipedia.org/wiki/Half-Life_%28video_game%29",
   "website": "https://www.half-life.com/en/halflife"

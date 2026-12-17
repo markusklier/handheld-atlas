@@ -1,0 +1,87 @@
+{
+  "id": "nba-street-v3",
+  "title": "NBA Street V3",
+  "franchise": "NBA Street",
+  "platforms": [
+    "PlayStation 2",
+    "Xbox",
+    "Nintendo GameCube"
+  ],
+  "genre": "Sport",
+  "summary": "Die Xbox-Fassung gibt es als statische Recompilation für Android.",
+  "versions": [
+    {
+      "id": "xbox",
+      "name": "Xbox (2005)",
+      "type": "original",
+      "platforms": [
+        "Xbox"
+      ],
+      "year": 2005
+    },
+    {
+      "id": "playstation-2",
+      "name": "PlayStation 2 (2005)",
+      "type": "original",
+      "platforms": [
+        "PlayStation 2"
+      ],
+      "year": 2005
+    },
+    {
+      "id": "nintendo-gamecube",
+      "name": "Nintendo GameCube (2005)",
+      "type": "original",
+      "platforms": [
+        "Nintendo GameCube"
+      ],
+      "year": 2005
+    }
+  ],
+  "routes": [
+    {
+      "id": "nba-street-v3-port",
+      "name": "NBA Street V3 – Android-Port",
+      "release": "xbox",
+      "kind": "recomp",
+      "projects": [
+        "nba-street-v3-port"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "native-arm",
+        "controller",
+        "touch",
+        "widescreen",
+        "upscaling"
+      ],
+      "requires": [
+        "Eigener Dump von NBA Street V3 (Xbox, USA)",
+        "Android 9+, Vulkan 1.1"
+      ],
+      "steps": [],
+      "effort": "guided",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/luhaouyu/NBAStreetV3-Port"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "Xbox, USA",
+      "runtime": "XboxXBE-Recomp, Vulkan 1.1",
+      "benefit": "Breitbild, einstellbare Auflösung (50–200 %) und echtes Pausieren beim App-Wechsel.",
+      "caveat": "Online-Menüs von Xbox Live funktionieren nur offline; keine Leistungsangaben für den Thor."
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-17"
+}

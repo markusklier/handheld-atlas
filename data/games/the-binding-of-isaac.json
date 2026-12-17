@@ -1,0 +1,71 @@
+{
+  "id": "the-binding-of-isaac",
+  "title": "The Binding of Isaac",
+  "franchise": "The Binding of Isaac",
+  "platforms": [
+    "PC"
+  ],
+  "genre": "Roguelike",
+  "summary": "Das Flash-Original von 2011 läuft mit DS+ nativ auf dem AYN Thor, die Anzeigen wandern auf den unteren Bildschirm.",
+  "versions": [
+    {
+      "id": "pc",
+      "name": "PC (2011)",
+      "type": "original",
+      "platforms": [
+        "PC"
+      ],
+      "year": 2011,
+      "note": "Flash-Original, mit Erweiterung Wrath of the Lamb (2012)."
+    }
+  ],
+  "routes": [
+    {
+      "id": "isaac-ds-plus",
+      "name": "Isaac DS+",
+      "release": "pc",
+      "kind": "recomp",
+      "projects": [
+        "isaac-ds-plus"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "live-map",
+        "native-arm",
+        "controller"
+      ],
+      "requires": [
+        "Eigene Steam-Fassung von The Binding of Isaac (2011, nicht Rebirth)",
+        "Wrath of the Lamb für die Erweiterung",
+        "Android 7+, OpenGL ES 3.0"
+      ],
+      "steps": [],
+      "effort": "guided",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/seandettmann/isaacdsplus"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "Flash-Original mit Wrath of the Lamb / Eternal Edition",
+      "runtime": "IsaacRecomp 1.8.0",
+      "version": "test.21",
+      "dualScreenType": "integrated",
+      "dualScreen": "Original-HUD und Minikarte unten, oben bleiben Spiel und Boss-Lebensbalken.",
+      "benefit": "Auf dem AYN Thor entwickelt: Steam-Anmeldung, Download und Wrath of the Lamb laufen dort laut Projekt.",
+      "caveat": "Experimentelle Testfassung. Im geteilten Modus nur Controller. Die Anmeldung nutzt einen inoffiziellen Steam-Client (QR-Code). Spielstände vor Updates exportieren."
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-17"
+}

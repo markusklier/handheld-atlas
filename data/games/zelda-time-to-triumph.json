@@ -1,0 +1,63 @@
+{
+  "id": "zelda-time-to-triumph",
+  "title": "Zelda: Time to Triumph",
+  "franchise": "The Legend of Zelda (Fangames)",
+  "platforms": [
+    "PC"
+  ],
+  "genre": "Action-Adventure",
+  "summary": "Kostenloses Zelda-Fangame von Vincent Jouillat mit inoffiziellem Android-Port.",
+  "versions": [
+    {
+      "id": "pc",
+      "name": "PC",
+      "type": "original",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "zelda-ttt-android",
+      "name": "Time to Triumph – Android-Port",
+      "release": "pc",
+      "kind": "source-port",
+      "projects": [
+        "zelda-ttt-android"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "native-arm",
+        "controller",
+        "touch"
+      ],
+      "requires": [
+        "Android 5+"
+      ],
+      "steps": [],
+      "effort": "easy",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Thesoim/Zelda-Time-to-Triumph---Port-Android-"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "Fangame, Port 1.0.0",
+      "runtime": "SDL2, native App",
+      "benefit": "Blendet Touch-Knöpfe bei Controllern automatisch aus; speichert beim Wechsel in den Hintergrund.",
+      "caveat": "Laut README nicht auf echten Geräten geprüft. Texte nur auf Englisch und Arabisch."
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-17"
+}

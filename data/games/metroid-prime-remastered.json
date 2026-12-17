@@ -379,11 +379,63 @@
       ],
       "performance": [],
       "checkedAt": "2026-11-09"
+    },
+    {
+      "id": "eden-duo-companion",
+      "name": "Eden Duo + Companion",
+      "release": "nintendo-switch",
+      "kind": "emulator-mod",
+      "projects": [
+        "eden-companions",
+        "eden"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "live-map"
+      ],
+      "requires": [
+        "Eigener Dump von Metroid Prime Remastered, Spielversion 1.0.0",
+        "Eigene Schlüssel und Firmware der eigenen Switch",
+        "Eden Duo und das passende Companion-Paket (.dsmod.zip)"
+      ],
+      "steps": [],
+      "effort": "advanced",
+      "status": "active",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/igawa6/eden-duo-companions/HEAD/screenshots/metroid-prime-remastered/minimum-equipment.png",
+          "caption": "Der untere Bildschirm mit Raumkarte und Energieanzeige",
+          "source": "https://github.com/igawa6/eden-duo-companions",
+          "credit": "eden-duo-companions",
+          "check": "source-verified",
+          "dual": true
+        }
+      ],
+      "links": [
+        {
+          "label": "Eden Duo Companions",
+          "url": "https://github.com/igawa6/eden-duo-companions"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "Nintendo Switch, Spielversion 1.0.0",
+      "runtime": "Eden Duo (Switch-Emulator mit Companion-Schnittstelle)",
+      "dualScreenType": "integrated",
+      "dualScreen": "Nur lesend: Raumkarte, die sich mit Samus dreht, Energie und Raketen, Touch-Knöpfe für Strahlen und Visiere, Inventar, Logbuch.",
+      "benefit": "Der obere Bildschirm bleibt beim Spiel, Karte und Menüs liegen live auf dem unteren.",
+      "caveat": "Nur die genannte Spielversion wird unterstützt; Companion 1.0.1."
     }
   ],
   "mods": [],
   "screenshots": [],
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-12-17",
   "wikidata": "Q116734030",
   "website": "https://www.nintendo.co.jp/switch/a3sda/index.html",
   "wikipedia": "https://en.wikipedia.org/wiki/Metroid_Prime_Remastered",

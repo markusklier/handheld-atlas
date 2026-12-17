@@ -123,9 +123,62 @@
       "benefit": "Kein Switch-Emulator: Das Spiel wird einmalig auf dem Gerät umgebaut (laut README auf dem Thor meist 5–40 Minuten) und startet dann als eigene App, der Companion automatisch auf dem unteren Bildschirm.",
       "caveat": "Projekt in Entwicklung; laut README auf dem AYN Thor entwickelt und getestet. Unterstützte Spielversion steht in der Spieleliste des README – andere Updates werden ggf. nicht gebaut. Keine unabhängigen Leistungswerte.",
       "effort": "advanced"
+    },
+    {
+      "id": "eden-duo-companion",
+      "name": "Eden Duo + Companion",
+      "release": "nintendo-switch",
+      "kind": "emulator-mod",
+      "projects": [
+        "eden-companions",
+        "eden"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "live-map",
+        "touch-inventory"
+      ],
+      "requires": [
+        "Eigener Dump von Pokémon Legends: Arceus, Spielversion 1.1.1",
+        "Eigene Schlüssel und Firmware der eigenen Switch",
+        "Eden Duo 1.4.0 oder neuer und das passende Companion-Paket (.dsmod.zip)"
+      ],
+      "steps": [],
+      "effort": "advanced",
+      "status": "active",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/igawa6/eden-duo-companions/HEAD/screenshots/pokemon-legends-arceus/map.png",
+          "caption": "Unten Gebietskarte, Bälle und Team",
+          "source": "https://github.com/igawa6/eden-duo-companions",
+          "credit": "eden-duo-companions",
+          "check": "source-verified",
+          "dual": true
+        }
+      ],
+      "links": [
+        {
+          "label": "Eden Duo Companions",
+          "url": "https://github.com/igawa6/eden-duo-companions"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "Nintendo Switch, Spielversion 1.1.1",
+      "runtime": "Eden Duo (Switch-Emulator mit Companion-Schnittstelle)",
+      "dualScreenType": "integrated",
+      "dualScreen": "Gebietskarte mit Live-Position, Wurfleiste für Bälle und Team, Pokédex, Beutel und Missionen.",
+      "benefit": "Der obere Bildschirm bleibt beim Spiel, Karte und Menüs liegen live auf dem unteren.",
+      "caveat": "Nur die genannte Spielversion wird unterstützt; Companion 1.0.2. Der Companion greift ins Spiel ein – vorher Spielstand sichern."
     }
   ],
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-17",
   "wikidata": "Q105688771",
   "wikipedia": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Legends%3A_Arceus",
   "genre": "role-playing video game",

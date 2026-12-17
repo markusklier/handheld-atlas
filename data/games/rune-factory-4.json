@@ -45,11 +45,88 @@
           "source": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS"
         }
       ]
+    },
+    {
+      "id": "special-nintendo-switch",
+      "name": "Rune Factory 4 Special – Nintendo Switch (2019)",
+      "type": "remaster",
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "year": 2019
+    },
+    {
+      "id": "special-pc",
+      "name": "Rune Factory 4 Special – PC (2021)",
+      "type": "remaster",
+      "platforms": [
+        "PC"
+      ],
+      "year": 2021
     }
   ],
-  "routes": [],
-  "updatedAt": "2026-11-08",
+  "routes": [
+    {
+      "id": "rf4s-android",
+      "name": "Rune Factory 4 Special Android-Port",
+      "release": "special-pc",
+      "kind": "recomp",
+      "projects": [
+        "rf4s-android"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "live-map",
+        "native-arm",
+        "controller",
+        "touch"
+      ],
+      "requires": [
+        "Eigene Steam-Fassung von Rune Factory 4 Special",
+        "Android 10+, ARM64, OpenGL ES 3.2"
+      ],
+      "steps": [
+        "Steam-Spielordner auf das Gerät kopieren",
+        "APK aus den Releases installieren und den Ordner auswählen",
+        "„Second screen“ einschalten und starten"
+      ],
+      "effort": "guided",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/aziib/runefactory4special-androidport/HEAD/docs/images/second-screen.png",
+          "caption": "Zweiter Bildschirm: Gegenstand, Option und Auftrag mit Beschreibung",
+          "source": "https://github.com/aziib/runefactory4special-androidport",
+          "credit": "runefactory4special-androidport",
+          "check": "source-verified",
+          "dual": true
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/aziib/runefactory4special-androidport"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "PC (Steam)",
+      "runtime": "Recompilation x86-64 → ARM64, OpenGL ES 3.2",
+      "dualScreenType": "integrated",
+      "dualScreen": "Wie auf dem 3DS: Live-Karte mit Bewohnern, Uhrzeit, Geld, HP und RP, Beschreibungen sowie Knöpfe für Tasche, Notizbuch und Flucht.",
+      "benefit": "Kein Windows-Emulator; Spielstände lassen sich als ZIP mit der PC-Fassung tauschen, Tastensymbole passen zum Controller.",
+      "caveat": "Entwickelt und getestet auf dem Retroid Pocket Duo; auf dem AYN Thor laut Autor noch ungetestet. Deinstallieren kann Spielstände löschen. Frühe Fassung, erst ein Teil der Geschichte ist getestet."
+    }
+  ],
+  "updatedAt": "2026-12-17",
   "wikidata": "Q7379808",
   "wikipedia": "https://en.wikipedia.org/wiki/Rune_Factory_4",
-  "genre": "role-playing video game"
+  "genre": "role-playing video game",
+  "summary": "Die Special-Fassung läuft als nativer Android-Port; der untere Bildschirm übernimmt die Rolle des 3DS-Touchscreens."
 }

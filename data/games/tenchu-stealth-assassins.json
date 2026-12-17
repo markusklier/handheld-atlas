@@ -1,0 +1,67 @@
+{
+  "id": "tenchu-stealth-assassins",
+  "title": "Tenchu: Stealth Assassins",
+  "franchise": "Tenchu",
+  "platforms": [
+    "PlayStation"
+  ],
+  "genre": "Action-Adventure",
+  "summary": "Die Decompilation läuft nativ auf Android – in Displayauflösung, Breitbild und ohne das Zittern der PS1-Grafik.",
+  "versions": [
+    {
+      "id": "playstation",
+      "name": "PlayStation (1998)",
+      "type": "original",
+      "platforms": [
+        "PlayStation"
+      ],
+      "year": 1998
+    }
+  ],
+  "routes": [
+    {
+      "id": "tenchu-port",
+      "name": "Tenchu Port",
+      "release": "playstation",
+      "kind": "decomp",
+      "projects": [
+        "tenchu-port"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "native-arm",
+        "controller",
+        "touch",
+        "widescreen",
+        "upscaling"
+      ],
+      "requires": [
+        "Eigenes Disc-Abbild (USA, .bin)",
+        "Termux zum Bauen der APK auf dem Gerät"
+      ],
+      "steps": [],
+      "effort": "advanced",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/octavioCuatrochio/tenchu-port"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "PlayStation, USA (SLUS-00706)",
+      "runtime": "PsyCross (SDL2, OpenGL ES 2.0)",
+      "benefit": "Alle Missionen, Videos und das Ende laufen laut Projekt nativ; achtfache Sichtweite und moderne Steuerung möglich.",
+      "caveat": "Das README beschreibt nur den eigenen APK-Build in Termux; Einstellungen liegen in einer Textdatei."
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-17"
+}

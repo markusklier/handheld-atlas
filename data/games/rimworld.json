@@ -44,7 +44,7 @@
   "versions": [
     {
       "id": "pc",
-      "name": "PC",
+      "name": "PC (2018)",
       "type": "original",
       "platforms": [
         "PC"
@@ -52,13 +52,64 @@
       "cover": {
         "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/294100/library_600x900_2x.jpg",
         "source": "https://store.steampowered.com/app/294100/"
-      }
+      },
+      "year": 2018
     }
   ],
-  "routes": [],
-  "updatedAt": "2026-11-08",
+  "routes": [
+    {
+      "id": "port17",
+      "name": "Port17",
+      "release": "pc",
+      "kind": "native",
+      "projects": [
+        "port17-rimworld"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "native-arm",
+        "touch",
+        "mods"
+      ],
+      "requires": [
+        "Eigene PC-Fassung von RimWorld 1.7",
+        "Für Workshop-Mods: eigener Steam-Zugang"
+      ],
+      "steps": [],
+      "effort": "guided",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/samilry/rimworld-android-port"
+        }
+      ],
+      "reports": [],
+      "performance": [
+        {
+          "device": "Telefon des Entwicklers (Modell nicht genannt)",
+          "result": "57 FPS bei 359 TPS mit 100 Kolonisten",
+          "settings": "ohne Mods, dreifache Geschwindigkeit, Grenze 60 FPS",
+          "source": "https://github.com/samilry/rimworld-android-port",
+          "date": "2026-12-17"
+        }
+      ],
+      "checkedAt": "2026-12-17",
+      "edition": "PC, Version 1.7",
+      "runtime": ".NET 10 CoreCLR für Android, Vulkan",
+      "benefit": "PC-Mods laufen ohne Anpassung; der Entwickler spielt laut README mit über 130 Mods auf dem Telefon.",
+      "caveat": "Für Telefone mit Touch-Bedienung gebaut, Controller-Unterstützung ist nicht belegt. Angaben stammen vom Projekt, nicht vom AYN Thor."
+    }
+  ],
+  "updatedAt": "2026-12-17",
   "wikidata": "Q19581568",
   "wikipedia": "https://en.wikipedia.org/wiki/RimWorld",
   "genre": "construction and management simulation",
-  "website": "https://rimworldgame.com/"
+  "website": "https://rimworldgame.com/",
+  "summary": "RimWorld 1.7 läuft mit Port17 nativ auf Android – inklusive unveränderter PC-Mods und Workshop-Download."
 }

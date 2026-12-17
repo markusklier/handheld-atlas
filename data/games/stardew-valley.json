@@ -539,9 +539,57 @@
       "reports": [],
       "performance": [],
       "checkedAt": "2026-11-08"
+    },
+    {
+      "id": "dualscreen-mods-joecorrell",
+      "name": "DualScreen Mods (Stardew Valley)",
+      "release": "pc",
+      "kind": "companion",
+      "projects": [
+        "dualscreen-mods-joecorrell",
+        "droiddeck"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "live-map",
+        "touch-inventory",
+        "mods"
+      ],
+      "requires": [
+        "Eigene Steam-Fassung von Stardew Valley (1.6)",
+        "SMAPI 4.5 oder neuer"
+      ],
+      "steps": [
+        "„DualScreen Mods.apk“ aus den Releases installieren",
+        "WemuSecondScreen.zip in den Mods-Ordner des Spiels entpacken",
+        "Spiel über SMAPI starten"
+      ],
+      "effort": "guided",
+      "status": "active",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/JoeCorrell/AYN-Thor-Dualscreen-Mods"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "PC (Steam), Version 1.6 mit SMAPI 4.5+",
+      "runtime": "WEMU oder DroidDeck",
+      "dualScreenType": "integrated",
+      "dualScreen": "Tagesübersicht mit Wetter und Glück, Karte, Maschinen und Tiere, Aufträge, Bündel, Kalender und Rucksack.",
+      "benefit": "Alle Rucksackreihen sind per L/R und Touch erreichbar; läuft lokal ohne weitere Einrichtung.",
+      "caveat": "Braucht eine PC-Laufzeit; nicht für die offizielle Android-App."
     }
   ],
-  "updatedAt": "2026-11-16",
+  "updatedAt": "2026-12-17",
   "wikidata": "Q23013817",
   "wikipedia": "https://en.wikipedia.org/wiki/Stardew_Valley",
   "website": "https://www.stardewvalley.net/",

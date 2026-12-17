@@ -79,9 +79,61 @@
       ]
     }
   ],
-  "routes": [],
-  "updatedAt": "2026-11-08",
+  "routes": [
+    {
+      "id": "chronicle-dual-screen",
+      "name": "Chronicle Dual Screen",
+      "release": "playstation-2",
+      "kind": "decomp",
+      "projects": [
+        "chronicle-dual-screen"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "touch-inventory",
+        "native-arm"
+      ],
+      "requires": [
+        "Eigenes PAL-Disc-Abbild von Dark Cloud (PS2)"
+      ],
+      "steps": [],
+      "effort": "guided",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/SirTobyGirl/Chronicle-Dual-Screen/HEAD/docs/thor/weapons.png",
+          "caption": "Oben der Dungeon, unten die Waffenverwaltung",
+          "source": "https://github.com/SirTobyGirl/Chronicle-Dual-Screen",
+          "credit": "Chronicle-Dual-Screen",
+          "check": "source-verified",
+          "dual": true
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/SirTobyGirl/Chronicle-Dual-Screen"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "PlayStation 2, PAL",
+      "runtime": "Chronicle (native Decompilation)",
+      "dualScreenType": "integrated",
+      "dualScreen": "Gegenstandsbrett, Waffenwerte mit Reparatur und Aufrüstung, Anbauteile per Ziehen und Figurenwechsel – ohne das Spiel anzuhalten.",
+      "benefit": "Das sonst pausierende Menü liegt dauerhaft unten.",
+      "caveat": "Nur mit der PAL-Fassung beschrieben; Fork der laufenden Decompilation Chronicle."
+    }
+  ],
+  "updatedAt": "2026-12-17",
   "wikidata": "Q1166169",
   "wikipedia": "https://en.wikipedia.org/wiki/Dark_Cloud",
-  "genre": "action role-playing game"
+  "genre": "action role-playing game",
+  "summary": "Die Decompilation Chronicle läuft nativ auf Android; ein Fork legt Gegenstände und Waffenpflege auf den unteren Bildschirm."
 }

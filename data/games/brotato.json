@@ -1,0 +1,83 @@
+{
+  "id": "brotato",
+  "title": "Brotato",
+  "franchise": "Brotato",
+  "platforms": [
+    "PC"
+  ],
+  "genre": "Roguelike",
+  "summary": "TwiceBaked führt die eigene Steam-Fassung nativ auf Android aus, mit Werten und Waffen live auf dem unteren Bildschirm.",
+  "versions": [
+    {
+      "id": "pc",
+      "name": "PC (2023)",
+      "type": "original",
+      "platforms": [
+        "PC"
+      ],
+      "year": 2023
+    }
+  ],
+  "routes": [
+    {
+      "id": "twicebaked",
+      "name": "TwiceBaked",
+      "release": "pc",
+      "kind": "native",
+      "projects": [
+        "twicebaked"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "native-arm",
+        "mods"
+      ],
+      "requires": [
+        "Eigene Steam-Fassung von Brotato",
+        "Android 10+, ARM64"
+      ],
+      "steps": [],
+      "effort": "easy",
+      "status": "active",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/minic00pers/TwiceBaked/HEAD/docs/screenshots/panel2.jpg",
+          "caption": "Unterer Bildschirm: Welle, Waffen und Werte",
+          "source": "https://github.com/minic00pers/TwiceBaked",
+          "credit": "TwiceBaked",
+          "check": "source-verified",
+          "dual": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/minic00pers/TwiceBaked/HEAD/docs/screenshots/game2.jpg",
+          "caption": "Oberer Bildschirm: Brotato in Welle 1",
+          "source": "https://github.com/minic00pers/TwiceBaked",
+          "credit": "TwiceBaked",
+          "check": "source-verified"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/minic00pers/TwiceBaked"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "PC (Steam)",
+      "runtime": "Godot 3 für Android ARM64",
+      "dualScreenType": "integrated",
+      "dualScreen": "Leben, Welle und Zeit, ausgerüstete Waffen, primäre und sekundäre Werte.",
+      "benefit": "Steam-Workshop-Mods werden unterstützt; das Spiel wird nach QR-Anmeldung aus dem eigenen Konto geladen.",
+      "caveat": "Inoffizielles Projekt mit eigener Steam-Anmeldung."
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-17"
+}

@@ -231,10 +231,63 @@
       ]
     }
   ],
-  "routes": [],
-  "updatedAt": "2026-11-08",
+  "routes": [
+    {
+      "id": "eden-duo-companion",
+      "name": "Eden Duo + Companion",
+      "release": "nintendo-switch",
+      "kind": "emulator-mod",
+      "projects": [
+        "eden-companions",
+        "eden"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen"
+      ],
+      "requires": [
+        "Eigener Dump von Kirby und das vergessene Land, Spielversion 1.1.0",
+        "Eigene Schlüssel und Firmware der eigenen Switch",
+        "Eden Duo und das passende Companion-Paket (.dsmod.zip)"
+      ],
+      "steps": [],
+      "effort": "advanced",
+      "status": "active",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/igawa6/eden-duo-companions/HEAD/screenshots/kirby-forgotten-land/now.png",
+          "caption": "Unten Missionen und Waddle Dees des Levels",
+          "source": "https://github.com/igawa6/eden-duo-companions",
+          "credit": "eden-duo-companions",
+          "check": "source-verified",
+          "dual": true
+        }
+      ],
+      "links": [
+        {
+          "label": "Eden Duo Companions",
+          "url": "https://github.com/igawa6/eden-duo-companions"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "Nintendo Switch, Spielversion 1.1.0",
+      "runtime": "Eden Duo (Switch-Emulator mit Companion-Schnittstelle)",
+      "dualScreenType": "integrated",
+      "dualScreen": "Aktuelles Level mit Waddle Dees und Missionen, Waddle-Dee-Stadt, Sammlung und Levelübersicht.",
+      "benefit": "Der obere Bildschirm bleibt beim Spiel, Karte und Menüs liegen live auf dem unteren.",
+      "caveat": "Nur die genannte Spielversion wird unterstützt; Companion 1.0.0."
+    }
+  ],
+  "updatedAt": "2026-12-17",
   "wikidata": "Q108670544",
   "wikipedia": "https://en.wikipedia.org/wiki/Kirby_and_the_Forgotten_Land",
   "genre": "platform game",
-  "website": "https://kirbyandtheforgottenland.nintendo.com/"
+  "website": "https://kirbyandtheforgottenland.nintendo.com/",
+  "summary": "Mit Eden Duo zeigt der untere Bildschirm Missionen, Waddle Dees und Sammlung live zum laufenden Level."
 }

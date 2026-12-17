@@ -221,7 +221,10 @@
       "description": "DroidDeck brings the SteamOS experience to Android",
       "games": [
         "cyberpunk-2077",
-        "doom-64"
+        "doom-64",
+        "the-binding-of-isaac-rebirth",
+        "fallout-4",
+        "stardew-valley"
       ],
       "checkedAt": "2026-12-17",
       "latestRelease": {
@@ -294,7 +297,36 @@
         "pokemon-shield",
         "cult-of-the-lamb",
         "minecraft",
-        "the-legend-of-zelda-links-awakening-2019"
+        "the-legend-of-zelda-links-awakening-2019",
+        "kirby-s-return-to-dream-land",
+        "monster-sanctuary",
+        "my-time-at-sandrock",
+        "resident-evil-4",
+        "the-legend-of-zelda-skyward-sword",
+        "star-ocean-the-second-story-r",
+        "final-fantasy-resonance",
+        "the-legend-of-zelda-tears-of-the-kingdom",
+        "digimon-story-time-stranger",
+        "pokemon-legends-arceus",
+        "xenoblade-chronicles-x",
+        "pokemon-mystery-dungeon-rescue-team-dx",
+        "mario-and-luigi-brothership",
+        "metroid-prime-remastered",
+        "xenoblade-chronicles-3",
+        "hades-ii",
+        "fantasy-life-i-the-girl-who-steals-time",
+        "kirby-and-the-forgotten-land",
+        "dragon-ball-sparking-zero",
+        "sonic-racing-crossworlds",
+        "dragon-quest-builders",
+        "dragon-quest-builders-2",
+        "donkey-kong-country-tropical-freeze",
+        "final-fantasy",
+        "final-fantasy-ii",
+        "final-fantasy-iii",
+        "final-fantasy-iv",
+        "final-fantasy-v",
+        "final-fantasy-vi"
       ],
       "checkedAt": "2026-12-17",
       "latestRelease": {
@@ -339,7 +371,35 @@
         "pokemon-sword",
         "pokemon-shield",
         "cult-of-the-lamb",
-        "the-legend-of-zelda-links-awakening-2019"
+        "the-legend-of-zelda-links-awakening-2019",
+        "kirby-s-return-to-dream-land",
+        "monster-sanctuary",
+        "my-time-at-sandrock",
+        "resident-evil-4",
+        "the-legend-of-zelda-skyward-sword",
+        "star-ocean-the-second-story-r",
+        "final-fantasy-resonance",
+        "the-legend-of-zelda-tears-of-the-kingdom",
+        "digimon-story-time-stranger",
+        "pokemon-legends-arceus",
+        "xenoblade-chronicles-x",
+        "pokemon-mystery-dungeon-rescue-team-dx",
+        "mario-and-luigi-brothership",
+        "metroid-prime-remastered",
+        "xenoblade-chronicles-3",
+        "hades-ii",
+        "fantasy-life-i-the-girl-who-steals-time",
+        "kirby-and-the-forgotten-land",
+        "dragon-ball-sparking-zero",
+        "sonic-racing-crossworlds",
+        "dragon-quest-builders",
+        "dragon-quest-builders-2",
+        "final-fantasy",
+        "final-fantasy-ii",
+        "final-fantasy-iii",
+        "final-fantasy-iv",
+        "final-fantasy-v",
+        "final-fantasy-vi"
       ],
       "checkedAt": "2026-12-17",
       "latestRelease": {
@@ -4156,7 +4216,9 @@
       "games": [
         "a-link-to-the-past",
         "super-metroid",
-        "castlevania-symphony-of-the-night"
+        "castlevania-symphony-of-the-night",
+        "super-mario-world-2-yoshi-s-island",
+        "super-mario-world"
       ],
       "checkedAt": "2026-12-17",
       "pushedAt": "2026-12-17",
@@ -5474,6 +5536,706 @@
         "url": "https://github.com/alyraffauf/kirakira/releases/tag/v0.10.1",
         "date": "2026-12-17"
       }
+    },
+    {
+      "id": "eden-duo-tropical-freeze",
+      "name": "TropicalFreeze Dual-Screen Companion",
+      "kind": "companion",
+      "url": "https://github.com/Sauce4117/Eden-Duo-DKCTropicalFreeze",
+      "repo": "Sauce4117/Eden-Duo-DKCTropicalFreeze",
+      "description": "Companion-Paket (.dsmod.zip) für Donkey Kong Country: Tropical Freeze in Eden Duo: KONG-Buchstaben, Puzzleteile, Levelfortschritt und Weltübersicht.",
+      "games": [
+        "donkey-kong-country-tropical-freeze"
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "ffpr-recomp",
+      "name": "FFPR Recomp",
+      "kind": "port",
+      "url": "https://github.com/ElKiro1311/ffpr-recompiled",
+      "repo": "ElKiro1311/ffpr-recompiled",
+      "description": "Nativer Android-Port der sechs Final Fantasy Pixel Remaster (Steam-Fassungen): Der Code wird auf dem Gerät nach ARM64 übersetzt, Direct3D 11 läuft über Vulkan. Mit Dual-Screen-Modus.",
+      "games": [
+        "final-fantasy",
+        "final-fantasy-ii",
+        "final-fantasy-iii",
+        "final-fantasy-iv",
+        "final-fantasy-v",
+        "final-fantasy-vi"
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "openff3-enhanced",
+      "name": "OpenFF3 Enhanced",
+      "kind": "port",
+      "url": "https://github.com/ausnick2001/OpenFF3-Enhanced",
+      "repo": "ausnick2001/OpenFF3-Enhanced",
+      "description": "Erweiterte Fassung von OpenFF (Decompilation von Final Fantasy III 3D) mit rundenweisen Kämpfen, Dungeonkarte und experimenteller Android-Fassung für zwei Bildschirme.",
+      "games": [
+        "final-fantasy-iii-3d"
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "rf4s-android",
+      "name": "Rune Factory 4 Special Android-Port",
+      "kind": "port",
+      "url": "https://github.com/aziib/runefactory4special-androidport",
+      "repo": "aziib/runefactory4special-androidport",
+      "description": "Nativer Android-Port der Steam-Fassung von Rune Factory 4 Special: x86-64-Code wird nach ARM64 übersetzt. Mit zweitem Bildschirm und Cheats.",
+      "games": [
+        "rune-factory-4"
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "rf3s-android",
+      "name": "Rune Factory 3 Special Android-Port",
+      "kind": "port",
+      "url": "https://github.com/aziib/runefactory3special-androidport",
+      "repo": "aziib/runefactory3special-androidport",
+      "description": "Nativer Android-Port der Steam-Fassung von Rune Factory 3 Special: x86-64-Code wird nach ARM64 übersetzt. Mit zweitem Bildschirm und Cheats.",
+      "games": [
+        "rune-factory-3"
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "sosawl-android",
+      "name": "Story of Seasons: A Wonderful Life Android-Port",
+      "kind": "port",
+      "url": "https://github.com/aziib/SoSAWL-androidport",
+      "repo": "aziib/SoSAWL-androidport",
+      "description": "Nativer Android-Port der Steam-Fassung von Story of Seasons: A Wonderful Life: x86-64-Code wird nach ARM64 übersetzt. Mit zweitem Bildschirm und Cheats.",
+      "games": [
+        "story-of-seasons-a-wonderful-life"
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "isaac-ds-plus",
+      "name": "Isaac DS+",
+      "kind": "port",
+      "url": "https://github.com/seandettmann/isaacdsplus",
+      "repo": "seandettmann/isaacdsplus",
+      "description": "Dual-Screen-Android-Fassung des Flash-Originals von The Binding of Isaac auf Basis von IsaacRecomp.",
+      "games": [
+        "the-binding-of-isaac"
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "isaac-duo",
+      "name": "isaacDuo",
+      "kind": "companion",
+      "url": "https://github.com/Kyss007/isaacDuo",
+      "repo": "Kyss007/isaacDuo",
+      "description": "Zwei-Bildschirm-Aufbau für The Binding of Isaac: Repentance(+) in DroidDeck: App plus Lua-Mod.",
+      "games": [
+        "the-binding-of-isaac-rebirth"
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "thor-pipboy",
+      "name": "Thor Pip-Boy",
+      "kind": "companion",
+      "url": "https://github.com/harmssi/thor-pipboy",
+      "repo": "harmssi/thor-pipboy",
+      "description": "Pip-Boy für Fallout 4 auf dem unteren Bildschirm des AYN Thor: F4SE-Plugin plus App, für DroidDeck.",
+      "games": [
+        "fallout-4"
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "thor-half-life",
+      "name": "Thor Half-Life",
+      "kind": "port",
+      "url": "https://github.com/harmssi/thor-halflife",
+      "repo": "harmssi/thor-halflife",
+      "description": "Dual-Screen-Port von Xash3D FWGS für den AYN Thor mit HEV-Deck auf dem unteren Bildschirm.",
+      "games": [
+        "half-life"
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "thor-d2",
+      "name": "Thor D2",
+      "kind": "port",
+      "url": "https://github.com/harmssi/thor-d2",
+      "repo": "harmssi/thor-d2",
+      "description": "Fork von D2Android für Diablo II: Lord of Destruction 1.13d mit Live-Deck auf dem unteren Bildschirm.",
+      "games": [
+        "diablo-ii"
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "dk64-recomp-android",
+      "name": "Donkey Kong 64: Recompiled – Android & Dual Screen",
+      "kind": "port",
+      "url": "https://github.com/Bownz/Donkey-Kong-64-Recompiled-Android-DS",
+      "repo": "Bownz/Donkey-Kong-64-Recompiled-Android-DS",
+      "description": "Inoffizieller Android-Port von Donkey Kong 64: Recompiled mit Companion auf dem unteren Bildschirm.",
+      "games": [
+        "donkey-kong-64"
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "earthbound-ds",
+      "name": "Earthbound DS",
+      "kind": "port",
+      "url": "https://github.com/dylosama/EarthboundDS",
+      "repo": "dylosama/EarthboundDS",
+      "description": "Dual-Screen-App für EarthBound (USA) auf dem AYN Thor: oben das Spiel in Widescreen, unten ein Touch-Begleiter.",
+      "games": [
+        "earthbound"
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "chronicle-dual-screen",
+      "name": "Chronicle Dual Screen",
+      "kind": "port",
+      "url": "https://github.com/SirTobyGirl/Chronicle-Dual-Screen",
+      "repo": "SirTobyGirl/Chronicle-Dual-Screen",
+      "description": "Fork der Dark-Cloud-Decompilation Chronicle mit Dual-Screen-Oberfläche für den AYN Thor.",
+      "games": [
+        "dark-cloud"
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "hm64-recomp-android",
+      "name": "Harvest Moon 64: Recompiled – Android",
+      "kind": "port",
+      "url": "https://github.com/igawa6/HarvestMoon64Recomp",
+      "repo": "igawa6/HarvestMoon64Recomp",
+      "description": "Android-Port von Harvest Moon 64: Recompiled mit Touch-Steuerung und Companion für den zweiten Bildschirm.",
+      "games": [
+        "harvest-moon-64"
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "twicebaked",
+      "name": "TwiceBaked",
+      "kind": "port",
+      "url": "https://github.com/minic00pers/TwiceBaked",
+      "repo": "minic00pers/TwiceBaked",
+      "description": "Führt die Steam-Fassung von Brotato auf einer für Android gebauten Godot-Laufzeit aus, mit Workshop-Mods und zweitem Bildschirm.",
+      "games": [
+        "brotato"
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "augustus-thor",
+      "name": "Caesar III Thor (Augustus)",
+      "kind": "port",
+      "url": "https://github.com/simonbrtrnd/augustus-thor",
+      "repo": "simonbrtrnd/augustus-thor",
+      "description": "Fork der Open-Source-Engine Augustus für den AYN Thor mit beiden Bildschirmen.",
+      "games": [
+        "caesar-iii"
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "ds3-recomp",
+      "name": "DS3 Recomp",
+      "kind": "port",
+      "url": "https://github.com/Lazaer-YZY/ds3-recomp",
+      "repo": "Lazaer-YZY/ds3-recomp",
+      "description": "Android-Port der PS4-Fassung von Dark Souls III: statische Recompilation auf dem Gerät, Grafik über Vulkan/Turnip. Basiert auf dem Bloodborne-Android-Port.",
+      "games": [
+        "dark-souls-iii"
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "fallout2-dualscreen",
+      "name": "Fallout 2 Dualscreen",
+      "kind": "port",
+      "url": "https://github.com/sirbilliams/Fallout2Ce-Dualscreen-Android",
+      "repo": "sirbilliams/Fallout2Ce-Dualscreen-Android",
+      "description": "Android-Port der Fallout 2 Community Edition für Touch, Controller und zwei Bildschirme, mit Mod-Verwaltung.",
+      "games": [
+        "fallout-2"
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "gr2port",
+      "name": "GR2port",
+      "kind": "port",
+      "url": "https://github.com/gabew100/GR2port-android",
+      "repo": "gabew100/GR2port-android",
+      "description": "Nativer Port von Gravity Rush 2 für PC, macOS und Android mit komplett neu geschriebenem Vulkan-Renderer.",
+      "games": [
+        "gravity-rush-2"
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "omori-ds",
+      "name": "OmoriDS",
+      "kind": "port",
+      "url": "https://github.com/Plus-Cloud/OmoriDS",
+      "repo": "Plus-Cloud/OmoriDS",
+      "description": "Nativer Android-Port von OMORI für die zwei Bildschirme des AYN Thor.",
+      "games": [
+        "omori"
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "road-trip-recomp",
+      "name": "Road Trip Recomp",
+      "kind": "port",
+      "url": "https://github.com/silentsudin/RoadTripAdventure-recomp",
+      "repo": "silentsudin/RoadTripAdventure-recomp",
+      "description": "Statische Recompilation von Road Trip (Choro Q HG 2, PS2) für Windows, macOS und Android mit Karte auf dem zweiten Bildschirm.",
+      "games": [
+        "road-trip-adventure"
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "theme-hospital-thor",
+      "name": "Theme Hospital – Thor Edition",
+      "kind": "port",
+      "url": "https://github.com/mrmushrooms11/themehospitalthor",
+      "repo": "mrmushrooms11/themehospitalthor",
+      "description": "Anpassung von CorsixTH-Android für den AYN Thor mit Verwaltung auf dem unteren Bildschirm.",
+      "games": [
+        "theme-hospital"
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "racit",
+      "name": "RACiT",
+      "kind": "port",
+      "url": "https://github.com/HighDrexler/RACiT",
+      "repo": "HighDrexler/RACiT",
+      "description": "Statische Recompilation von Ratchet & Clank: A Crack in Time (PS3) für Windows, macOS und Android.",
+      "games": [
+        "ratchet-and-clank-a-crack-in-time"
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "thor-raider",
+      "name": "Thor Raider",
+      "kind": "port",
+      "url": "https://github.com/NiceKaleido/Thor-Raider-1-3",
+      "repo": "NiceKaleido/Thor-Raider-1-3",
+      "description": "Nativer Android-Port von Tomb Raider I–III Remastered für den AYN Thor mit Begleitansicht auf dem unteren Bildschirm.",
+      "games": [
+        "tomb-raider",
+        "tomb-raider-ii",
+        "tomb-raider-iii-adventures-of-lara-croft"
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "dualscreen-mods-joecorrell",
+      "name": "DualScreen Mods (Stardew Valley)",
+      "kind": "companion",
+      "url": "https://github.com/JoeCorrell/AYN-Thor-Dualscreen-Mods",
+      "repo": "JoeCorrell/AYN-Thor-Dualscreen-Mods",
+      "description": "Companion-App und SMAPI-Mod für Stardew Valley auf dem unteren Bildschirm des AYN Thor (WEMU, auch als DroidDeck-Paket).",
+      "games": [
+        "stardew-valley"
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "thor-wow-launcher",
+      "name": "AYN Thor WoW Launcher",
+      "kind": "port",
+      "url": "https://github.com/wyattabuntjer/AYN-Thor-WoW-Launcher",
+      "repo": "wyattabuntjer/AYN-Thor-WoW-Launcher",
+      "description": "Fork von WoW Forever for Android: Forever, Retail und Classic in einer App, mit Touch-Tastenfeld auf dem unteren Bildschirm des AYN Thor.",
+      "games": [
+        "world-of-warcraft",
+        "world-of-warcraft-forever"
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "votv-dual-screen",
+      "name": "Voices of the Void Dual Screen",
+      "kind": "port",
+      "url": "https://github.com/blackcatpaco/winlator-thor-dualscreen",
+      "repo": "blackcatpaco/winlator-thor-dualscreen",
+      "description": "Voices-of-the-Void-Launcher für den AYN Thor auf Basis von Winlator Ludashi mit Bedienpult auf dem unteren Bildschirm.",
+      "games": [
+        "voices-of-the-void"
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "pokerogue-duo",
+      "name": "PokéRogue Duo",
+      "kind": "companion",
+      "url": "https://github.com/rather-not/pokerogue-duo",
+      "repo": "rather-not/pokerogue-duo",
+      "description": "Dual-Screen-Hülle für pokerogue.net mit Live-Begleiter auf dem unteren Bildschirm.",
+      "games": [
+        "pokerogue"
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "showdown-ds",
+      "name": "Showdown! für AYN Thor",
+      "kind": "port",
+      "url": "https://github.com/castdrian/showdown-ds",
+      "repo": "castdrian/showdown-ds",
+      "description": "Nativer Android-Client für Pokémon Showdown, ausgelegt auf die zwei Bildschirme des AYN Thor.",
+      "games": [
+        "pokemon-showdown"
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "gen1recomp",
+      "name": "Gen1Recomp",
+      "kind": "port",
+      "url": "https://github.com/bryanthaboi/gen1recomp",
+      "repo": "bryanthaboi/gen1recomp",
+      "description": "Native LÖVE2D-Nachbildung der Pokémon-Editionen der 1. bis 3. Generation; liest Daten aus der eigenen ROM. Mod-Unterstützung, Android/Windows/Linux. Vorsicht: gen1recomp[.]com gehört nicht zum Projekt.",
+      "games": [
+        "pokemon-red",
+        "pokemon-blue",
+        "pokemon-yellow",
+        "pokemon-gold",
+        "pokemon-silver",
+        "pokemon-crystal",
+        "pokemon-ruby",
+        "pokemon-sapphire",
+        "pokemon-firered",
+        "pokemon-leafgreen",
+        "pokemon-emerald"
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "gen2recomped",
+      "name": "Gen2Recomped",
+      "kind": "port",
+      "url": "https://github.com/UNDERdecoded/Gen2Recomped",
+      "repo": "UNDERdecoded/Gen2Recomped",
+      "description": "Fork von Gen1Recomp mit Gold/Silber/Kristall (stabil), Feuerrot/Smaragd (Alpha) und Platin, HeartGold/SoulSilver, Schwarz/Weiß (Pre-Alpha), Dual Screen für die DS-Spiele.",
+      "games": [],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "kanto-gear",
+      "name": "Kanto Gear",
+      "kind": "mod",
+      "url": "https://github.com/AverageConsumer/kanto-gear",
+      "repo": "AverageConsumer/kanto-gear",
+      "description": "Pokégear-/C-Gear-Begleiter als Mod für Gen1Recomp: Karten, Team, Notizen und Kampfhilfen auf dem zweiten Bildschirm.",
+      "games": [
+        "pokemon-red",
+        "pokemon-blue",
+        "pokemon-yellow",
+        "pokemon-gold",
+        "pokemon-silver",
+        "pokemon-crystal",
+        "pokemon-ruby",
+        "pokemon-sapphire",
+        "pokemon-firered",
+        "pokemon-leafgreen",
+        "pokemon-emerald"
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "halo2-recomp",
+      "name": "Halo 2 Recomp",
+      "kind": "port",
+      "url": "https://github.com/dalves408/halo2-recomp",
+      "repo": "dalves408/halo2-recomp",
+      "description": "Statische Recompilation der Xbox-Fassung von Halo 2 (TU 1.5) für Windows, Linux und Android.",
+      "games": [
+        "halo-2"
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "arkham-origins-recomp",
+      "name": "Batman: Arkham Origins for Android",
+      "kind": "port",
+      "url": "https://github.com/Plastiquewind/BatmanArkhamOriginsRecomp",
+      "repo": "Plastiquewind/BatmanArkhamOriginsRecomp",
+      "description": "Nativer ARM64-Port der Steam-Fassung von Batman: Arkham Origins (statische Recompilation, DXVK auf Turnip).",
+      "games": [
+        "batman-arkham-origins"
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "bioshock2-recomp-android",
+      "name": "BioShock 2 Remastered für Android",
+      "kind": "port",
+      "url": "https://github.com/zwaetschge/bioshock-2-android-recomp",
+      "repo": "zwaetschge/bioshock-2-android-recomp",
+      "description": "Recompilation von BioShock 2 Remastered (PC) für Android: fertige APK übersetzt beim Spielen, alternativ eigener Build mit vorab übersetztem Code.",
+      "games": [
+        "bioshock-2"
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "bioshock-infinite-recomp-android",
+      "name": "BioShock Infinite für Android",
+      "kind": "port",
+      "url": "https://github.com/zwaetschge/bioshock-infinite-android-recomp",
+      "repo": "zwaetschge/bioshock-infinite-android-recomp",
+      "description": "Recompilation von BioShock Infinite (PC) für Android: fertige APK übersetzt beim Spielen, alternativ eigener Build mit vorab übersetztem Code.",
+      "games": [
+        "bioshock-infinite"
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "hard-corps-uprising-android",
+      "name": "Hard Corps: Uprising Android-Port",
+      "kind": "port",
+      "url": "https://github.com/081944/HardCorpsURPort",
+      "repo": "081944/HardCorpsURPort",
+      "description": "Statische Recompilation der Xbox-360-Fassung von Hard Corps: Uprising mit nativem Vulkan-Renderer für Android.",
+      "games": [
+        "hard-corps-uprising"
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "dimobox-hard-reset",
+      "name": "Dimobox HR Recompilated",
+      "kind": "port",
+      "url": "https://github.com/Dimobox-official/Dimobox-HR-recompilated",
+      "repo": "Dimobox-official/Dimobox-HR-recompilated",
+      "description": "Ports und Mods für Hard Reset Redux, darunter eine ARM64-Recompilation für Android.",
+      "games": [
+        "hard-reset-redux"
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "nba-street-v3-port",
+      "name": "NBA Street V3 – Android-Port",
+      "kind": "port",
+      "url": "https://github.com/luhaouyu/NBAStreetV3-Port",
+      "repo": "luhaouyu/NBAStreetV3-Port",
+      "description": "Statische Recompilation der Xbox-Fassung von NBA Street V3 für Android.",
+      "games": [
+        "nba-street-v3"
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "spider-man-3-recomp-android",
+      "name": "Spider-Man 3 Recomp (Android)",
+      "kind": "port",
+      "url": "https://github.com/davydovdaniil4406-prog/sm3-android-staticrecomp",
+      "repo": "davydovdaniil4406-prog/sm3-android-staticrecomp",
+      "description": "Android-Port der Spider-Man-3-Recompilation (Xbox 360) mit Vulkan.",
+      "games": [
+        "spider-man-3"
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "tenchu-port",
+      "name": "Tenchu Port",
+      "kind": "port",
+      "url": "https://github.com/octavioCuatrochio/tenchu-port",
+      "repo": "octavioCuatrochio/tenchu-port",
+      "description": "Nativer Port von Tenchu: Stealth Assassins (PS1) für Linux und Android auf Basis einer Decompilation.",
+      "games": [
+        "tenchu-stealth-assassins"
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "fast-fusion-recomp",
+      "name": "FAST Fusion Recomp",
+      "kind": "port",
+      "url": "https://github.com/hcc35980-ai/FASTFusion-Recomp",
+      "repo": "hcc35980-ai/FASTFusion-Recomp",
+      "description": "Recompilation von FAST Fusion 1.4 für Windows, Android und Linux.",
+      "games": [
+        "fast-fusion"
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "zelda-ttt-android",
+      "name": "Time to Triumph – Android-Port",
+      "kind": "port",
+      "url": "https://github.com/Thesoim/Zelda-Time-to-Triumph---Port-Android-",
+      "repo": "Thesoim/Zelda-Time-to-Triumph---Port-Android-",
+      "description": "Android-Port des Fangames Zelda: Time to Triumph mit Touch- und Controller-Steuerung.",
+      "games": [
+        "zelda-time-to-triumph"
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "re1-hd-recomp-android",
+      "name": "Resident Evil HD Remaster Recomp (Android)",
+      "kind": "port",
+      "url": "https://github.com/CarloMiguel2002/RE1-Remake-Recomp-Android",
+      "repo": "CarloMiguel2002/RE1-Remake-Recomp-Android",
+      "description": "Android-Fassung der statischen Recompilation von Resident Evil HD Remaster mit Vulkan-Renderer.",
+      "games": [
+        "resident-evil-2002"
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "port17-rimworld",
+      "name": "Port17 (RimWorld 1.7)",
+      "kind": "port",
+      "url": "https://github.com/samilry/rimworld-android-port",
+      "repo": "samilry/rimworld-android-port",
+      "description": "Inoffizieller Android-Port von RimWorld 1.7 (.NET 10, Vulkan) mit Unterstützung unveränderter PC-Mods und Workshop-Download.",
+      "games": [
+        "rimworld"
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "fata-morgana-krkr2",
+      "name": "The House in Fata Morgana auf Android (krkr2)",
+      "kind": "port",
+      "url": "https://github.com/voyevoda-atelier/the-house-in-fata-morgana",
+      "repo": "voyevoda-atelier/the-house-in-fata-morgana",
+      "description": "Inoffizieller Port der Steam-Fassung auf Basis der Kirikiri-Engine krkr2; nur als Quellcode, ohne APK.",
+      "games": [
+        "the-house-in-fata-morgana"
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "goldenage-retro",
+      "name": "GoldenAge Retro",
+      "kind": "launcher",
+      "url": "https://github.com/DougTrier/GoldenAge-Retro",
+      "repo": "DougTrier/GoldenAge-Retro",
+      "description": "Kostenloser Open-Source-Launcher für Handhelds mit einem oder zwei Bildschirmen: oben Cover, unten Kommandozentrale mit Bibliothek, Handbuch und Einstellungen; startet vorhandene Emulatoren.",
+      "games": [],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "origami-launcher",
+      "name": "Origami",
+      "kind": "launcher",
+      "url": "https://github.com/nikalbazu24/Diptico-frontend",
+      "repo": "nikalbazu24/Diptico-frontend",
+      "description": "Spiele-Launcher im Papierfalt-Stil für Android-Handhelds mit einem oder zwei Bildschirmen; je Konsole ein eigenes „Universum“.",
+      "games": [],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "emulnk",
+      "name": "EmuLnk",
+      "kind": "companion",
+      "url": "https://github.com/EmuLnk/emulnk",
+      "repo": "EmuLnk/emulnk",
+      "description": "Verbindet angepasste Emulatoren (RetroArch, Dolphin, PPSSPP, melonDS, Azahar) per UDP mit Themen auf dem zweiten Bildschirm: Karten, Inventar und Spielwerte live.",
+      "games": [],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "pixel-navigator",
+      "name": "Pixel Navigator",
+      "kind": "companion",
+      "url": "https://github.com/ChimeraGaming/PixelNavigator",
+      "repo": "ChimeraGaming/PixelNavigator",
+      "description": "Companion für emulierte Spiele mit Live-Karte, Positionsanzeige und spielbezogenen Infos auf dem zweiten Bildschirm; die Funktionen hängen von Spiel, ROM und Emulatorkern ab.",
+      "games": [],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "dualdex",
+      "name": "DualDex",
+      "kind": "companion",
+      "url": "https://github.com/Darkaxt/DualScreenDex",
+      "repo": "Darkaxt/DualScreenDex",
+      "description": "Pokédex-Begleiter für Pokémon-Spiele (GB, GBC, GBA) in RetroArch: liest die eigene ROM und zeigt Karte, Gebietsführer und Kampfinfos auf dem zweiten Bildschirm, rein lesend.",
+      "games": [],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "flip-native",
+      "name": "Flip Native",
+      "kind": "emulator",
+      "url": "https://github.com/1738cordless/Flip-Native",
+      "repo": "1738cordless/Flip-Native",
+      "description": "DS- und DSi-Player für Android-Handhelds mit Dual-Screen-Ausgabe (u. a. AYN Thor) und Layouts für einen Bildschirm. Alpha, ARM64-JIT.",
+      "games": [],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "pocket-native",
+      "name": "Pocket Native",
+      "kind": "emulator",
+      "url": "https://github.com/whovian64/pocket-native",
+      "repo": "whovian64/pocket-native",
+      "description": "3DS-Spiele vorab in nativen ARM64-Code übersetzt statt emuliert, für schwache Handhelds und Android; Spiele lassen sich auf dem Telefon bauen. Kompatibilität je Spiel prüfen.",
+      "games": [],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "recompanion",
+      "name": "Recompanion",
+      "kind": "directory",
+      "url": "https://github.com/ThinkingInTeraflops/recompanion",
+      "repo": "ThinkingInTeraflops/recompanion",
+      "description": "Android-App mit Katalog nativer Ports (Recomps, Decomps, Source-Ports), verlinkt auf die GitHub-Releases der Projekte.",
+      "games": [],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "tshop",
+      "name": "tShop",
+      "kind": "directory",
+      "url": "https://github.com/tshop-app/tshop",
+      "repo": "tshop-app/tshop",
+      "description": "Kuratierter App-Store für Android-Handhelds wie den AYN Thor: freie Werkzeuge, Homebrew und Apps, keine Spieldaten.",
+      "games": [],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "awesome-decomp-games-zh",
+      "name": "Awesome Decomp Games (chinesisch)",
+      "kind": "directory",
+      "url": "https://github.com/bayshier/awesome-decomp-games-zh",
+      "repo": "bayshier/awesome-decomp-games-zh",
+      "description": "Chinesische Ausgabe einer bewerteten Liste mit über 2.000 Decompilations- und Recompilations-Projekten.",
+      "games": [],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "thor-wayfinder",
+      "name": "Wayfinder für AYN Thor",
+      "kind": "tool",
+      "url": "https://github.com/Thor-Wayfinder/thor-wayfinder",
+      "repo": "Thor-Wayfinder/thor-wayfinder",
+      "description": "Verschiebt laufende Apps zwischen den beiden Bildschirmen des AYN Thor, verteilt den Controller, belegt Tasten je Spiel und stellt Tastatur und Maus auf dem zweiten Bildschirm bereit. Quellcode einsehbar, nicht frei lizenziert.",
+      "games": [],
+      "checkedAt": "2026-12-17"
     }
   ]
 }

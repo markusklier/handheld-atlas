@@ -1,0 +1,75 @@
+{
+  "id": "pokemon-showdown",
+  "title": "Pokémon Showdown",
+  "franchise": "Pokémon",
+  "platforms": [
+    "Browser"
+  ],
+  "genre": "Strategie",
+  "summary": "Kostenloser Kampfsimulator; ein Client für den AYN Thor zeigt den Kampf oben und Attacken und Team unten.",
+  "versions": [
+    {
+      "id": "browser",
+      "name": "Browser",
+      "type": "original",
+      "platforms": [
+        "Browser"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "showdown-ds",
+      "name": "Showdown! für AYN Thor",
+      "release": "browser",
+      "kind": "native",
+      "projects": [
+        "showdown-ds"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "online",
+        "touch",
+        "native-arm"
+      ],
+      "requires": [
+        "Internetverbindung"
+      ],
+      "steps": [],
+      "effort": "advanced",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/castdrian/showdown-ds/HEAD/media/showdown-battle-live-both-sides.png",
+          "caption": "Oben der Kampf, unten die Attacken",
+          "source": "https://github.com/castdrian/showdown-ds",
+          "credit": "showdown-ds",
+          "check": "source-verified",
+          "dual": true
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/castdrian/showdown-ds"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "Online-Dienst Pokémon Showdown",
+      "runtime": "Native Android-App",
+      "dualScreenType": "integrated",
+      "dualScreen": "Attacken mit Werten, Team, Aktivität und Menü.",
+      "benefit": "Genau auf die Bildschirmgrößen des Thor ausgelegt.",
+      "caveat": "Das README beschreibt nur das Bauen aus dem Quellcode; fertige Downloads vorab prüfen."
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-17"
+}

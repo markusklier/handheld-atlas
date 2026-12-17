@@ -840,9 +840,53 @@
       ],
       "performance": [],
       "checkedAt": "2026-11-08"
+    },
+    {
+      "id": "thor-raider",
+      "name": "Thor Raider",
+      "release": "remastered",
+      "kind": "recomp",
+      "projects": [
+        "thor-raider"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "live-map",
+        "touch-inventory",
+        "native-arm",
+        "touch"
+      ],
+      "requires": [
+        "Eigene Steam-Fassung von Tomb Raider I–III Remastered (genau Build 25209630)",
+        "Rund 6,2 GB Speicher"
+      ],
+      "steps": [],
+      "effort": "guided",
+      "status": "active",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/NiceKaleido/Thor-Raider-1-3"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "PC (Steam), Build 25209630",
+      "runtime": "Übersetzung auf dem Gerät (x86-64 → ARM64)",
+      "dualScreenType": "integrated",
+      "dualScreen": "Inventar, Gesundheit, Munition, ausgerüstete Waffe, Karten und Touch-Steuerung.",
+      "benefit": "Für den AYN Thor gebaut; die App kann den passenden Build aus der eigenen Steam-Bibliothek laden.",
+      "caveat": "Andere Builds laufen ohne die Funktionen des unteren Bildschirms; GOG, Epic und Konsolen werden nicht unterstützt."
     }
   ],
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-17",
   "summary": "Am einfachsten ist die offizielle Android-Fassung von Tomb Raider I–III Remastered. Wer das Original will, spielt es per PlayStation-Emulation oder nativ mit OpenLara (experimentell).",
   "mods": [],
   "wikidata": "Q317620",

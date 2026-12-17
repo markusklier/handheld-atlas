@@ -1,0 +1,97 @@
+{
+  "id": "dragon-quest-builders-2",
+  "title": "Dragon Quest Builders 2",
+  "franchise": "Dragon Quest",
+  "platforms": [
+    "PlayStation 4",
+    "Nintendo Switch",
+    "PC"
+  ],
+  "genre": "Rollenspiel",
+  "summary": "Klötzchen-Rollenspiel; mit Eden Duo liegen Inselkarte und Taschen auf dem unteren Bildschirm.",
+  "versions": [
+    {
+      "id": "nintendo-switch",
+      "name": "Nintendo Switch (2018)",
+      "type": "original",
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "year": 2018
+    },
+    {
+      "id": "playstation-4",
+      "name": "PlayStation 4 (2018)",
+      "type": "original",
+      "platforms": [
+        "PlayStation 4"
+      ],
+      "year": 2018
+    },
+    {
+      "id": "pc",
+      "name": "PC (2019)",
+      "type": "port",
+      "platforms": [
+        "PC"
+      ],
+      "year": 2019
+    }
+  ],
+  "routes": [
+    {
+      "id": "eden-duo-companion",
+      "name": "Eden Duo + Companion",
+      "release": "nintendo-switch",
+      "kind": "emulator-mod",
+      "projects": [
+        "eden-companions",
+        "eden"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "live-map"
+      ],
+      "requires": [
+        "Eigener Dump von Dragon Quest Builders 2, Spielversion 1.7.3",
+        "Eigene Schlüssel und Firmware der eigenen Switch",
+        "Eden Duo und das passende Companion-Paket (.dsmod.zip)"
+      ],
+      "steps": [],
+      "effort": "advanced",
+      "status": "active",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/igawa6/eden-duo-companions/HEAD/screenshots/dragon-quest-builders-2/map.png",
+          "caption": "Erkundete Inselkarte (Beispieldaten des Projekts)",
+          "source": "https://github.com/igawa6/eden-duo-companions",
+          "credit": "eden-duo-companions",
+          "check": "source-verified",
+          "dual": true
+        }
+      ],
+      "links": [
+        {
+          "label": "Eden Duo Companions",
+          "url": "https://github.com/igawa6/eden-duo-companions"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "Nintendo Switch, Spielversion 1.7.3",
+      "runtime": "Eden Duo (Switch-Emulator mit Companion-Schnittstelle)",
+      "dualScreenType": "integrated",
+      "dualScreen": "Werte, Gegenstände und Beutel mit Suche, erkundete Inselkarte und Inselfortschritt.",
+      "benefit": "Der obere Bildschirm bleibt beim Spiel, Karte und Menüs liegen live auf dem unteren.",
+      "caveat": "Nur die genannte Spielversion wird unterstützt; Companion 1.0.0."
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-17"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "pokerogue",
+  "title": "PokéRogue",
+  "franchise": "PokéRogue",
+  "platforms": [
+    "Browser"
+  ],
+  "genre": "Roguelike",
+  "summary": "Kostenloses Pokémon-Fangame im Browser; PokéRogue Duo ergänzt auf Dual-Screen-Handhelds einen Live-Begleiter.",
+  "versions": [
+    {
+      "id": "browser",
+      "name": "Browser (2024)",
+      "type": "original",
+      "platforms": [
+        "Browser"
+      ],
+      "year": 2024
+    }
+  ],
+  "routes": [
+    {
+      "id": "pokerogue-duo",
+      "name": "PokéRogue Duo",
+      "release": "browser",
+      "kind": "companion",
+      "projects": [
+        "pokerogue-duo"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "online",
+        "controller"
+      ],
+      "requires": [
+        "Internetverbindung",
+        "Optional PokéRogue-Konto (Passwort oder Discord)"
+      ],
+      "steps": [],
+      "effort": "advanced",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/rather-not/pokerogue-duo"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "pokerogue.net (Live-Seite)",
+      "runtime": "Android-WebView",
+      "dualScreenType": "integrated",
+      "dualScreen": "Gegner-KP, Typenvorteile, Fangchancen und Schadensvorschau, Ladenhilfe, Biomkarte mit Routenplaner und Team.",
+      "benefit": "Das Spiel bleibt immer aktuell, Konto und Cloud-Spielstände funktionieren.",
+      "caveat": "Auf dem Retroid Pocket Duo getestet. Google-Anmeldung geht in der App nicht. Das README beschreibt nur den eigenen Build."
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-17"
+}

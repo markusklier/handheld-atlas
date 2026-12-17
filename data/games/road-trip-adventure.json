@@ -1,0 +1,80 @@
+{
+  "id": "road-trip-adventure",
+  "title": "Road Trip Adventure",
+  "franchise": "Choro Q",
+  "platforms": [
+    "PlayStation 2"
+  ],
+  "genre": "Rennspiel",
+  "summary": "Das PS2-Auto-Abenteuer (USA: Road Trip) läuft als Recompilation nativ auf dem AYN Thor, unten mit Karte und Notizbuch.",
+  "versions": [
+    {
+      "id": "playstation-2",
+      "name": "PlayStation 2 (2002)",
+      "type": "original",
+      "platforms": [
+        "PlayStation 2"
+      ],
+      "year": 2002
+    }
+  ],
+  "routes": [
+    {
+      "id": "road-trip-recomp",
+      "name": "Road Trip Recomp",
+      "release": "playstation-2",
+      "kind": "recomp",
+      "projects": [
+        "road-trip-recomp"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "live-map",
+        "native-arm",
+        "widescreen",
+        "high-fps",
+        "upscaling",
+        "mods"
+      ],
+      "requires": [
+        "Eigene Disc von Road Trip (USA, SLUS-20398)",
+        "Android 12+, ARM64, Vulkan"
+      ],
+      "steps": [],
+      "effort": "guided",
+      "status": "active",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/silentsudin/RoadTripAdventure-recomp/HEAD/docs/screenshots/town-dual-screen.jpg",
+          "caption": "Fahrt durch Peach Town, unten die Stadtkarte",
+          "source": "https://github.com/silentsudin/RoadTripAdventure-recomp",
+          "credit": "RoadTripAdventure-recomp",
+          "check": "source-verified",
+          "dual": true
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/silentsudin/RoadTripAdventure-recomp"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "PS2, Road Trip (USA, SLUS-20398)",
+      "runtime": "PS2Recomp, Vulkan",
+      "dualScreenType": "integrated",
+      "dualScreen": "Karte, Notizbuch mit Stempeln, Münzen und Geld, Radio und Rundenzeiten.",
+      "benefit": "Auf dem AYN Thor entwickelt: bis 4× Auflösung, 120 Hz, HD-Texturen und Savestates.",
+      "caveat": "Der erste Start übersetzt das Spiel auf dem Gerät (laut Projekt rund 2,5 Minuten auf dem Thor). Nur die US-Fassung wird genannt."
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-17"
+}

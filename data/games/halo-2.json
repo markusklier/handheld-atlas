@@ -1,0 +1,92 @@
+{
+  "id": "halo-2",
+  "title": "Halo 2",
+  "franchise": "Halo",
+  "platforms": [
+    "Xbox",
+    "PC"
+  ],
+  "genre": "Ego-Shooter",
+  "summary": "Das Xbox-Original läuft als statische Recompilation nativ auf Android – mit 60 FPS-Option, Widescreen und System Link.",
+  "versions": [
+    {
+      "id": "xbox",
+      "name": "Xbox (2004)",
+      "type": "original",
+      "platforms": [
+        "Xbox"
+      ],
+      "year": 2004
+    },
+    {
+      "id": "pc",
+      "name": "PC (2007)",
+      "type": "port",
+      "platforms": [
+        "PC"
+      ],
+      "year": 2007
+    }
+  ],
+  "routes": [
+    {
+      "id": "halo2-recomp",
+      "name": "Halo 2 Recomp",
+      "release": "xbox",
+      "kind": "recomp",
+      "projects": [
+        "halo2-recomp"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "native-arm",
+        "controller",
+        "touch",
+        "widescreen",
+        "high-fps",
+        "online",
+        "upscaling"
+      ],
+      "requires": [
+        "Eigene Halo-2-Disc (Xbox, USA oder Europa)",
+        "Android 64 Bit mit Vulkan",
+        "Rund 4,7 GB Speicher"
+      ],
+      "steps": [
+        "APK aus den Releases installieren",
+        "Eigenes Disc-Abbild in „Downloads“ legen und beim ersten Start auswählen"
+      ],
+      "effort": "guided",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/dalves408/halo2-recomp/HEAD/docs/screenshots/android-touch.png",
+          "caption": "Titelbild auf Android mit Touch-Steuerung",
+          "source": "https://github.com/dalves408/halo2-recomp",
+          "credit": "halo2-recomp",
+          "check": "source-verified"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/dalves408/halo2-recomp"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "Xbox, USA/Europa",
+      "runtime": "xboxrecomp, Vulkan",
+      "version": "1.2.2",
+      "benefit": "Title Update 1.5 ist dabei; System Link spielt mit PC-Fassung und eigenem Server zusammen, HD-Texturen optional.",
+      "caveat": "Die Android-Fassung ist neu (seit 1.2.2); Leistungsangaben für den Thor fehlen."
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-17"
+}

@@ -24,7 +24,7 @@
   "versions": [
     {
       "id": "playstation",
-      "name": "PlayStation",
+      "name": "PlayStation (1996)",
       "type": "original",
       "platforms": [
         "PlayStation"
@@ -44,7 +44,8 @@
           "caption": "Titelbild",
           "source": "https://github.com/libretro-thumbnails/Sony_-_PlayStation"
         }
-      ]
+      ],
+      "year": 1996
     }
   ],
   "routes": [],

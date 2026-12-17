@@ -2,6 +2,850 @@
   "entries": [
     {
       "date": "2026-12-17",
+      "type": "route-added",
+      "by": "agent",
+      "game": "super-mario-world-2-yoshi-s-island",
+      "text": "Neuer Spielweg: RetroDS für Super Mario World 2: Yoshi's Island (KI-Fund)",
+      "url": "https://github.com/iosue-iulianus/retro-ds"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "route-added",
+      "by": "agent",
+      "game": "super-mario-world",
+      "text": "Neuer Spielweg: RetroDS für Super Mario World (KI-Fund)",
+      "url": "https://github.com/iosue-iulianus/retro-ds"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "removed",
+      "by": "agent",
+      "text": "Bildprüfung: 9 unpassende Bilder entfernt (Einrichtungsmasken von MW2/MW3/Locomotion, Yoshi-Bilder bei Symphony of the Night)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "verified",
+      "by": "agent",
+      "text": "Bildprüfung: 11 Bilder bestätigt und deutsch beschriftet (Sparking! ZERO, Locomotion, Comix Zone, Dark Souls II)"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "route-added",
+      "by": "agent",
+      "game": "kirby-s-return-to-dream-land",
+      "text": "Neuer Spielweg: Eden Duo + Companion für Kirby's Return to Dream Land (KI-Fund)",
+      "url": "https://github.com/igawa6/eden-duo-companions"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "game-added",
+      "by": "agent",
+      "game": "monster-sanctuary",
+      "text": "Neues Spiel: Monster Sanctuary – Eden Duo + Companion (KI-Fund)",
+      "url": "https://github.com/igawa6/eden-duo-companions"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "game-added",
+      "by": "agent",
+      "game": "my-time-at-sandrock",
+      "text": "Neues Spiel: My Time at Sandrock – Eden Duo + Companion (KI-Fund)",
+      "url": "https://github.com/igawa6/eden-duo-companions"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "route-added",
+      "by": "agent",
+      "game": "resident-evil-4",
+      "text": "Neuer Spielweg: Eden Duo + Companion für Resident Evil 4 (KI-Fund)",
+      "url": "https://github.com/igawa6/eden-duo-companions"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "route-added",
+      "by": "agent",
+      "game": "the-legend-of-zelda-skyward-sword",
+      "text": "Neuer Spielweg: Eden Duo + Companion für The Legend of Zelda: Skyward Sword (KI-Fund)",
+      "url": "https://github.com/igawa6/eden-duo-companions"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "game-added",
+      "by": "agent",
+      "game": "star-ocean-the-second-story-r",
+      "text": "Neues Spiel: Star Ocean: The Second Story R – Eden Duo + Companion (KI-Fund)",
+      "url": "https://github.com/igawa6/eden-duo-companions"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "game-added",
+      "by": "agent",
+      "game": "final-fantasy-resonance",
+      "text": "Neues Spiel: Final Fantasy Resonance – Eden Duo + Companion (KI-Fund)",
+      "url": "https://github.com/igawa6/eden-duo-companions"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "route-added",
+      "by": "agent",
+      "game": "the-legend-of-zelda-tears-of-the-kingdom",
+      "text": "Neuer Spielweg: Eden Duo + Companion für The Legend of Zelda: Tears of the Kingdom (KI-Fund)",
+      "url": "https://github.com/igawa6/eden-duo-companions"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "route-added",
+      "by": "agent",
+      "game": "the-legend-of-zelda-tears-of-the-kingdom",
+      "text": "Neuer Spielweg: Eden Duo + Companion „Purah Pad“ für The Legend of Zelda: Tears of the Kingdom (KI-Fund)",
+      "url": "https://github.com/igawa6/eden-duo-companions"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "game-added",
+      "by": "agent",
+      "game": "digimon-story-time-stranger",
+      "text": "Neues Spiel: Digimon Story: Time Stranger – Eden Duo + Companion (KI-Fund)",
+      "url": "https://github.com/igawa6/eden-duo-companions"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "route-added",
+      "by": "agent",
+      "game": "pokemon-legends-arceus",
+      "text": "Neuer Spielweg: Eden Duo + Companion für Pokémon Legends: Arceus (KI-Fund)",
+      "url": "https://github.com/igawa6/eden-duo-companions"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "game-added",
+      "by": "agent",
+      "game": "xenoblade-chronicles-x",
+      "text": "Neues Spiel: Xenoblade Chronicles X – Eden Duo + Companion (KI-Fund)",
+      "url": "https://github.com/igawa6/eden-duo-companions"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "game-added",
+      "by": "agent",
+      "game": "pokemon-mystery-dungeon-rescue-team-dx",
+      "text": "Neues Spiel: Pokémon Mystery Dungeon: Rescue Team DX – Eden Duo + Companion (KI-Fund)",
+      "url": "https://github.com/igawa6/eden-duo-companions"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "game-added",
+      "by": "agent",
+      "game": "mario-and-luigi-brothership",
+      "text": "Neues Spiel: Mario & Luigi: Brothership – Eden Duo + Companion (KI-Fund)",
+      "url": "https://github.com/igawa6/eden-duo-companions"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "route-added",
+      "by": "agent",
+      "game": "metroid-prime-remastered",
+      "text": "Neuer Spielweg: Eden Duo + Companion für Metroid Prime Remastered (KI-Fund)",
+      "url": "https://github.com/igawa6/eden-duo-companions"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "route-added",
+      "by": "agent",
+      "game": "xenoblade-chronicles-3",
+      "text": "Neuer Spielweg: Eden Duo + Companion für Xenoblade Chronicles 3 (KI-Fund)",
+      "url": "https://github.com/igawa6/eden-duo-companions"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "game-added",
+      "by": "agent",
+      "game": "hades-ii",
+      "text": "Neues Spiel: Hades II – Eden Duo + Companion (KI-Fund)",
+      "url": "https://github.com/igawa6/eden-duo-companions"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "game-added",
+      "by": "agent",
+      "game": "fantasy-life-i-the-girl-who-steals-time",
+      "text": "Neues Spiel: Fantasy Life i: The Girl Who Steals Time – Eden Duo + Companion (KI-Fund)",
+      "url": "https://github.com/igawa6/eden-duo-companions"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "route-added",
+      "by": "agent",
+      "game": "kirby-and-the-forgotten-land",
+      "text": "Neuer Spielweg: Eden Duo + Companion für Kirby and the Forgotten Land (KI-Fund)",
+      "url": "https://github.com/igawa6/eden-duo-companions"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "game-added",
+      "by": "agent",
+      "game": "sonic-racing-crossworlds",
+      "text": "Neues Spiel: Sonic Racing: CrossWorlds – Eden Duo + Companion (KI-Fund)",
+      "url": "https://github.com/igawa6/eden-duo-companions"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "route-added",
+      "by": "agent",
+      "game": "dragon-quest-builders",
+      "text": "Neuer Spielweg: Eden Duo + Companion für Dragon Quest Builders (KI-Fund)",
+      "url": "https://github.com/igawa6/eden-duo-companions"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "game-added",
+      "by": "agent",
+      "game": "dragon-quest-builders-2",
+      "text": "Neues Spiel: Dragon Quest Builders 2 – Eden Duo + Companion (KI-Fund)",
+      "url": "https://github.com/igawa6/eden-duo-companions"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "game-added",
+      "by": "agent",
+      "game": "donkey-kong-country-tropical-freeze",
+      "text": "Neues Spiel: Donkey Kong Country: Tropical Freeze – Eden Duo + Tropical-Freeze-Companion (KI-Fund)",
+      "url": "https://github.com/Sauce4117/Eden-Duo-DKCTropicalFreeze"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "game-added",
+      "by": "agent",
+      "game": "final-fantasy",
+      "text": "Neues Spiel: Final Fantasy – FFPR Recomp (KI-Fund)",
+      "url": "https://github.com/ElKiro1311/ffpr-recompiled"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "route-added",
+      "by": "agent",
+      "game": "final-fantasy",
+      "text": "Neuer Spielweg: Eden Duo + Companion für Final Fantasy (KI-Fund)",
+      "url": "https://github.com/igawa6/eden-duo-companions"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "game-added",
+      "by": "agent",
+      "game": "final-fantasy-ii",
+      "text": "Neues Spiel: Final Fantasy II – FFPR Recomp (KI-Fund)",
+      "url": "https://github.com/ElKiro1311/ffpr-recompiled"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "route-added",
+      "by": "agent",
+      "game": "final-fantasy-ii",
+      "text": "Neuer Spielweg: Eden Duo + Companion für Final Fantasy II (KI-Fund)",
+      "url": "https://github.com/igawa6/eden-duo-companions"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "game-added",
+      "by": "agent",
+      "game": "final-fantasy-iii",
+      "text": "Neues Spiel: Final Fantasy III – FFPR Recomp (KI-Fund)",
+      "url": "https://github.com/ElKiro1311/ffpr-recompiled"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "route-added",
+      "by": "agent",
+      "game": "final-fantasy-iii",
+      "text": "Neuer Spielweg: Eden Duo + Companion für Final Fantasy III (KI-Fund)",
+      "url": "https://github.com/igawa6/eden-duo-companions"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "route-added",
+      "by": "agent",
+      "game": "final-fantasy-iv",
+      "text": "Neuer Spielweg: FFPR Recomp für Final Fantasy IV (KI-Fund)",
+      "url": "https://github.com/ElKiro1311/ffpr-recompiled"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "route-added",
+      "by": "agent",
+      "game": "final-fantasy-iv",
+      "text": "Neuer Spielweg: Eden Duo + Companion für Final Fantasy IV (KI-Fund)",
+      "url": "https://github.com/igawa6/eden-duo-companions"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "route-added",
+      "by": "agent",
+      "game": "final-fantasy-v",
+      "text": "Neuer Spielweg: FFPR Recomp für Final Fantasy V (KI-Fund)",
+      "url": "https://github.com/ElKiro1311/ffpr-recompiled"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "route-added",
+      "by": "agent",
+      "game": "final-fantasy-v",
+      "text": "Neuer Spielweg: Eden Duo + Companion für Final Fantasy V (KI-Fund)",
+      "url": "https://github.com/igawa6/eden-duo-companions"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "route-added",
+      "by": "agent",
+      "game": "final-fantasy-vi",
+      "text": "Neuer Spielweg: FFPR Recomp für Final Fantasy VI (KI-Fund)",
+      "url": "https://github.com/ElKiro1311/ffpr-recompiled"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "route-added",
+      "by": "agent",
+      "game": "final-fantasy-vi",
+      "text": "Neuer Spielweg: Eden Duo + Companion für Final Fantasy VI (KI-Fund)",
+      "url": "https://github.com/igawa6/eden-duo-companions"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "game-added",
+      "by": "agent",
+      "game": "final-fantasy-iii-3d",
+      "text": "Neues Spiel: Final Fantasy III (3D Remake) – OpenFF3 Enhanced (KI-Fund)",
+      "url": "https://github.com/ausnick2001/OpenFF3-Enhanced"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "route-added",
+      "by": "agent",
+      "game": "rune-factory-4",
+      "text": "Neuer Spielweg: Rune Factory 4 Special Android-Port für Rune Factory 4 (KI-Fund)",
+      "url": "https://github.com/aziib/runefactory4special-androidport"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "game-added",
+      "by": "agent",
+      "game": "rune-factory-3",
+      "text": "Neues Spiel: Rune Factory 3 – Rune Factory 3 Special Android-Port (KI-Fund)",
+      "url": "https://github.com/aziib/runefactory3special-androidport"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "game-added",
+      "by": "agent",
+      "game": "story-of-seasons-a-wonderful-life",
+      "text": "Neues Spiel: Story of Seasons: A Wonderful Life – Story of Seasons: A Wonderful Life Android-Port (KI-Fund)",
+      "url": "https://github.com/aziib/SoSAWL-androidport"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "game-added",
+      "by": "agent",
+      "game": "the-binding-of-isaac",
+      "text": "Neues Spiel: The Binding of Isaac – Isaac DS+ (KI-Fund)",
+      "url": "https://github.com/seandettmann/isaacdsplus"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "route-added",
+      "by": "agent",
+      "game": "the-binding-of-isaac-rebirth",
+      "text": "Neuer Spielweg: isaacDuo für The Binding of Isaac: Rebirth (KI-Fund)",
+      "url": "https://github.com/Kyss007/isaacDuo"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "route-added",
+      "by": "agent",
+      "game": "fallout-4",
+      "text": "Neuer Spielweg: Thor Pip-Boy für Fallout 4 (KI-Fund)",
+      "url": "https://github.com/harmssi/thor-pipboy"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "route-added",
+      "by": "agent",
+      "game": "half-life",
+      "text": "Neuer Spielweg: Thor Half-Life für Half-Life (KI-Fund)",
+      "url": "https://github.com/harmssi/thor-halflife"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "route-added",
+      "by": "agent",
+      "game": "diablo-ii",
+      "text": "Neuer Spielweg: Thor D2 für Diablo II (KI-Fund)",
+      "url": "https://github.com/harmssi/thor-d2"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "route-added",
+      "by": "agent",
+      "game": "donkey-kong-64",
+      "text": "Neuer Spielweg: Donkey Kong 64: Recompiled – Android & Dual Screen für Donkey Kong 64 (KI-Fund)",
+      "url": "https://github.com/Bownz/Donkey-Kong-64-Recompiled-Android-DS"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "route-added",
+      "by": "agent",
+      "game": "earthbound",
+      "text": "Neuer Spielweg: Earthbound DS für EarthBound (KI-Fund)",
+      "url": "https://github.com/dylosama/EarthboundDS"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "route-added",
+      "by": "agent",
+      "game": "dark-cloud",
+      "text": "Neuer Spielweg: Chronicle Dual Screen für Dark Cloud (KI-Fund)",
+      "url": "https://github.com/SirTobyGirl/Chronicle-Dual-Screen"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "route-added",
+      "by": "agent",
+      "game": "harvest-moon-64",
+      "text": "Neuer Spielweg: Harvest Moon 64: Recompiled – Android für Harvest Moon 64 (KI-Fund)",
+      "url": "https://github.com/igawa6/HarvestMoon64Recomp"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "game-added",
+      "by": "agent",
+      "game": "brotato",
+      "text": "Neues Spiel: Brotato – TwiceBaked (KI-Fund)",
+      "url": "https://github.com/minic00pers/TwiceBaked"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "game-added",
+      "by": "agent",
+      "game": "caesar-iii",
+      "text": "Neues Spiel: Caesar III – Caesar III Thor (Augustus) (KI-Fund)",
+      "url": "https://github.com/simonbrtrnd/augustus-thor"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "game-added",
+      "by": "agent",
+      "game": "dark-souls-iii",
+      "text": "Neues Spiel: Dark Souls III – DS3 Recomp (KI-Fund)",
+      "url": "https://github.com/Lazaer-YZY/ds3-recomp"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "game-added",
+      "by": "agent",
+      "game": "fallout-2",
+      "text": "Neues Spiel: Fallout 2 – Fallout 2 Dualscreen (KI-Fund)",
+      "url": "https://github.com/sirbilliams/Fallout2Ce-Dualscreen-Android"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "game-added",
+      "by": "agent",
+      "game": "gravity-rush-2",
+      "text": "Neues Spiel: Gravity Rush 2 – GR2port (KI-Fund)",
+      "url": "https://github.com/gabew100/GR2port-android"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "game-added",
+      "by": "agent",
+      "game": "omori",
+      "text": "Neues Spiel: Omori – OmoriDS (KI-Fund)",
+      "url": "https://github.com/Plus-Cloud/OmoriDS"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "game-added",
+      "by": "agent",
+      "game": "road-trip-adventure",
+      "text": "Neues Spiel: Road Trip Adventure – Road Trip Recomp (KI-Fund)",
+      "url": "https://github.com/silentsudin/RoadTripAdventure-recomp"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "game-added",
+      "by": "agent",
+      "game": "theme-hospital",
+      "text": "Neues Spiel: Theme Hospital – Theme Hospital – Thor Edition (KI-Fund)",
+      "url": "https://github.com/mrmushrooms11/themehospitalthor"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "game-added",
+      "by": "agent",
+      "game": "ratchet-and-clank-a-crack-in-time",
+      "text": "Neues Spiel: Ratchet & Clank: A Crack in Time – RACiT (KI-Fund)",
+      "url": "https://github.com/HighDrexler/RACiT"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "route-added",
+      "by": "agent",
+      "game": "tomb-raider",
+      "text": "Neuer Spielweg: Thor Raider für Tomb Raider (KI-Fund)",
+      "url": "https://github.com/NiceKaleido/Thor-Raider-1-3"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "route-added",
+      "by": "agent",
+      "game": "tomb-raider-ii",
+      "text": "Neuer Spielweg: Thor Raider für Tomb Raider II (KI-Fund)",
+      "url": "https://github.com/NiceKaleido/Thor-Raider-1-3"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "route-added",
+      "by": "agent",
+      "game": "tomb-raider-iii-adventures-of-lara-croft",
+      "text": "Neuer Spielweg: Thor Raider für Tomb Raider III: Adventures of Lara Croft (KI-Fund)",
+      "url": "https://github.com/NiceKaleido/Thor-Raider-1-3"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "route-added",
+      "by": "agent",
+      "game": "stardew-valley",
+      "text": "Neuer Spielweg: DualScreen Mods (Stardew Valley) für Stardew Valley (KI-Fund)",
+      "url": "https://github.com/JoeCorrell/AYN-Thor-Dualscreen-Mods"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "game-added",
+      "by": "agent",
+      "game": "world-of-warcraft",
+      "text": "Neues Spiel: World of Warcraft – AYN Thor WoW Launcher (KI-Fund)",
+      "url": "https://github.com/wyattabuntjer/AYN-Thor-WoW-Launcher"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "route-added",
+      "by": "agent",
+      "game": "world-of-warcraft-forever",
+      "text": "Neuer Spielweg: AYN Thor WoW Launcher für World of Warcraft: Forever (KI-Fund)",
+      "url": "https://github.com/wyattabuntjer/AYN-Thor-WoW-Launcher"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "game-added",
+      "by": "agent",
+      "game": "voices-of-the-void",
+      "text": "Neues Spiel: Voices of the Void – Voices of the Void Dual Screen (KI-Fund)",
+      "url": "https://github.com/blackcatpaco/winlator-thor-dualscreen"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "game-added",
+      "by": "agent",
+      "game": "pokerogue",
+      "text": "Neues Spiel: PokéRogue – PokéRogue Duo (KI-Fund)",
+      "url": "https://github.com/rather-not/pokerogue-duo"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "game-added",
+      "by": "agent",
+      "game": "pokemon-showdown",
+      "text": "Neues Spiel: Pokémon Showdown – Showdown! für AYN Thor (KI-Fund)",
+      "url": "https://github.com/castdrian/showdown-ds"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "route-added",
+      "by": "agent",
+      "game": "pokemon-red",
+      "text": "Neuer Spielweg: Gen1Recomp + Kanto Gear für Pokémon Red (KI-Fund)",
+      "url": "https://github.com/AverageConsumer/kanto-gear"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "route-added",
+      "by": "agent",
+      "game": "pokemon-blue",
+      "text": "Neuer Spielweg: Gen1Recomp + Kanto Gear für Pokémon Blue (KI-Fund)",
+      "url": "https://github.com/AverageConsumer/kanto-gear"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "route-added",
+      "by": "agent",
+      "game": "pokemon-yellow",
+      "text": "Neuer Spielweg: Gen1Recomp + Kanto Gear für Pokémon Yellow (KI-Fund)",
+      "url": "https://github.com/AverageConsumer/kanto-gear"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "route-added",
+      "by": "agent",
+      "game": "pokemon-gold",
+      "text": "Neuer Spielweg: Gen1Recomp + Kanto Gear für Pokémon Gold (KI-Fund)",
+      "url": "https://github.com/AverageConsumer/kanto-gear"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "route-added",
+      "by": "agent",
+      "game": "pokemon-silver",
+      "text": "Neuer Spielweg: Gen1Recomp + Kanto Gear für Pokémon Silver (KI-Fund)",
+      "url": "https://github.com/AverageConsumer/kanto-gear"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "route-added",
+      "by": "agent",
+      "game": "pokemon-crystal",
+      "text": "Neuer Spielweg: Gen1Recomp + Kanto Gear für Pokémon Crystal (KI-Fund)",
+      "url": "https://github.com/AverageConsumer/kanto-gear"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "route-added",
+      "by": "agent",
+      "game": "pokemon-ruby",
+      "text": "Neuer Spielweg: Gen1Recomp + Kanto Gear für Pokémon Ruby (KI-Fund)",
+      "url": "https://github.com/AverageConsumer/kanto-gear"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "route-added",
+      "by": "agent",
+      "game": "pokemon-sapphire",
+      "text": "Neuer Spielweg: Gen1Recomp + Kanto Gear für Pokémon Sapphire (KI-Fund)",
+      "url": "https://github.com/AverageConsumer/kanto-gear"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "route-added",
+      "by": "agent",
+      "game": "pokemon-firered",
+      "text": "Neuer Spielweg: Gen1Recomp + Kanto Gear für Pokémon FireRed (KI-Fund)",
+      "url": "https://github.com/AverageConsumer/kanto-gear"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "route-added",
+      "by": "agent",
+      "game": "pokemon-leafgreen",
+      "text": "Neuer Spielweg: Gen1Recomp + Kanto Gear für Pokémon LeafGreen (KI-Fund)",
+      "url": "https://github.com/AverageConsumer/kanto-gear"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "route-added",
+      "by": "agent",
+      "game": "pokemon-emerald",
+      "text": "Neuer Spielweg: Gen1Recomp + Kanto Gear für Pokémon Smaragd (KI-Fund)",
+      "url": "https://github.com/AverageConsumer/kanto-gear"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "game-added",
+      "by": "agent",
+      "game": "halo-2",
+      "text": "Neues Spiel: Halo 2 – Halo 2 Recomp (KI-Fund)",
+      "url": "https://github.com/dalves408/halo2-recomp"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "game-added",
+      "by": "agent",
+      "game": "batman-arkham-origins",
+      "text": "Neues Spiel: Batman: Arkham Origins – Batman: Arkham Origins for Android (KI-Fund)",
+      "url": "https://github.com/Plastiquewind/BatmanArkhamOriginsRecomp"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "game-added",
+      "by": "agent",
+      "game": "bioshock-2",
+      "text": "Neues Spiel: BioShock 2 – BioShock 2 Remastered für Android (KI-Fund)",
+      "url": "https://github.com/zwaetschge/bioshock-2-android-recomp"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "game-added",
+      "by": "agent",
+      "game": "bioshock-infinite",
+      "text": "Neues Spiel: BioShock Infinite – BioShock Infinite für Android (KI-Fund)",
+      "url": "https://github.com/zwaetschge/bioshock-infinite-android-recomp"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "game-added",
+      "by": "agent",
+      "game": "hard-corps-uprising",
+      "text": "Neues Spiel: Hard Corps: Uprising – Hard Corps: Uprising Android-Port (KI-Fund)",
+      "url": "https://github.com/081944/HardCorpsURPort"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "game-added",
+      "by": "agent",
+      "game": "hard-reset-redux",
+      "text": "Neues Spiel: Hard Reset Redux – Dimobox HR Recompilated (KI-Fund)",
+      "url": "https://github.com/Dimobox-official/Dimobox-HR-recompilated"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "game-added",
+      "by": "agent",
+      "game": "nba-street-v3",
+      "text": "Neues Spiel: NBA Street V3 – NBA Street V3 – Android-Port (KI-Fund)",
+      "url": "https://github.com/luhaouyu/NBAStreetV3-Port"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "game-added",
+      "by": "agent",
+      "game": "spider-man-3",
+      "text": "Neues Spiel: Spider-Man 3 – Spider-Man 3 Recomp (Android) (KI-Fund)",
+      "url": "https://github.com/davydovdaniil4406-prog/sm3-android-staticrecomp"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "game-added",
+      "by": "agent",
+      "game": "tenchu-stealth-assassins",
+      "text": "Neues Spiel: Tenchu: Stealth Assassins – Tenchu Port (KI-Fund)",
+      "url": "https://github.com/octavioCuatrochio/tenchu-port"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "game-added",
+      "by": "agent",
+      "game": "fast-fusion",
+      "text": "Neues Spiel: FAST Fusion – FAST Fusion Recomp (KI-Fund)",
+      "url": "https://github.com/hcc35980-ai/FASTFusion-Recomp"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "game-added",
+      "by": "agent",
+      "game": "zelda-time-to-triumph",
+      "text": "Neues Spiel: Zelda: Time to Triumph – Time to Triumph – Android-Port (KI-Fund)",
+      "url": "https://github.com/Thesoim/Zelda-Time-to-Triumph---Port-Android-"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "game-added",
+      "by": "agent",
+      "game": "resident-evil-2002",
+      "text": "Neues Spiel: Resident Evil (2002) – Resident Evil HD Remaster Recomp (Android) (KI-Fund)",
+      "url": "https://github.com/CarloMiguel2002/RE1-Remake-Recomp-Android"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "route-added",
+      "by": "agent",
+      "game": "rimworld",
+      "text": "Neuer Spielweg: Port17 für RimWorld (KI-Fund)",
+      "url": "https://github.com/samilry/rimworld-android-port"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "route-added",
+      "by": "agent",
+      "game": "the-house-in-fata-morgana",
+      "text": "Neuer Spielweg: krkr2-Port (selbst bauen) für The House in Fata Morgana (KI-Fund)",
+      "url": "https://github.com/voyevoda-atelier/the-house-in-fata-morgana"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "project-added",
+      "by": "agent",
+      "project": "goldenage-retro",
+      "text": "Neues Projekt: GoldenAge Retro",
+      "url": "https://github.com/DougTrier/GoldenAge-Retro"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "project-added",
+      "by": "agent",
+      "project": "origami-launcher",
+      "text": "Neues Projekt: Origami",
+      "url": "https://github.com/nikalbazu24/Diptico-frontend"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "project-added",
+      "by": "agent",
+      "project": "emulnk",
+      "text": "Neues Projekt: EmuLnk",
+      "url": "https://github.com/EmuLnk/emulnk"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "project-added",
+      "by": "agent",
+      "project": "pixel-navigator",
+      "text": "Neues Projekt: Pixel Navigator",
+      "url": "https://github.com/ChimeraGaming/PixelNavigator"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "project-added",
+      "by": "agent",
+      "project": "dualdex",
+      "text": "Neues Projekt: DualDex",
+      "url": "https://github.com/Darkaxt/DualScreenDex"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "project-added",
+      "by": "agent",
+      "project": "flip-native",
+      "text": "Neues Projekt: Flip Native",
+      "url": "https://github.com/1738cordless/Flip-Native"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "project-added",
+      "by": "agent",
+      "project": "pocket-native",
+      "text": "Neues Projekt: Pocket Native",
+      "url": "https://github.com/whovian64/pocket-native"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "project-added",
+      "by": "agent",
+      "project": "recompanion",
+      "text": "Neues Projekt: Recompanion",
+      "url": "https://github.com/ThinkingInTeraflops/recompanion"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "project-added",
+      "by": "agent",
+      "project": "tshop",
+      "text": "Neues Projekt: tShop",
+      "url": "https://github.com/tshop-app/tshop"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "project-added",
+      "by": "agent",
+      "project": "awesome-decomp-games-zh",
+      "text": "Neues Projekt: Awesome Decomp Games (chinesisch)",
+      "url": "https://github.com/bayshier/awesome-decomp-games-zh"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "project-added",
+      "by": "agent",
+      "project": "thor-wayfinder",
+      "text": "Neues Projekt: Wayfinder für AYN Thor",
+      "url": "https://github.com/Thor-Wayfinder/thor-wayfinder"
+    },
+    {
+      "date": "2026-12-17",
       "type": "route-updated",
       "game": "daxter",
       "text": "2 Community-Berichte von EmuReady für Daxter (Geräte mit dem Chip des AYN Thor)"

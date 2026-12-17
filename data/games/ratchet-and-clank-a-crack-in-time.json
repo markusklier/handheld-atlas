@@ -1,0 +1,71 @@
+{
+  "id": "ratchet-and-clank-a-crack-in-time",
+  "title": "Ratchet & Clank: A Crack in Time",
+  "franchise": "Ratchet & Clank",
+  "platforms": [
+    "PlayStation 3"
+  ],
+  "genre": "Action-Adventure",
+  "summary": "RACiT übersetzt das PS3-Spiel statisch nach ARM64 – auch für Android.",
+  "versions": [
+    {
+      "id": "playstation-3",
+      "name": "PlayStation 3 (2009)",
+      "type": "original",
+      "platforms": [
+        "PlayStation 3"
+      ],
+      "year": 2009
+    }
+  ],
+  "routes": [
+    {
+      "id": "racit",
+      "name": "RACiT",
+      "release": "playstation-3",
+      "kind": "recomp",
+      "projects": [
+        "racit"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "native-arm",
+        "controller",
+        "upscaling"
+      ],
+      "requires": [
+        "Eigener entschlüsselter Dump der nordamerikanischen Disc (BCUS98124)"
+      ],
+      "steps": [],
+      "effort": "advanced",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/HighDrexler/RACiT"
+        },
+        {
+          "label": "Dual-Screen-Games (Verzeichnis)",
+          "url": "https://github.com/codm2000/Dual-Screen-Games"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "PS3, Nordamerika (BCUS98124)",
+      "runtime": "ps3recomp, Vulkan",
+      "dualScreenType": "integrated",
+      "dualScreen": "Waffenverwaltung, Karte, Aktionen und Status mit Touch-Steuerung (laut Verzeichnis „Dual-Screen-Games“).",
+      "benefit": "Für die PS3 gibt es auf Android kaum Alternativen; einstellbare interne Auflösung.",
+      "caveat": "In Arbeit. Spielstände lassen sich noch nicht zwischen Windows und Android übertragen; keine Leistungsangaben für den Thor gefunden."
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-17"
+}

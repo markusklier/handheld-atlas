@@ -1,0 +1,103 @@
+{
+  "id": "resident-evil-2002",
+  "title": "Resident Evil (2002)",
+  "franchise": "Resident Evil",
+  "platforms": [
+    "Nintendo GameCube",
+    "Wii",
+    "PC"
+  ],
+  "genre": "Survival-Horror",
+  "summary": "Remake des ersten Teils; der HD Remaster wird als native Recompilation auf Android portiert.",
+  "versions": [
+    {
+      "id": "nintendo-gamecube",
+      "name": "Nintendo GameCube (2002)",
+      "type": "original",
+      "platforms": [
+        "Nintendo GameCube"
+      ],
+      "year": 2002
+    },
+    {
+      "id": "wii",
+      "name": "Wii (2008)",
+      "type": "port",
+      "platforms": [
+        "Wii"
+      ],
+      "year": 2008
+    },
+    {
+      "id": "hd-remaster-pc",
+      "name": "Resident Evil HD Remaster – PC (2015)",
+      "type": "remaster",
+      "platforms": [
+        "PC"
+      ],
+      "year": 2015
+    },
+    {
+      "id": "hd-remaster-nintendo-switch",
+      "name": "Resident Evil HD Remaster – Nintendo Switch (2019)",
+      "type": "remaster",
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "year": 2019
+    }
+  ],
+  "routes": [
+    {
+      "id": "re1-hd-recomp-android",
+      "name": "Resident Evil HD Remaster Recomp (Android)",
+      "release": "hd-remaster-pc",
+      "kind": "recomp",
+      "projects": [
+        "re1-hd-recomp-android"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "native-arm",
+        "controller",
+        "touch",
+        "fps-cap"
+      ],
+      "requires": [
+        "Eigene PC-Fassung von Resident Evil HD Remaster",
+        "ARM64 mit Vulkan 1.3"
+      ],
+      "steps": [],
+      "effort": "guided",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/CarloMiguel2002/RE1-Remake-Recomp-Android"
+        }
+      ],
+      "reports": [],
+      "performance": [
+        {
+          "device": "Nothing Phone 3a",
+          "result": "60 FPS und mehr möglich (Angabe des Projekts)",
+          "source": "https://github.com/CarloMiguel2002/RE1-Remake-Recomp-Android",
+          "date": "2026-12-17"
+        }
+      ],
+      "checkedAt": "2026-12-17",
+      "edition": "HD Remaster, PC",
+      "runtime": "Statische Recompilation, Vulkan 1.3",
+      "benefit": "Auflösung, Schatten und Bildrate lassen sich im Spiel einstellen.",
+      "caveat": "Testphase; laut Projekt nur auf einem Nothing Phone 3a (Snapdragon 7s Gen 3) getestet."
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-17",
+  "remakeOf": "resident-evil"
+}

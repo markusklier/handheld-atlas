@@ -1,0 +1,88 @@
+{
+  "id": "monster-sanctuary",
+  "title": "Monster Sanctuary",
+  "franchise": "Monster Sanctuary",
+  "platforms": [
+    "PC",
+    "Nintendo Switch"
+  ],
+  "genre": "Rollenspiel",
+  "summary": "Monstersammel-Metroidvania; auf Dual-Screen-Handhelds mit Karte, Team und Kampfbefehlen auf dem unteren Bildschirm.",
+  "versions": [
+    {
+      "id": "pc",
+      "name": "PC (2020)",
+      "type": "original",
+      "platforms": [
+        "PC"
+      ],
+      "year": 2020
+    },
+    {
+      "id": "nintendo-switch",
+      "name": "Nintendo Switch (2020)",
+      "type": "original",
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "year": 2020
+    }
+  ],
+  "routes": [
+    {
+      "id": "eden-duo-companion",
+      "name": "Eden Duo + Companion",
+      "release": "nintendo-switch",
+      "kind": "emulator-mod",
+      "projects": [
+        "eden-companions",
+        "eden"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "live-map",
+        "touch-inventory"
+      ],
+      "requires": [
+        "Eigener Dump von Monster Sanctuary, Spielversion 2.1.0.32",
+        "Eigene Schlüssel und Firmware der eigenen Switch",
+        "Eden Duo 1.3.2 oder neuer und das passende Companion-Paket (.dsmod.zip)"
+      ],
+      "steps": [],
+      "effort": "advanced",
+      "status": "active",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/igawa6/eden-duo-companions/HEAD/screenshots/monster-sanctuary/map.png",
+          "caption": "Unten die Karte mit Teleporter-Liste",
+          "source": "https://github.com/igawa6/eden-duo-companions",
+          "credit": "eden-duo-companions",
+          "check": "source-verified",
+          "dual": true
+        }
+      ],
+      "links": [
+        {
+          "label": "Eden Duo Companions",
+          "url": "https://github.com/igawa6/eden-duo-companions"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "Nintendo Switch, Spielversion 2.1.0.32",
+      "runtime": "Eden Duo (Switch-Emulator mit Companion-Schnittstelle)",
+      "dualScreenType": "integrated",
+      "dualScreen": "Team mit Erkundungsfähigkeiten, Gebietskarte mit Schnellreise zu Teleportern und Kampfbefehle.",
+      "benefit": "Der obere Bildschirm bleibt beim Spiel, Karte und Menüs liegen live auf dem unteren.",
+      "caveat": "Nur die genannte Spielversion wird unterstützt; Companion 1.0.1. Der Companion greift ins Spiel ein – vorher Spielstand sichern."
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-17"
+}

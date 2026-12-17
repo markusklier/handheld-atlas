@@ -47,8 +47,67 @@
       ]
     }
   ],
-  "routes": [],
-  "updatedAt": "2026-11-08",
+  "routes": [
+    {
+      "id": "gen1recomp-kanto-gear",
+      "name": "Gen1Recomp + Kanto Gear",
+      "release": "game-boy-advance",
+      "kind": "native-mod",
+      "projects": [
+        "gen1recomp",
+        "kanto-gear"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "live-map",
+        "mods",
+        "touch"
+      ],
+      "requires": [
+        "Eigenes Modul-Abbild der unterstützten Fassung",
+        "Gen1Recomp 0.3.93 oder neuer",
+        "Kanto Gear (ZIP aus den Releases)"
+      ],
+      "steps": [],
+      "effort": "guided",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/AverageConsumer/kanto-gear/HEAD/screenshots/4.0-home-pokegear-light.png",
+          "caption": "Startseite von Kanto Gear mit Karte und Team",
+          "source": "https://github.com/AverageConsumer/kanto-gear",
+          "credit": "kanto-gear",
+          "check": "source-verified",
+          "dual": true
+        }
+      ],
+      "links": [
+        {
+          "label": "Kanto Gear",
+          "url": "https://github.com/AverageConsumer/kanto-gear"
+        },
+        {
+          "label": "Gen1Recomp",
+          "url": "https://github.com/bryanthaboi/gen1recomp"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "Saphir-Edition (eigene ROM)",
+      "runtime": "Gen1Recomp 0.3.93+ (LÖVE2D)",
+      "dualScreenType": "integrated",
+      "dualScreen": "Pokégear-Startseite mit Karte, Team, Werkzeugen und Notizen; im Kampf liegen Auswahl und Dialoge unten.",
+      "benefit": "Kein Emulator; die Startseite lässt sich mit Apps und Widgets frei belegen.",
+      "caveat": "Inoffizielle Nachbildung, kleine Abweichungen vom Original sind möglich. Nur über GitHub laden – gen1recomp[.]com gehört laut Entwicklern nicht zum Projekt."
+    }
+  ],
+  "updatedAt": "2026-12-17",
   "wikidata": "Q26903151",
   "wikipedia": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Sapphire",
   "genre": "role-playing video game"

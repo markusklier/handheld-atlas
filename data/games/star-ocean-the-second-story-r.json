@@ -1,0 +1,91 @@
+{
+  "id": "star-ocean-the-second-story-r",
+  "title": "Star Ocean: The Second Story R",
+  "franchise": "Star Ocean",
+  "platforms": [
+    "PC",
+    "Nintendo Switch",
+    "PlayStation 4",
+    "PlayStation 5"
+  ],
+  "genre": "Rollenspiel",
+  "summary": "Remake des zweiten Star Ocean im 2,5D-Stil; mit Eden Duo liegen Gruppe, Karte und Missionen auf dem unteren Bildschirm.",
+  "versions": [
+    {
+      "id": "nintendo-switch",
+      "name": "Nintendo Switch (2023)",
+      "type": "original",
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "year": 2023
+    },
+    {
+      "id": "pc",
+      "name": "PC (2023)",
+      "type": "original",
+      "platforms": [
+        "PC"
+      ],
+      "year": 2023
+    },
+    {
+      "id": "playstation",
+      "name": "PlayStation 4, PlayStation 5 (2023)",
+      "type": "original",
+      "platforms": [
+        "PlayStation 4",
+        "PlayStation 5"
+      ],
+      "year": 2023
+    }
+  ],
+  "routes": [
+    {
+      "id": "eden-duo-companion",
+      "name": "Eden Duo + Companion",
+      "release": "nintendo-switch",
+      "kind": "emulator-mod",
+      "projects": [
+        "eden-companions",
+        "eden"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "live-map",
+        "touch-inventory"
+      ],
+      "requires": [
+        "Eigener Dump von Star Ocean: The Second Story R, Spielversion 1.1.0",
+        "Eigene Schlüssel und Firmware der eigenen Switch",
+        "Eden Duo und das passende Companion-Paket (.dsmod.zip)"
+      ],
+      "steps": [],
+      "effort": "advanced",
+      "status": "active",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "Eden Duo Companions",
+          "url": "https://github.com/igawa6/eden-duo-companions"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "Nintendo Switch, Spielversion 1.1.0",
+      "runtime": "Eden Duo (Switch-Emulator mit Companion-Schnittstelle)",
+      "dualScreenType": "integrated",
+      "dualScreen": "Gruppe mit Werten und Ausrüstung, Gebiets- und Weltkarte mit Zielen, Herausforderungsmissionen und Kampfsteuerung.",
+      "benefit": "Der obere Bildschirm bleibt beim Spiel, Karte und Menüs liegen live auf dem unteren.",
+      "caveat": "Nur die genannte Spielversion wird unterstützt; Companion 1.0.2. Der Companion greift ins Spiel ein – vorher Spielstand sichern."
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-17"
+}

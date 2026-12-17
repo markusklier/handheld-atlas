@@ -1,0 +1,87 @@
+{
+  "id": "fallout-2",
+  "title": "Fallout 2",
+  "franchise": "Fallout",
+  "platforms": [
+    "PC"
+  ],
+  "genre": "Rollenspiel",
+  "summary": "Läuft über die Community Edition nativ auf Android; ein Fork verteilt Karte, Inventar, Dialoge und Pip-Boy auf den unteren Bildschirm.",
+  "versions": [
+    {
+      "id": "pc",
+      "name": "PC (1998)",
+      "type": "original",
+      "platforms": [
+        "PC"
+      ],
+      "year": 1998
+    }
+  ],
+  "routes": [
+    {
+      "id": "fallout2-dualscreen",
+      "name": "Fallout 2 Dualscreen",
+      "release": "pc",
+      "kind": "source-port",
+      "projects": [
+        "fallout2-dualscreen"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "live-map",
+        "touch-inventory",
+        "native-arm",
+        "controller",
+        "touch",
+        "mods"
+      ],
+      "requires": [
+        "Eigene Fallout-2-Dateien (GOG, Steam oder Epic)"
+      ],
+      "steps": [],
+      "effort": "guided",
+      "status": "active",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/sirbilliams/Fallout2Ce-Dualscreen-Android/HEAD/docs/screenshots/v2-exploring-klamath.jpg",
+          "caption": "Oben Klamath, unten Karte und Waffen im Pip-Boy-Stil",
+          "source": "https://github.com/sirbilliams/Fallout2Ce-Dualscreen-Android",
+          "credit": "Fallout2Ce-Dualscreen-Android",
+          "check": "source-verified",
+          "dual": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sirbilliams/Fallout2Ce-Dualscreen-Android/HEAD/docs/screenshots/v2-inventory.jpg",
+          "caption": "Inventar auf dem unteren Bildschirm",
+          "source": "https://github.com/sirbilliams/Fallout2Ce-Dualscreen-Android",
+          "credit": "Fallout2Ce-Dualscreen-Android",
+          "check": "source-verified",
+          "dual": true
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/sirbilliams/Fallout2Ce-Dualscreen-Android"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-17",
+      "edition": "PC (GOG, Steam oder Epic)",
+      "runtime": "Fallout 2 Community Edition",
+      "dualScreenType": "integrated",
+      "dualScreen": "Live-Karte, HUD, Inventar, Charakterbogen, Pip-Boy, Dialogoptionen und Handel.",
+      "benefit": "Mod-Verwaltung mit Profilen; das Restoration Project (RPU 2.4.34) ist als stabiler Aufbau dokumentiert. Auch mit einem Bildschirm spielbar.",
+      "caveat": "Inoffizieller Fork; Mods vorab laut Anleitung am PC in die eigene Kopie installieren."
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-17"
+}
