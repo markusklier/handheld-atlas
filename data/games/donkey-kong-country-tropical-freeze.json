@@ -16,7 +16,63 @@
       "platforms": [
         "Wii U"
       ],
-      "year": 2014
+      "year": 2014,
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/a4d34280-6187-4e57-b692-6339ca118536",
+          "device": "AYN Thor Pro",
+          "emulator": "Cemu",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "",
+          "votes": 0,
+          "date": "2025-11-15",
+          "settings": {
+            "Emulator Version": "0.0.3",
+            "Driver Version": "[KIMCHI Turnip] Mesa Turnip driver v24.3.0 - Revision 9v2|||turnip_v24.3.0_R9v2.",
+            "Graphics API": "Vulkan (Recommended)",
+            "VSync": "Match Emulated Display (Experimental)",
+            "Async Shader Compiler": "True",
+            "GPU Buffer Cache Accuracy": "Medium (Default)",
+            "Console Region": "Auto (Default)",
+            "Upscale Filter": "Bilinear",
+            "Audio API (PC)": "XAudio2 (Windows)",
+            "Precompiled Shaders": "True"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/73874a81-b745-4e6e-bbcd-4dd96ee6ba65",
+          "device": "AYN Thor Base",
+          "emulator": "Cemu",
+          "rating": "Loadable",
+          "ratingDe": "Lädt nur",
+          "rank": 7,
+          "summary": "Will load into the menu loading screening and then crash",
+          "votes": 1,
+          "date": "2026-04-01",
+          "settings": {
+            "Emulator Version": "99a3909a",
+            "Driver Version": "Default System Driver",
+            "Resolution": "1280x720",
+            "Graphics API": "Vulkan (Recommended)",
+            "VSync": "Off",
+            "Async Shader Compiler": "True",
+            "GPU Buffer Cache Accuracy": "Medium (Default)",
+            "Console Region": "USA",
+            "Upscale Filter": "Bicubic",
+            "Audio API (PC)": "N/A"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/5db63412-2db7-4485-b0f5-594ab26f66ec"
+        }
+      ]
     },
     {
       "id": "nintendo-switch",
@@ -25,7 +81,99 @@
       "platforms": [
         "Nintendo Switch"
       ],
-      "year": 2018
+      "year": 2018,
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/7802a445-b22d-4120-a06b-301434fb15b0",
+          "device": "AYN Thor Max",
+          "emulator": "Eden",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Works after loading some shaders (dk ghosting beforehand) Both v25.3.0-t22 and kimchi v26.0.0 r2 drivers worked without diffrences",
+          "votes": 1,
+          "date": "2025-11-11",
+          "settings": {
+            "Use reactive flushing": "True",
+            "VSync Mode": "FIFO (On)",
+            "Anti-aliasing method": "None",
+            "Anisotropic filtering": "Auto",
+            "Window adapting filter": "Bilinear",
+            "Audio output engine": "Auto",
+            "GPU API": "Vulkan",
+            "CPU accuracy": "Auto",
+            "CPU backend": "Dynamic (Slow)",
+            "VRAM Usage Mode": "Aggressive"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/bdbbdd30-a622-4f90-a842-7f5b7402646f",
+          "device": "Retroid Pocket 6",
+          "emulator": "Eden",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Plays perfect, some weird effects around water splashes.",
+          "votes": 0,
+          "date": "2026-11-25",
+          "settings": {
+            "Emulator Version": "0.2.1",
+            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T30-toasted.adpkg|||turnip_mrpurple_T30-toas",
+            "Docked Mode": "True",
+            "Limit Speed": "True",
+            "Accuracy Level": "Normal",
+            "Resolution": "1",
+            "Disk shader cache": "True",
+            "VSync Mode": "FIFO (On)",
+            "Anti-aliasing method": "None",
+            "Anisotropic filtering": "Default"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/3e54617d-6f61-4b9a-a80a-75d4ef233750",
+          "device": "AYN Odin 2 Max",
+          "emulator": "Eden",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "Audio issues. Played great.",
+          "votes": 1,
+          "date": "2025-08-30"
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/08369e03-ab9f-4d5e-be88-8c2136d7ee23",
+          "device": "AYN Thor Pro",
+          "emulator": "Eden",
+          "rating": "Playable",
+          "ratingDe": "Spielbar",
+          "rank": 3,
+          "summary": "",
+          "votes": 0,
+          "date": "2026-10-27"
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/aaeb2195-b7f8-4bf0-91a0-88a7cdeb0742",
+          "device": "AYN Thor Max",
+          "emulator": "Eden",
+          "rating": "Loadable",
+          "ratingDe": "Lädt nur",
+          "rank": 7,
+          "summary": "Freezes on launch",
+          "votes": 3,
+          "date": "2025-11-04"
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/7a92458a-8f61-48fc-832d-792adc3241a8"
+        }
+      ]
     }
   ],
   "routes": [
@@ -54,7 +202,36 @@
       "status": "experimental",
       "verification": "ai-unverified",
       "testedOn": [],
-      "screenshots": [],
+      "screenshots": [
+        {
+          "url": "https://github.com/user-attachments/assets/1965efbe-e806-4557-bca9-b7a51ae8a5c4",
+          "caption": "Screenshot Level main a v0 6 4",
+          "source": "https://github.com/Sauce4117/Eden-Duo-DKCTropicalFreeze",
+          "credit": "TropicalFreeze Dual-Screen Companion",
+          "check": "readme"
+        },
+        {
+          "url": "https://github.com/user-attachments/assets/3aa2adf5-6470-43d2-92ad-4c96d9943442",
+          "caption": "Screenshot Level tracker a v0 6 4",
+          "source": "https://github.com/Sauce4117/Eden-Duo-DKCTropicalFreeze",
+          "credit": "TropicalFreeze Dual-Screen Companion",
+          "check": "readme"
+        },
+        {
+          "url": "https://github.com/user-attachments/assets/618e232f-b0aa-4e07-9c58-f0fca4ce0184",
+          "caption": "Screenshot World v0 6 4",
+          "source": "https://github.com/Sauce4117/Eden-Duo-DKCTropicalFreeze",
+          "credit": "TropicalFreeze Dual-Screen Companion",
+          "check": "readme"
+        },
+        {
+          "url": "https://github.com/user-attachments/assets/93d61b19-21b1-4e8e-8e68-f01fc005d8d2",
+          "caption": "Screenshot Cheats v0 6 4",
+          "source": "https://github.com/Sauce4117/Eden-Duo-DKCTropicalFreeze",
+          "credit": "TropicalFreeze Dual-Screen Companion",
+          "check": "readme"
+        }
+      ],
       "links": [
         {
           "label": "GitHub",
@@ -74,5 +251,12 @@
     }
   ],
   "mods": [],
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "wikidata": "Q13427360",
+  "website": "https://donkeykong.nintendo.com/tropical-freeze/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Donkey_Kong_Country%3A_Tropical_Freeze",
+  "cover": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/fb/DKC5_box_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/Donkey_Kong_Country%3A_Tropical_Freeze"
+  }
 }

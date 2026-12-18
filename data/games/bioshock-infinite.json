@@ -17,7 +17,63 @@
       "platforms": [
         "PC"
       ],
-      "year": 2013
+      "year": 2013,
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/50ca2730-403b-457c-b29a-c37dc9737e2d",
+          "device": "AYN Thor Max",
+          "emulator": "GameHub",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "50-60 fps dipping on occasion down to 45 briefly",
+          "votes": 2,
+          "date": "2026-04-17",
+          "settings": {
+            "Emulator Version": "v5.3.5",
+            "Native Rendering+": "Disabled",
+            "Game Resolution": "1280 x 720",
+            "Compatibility Layer": "proton10.0-arm64x-2",
+            "Translation Parameters": "Game Preset",
+            "DInput Library": "Prefer Native",
+            "GPU Driver": "turnip_v26.1.0_R4",
+            "Surface Format": "RGBA8",
+            "Audio Driver": "Pulse",
+            "VKD3D Version": "vkd3d-2.12"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/9b861cf4-c7ca-4ba9-b76b-aff8c45e6111",
+          "device": "AYN Thor Max",
+          "emulator": "GameHub",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "",
+          "votes": 0,
+          "date": "2026-03-24",
+          "settings": {
+            "Emulator Version": "v5.1.4",
+            "Using GameHub Lite": "True",
+            "Native Rendering+": "Auto",
+            "Game Resolution": "1920x1025",
+            "Compatibility Layer": "proton10.0-arm64x-2",
+            "Translation Parameters": "Extreme",
+            "DInput Library": "Prefer Native",
+            "GPU Driver": "Turnip_v26.1.0_R4",
+            "Surface Format": "RGBA8",
+            "Audio Driver": "Pulse"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/753fb5be-e153-4632-b488-21dd1ef04814"
+        }
+      ]
     },
     {
       "id": "xbox-360",
@@ -86,5 +142,11 @@
     }
   ],
   "mods": [],
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "wikidata": "Q2074746",
+  "wikipedia": "https://en.wikipedia.org/wiki/BioShock_Infinite",
+  "cover": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/a3/Official_cover_art_for_Bioshock_Infinite.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/BioShock_Infinite"
+  }
 }

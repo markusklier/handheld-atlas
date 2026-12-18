@@ -105,6 +105,20 @@
           "credit": "runefactory4special-androidport",
           "check": "source-verified",
           "dual": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/aziib/runefactory4special-androidport/HEAD/docs/images/banner.png",
+          "caption": "Rune Factory 4 Special, Android port with dual screen support",
+          "source": "https://github.com/aziib/runefactory4special-androidport",
+          "credit": "Rune Factory 4 Special Android-Port",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/aziib/runefactory4special-androidport/HEAD/docs/images/dual-screen-devices.png",
+          "caption": "Illustration of the port on the Retroid Pocket Duo, AYN Thor and AYANEO Pocket D",
+          "source": "https://github.com/aziib/runefactory4special-androidport",
+          "credit": "Rune Factory 4 Special Android-Port",
+          "check": "readme"
         }
       ],
       "links": [

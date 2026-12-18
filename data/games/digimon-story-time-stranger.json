@@ -18,7 +18,63 @@
       "platforms": [
         "PC"
       ],
-      "year": 2025
+      "year": 2025,
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/4b62f87d-f25b-4c8b-b0a7-544ac27c026d",
+          "device": "AYN Thor Max",
+          "emulator": "GameHub",
+          "rating": "Playable",
+          "ratingDe": "Spielbar",
+          "rank": 3,
+          "summary": "Lowest quality plus a bit of antialias. Avg 29fps before going to digital world, with occasional lag spikes, but totally playable !! My CPU is SnapDragon 8Gen2, RAM 16GB, The WINE_CPU_TOPOLOGY trick did not work on my ma",
+          "votes": 0,
+          "date": "2026-03-22",
+          "settings": {
+            "Emulator Version": "5.3.5",
+            "Native Rendering+": "Disabled",
+            "Game Resolution": "1280 x 720",
+            "Compatibility Layer": "proton10.0-arm64x-2",
+            "Translation Parameters": "Extreme",
+            "DInput Library": "Prefer Native",
+            "GPU Driver": "turnip_v26.1.0_R4",
+            "Surface Format": "RGBA8",
+            "Audio Driver": "Pulse",
+            "VKD3D Version": "vkd3d-proton-2.14.1"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/5f561107-fea0-468b-b6b8-ff26b568e62a",
+          "device": "AYN Odin 2 Mini Pro",
+          "emulator": "GameHub",
+          "rating": "Nothing",
+          "ratingDe": "Läuft nicht",
+          "rank": 8,
+          "summary": "Boots an all white window",
+          "votes": 2,
+          "date": "2025-10-19",
+          "settings": {
+            "Emulator Version": "v5.1.0",
+            "Compatibility Layer": "proton10.0-x64x-1",
+            "Translation Parameters": "Intermediate",
+            "DInput Library": "Prefer Native",
+            "GPU Driver": "turnip_v25.0.0_R1",
+            "DX Wrapper": "DXVK",
+            "Surface Format": "RGBA8",
+            "Audio Driver": "Pulse",
+            "DXVK Version": "dxvk-2.3.1",
+            "VKD3D Version": "vkd3d-2.12"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/055e3ce1-4384-4387-8cb7-6bdb6a2cf039"
+        }
+      ]
     },
     {
       "id": "playstation-5",
@@ -93,5 +149,44 @@
     }
   ],
   "mods": [],
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "wikidata": "Q132259134",
+  "website": "https://www.bandainamcoent.com/games/digimon-story-time-stranger",
+  "wikipedia": "https://en.wikipedia.org/wiki/Digimon_Story%3A_Time_Stranger",
+  "cover": {
+    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1984270/library_600x900_2x.jpg",
+    "source": "https://store.steampowered.com/app/1984270/"
+  },
+  "screenshots": [
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1984270/ss_8ab66d309e4a8b18eb41c4eeb2eb88b668ab01cc.1920x1080.jpg?t=1790325181",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1984270/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1984270/ss_c059f9ac96893b96e5c6d49f89c0524d09c67689.1920x1080.jpg?t=1790325181",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1984270/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1984270/ss_03fb47c9748f11cbc99216abe88a37f17c390686.1920x1080.jpg?t=1790325181",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1984270/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1984270/ss_31cc952aabddc3a88c4a84c90147801d3f067b86.1920x1080.jpg?t=1790325181",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1984270/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1984270/ss_e119215706a1b0469c756c0ec2148d09777e447c.1920x1080.jpg?t=1790325181",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1984270/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1984270/c5cd1a4175c36d25836d262ce4f32b66ea8d2054/ss_c5cd1a4175c36d25836d262ce4f32b66ea8d2054.1920x1080.jpg?t=1790325181",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1984270/"
+    }
+  ]
 }

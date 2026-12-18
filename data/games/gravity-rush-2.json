@@ -46,7 +46,50 @@
       "status": "experimental",
       "verification": "ai-unverified",
       "testedOn": [],
-      "screenshots": [],
+      "screenshots": [
+        {
+          "url": "https://github.com/user-attachments/assets/39858c3f-7500-4adb-ab9b-ecb0614aa6f8",
+          "caption": "Ep03 5 12",
+          "source": "https://github.com/gabew100/GR2port-android",
+          "credit": "GR2port",
+          "check": "readme"
+        },
+        {
+          "url": "https://github.com/user-attachments/assets/5f28141c-570b-4010-9cd6-4ddb573217d6",
+          "caption": "20261025 030106 001",
+          "source": "https://github.com/gabew100/GR2port-android",
+          "credit": "GR2port",
+          "check": "readme"
+        },
+        {
+          "url": "https://github.com/user-attachments/assets/fb09aaee-6adb-415c-9206-d292dd9e8cb5",
+          "caption": "20261025 031040 001",
+          "source": "https://github.com/gabew100/GR2port-android",
+          "credit": "GR2port",
+          "check": "readme"
+        },
+        {
+          "url": "https://github.com/user-attachments/assets/b2f5e6f9-75f1-4548-9c19-e61deb38d46f",
+          "caption": "20260705 103536 001",
+          "source": "https://github.com/gabew100/GR2port-android",
+          "credit": "GR2port",
+          "check": "readme"
+        },
+        {
+          "url": "https://github.com/user-attachments/assets/8e46b729-03e9-4ca0-aa66-34a25c9b7489",
+          "caption": "Race",
+          "source": "https://github.com/gabew100/GR2port-android",
+          "credit": "GR2port",
+          "check": "readme"
+        },
+        {
+          "url": "https://github.com/user-attachments/assets/38b3f128-b28f-4862-b502-2a0ce746af1e",
+          "caption": "Image",
+          "source": "https://github.com/gabew100/GR2port-android",
+          "credit": "GR2port",
+          "check": "readme"
+        }
+      ],
       "links": [
         {
           "label": "GitHub",
@@ -69,5 +112,11 @@
     }
   ],
   "mods": [],
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "wikidata": "Q23013629",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gravity_Rush_2",
+  "cover": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/94/Gravity_Rush_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/Gravity_Rush_2"
+  }
 }

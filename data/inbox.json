@@ -1,6 +1,334 @@
 {
   "leads": [
     {
+      "url": "https://github.com/Takumi123w/melonDS-appx",
+      "title": "Takumi123w/melonDS-appx (Fork von rafaelvcaetano/melonDS-android)",
+      "excerpt": "w10m port of melonDS",
+      "game": null,
+      "source": "github-fork",
+      "foundAt": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/ThePrismSystem/eden-duo-romm",
+      "title": "ThePrismSystem/eden-duo-romm (Fork von igawa6/eden-duo)",
+      "excerpt": "",
+      "game": null,
+      "source": "github-fork",
+      "foundAt": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/hufurfufur/64xGP2",
+      "title": "hufurfufur/64xGP2",
+      "excerpt": "Unofficial ARM64 Android port/recompilation of MicroProse's Grand Prix 2 (1996), inspired by x86GP2. Bring your own game files.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/sergiodavies/BugHex",
+      "title": "sergiodavies/BugHex",
+      "excerpt": "Android port of Mzinga: the Hive-compatible bug strategy game, vs computer, same phone, or two phones over Wi-Fi/Bluetooth",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/LekFall/lfs-android",
+      "title": "LekFall/lfs-android",
+      "excerpt": "Native ARM64 Android port runtime for Live for Speed (user-supplied game files)",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/OldManGame/dwmg",
+      "title": "OldManGame/dwmg",
+      "excerpt": "Android-focused index of recomp, decomp and source-port repos, grouped by game, with link-outs",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/RetroWave64/re1-recomp",
+      "title": "RetroWave64/re1-recomp",
+      "excerpt": "Resident Evil (GOG PC) recompiled to native code for Android, with a live tracker on the AYN Thor's second screen. Bring your own copy of the game.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/KaliKylee/re0-android-recomp",
+      "title": "KaliKylee/re0-android-recomp",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/mxvisor/heart_of_darkness-recomp",
+      "title": "mxvisor/heart_of_darkness-recomp",
+      "excerpt": "Native port of Heart of Darkness (1998, Windows) to Linux, Windows and Android by static recompilation with SR. Bring your own CD.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/PotatoRecomp/HCTP-PS2Recomp",
+      "title": "PotatoRecomp/HCTP-PS2Recomp",
+      "excerpt": "An unofficial native PC (Windows x64) and Android (ARM64) port of WWE SmackDown! Here Comes the Pain (PS2) via static recompilation.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/Jstar269/Nakagawa-Recomp",
+      "title": "Jstar269/Nakagawa-Recomp",
+      "excerpt": "PSP static recompiler. A new, recompiled life for your PSP games: 60 FPS Ace mode, widescreen and higher resolution. Hot Shots Tennis: Get a Grip plays today. Windows, with Android and Linux in the works.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/m-irfnsyh/droidbridge",
+      "title": "m-irfnsyh/droidbridge",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/fadhilmanfa/droidbridge",
+      "title": "fadhilmanfa/droidbridge",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/melane1978/LinuxThor",
+      "title": "melane1978/LinuxThor",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/acggxx/BananaDeck",
+      "title": "acggxx/BananaDeck",
+      "excerpt": "Dual-screen PC companion for BananaOS (RG DS Plus / RG DS): pixel clock + QQ/WeChat notification mirroring on the top screen, live PC stats on the bottom screen.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/robbyczgw-cla/pocket-ui",
+      "title": "robbyczgw-cla/pocket-ui",
+      "excerpt": "pocket-ui OS for retro handhelds and pocket-ui for Android: a cozy, free game shelf. Every game in its real box, click it in, continue where you stopped.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/gogz95/graywood-dnd-vtt",
+      "title": "gogz95/graywood-dnd-vtt",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/SirBaron/SemaTor",
+      "title": "SirBaron/SemaTor",
+      "excerpt": "Atari ST Translation Layer for Modern Systems",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/yangyws/romm-Cloud",
+      "title": "yangyws/romm-Cloud",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/rexmont/pixel-run",
+      "title": "rexmont/pixel-run",
+      "excerpt": "Pixel Run public repo for distribution and issue tracking",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/NiceKaleido/Thor_Raider_2",
+      "title": "NiceKaleido/Thor_Raider_2",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/zeranemesis/Decompii",
+      "title": "zeranemesis/Decompii",
+      "excerpt": "Lanceur pour jeux 3DS et GameCube recompilés en natif (ctrnative, dolnative)",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/FrameEnder/Alexandarr",
+      "title": "FrameEnder/Alexandarr",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/ministripemulihan/book",
+      "title": "ministripemulihan/book",
+      "excerpt": "book",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/idea90/myweatherapp",
+      "title": "idea90/myweatherapp",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/MZarc/Zarc",
+      "title": "MZarc/Zarc",
+      "excerpt": "Zero-knowledge, hardware-backed offline encrypted photo & video vault for Android with disguised polyglot archive steganography.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/kong1708-dev/facetime-clone-s26u",
+      "title": "kong1708-dev/facetime-clone-s26u",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/iamtusharnagar/All-code",
+      "title": "iamtusharnagar/All-code",
+      "excerpt": "Unified multi-harness AI coding, engineering, and software design plugin invoked automatically (or via /allcode)",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/mitty93-lang/SENTINEL",
+      "title": "mitty93-lang/SENTINEL",
+      "excerpt": "Autonomous security assessment, adversarial simulation and cybersecurity research by Synthicsoft Labs LLC. Free public source code. Mandatory attribution.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/oldfieldadamg/HvZ_Rogue_Lite",
+      "title": "oldfieldadamg/HvZ_Rogue_Lite",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/mrandyt/AndySDR",
+      "title": "mrandyt/AndySDR",
+      "excerpt": "test for personal sdr",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/At30c/HyOS990",
+      "title": "At30c/HyOS990",
+      "excerpt": "HyperOS port builder for the Samsung Galaxy S20+ (Exynos 990), on the LineageOS 24.0 vendor",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/rsk934128-dot/PairSync",
+      "title": "rsk934128-dot/PairSync",
+      "excerpt": "PairSync",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/takahirox/gb-rust",
+      "title": "takahirox/gb-rust",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/walterfr/GuitarCraft",
+      "title": "walterfr/GuitarCraft",
+      "excerpt": "Clean-room Kotlin Multiplatform & Compose guitar tablature/score editor and player (.gp3-.gp, MusicXML, JSON, MIDI)",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/NovaCraftKotlin/NovaCraft",
+      "title": "NovaCraftKotlin/NovaCraft",
+      "excerpt": "This game is a voxel sandbox game its very very good game",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/fanxcz/pultesp32s3",
+      "title": "fanxcz/pultesp32s3",
+      "excerpt": "Pult 6 Native · ESP32-S3 USB HID, Android, Windows, Linux, macOS & Web · N++ / ESP-IDF",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/CommandPrompt-Wang/real-subsystem-for-android",
+      "title": "CommandPrompt-Wang/real-subsystem-for-android",
+      "excerpt": "Windows and Android Connectivity Util: Screen Mirroring, Multi-Window Apps, Audio and Keyboard/Mouse, and Two-Way File Sharing / Windows 与 Android 的互联工具：投屏、应用多窗口、声音与键鼠、双向文件共享",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/neillock/family-hub",
+      "title": "neillock/family-hub",
+      "excerpt": "Self-hosted Family Wall Hub, Sonos/Spotify Interactive Jukebox, Smart Lights & Fire Tablet Kiosk with built-in Antigravity guided setup",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/tioan/nixlab-docs",
+      "title": "tioan/nixlab-docs",
+      "excerpt": "Anonymised documentation and NixOS modules of a NixOS/OpenTofu homelab (generated from the private nixlab repo)",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-18"
+    },
+    {
+      "url": "https://github.com/ChiranSwech/QAMesh",
+      "title": "ChiranSwech/QAMesh",
+      "excerpt": "AI-first, not AI-dependent. Core execution, event persistence, and CLI reporting run deterministically with zero AI API keys or dashboard dependencies.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-18"
+    },
+    {
       "url": "https://github.com/Geckostya/openmw-seamlessdoors",
       "title": "Geckostya/openmw-seamlessdoors (Fork von OpenMW/openmw)",
       "excerpt": "Seamless doors between exterior and interior feature for OpenMW. WIP prototype. Feel free to modify",
@@ -6215,9 +6543,9 @@
     "summary": "Keine offenen Abo-Anfragen, Warteschlange leer. Alle 168 Leads vom 14.–17.12. gesichtet, Dual-Screen-Suchlauf nachgeholt (fällig seit 14.12.): 45 neue Spiele und 93 neue Spielwege, davon 80 mit zweitem Bildschirm. Schwerpunkte: 28 neue Eden-Duo-Companions (u. a. Resident Evil 4, Skyward Sword HD, Tears of the Kingdom, Xenoblade X/3, Hades II), FFPR Recomp für Final Fantasy I–VI (laut Projekt 60 FPS auf dem Thor), Ports aus dem Verzeichnis Dual-Screen-Games (Dark Souls III, Diablo II, Fallout 2, Omori, Caesar III, Theme Hospital, Thor Raider …), Kanto Gear für 11 Pokémon-Spiele, Rune Factory 3/4 Special, A Wonderful Life, Halo 2, BioShock 2/Infinite, Arkham Origins. Alles nur anhand der READMEs geprüft, nichts getestet. 117 Funde verworfen (fachfremd, Systemwerkzeuge; Bookworm Adventures und H.A.W.X, weil die APK das Spiel offenbar mitliefert; OpenFusion-Pocket wegen inoffizieller Server; FFXIV-Companion braucht Streaming vom PC und ein Dalamud-Plugin). Offen in der Inbox: noch nicht spielbar (Persona 3 Reload, Kung Fu Panda, Paper Mario: Color Splash, Simpsons), Elden Native (nur auf Adreno 840 getestet), UT2004 (Herkunft des Engine-Quellcodes unklar), UFC 3, X-Blades, Visual Novels ohne APK. Bildprüfung: 20 Bilder angesehen, 11 bestätigt, 9 entfernt; Reddit-, YouTube-, Google-Play- und user-attachments-Bilder sind aus der Sitzung gesperrt. Cover und Basisprofile der neuen Spiele ergänzt der Watcher."
   },
   "watcher": {
-    "lastRun": "2026-12-17T11:44:49Z",
-    "newLeads": 49,
-    "newEvents": 27
+    "lastRun": "2026-12-18T11:26:06Z",
+    "newLeads": 41,
+    "newEvents": 76
   },
   "aiResearch": {
     "tomb-raider": "2026-11-08",

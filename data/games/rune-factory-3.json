@@ -15,7 +15,18 @@
       "platforms": [
         "Nintendo DS"
       ],
-      "year": 2009
+      "year": 2009,
+      "cover": {
+        "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Rune%20Factory%203%20%28Japan%29.png",
+        "source": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_DS"
+      },
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Snaps/Rune%20Factory%203%20%28Japan%29.png",
+          "caption": "Nintendo DS-Fassung",
+          "source": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_DS"
+        }
+      ]
     },
     {
       "id": "special-nintendo-switch",
@@ -76,6 +87,20 @@
           "credit": "runefactory3special-androidport",
           "check": "source-verified",
           "dual": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/aziib/runefactory3special-androidport/HEAD/docs/images/banner.png",
+          "caption": "Rune Factory 3 Special, Android port with dual screen support",
+          "source": "https://github.com/aziib/runefactory3special-androidport",
+          "credit": "Rune Factory 3 Special Android-Port",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/aziib/runefactory3special-androidport/HEAD/docs/images/dual-screen-devices.png",
+          "caption": "Illustration of the port on the Retroid Pocket Duo, AYN Thor and AYANEO Pocket D",
+          "source": "https://github.com/aziib/runefactory3special-androidport",
+          "credit": "Rune Factory 3 Special Android-Port",
+          "check": "readme"
         }
       ],
       "links": [
@@ -103,5 +128,18 @@
     }
   ],
   "mods": [],
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "wikidata": "Q5968518",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rune_Factory_3",
+  "cover": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Boxarts/Rune%20Factory%203%20%28Japan%29.png",
+    "source": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_DS"
+  },
+  "screenshots": [
+    {
+      "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_DS/master/Named_Snaps/Rune%20Factory%203%20%28Japan%29.png",
+      "caption": "Originalspiel",
+      "source": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_DS"
+    }
+  ]
 }

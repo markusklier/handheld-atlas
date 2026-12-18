@@ -53,6 +53,13 @@
           "credit": "thor-d2",
           "check": "source-verified",
           "dual": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/harmssi/thor-d2/HEAD/docs/screenshots/deck-shop.jpg",
+          "caption": "Shop window on the top screen, the deck's inventory tab on the bottom screen",
+          "source": "https://github.com/harmssi/thor-d2",
+          "credit": "Thor D2",
+          "check": "readme"
         }
       ],
       "links": [

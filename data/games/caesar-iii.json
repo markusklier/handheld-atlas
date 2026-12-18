@@ -64,6 +64,13 @@
           "source": "https://github.com/simonbrtrnd/augustus-thor",
           "credit": "augustus-thor",
           "check": "source-verified"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/simonbrtrnd/augustus-thor/HEAD/doc/thor/one-screen.png",
+          "caption": "The whole game on the Thor",
+          "source": "https://github.com/simonbrtrnd/augustus-thor",
+          "credit": "Caesar III Thor (Augustus)",
+          "check": "readme"
         }
       ],
       "links": [
@@ -84,5 +91,11 @@
     }
   ],
   "mods": [],
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "wikidata": "Q908008",
+  "wikipedia": "https://en.wikipedia.org/wiki/Caesar_III",
+  "cover": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/5/56/Caeser_III_Coverart.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/Caesar_III"
+  }
 }

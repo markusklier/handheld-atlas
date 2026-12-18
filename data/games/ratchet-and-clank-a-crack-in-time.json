@@ -44,7 +44,15 @@
       "status": "experimental",
       "verification": "ai-unverified",
       "testedOn": [],
-      "screenshots": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/HighDrexler/RACiT/HEAD/assets/readme/Racitim1.jpg",
+          "caption": "Two armored characters inside a gold circular frame against a green and gold bac",
+          "source": "https://github.com/HighDrexler/RACiT",
+          "credit": "RACiT",
+          "check": "readme"
+        }
+      ],
       "links": [
         {
           "label": "GitHub",
@@ -67,5 +75,12 @@
     }
   ],
   "mods": [],
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "wikidata": "Q2312963",
+  "website": "https://www.insomniacgames.com/games/ratchet-clank-future-a-crack-in-time/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ratchet_%26_Clank_Future%3A_A_Crack_in_Time",
+  "cover": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/44/Ratchet_%26_Clank_Future-_A_Crack_in_Time.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/Ratchet_%26_Clank_Future%3A_A_Crack_in_Time"
+  }
 }

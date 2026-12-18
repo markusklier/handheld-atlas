@@ -15,7 +15,97 @@
       "platforms": [
         "PC"
       ],
-      "year": 2023
+      "year": 2023,
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/df8e7a9c-47e1-46cc-ac09-a301970e564e",
+          "device": "AYN Odin 2 Portal",
+          "emulator": "GameHub",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "",
+          "votes": 1,
+          "date": "2025-09-21",
+          "settings": {
+            "Emulator Version": "5.1.0",
+            "Compatibility Layer": "proton10.0-arm64x-2 ",
+            "GPU Driver": "turnip_v25.0.0_R1",
+            "DX Wrapper": "DXVK",
+            "DXVK Version": "dxvk-2.3.1-async",
+            "Audio Driver": "PulseAudio",
+            "Translation Parameters": "Stability",
+            "Game Resolution": "1920x1080",
+            "Average FPS": "60"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/a6c1ef39-9dca-469d-98a3-dc9a72ea4c2c",
+          "device": "AYN Thor Max",
+          "emulator": "GameHub",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "120+ FPS average with standard performance and quiet fans. Beyond wave 20 in late-game, fps may drop heavily due to too many enemies and/or effects spawn. Turning up performance mode and fan speed is recommended in late ",
+          "votes": 0,
+          "date": "2026-02-08",
+          "settings": {
+            "Emulator Version": "5.1.3",
+            "Using GameHub Lite": "True",
+            "Native Rendering+": "Disabled",
+            "Game Resolution": "1280 x 720",
+            "Compatibility Layer": "proton10.0-arm64x-2",
+            "Translation Parameters": "Game Preset",
+            "DInput Library": "Prefer Native",
+            "GPU Driver": "Turnip_26.0.0_M1",
+            "Surface Format": "RGBA8",
+            "Audio Driver": "Pulse"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/684e22c4-e9a3-432d-bbd3-877b7db6ec7d",
+          "device": "AYN Odin 2 Portal Pro",
+          "emulator": "GameHub",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "",
+          "votes": 0,
+          "date": "2025-09-18"
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/ac1dad46-e6ca-4ef7-89b5-12bf17fa53cc",
+          "device": "AYN Thor Pro",
+          "emulator": "GameNative",
+          "rating": "Loadable",
+          "ratingDe": "Lädt nur",
+          "rank": 7,
+          "summary": "I tried playing through epic games and tried switching through different graphics driver versions with no luck. Let me know if you guys figure out a way to get it started.",
+          "votes": 0,
+          "date": "2026-03-08",
+          "settings": {
+            "Emulator Version": "v0.8.0",
+            "Graphics Driver": "Vortek (Universal)",
+            "DX Wrapper": "DXVK",
+            "DXVK Version": "2.6.1-gplasync",
+            "Audio Driver": "ALSA",
+            "Box64 Version": "0.3.6",
+            "Box64 Preset": "Intermediate",
+            "Startup Selection": "Aggressive (Stop services on startup)",
+            "Resolution (Screen Size)": "1280:720"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/e9c46e97-f40a-4143-b915-4c5c6387286b"
+        }
+      ]
     }
   ],
   "routes": [
@@ -59,6 +149,20 @@
           "source": "https://github.com/minic00pers/TwiceBaked",
           "credit": "TwiceBaked",
           "check": "source-verified"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/minic00pers/TwiceBaked/HEAD/docs/screenshots/game.jpg",
+          "caption": "A character that uses materials instead of HP",
+          "source": "https://github.com/minic00pers/TwiceBaked",
+          "credit": "TwiceBaked",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/minic00pers/TwiceBaked/HEAD/docs/screenshots/panel.jpg",
+          "caption": "The panel follows the game and hides the HP bar for that character",
+          "source": "https://github.com/minic00pers/TwiceBaked",
+          "credit": "TwiceBaked",
+          "check": "readme"
         }
       ],
       "links": [
@@ -79,5 +183,44 @@
     }
   ],
   "mods": [],
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "wikidata": "Q114770253",
+  "website": "https://thomasgervraud.com/press/brotato/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Brotato",
+  "cover": {
+    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1942280/library_600x900_2x.jpg",
+    "source": "https://store.steampowered.com/app/1942280/"
+  },
+  "screenshots": [
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1942280/ss_79be0eea0299da76bc50cef160fb669509f74e0b.1920x1080.jpg?t=1797559420",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1942280/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1942280/ss_61ad3d242282311207828c1a7d87c1c9d7b4d8bf.1920x1080.jpg?t=1797559420",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1942280/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1942280/ss_9d7d1532397e65d39a3b63e3b25bd3adf7a81b37.1920x1080.jpg?t=1797559420",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1942280/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1942280/ss_8d4467bb3278d7f50bf457337bbe76d0053ebd83.1920x1080.jpg?t=1797559420",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1942280/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1942280/ss_d4b4c0b552e655169719e35c964765bd27d05900.1920x1080.jpg?t=1797559420",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1942280/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1942280/ss_ddc4374c23a6776fb566d8c0af126d8166ce78bb.1920x1080.jpg?t=1797559420",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1942280/"
+    }
+  ]
 }

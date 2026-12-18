@@ -15,7 +15,23 @@
       "platforms": [
         "PlayStation 2"
       ],
-      "year": 2002
+      "year": 2002,
+      "cover": {
+        "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Road%20Trip%20Adventure%20%28Europe%2C%20Australia%29%20%28En%2CFr%2CDe%29.png",
+        "source": "https://github.com/libretro-thumbnails/Sony_-_PlayStation_2"
+      },
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Road%20Trip%20Adventure%20%28Europe%2C%20Australia%29%20%28En%2CFr%2CDe%29.png",
+          "caption": "PlayStation 2-Fassung",
+          "source": "https://github.com/libretro-thumbnails/Sony_-_PlayStation_2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Titles/Road%20Trip%20Adventure%20%28Europe%2C%20Australia%29%20%28En%2CFr%2CDe%29.png",
+          "caption": "Titelbild",
+          "source": "https://github.com/libretro-thumbnails/Sony_-_PlayStation_2"
+        }
+      ]
     }
   ],
   "routes": [
@@ -56,6 +72,34 @@
           "credit": "RoadTripAdventure-recomp",
           "check": "source-verified",
           "dual": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/silentsudin/RoadTripAdventure-recomp/HEAD/docs/screenshots/race-dual-screen.jpg",
+          "caption": "A quick race",
+          "source": "https://github.com/silentsudin/RoadTripAdventure-recomp",
+          "credit": "Road Trip Recomp",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/silentsudin/RoadTripAdventure-recomp/HEAD/docs/screenshots/q-factory.jpg",
+          "caption": "Q's Factory",
+          "source": "https://github.com/silentsudin/RoadTripAdventure-recomp",
+          "credit": "Road Trip Recomp",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/silentsudin/RoadTripAdventure-recomp/HEAD/docs/screenshots/town.jpg",
+          "caption": "Peach Town",
+          "source": "https://github.com/silentsudin/RoadTripAdventure-recomp",
+          "credit": "Road Trip Recomp",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/silentsudin/RoadTripAdventure-recomp/HEAD/docs/screenshots/save-states.jpg",
+          "caption": "Save states",
+          "source": "https://github.com/silentsudin/RoadTripAdventure-recomp",
+          "credit": "Road Trip Recomp",
+          "check": "readme"
         }
       ],
       "links": [
@@ -76,5 +120,23 @@
     }
   ],
   "mods": [],
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "wikidata": "Q3434084",
+  "wikipedia": "https://en.wikipedia.org/wiki/Road_Trip_Adventure",
+  "cover": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Road%20Trip%20Adventure%20%28Europe%2C%20Australia%29%20%28En%2CFr%2CDe%29.png",
+    "source": "https://github.com/libretro-thumbnails/Sony_-_PlayStation_2"
+  },
+  "screenshots": [
+    {
+      "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Road%20Trip%20Adventure%20%28Europe%2C%20Australia%29%20%28En%2CFr%2CDe%29.png",
+      "caption": "Originalspiel",
+      "source": "https://github.com/libretro-thumbnails/Sony_-_PlayStation_2"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Titles/Road%20Trip%20Adventure%20%28Europe%2C%20Australia%29%20%28En%2CFr%2CDe%29.png",
+      "caption": "Titelbild",
+      "source": "https://github.com/libretro-thumbnails/Sony_-_PlayStation_2"
+    }
+  ]
 }

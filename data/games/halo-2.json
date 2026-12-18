@@ -16,7 +16,32 @@
       "platforms": [
         "Xbox"
       ],
-      "year": 2004
+      "year": 2004,
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/63ef3b8c-78de-458d-b9ef-c4baf7a961c0",
+          "device": "Retroid Pocket 6",
+          "emulator": "hakuX",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "Playing on HakuX Driver: Turnip v27.0.0-R3 480p x3 Resolution Asynchronous Shader Compilation: enabled Build Cached Shaders Before Starting: enabled Runs smooth at 30 FPS without any frame limit. Some minor graphical gli",
+          "votes": 0,
+          "date": "2026-12-11",
+          "settings": {
+            "Emulator Version": "1.3.0",
+            "GPU Backend": "Vulkan",
+            "Resolution Scale": "3"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/a49c6826-e030-48e8-aa06-6a1d99421c7c"
+        }
+      ]
     },
     {
       "id": "pc",
@@ -25,7 +50,39 @@
       "platforms": [
         "PC"
       ],
-      "year": 2007
+      "year": 2007,
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/eee746e9-104d-49b3-ae11-9b6810ebce27",
+          "device": "Retroid Pocket 6",
+          "emulator": "Winlator",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Followed this tutorial: https://youtu.be/S7BM_TAhg5I",
+          "votes": 0,
+          "date": "2026-09-12",
+          "settings": {
+            "Winlator Fork": "official",
+            "Emulator Version": "11.1",
+            "Controller Support": "True",
+            "Turnip Driver Version ": "[StevenMXZ] Turnip 26.1.0 R6|||Turnip_v26.1.0_R6.zip",
+            "DX Wrapper": "DXVK",
+            "DX Wrapper Config (Version, Frame Rate, Max Memory)": "2.6.1, 4GB max memory, 60fps",
+            "Audio Driver": "ALSA",
+            "Box64 Preset": "Intermediate",
+            "Startup Selection": "Aggressive (Stop services on startup)",
+            "Resolution (Screen Size)": "1080p"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/aa45af28-a0f4-40b4-9970-048c05d40149"
+        }
+      ]
     }
   ],
   "routes": [
@@ -69,6 +126,27 @@
           "source": "https://github.com/dalves408/halo2-recomp",
           "credit": "halo2-recomp",
           "check": "source-verified"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/dalves408/halo2-recomp/HEAD/docs/screenshots/linux-setup.png",
+          "caption": "The Linux Setup window",
+          "source": "https://github.com/dalves408/halo2-recomp",
+          "credit": "Halo 2 Recomp",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/dalves408/halo2-recomp/HEAD/docs/screenshots/linux-settings.png",
+          "caption": "The settings menu on Linux, Controls tab",
+          "source": "https://github.com/dalves408/halo2-recomp",
+          "credit": "Halo 2 Recomp",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/dalves408/halo2-recomp/HEAD/docs/screenshots/lcd-hat.png",
+          "caption": "The LCD HAT screens: lobby status, scores, the machine, and the menu",
+          "source": "https://github.com/dalves408/halo2-recomp",
+          "credit": "Halo 2 Recomp",
+          "check": "readme"
         }
       ],
       "links": [
@@ -88,5 +166,11 @@
     }
   ],
   "mods": [],
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "wikidata": "Q252804",
+  "wikipedia": "https://en.wikipedia.org/wiki/Halo_2",
+  "cover": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/9/92/Halo2-cover.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/Halo_2"
+  }
 }

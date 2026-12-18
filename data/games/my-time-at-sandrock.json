@@ -16,7 +16,39 @@
       "platforms": [
         "PC"
       ],
-      "year": 2023
+      "year": 2023,
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/512cea92-8b17-4722-a4f8-0033e1798e3a",
+          "device": "AYN Thor Pro",
+          "emulator": "GameHub",
+          "rating": "Ingame",
+          "ratingDe": "Mit Fehlern",
+          "rank": 5,
+          "summary": "Crashes when loading to go outdoors or load shop ui",
+          "votes": 0,
+          "date": "2025-12-31",
+          "settings": {
+            "Emulator Version": "5.1.3",
+            "Using GameHub Lite": "True",
+            "Native Rendering+": "Disabled",
+            "Game Resolution": "1280 x 720",
+            "Compatibility Layer": "proton10.0-arm64x-2",
+            "Translation Parameters": "Game Preset",
+            "DInput Library": "Prefer Native",
+            "GPU Driver": "turnip_v26.0.0_R4",
+            "Surface Format": "RGBA8",
+            "Audio Driver": "Pulse"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/6a4ff33b-3b52-48c3-bd87-dd9a79c5eecf"
+        }
+      ]
     },
     {
       "id": "nintendo-switch",
@@ -83,5 +115,44 @@
     }
   ],
   "mods": [],
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "wikidata": "Q111968979",
+  "website": "https://sandrock.pathea.net",
+  "wikipedia": "https://en.wikipedia.org/wiki/My_Time_at_Sandrock",
+  "cover": {
+    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1084600/library_600x900_2x.jpg",
+    "source": "https://store.steampowered.com/app/1084600/"
+  },
+  "screenshots": [
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1084600/ss_33a5396147ff4921f8fd2eeeb74c5b17a6bf6a09.1920x1080.jpg?t=1796035160",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1084600/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1084600/ss_9f8c7034285882bf9cfb8928215e8b8959e2f04b.1920x1080.jpg?t=1796035160",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1084600/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1084600/ss_070e8400c4de493b6e98bd081958e882c69c4dc1.1920x1080.jpg?t=1796035160",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1084600/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1084600/ss_7cf0ec2cb855b1cf29280e9c5ba9009561e6ec58.1920x1080.jpg?t=1796035160",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1084600/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1084600/ss_bd7ee0f57c3dad5e8759b92b0ed33ab8a6dd3e46.1920x1080.jpg?t=1796035160",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1084600/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1084600/ss_995acc0e2bcee1f67348a7bfeb9c4f366a8a8126.1920x1080.jpg?t=1796035160",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1084600/"
+    }
+  ]
 }

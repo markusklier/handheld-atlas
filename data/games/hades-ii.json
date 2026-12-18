@@ -17,7 +17,135 @@
       "platforms": [
         "PC"
       ],
-      "year": 2025
+      "year": 2025,
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/77636982-b51a-4512-964e-2e5ac91f4b83",
+          "device": "AYN Odin 2 Portal Max",
+          "emulator": "GameHub",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "This game works perfectly with no slowdown, jitters, or graphical issues.",
+          "votes": 7,
+          "date": "2025-09-28",
+          "settings": {
+            "Emulator Version": "5.1.0",
+            "Compatibility Layer": "proton 10.0-arm64x-2",
+            "GPU Driver": "turnip_v25.0.0_R5",
+            "DX Wrapper": "DXVK",
+            "Audio Driver": "PulseAudio",
+            "Translation Parameters": "Performance",
+            "CPU Translator": "box64-0.37-b1",
+            "Game Resolution": "1280 x 720",
+            "Game Version": " v1.131346",
+            "Average FPS": "60"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/e0dee20d-9680-4e55-9dec-c7c1e53dc744",
+          "device": "AYN Thor Max",
+          "emulator": "GameNative",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "",
+          "votes": 5,
+          "date": "2025-11-03",
+          "settings": {
+            "Emulator Version": "0.5.0",
+            "Graphics Driver": "Turnip (Adreno)",
+            "DX Wrapper": "VKD3D",
+            "DXVK Version": "2.6.1-gplasync",
+            "Audio Driver": "PulseAudio",
+            "Box64 Version": "0.3.6",
+            "Box64 Preset": "Intermediate",
+            "Startup Selection": "Aggressive (Stop services on startup)",
+            "Resolution (Screen Size)": "1280x720",
+            "Game Version": "1.0 Patch 1"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/bff61eca-08fc-423b-895c-ecd50ebdb110",
+          "device": "AYN Thor Max",
+          "emulator": "GameHub",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "",
+          "votes": 1,
+          "date": "2026-03-01",
+          "settings": {
+            "Emulator Version": "5.1.3",
+            "Using GameHub Lite": "True",
+            "Native Rendering+": "Disabled",
+            "Game Resolution": "1280 x 720",
+            "Compatibility Layer": "proton10.0-arm64x-2",
+            "Translation Parameters": "Game Preset",
+            "DInput Library": "Prefer Native",
+            "GPU Driver": "turnip_v25.0.0_R1",
+            "Surface Format": "RGBA8",
+            "Audio Driver": "Pulse"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/5afd60b9-ea81-4f5a-a322-87511a9fd1b6",
+          "device": "AYN Thor Pro",
+          "emulator": "GameHub",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "Works great for me with NO crashes, now already at the 3rd level. Took a while to tinker to reach these settings, hopefully others find it useful.",
+          "votes": 1,
+          "date": "2025-12-24"
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/8ecf4028-2544-4171-9828-a25e0e962ee0",
+          "device": "AYN Thor Base",
+          "emulator": "GameNative",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "Need to change Executable Path to Ship/Hades2.exe to bypass error: Script modification detected. Please verify the integrity of your game files.",
+          "votes": 0,
+          "date": "2026-09-10",
+          "settings": {
+            "Emulator Version": "1.2.0",
+            "Container Variant": "bionic",
+            "Wine Version": "proton-10.0-arm64ec",
+            "Resolution (Screen Size)": "1280x720",
+            "Audio Driver": "pulse",
+            "Steam Type": "normal",
+            "Startup Selection": "Essential (Load only essential services)",
+            "32-bit Emulator": "fex",
+            "64-bit Emulator": "fex",
+            "Box64 Version": "0.3.7"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/91ef5ac0-dd45-4e81-8301-26ee4a84a65c",
+          "device": "Samsung Galaxy S23+ (SD)",
+          "emulator": "GameNative",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "JUST CHANGED THE GRAPHICS DRIVER TO \"WRAPPER V2\" AND THE WINE VERSION TO \"PROTON 10.0 - 2\" AND IT WORKED SMOOTHLY",
+          "votes": 0,
+          "date": "2026-03-02"
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/31ac5f0e-a069-4868-b56d-d1726f5ded74"
+        }
+      ]
     },
     {
       "id": "nintendo-switch",
@@ -26,7 +154,99 @@
       "platforms": [
         "Nintendo Switch"
       ],
-      "year": 2025
+      "year": 2025,
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/7e4227dc-7350-48f8-be1b-9a5d9b3388e2",
+          "device": "AYN Odin 2 Portal Max",
+          "emulator": "Eden",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "This game runs perfectly with [KIMCHI Turnip] 05292025. For this report, I tried the Import Eden Config (.ini) feature. If there are any issues, please report them in the comment section of this report.",
+          "votes": 5,
+          "date": "2025-10-08",
+          "settings": {
+            "NVDEC Emulation": "CPU",
+            "ASTC Recompression Method": "BC3 (Medium Quality)",
+            "VRAM Usage Mode": "Aggressive",
+            "Optimize SPIRV output": "Never",
+            "Fast CPU Time": "True",
+            "Enable LRU Cache": "True",
+            "Game Version": "0.0.126424",
+            "Average FPS": "60 FPS",
+            "Emulator Version": "0.0.3",
+            "Driver Version": "[KIMCHI Turnip] 05292025|||Turnip_v25.2.0_R7_Auto.zip"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/df1c96f3-46b4-4357-9cd2-3e6e5c8e490c",
+          "device": "AYN Odin 2 Max",
+          "emulator": "Eden",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "",
+          "votes": 3,
+          "date": "2025-09-29",
+          "settings": {
+            "Emulator Version": "0.0.3",
+            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T21-AYANEO.adpkg|||turnip_mrpurple_T21-AYANE",
+            "Accuracy Level": "Normal",
+            "Resolution": "1x",
+            "VSync Mode": "FIFO (On)",
+            "Window adapting filter": "Bilinear",
+            "Anti-aliasing method": "None",
+            "Anisotropic filtering": "Default",
+            "Disk shader cache": "True",
+            "Use async shaders": "True"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/599c5f42-3c7a-4280-a6c8-9f58a5b39c02",
+          "device": "AYN Thor Max",
+          "emulator": "Eden",
+          "rating": "Ingame",
+          "ratingDe": "Mit Fehlern",
+          "rank": 5,
+          "summary": "Very good performance, but has a large amount of crashes, notably upon interacting with keepsakes. Have tried with many drivers.",
+          "votes": 2,
+          "date": "2026-03-01"
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/723df64d-ac59-4f06-a08b-813f54c9ae42",
+          "device": "AYN Odin 2 Max",
+          "emulator": "Sumi",
+          "rating": "Nothing",
+          "ratingDe": "Läuft nicht",
+          "rank": 8,
+          "summary": "Crashes Sumi on launch.",
+          "votes": 1,
+          "date": "2025-09-29",
+          "settings": {
+            "Emulator Version": "9.4.0",
+            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T21-AYANEO.adpkg|||turnip_mrpurple_T21-AYANE",
+            "Accuracy Level": "Normal",
+            "Resolution": "1x",
+            "VSync Mode": "FIFO Relaxed",
+            "Window adapting filter": "Bilinear",
+            "Anti-aliasing method": "None",
+            "Anisotropic filtering": "Default",
+            "Disk shader cache": "True",
+            "Use async shaders": "True"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/4970dc5b-f529-4f45-94c1-82755532bcc8"
+        }
+      ]
     },
     {
       "id": "nintendo-switch-2",
@@ -36,6 +256,36 @@
         "Nintendo Switch 2"
       ],
       "year": 2025
+    },
+    {
+      "id": "macintosh-2024",
+      "name": "Macintosh (2024)",
+      "type": "port",
+      "year": 2024,
+      "platforms": [
+        "Macintosh"
+      ],
+      "links": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q115641620"
+        }
+      ]
+    },
+    {
+      "id": "xbox-series-2026",
+      "name": "Xbox Series (2026)",
+      "type": "port",
+      "year": 2026,
+      "platforms": [
+        "Xbox Series"
+      ],
+      "links": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q115641620"
+        }
+      ]
     }
   ],
   "routes": [
@@ -92,5 +342,44 @@
     }
   ],
   "mods": [],
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "wikidata": "Q115641620",
+  "website": "https://www.supergiantgames.com/games/hades-ii",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hades_II",
+  "cover": {
+    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1145350/library_600x900_2x.jpg",
+    "source": "https://store.steampowered.com/app/1145350/"
+  },
+  "screenshots": [
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145350/ss_ef0f63061d0a0a9a7e46f3b84f125d25330e8f19.1920x1080.jpg?t=1779901265",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1145350/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145350/ss_85658df77edd57c4d3fa41de6daa6399c922da0a.1920x1080.jpg?t=1779901265",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1145350/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145350/ss_b88cb7b48a86f07a7288bf37141f6558279f9bfc.1920x1080.jpg?t=1779901265",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1145350/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145350/ss_c8d2b18451a2cc4d5b4fdd78ed84a5e64e051eac.1920x1080.jpg?t=1779901265",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1145350/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145350/ss_f366f20f4fb699f6735581e04c7c45a1ef7bd1b8.1920x1080.jpg?t=1779901265",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1145350/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145350/ss_47e14ed55ac7f1bf9266b2cd5b3e4d9eae0ca54c.1920x1080.jpg?t=1779901265",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1145350/"
+    }
+  ]
 }

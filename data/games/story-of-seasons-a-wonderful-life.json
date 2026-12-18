@@ -80,6 +80,20 @@
           "credit": "SoSAWL-androidport",
           "check": "source-verified",
           "dual": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/aziib/SoSAWL-androidport/HEAD/docs/images/banner.png",
+          "caption": "STORY OF SEASONS: A Wonderful Life, Android port with dual screen support",
+          "source": "https://github.com/aziib/SoSAWL-androidport",
+          "credit": "Story of Seasons: A Wonderful Life Android-Port",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/aziib/SoSAWL-androidport/HEAD/docs/images/dual-screen-devices.png",
+          "caption": "Illustration of the port on the Retroid Pocket Duo, AYN Thor and AYANEO Pocket D",
+          "source": "https://github.com/aziib/SoSAWL-androidport",
+          "credit": "Story of Seasons: A Wonderful Life Android-Port",
+          "check": "readme"
         }
       ],
       "links": [
@@ -101,5 +115,43 @@
   ],
   "mods": [],
   "updatedAt": "2026-12-17",
-  "remakeOf": "harvest-moon-a-wonderful-life"
+  "remakeOf": "harvest-moon-a-wonderful-life",
+  "wikidata": "Q117190324",
+  "website": "https://www.storyofseasons.com/awl",
+  "cover": {
+    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2111170/library_600x900_2x.jpg",
+    "source": "https://store.steampowered.com/app/2111170/"
+  },
+  "screenshots": [
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2111170/ss_8621360a923bf87bdce9b058b5c50a25bd54beaf.1920x1080.jpg?t=1743091775",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/2111170/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2111170/ss_57cd99a65f09c6ef19cbdaaba9a6ed576daddb48.1920x1080.jpg?t=1743091775",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/2111170/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2111170/ss_8becdc9429ad80f2ead0121455779bc4ffec81f1.1920x1080.jpg?t=1743091775",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/2111170/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2111170/ss_4d6d459bbb8abc75cf3949e2ad9b255cca4d881e.1920x1080.jpg?t=1743091775",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/2111170/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2111170/ss_9eb7d8bfc1beda66593fbfab8a5b00bcd991d031.1920x1080.jpg?t=1743091775",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/2111170/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2111170/ss_7ef4679a672d62ed172f6ffd2000080812a884b1.1920x1080.jpg?t=1743091775",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/2111170/"
+    }
+  ]
 }

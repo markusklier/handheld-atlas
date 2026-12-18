@@ -14,6 +14,110 @@
       "type": "original",
       "platforms": [
         "Nintendo Switch"
+      ],
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/47913319-e7a6-49ff-a677-af734c734364",
+          "device": "Retroid Pocket 6",
+          "emulator": "Citron",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "fsr sharpness - 25% fsr 2.0 - performance zep zone - memory layout - 8gb dram zep zone - use conditional rendering - ON ITALIAN Language Patch by traduzionegiochi.it/",
+          "votes": 1,
+          "date": "2026-10-26",
+          "settings": {
+            "Emulator Version": "nightly 56dad8119",
+            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T30-toasted.adpkg|||turnip_mrpurple_T30-toas",
+            "Accuracy Level": "Normal",
+            "Resolution": "1x",
+            "VSync Mode": "Mailbox",
+            "Window adapting filter": "Bilinear",
+            "Anti-aliasing method": "None",
+            "Anisotropic filtering": "Default",
+            "Disk shader cache": "True",
+            "Use async shaders": "True"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/ba4481b3-c763-4a1a-8518-8bcabbe238b3",
+          "device": "Retroid Pocket 6",
+          "emulator": "Eden",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "",
+          "votes": 0,
+          "date": "2026-11-05",
+          "settings": {
+            "Emulator Version": "0.2.1",
+            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T23-toasted.adpkg|||turnip_mrpurple_T23-toas",
+            "Docked Mode": "True",
+            "Limit Speed": "True",
+            "Accuracy Level": "Extreme (Slow)",
+            "Resolution": "1",
+            "Disk shader cache": "True",
+            "Use reactive flushing": "True",
+            "VSync Mode": "FIFO (On)",
+            "Anti-aliasing method": "None"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/d76a90d8-dd24-410c-8002-da4f24c47a3f",
+          "device": "Retroid Pocket 6",
+          "emulator": "Eden",
+          "rating": "Playable",
+          "ratingDe": "Spielbar",
+          "rank": 3,
+          "summary": "Lots of graphic issues but solid fps",
+          "votes": 1,
+          "date": "2026-10-25",
+          "settings": {
+            "Emulator Version": "Eden Nightly (de7e6e01d4-master)",
+            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T30-toasted.adpkg|||turnip_mrpurple_T30-toas",
+            "Docked Mode": "True",
+            "Limit Speed": "True",
+            "Accuracy Level": "Normal",
+            "Resolution": "1",
+            "Disk shader cache": "True",
+            "Use reactive flushing": "True",
+            "VSync Mode": "FIFO (On)",
+            "Anti-aliasing method": "None"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/80977ab9-a0c4-4e65-a9c2-6c975cf8e380",
+          "device": "AYN Odin 2 Pro",
+          "emulator": "Eden",
+          "rating": "Playable",
+          "ratingDe": "Spielbar",
+          "rank": 3,
+          "summary": "Note: These settings are from the intro to the game as it seemed demanding and caused multiple errors. While I did some major changes in the Veil section, I noticed **Accuracy Level** High was the main change that really",
+          "votes": 0,
+          "date": "2026-10-23"
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/59484e6c-edcd-4139-b653-42196cd80e6d",
+          "device": "Retroid Pocket 6",
+          "emulator": "Eden",
+          "rating": "Loadable",
+          "ratingDe": "Lädt nur",
+          "rank": 7,
+          "summary": "Crashes and hangs",
+          "votes": 1,
+          "date": "2026-10-25"
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/5799955b-c7dd-4380-9728-8e6c4eb8f271"
+        }
       ]
     }
   ],
@@ -73,5 +177,12 @@
     }
   ],
   "mods": [],
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "wikidata": "Q140139957",
+  "website": "https://www.square-enix.com/finalfantasyresonance/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Final_Fantasy_Resonance",
+  "cover": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/28/Final_Fantasy_Resonance_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/Final_Fantasy_Resonance"
+  }
 }

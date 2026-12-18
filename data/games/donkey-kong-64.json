@@ -82,6 +82,41 @@
           "credit": "Donkey-Kong-64-Recompiled-Android-DS",
           "check": "source-verified",
           "dual": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Bownz/Donkey-Kong-64-Recompiled-Android-DS/HEAD/docs/screenshots/thor-launcher.png",
+          "caption": "The main menu",
+          "source": "https://github.com/Bownz/Donkey-Kong-64-Recompiled-Android-DS",
+          "credit": "Donkey Kong 64: Recompiled – Android & Dual Screen",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Bownz/Donkey-Kong-64-Recompiled-Android-DS/HEAD/docs/screenshots/thor-diddy.png",
+          "caption": "Interactive Touch Controls",
+          "source": "https://github.com/Bownz/Donkey-Kong-64-Recompiled-Android-DS",
+          "credit": "Donkey Kong 64: Recompiled – Android & Dual Screen",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Bownz/Donkey-Kong-64-Recompiled-Android-DS/HEAD/docs/screenshots/thor-pause.png",
+          "caption": "Pause menu with the controller",
+          "source": "https://github.com/Bownz/Donkey-Kong-64-Recompiled-Android-DS",
+          "credit": "Donkey Kong 64: Recompiled – Android & Dual Screen",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Bownz/Donkey-Kong-64-Recompiled-Android-DS/HEAD/docs/screenshots/thor-settings.png",
+          "caption": "Settings, Input tab",
+          "source": "https://github.com/Bownz/Donkey-Kong-64-Recompiled-Android-DS",
+          "credit": "Donkey Kong 64: Recompiled – Android & Dual Screen",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Bownz/Donkey-Kong-64-Recompiled-Android-DS/HEAD/docs/screenshots/thor-configure.png",
+          "caption": "Configure Inputs with the detected controller",
+          "source": "https://github.com/Bownz/Donkey-Kong-64-Recompiled-Android-DS",
+          "credit": "Donkey Kong 64: Recompiled – Android & Dual Screen",
+          "check": "readme"
         }
       ],
       "links": [

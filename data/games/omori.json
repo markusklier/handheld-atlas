@@ -4,7 +4,8 @@
   "franchise": "Omori",
   "platforms": [
     "PC",
-    "Nintendo Switch"
+    "Nintendo Switch",
+    "Macintosh"
   ],
   "genre": "Rollenspiel",
   "summary": "OmoriDS führt die eigene Steam-Fassung nativ auf dem AYN Thor aus – mit Gruppe, Karte und Tasche auf dem unteren Bildschirm.",
@@ -26,6 +27,36 @@
         "Nintendo Switch"
       ],
       "year": 2022
+    },
+    {
+      "id": "macintosh-2020",
+      "name": "Macintosh (2020)",
+      "type": "original",
+      "year": 2020,
+      "platforms": [
+        "Macintosh"
+      ],
+      "links": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q105618699"
+        }
+      ]
+    },
+    {
+      "id": "xbox-series-2022",
+      "name": "Xbox Series (2022)",
+      "type": "port",
+      "year": 2022,
+      "platforms": [
+        "Xbox Series"
+      ],
+      "links": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q105618699"
+        }
+      ]
     }
   ],
   "routes": [
@@ -67,6 +98,41 @@
           "credit": "OmoriDS",
           "check": "source-verified",
           "dual": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Plus-Cloud/OmoriDS/HEAD/docs/art/banner-light.png",
+          "caption": "OmoriDS: OMORI, on two screens",
+          "source": "https://github.com/Plus-Cloud/OmoriDS",
+          "credit": "OmoriDS",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Plus-Cloud/OmoriDS/HEAD/docs/screenshots/menu-map.jpg",
+          "caption": "Map tab and party stats on the bottom screen",
+          "source": "https://github.com/Plus-Cloud/OmoriDS",
+          "credit": "OmoriDS",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Plus-Cloud/OmoriDS/HEAD/docs/screenshots/menu-snacks.jpg",
+          "caption": "Snacks in the bottom screen bag",
+          "source": "https://github.com/Plus-Cloud/OmoriDS",
+          "credit": "OmoriDS",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Plus-Cloud/OmoriDS/HEAD/docs/screenshots/battle.jpg",
+          "caption": "Battle commands on the bottom screen",
+          "source": "https://github.com/Plus-Cloud/OmoriDS",
+          "credit": "OmoriDS",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Plus-Cloud/OmoriDS/HEAD/docs/art/divider-light.png",
+          "caption": "Divider light",
+          "source": "https://github.com/Plus-Cloud/OmoriDS",
+          "credit": "OmoriDS",
+          "check": "readme"
         }
       ],
       "links": [
@@ -87,5 +153,43 @@
     }
   ],
   "mods": [],
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "wikidata": "Q105618699",
+  "wikipedia": "https://en.wikipedia.org/wiki/Omori_%28video_game%29",
+  "cover": {
+    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1150690/library_600x900_2x.jpg",
+    "source": "https://store.steampowered.com/app/1150690/"
+  },
+  "screenshots": [
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150690/ss_219463835487a7205f0af93fb02d2c84855c667b.1920x1080.jpg?t=1671584768",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1150690/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150690/ss_4bb5647e9094a13078d23f2a9daa4a9bd160841e.1920x1080.jpg?t=1671584768",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1150690/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150690/ss_72e19b9ca001c03084b9eb7f5665514e60a6a6dd.1920x1080.jpg?t=1671584768",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1150690/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150690/ss_14bd4cd7c2be96cdffa112d991ce755600c8ad72.1920x1080.jpg?t=1671584768",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1150690/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150690/ss_126ccd3db36bf47431f6d6b92cf0922a3a918bfc.1920x1080.jpg?t=1671584768",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1150690/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150690/ss_591d0375a075ae2afdd3ddf5a6172beb3f04c338.1920x1080.jpg?t=1671584768",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1150690/"
+    }
+  ]
 }

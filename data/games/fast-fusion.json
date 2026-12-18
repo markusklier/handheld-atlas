@@ -52,6 +52,41 @@
           "source": "https://github.com/hcc35980-ai/FASTFusion-Recomp",
           "credit": "FASTFusion-Recomp",
           "check": "source-verified"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/hcc35980-ai/FASTFusion-Recomp/HEAD/docs/fusion/images/v020-ultrawide.jpg",
+          "caption": "Ultrawide race at 3440 × 1440 with the 120 FPS counter, centered HUD and AUTO in",
+          "source": "https://github.com/hcc35980-ai/FASTFusion-Recomp",
+          "credit": "FAST Fusion Recomp",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/hcc35980-ai/FASTFusion-Recomp/HEAD/docs/fusion/android/vanilla-haze.jpg",
+          "caption": "Banking into the sunset on Vanilla Haze",
+          "source": "https://github.com/hcc35980-ai/FASTFusion-Recomp",
+          "credit": "FAST Fusion Recomp",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/hcc35980-ai/FASTFusion-Recomp/HEAD/docs/fusion/android/zenshoh-habitat.jpg",
+          "caption": "Racing under purple lights on Zenshoh Habitat",
+          "source": "https://github.com/hcc35980-ai/FASTFusion-Recomp",
+          "credit": "FAST Fusion Recomp",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/hcc35980-ai/FASTFusion-Recomp/HEAD/docs/fusion/android/mori-icepark.jpg",
+          "caption": "Boosting through the covered straight on Mori Icepark",
+          "source": "https://github.com/hcc35980-ai/FASTFusion-Recomp",
+          "credit": "FAST Fusion Recomp",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/hcc35980-ai/FASTFusion-Recomp/HEAD/docs/fusion/images/v020-alpine.jpg",
+          "caption": "Snow covered hillside beside the track on Alpine Trust",
+          "source": "https://github.com/hcc35980-ai/FASTFusion-Recomp",
+          "credit": "FAST Fusion Recomp",
+          "check": "readme"
         }
       ],
       "links": [
@@ -71,5 +106,12 @@
     }
   ],
   "mods": [],
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "wikidata": "Q133807542",
+  "website": "https://fast.shinen.com/fusion/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Fast_Fusion",
+  "cover": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/03/FAST_Fusion.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/Fast_Fusion"
+  }
 }

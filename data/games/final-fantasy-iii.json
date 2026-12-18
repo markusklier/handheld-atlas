@@ -15,7 +15,23 @@
       "platforms": [
         "NES"
       ],
-      "year": 1990
+      "year": 1990,
+      "cover": {
+        "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Final%20Fantasy%20III%20%28Japan%29.png",
+        "source": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System"
+      },
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Snaps/Final%20Fantasy%20III%20%28Japan%29.png",
+          "caption": "NES-Fassung",
+          "source": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Titles/Final%20Fantasy%20III%20%28Japan%29.png",
+          "caption": "Titelbild",
+          "source": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System"
+        }
+      ]
     },
     {
       "id": "pixel-remaster-pc",
@@ -24,7 +40,63 @@
       "platforms": [
         "PC"
       ],
-      "year": 2021
+      "year": 2021,
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/34332fa9-b9f1-44b8-b99c-d2f28ea9d7c8",
+          "device": "AYN Thor Max",
+          "emulator": "GameHub",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Game runs perfect 6+ hours of playtime. Will edit if endgame alters performance - highly unlikely.",
+          "votes": 3,
+          "date": "2026-02-18",
+          "settings": {
+            "Emulator Version": "v5.1.3",
+            "Using GameHub Lite": "True",
+            "Native Rendering+": "Disabled",
+            "Game Resolution": "1920 x 1080",
+            "Compatibility Layer": "proton10.0-arm64x-2",
+            "Translation Parameters": "Game Preset",
+            "DInput Library": "Prefer Native",
+            "GPU Driver": "Turnip_V26.0.0_R8",
+            "Surface Format": "RGBA8",
+            "Audio Driver": "Pulse"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/455d0674-8f91-42a3-ad06-cf7f2a6759fa",
+          "device": "AYN Thor Max",
+          "emulator": "GameHub",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "",
+          "votes": 1,
+          "date": "2026-02-25",
+          "settings": {
+            "Emulator Version": "v5.1.3",
+            "Native Rendering+": "Disabled",
+            "Game Resolution": "1280 x 720",
+            "Compatibility Layer": "proton10.0-arm64x-2",
+            "Translation Parameters": "Game Preset",
+            "DInput Library": "Prefer Native",
+            "GPU Driver": "turnip_v26.0.0_R8",
+            "Surface Format": "RGBA8",
+            "Audio Driver": "Pulse",
+            "VKD3D Version": "vkd3d-2.12"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/2976cc8b-b805-4e02-ae8d-81a3070ab38a"
+        }
+      ]
     },
     {
       "id": "pixel-remaster-android",
@@ -42,7 +114,87 @@
       "platforms": [
         "Nintendo Switch"
       ],
-      "year": 2023
+      "year": 2023,
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/f577fa78-87a7-4033-ba99-d0ff425fe980",
+          "device": "AYN Odin 2 Max",
+          "emulator": "Eden",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "It would take dozens of hours of gameplay to be sure the game is stable/completeable. Understand that the test can only be superficial (works or not, with or without bugs). Be sure to use the Turnip 22 Hot Fix driver, ot",
+          "votes": 1,
+          "date": "2026-01-08",
+          "settings": {
+            "Emulator Version": "0.0.4",
+            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T22hf-toasted.adpkg|||turnip_mrpurple_T22hf-",
+            "Docked Mode": "True",
+            "Limit Speed": "True",
+            "Accuracy Level": "Normal",
+            "Resolution": "1",
+            "Disk shader cache": "True",
+            "Use async shaders": "True",
+            "VSync Mode": "FIFO (On)",
+            "Anti-aliasing method": "None"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/389aa66e-0fb5-4b45-bd63-4043d1a3169e",
+          "device": "AYN Odin 2 Max",
+          "emulator": "Citron",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "It would take dozens of hours of gameplay to be sure the game is stable/completeable. Understand that the test can only be superficial (works or not, with or without bugs). Screenshots available.",
+          "votes": 1,
+          "date": "2026-01-08",
+          "settings": {
+            "Emulator Version": "0.12.25",
+            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T22hf-toasted.adpkg|||turnip_mrpurple_T22hf-",
+            "Accuracy Level": "Normal",
+            "Resolution": "1080p",
+            "VSync Mode": "FIFO (On)",
+            "Window adapting filter": "Bilinear",
+            "Anti-aliasing method": "None",
+            "Anisotropic filtering": "Default",
+            "Disk shader cache": "True",
+            "Use async shaders": "True"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/0fffd74e-e564-4acb-8352-7f3ab4d509e7",
+          "device": "AYN Odin 2 Max",
+          "emulator": "Kenji-NX",
+          "rating": "Playable",
+          "ratingDe": "Spielbar",
+          "rank": 3,
+          "summary": "It would take dozens of hours of gameplay to be sure the game is stable/completeable. Understand that the test can only be superficial (works or not, with or without bugs). The sound crackles, making the game difficult t",
+          "votes": 1,
+          "date": "2026-01-08",
+          "settings": {
+            "Emulator Version": "2.05",
+            "Game Version": "1.0.0 (Kenji-NX 2.05 and less does not support Upd/Dlc in .XCI)",
+            "Docked Mode": "True",
+            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T22hf-toasted",
+            "VSync": "Switch",
+            "DRAM Size": "4GiB",
+            "Ignore Missing Services": "True",
+            "Performance Mode": "True",
+            "NCE (Native Code Execution)": "True",
+            "PPTC (Profiled Persistent Translation Cache)": "True"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/0b01a81d-b9d0-413f-be2f-b2613b09d7c2"
+        }
+      ]
     }
   ],
   "routes": [
@@ -157,5 +309,24 @@
     }
   ],
   "mods": [],
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "wikidata": "Q687559",
+  "playStore": "https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFIII_GP",
+  "wikipedia": "https://en.wikipedia.org/wiki/Final_Fantasy_III",
+  "cover": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Boxarts/Final%20Fantasy%20III%20%28Japan%29.png",
+    "source": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System"
+  },
+  "screenshots": [
+    {
+      "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Snaps/Final%20Fantasy%20III%20%28Japan%29.png",
+      "caption": "Originalspiel",
+      "source": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Titles/Final%20Fantasy%20III%20%28Japan%29.png",
+      "caption": "Titelbild",
+      "source": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System"
+    }
+  ]
 }

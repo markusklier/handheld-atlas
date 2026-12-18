@@ -65,7 +65,50 @@
       "status": "experimental",
       "verification": "ai-unverified",
       "testedOn": [],
-      "screenshots": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/ausnick2001/OpenFF3-Enhanced/HEAD/Docs/Images/banner-video.jpg",
+          "caption": "OpenFF3 Enhanced: watch the showcase video",
+          "source": "https://github.com/ausnick2001/OpenFF3-Enhanced",
+          "credit": "OpenFF3 Enhanced",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/ausnick2001/OpenFF3-Enhanced/HEAD/Docs/Images/hero-1.jpg",
+          "caption": "OpenFF3 Enhanced: before and after",
+          "source": "https://github.com/ausnick2001/OpenFF3-Enhanced",
+          "credit": "OpenFF3 Enhanced",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/ausnick2001/OpenFF3-Enhanced/HEAD/Docs/Images/hero-2.jpg",
+          "caption": "OpenFF3 Enhanced: before and after",
+          "source": "https://github.com/ausnick2001/OpenFF3-Enhanced",
+          "credit": "OpenFF3 Enhanced",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/ausnick2001/OpenFF3-Enhanced/HEAD/Docs/Images/hero-3.jpg",
+          "caption": "OpenFF3 Enhanced: before and after",
+          "source": "https://github.com/ausnick2001/OpenFF3-Enhanced",
+          "credit": "OpenFF3 Enhanced",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/ausnick2001/OpenFF3-Enhanced/HEAD/Docs/Images/shot-full-battle.jpg",
+          "caption": "Before and after",
+          "source": "https://github.com/ausnick2001/OpenFF3-Enhanced",
+          "credit": "OpenFF3 Enhanced",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/ausnick2001/OpenFF3-Enhanced/HEAD/Docs/Images/shot-quality-of-life.jpg",
+          "caption": "Before and after",
+          "source": "https://github.com/ausnick2001/OpenFF3-Enhanced",
+          "credit": "OpenFF3 Enhanced",
+          "check": "readme"
+        }
+      ],
       "links": [
         {
           "label": "GitHub",
@@ -85,5 +128,41 @@
   ],
   "mods": [],
   "updatedAt": "2026-12-17",
-  "remakeOf": "final-fantasy-iii"
+  "remakeOf": "final-fantasy-iii",
+  "cover": {
+    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/239120/library_600x900_2x.jpg",
+    "source": "https://store.steampowered.com/app/239120/"
+  },
+  "screenshots": [
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239120/ss_c279abd3c7a57c1993d1f53cc1213a4ccbcb95da.1920x1080.jpg?t=1775727471",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/239120/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239120/ss_e8e4b7f732584b7520bd8dd9fe940a8629a7a7cc.1920x1080.jpg?t=1775727471",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/239120/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239120/ss_03670a353e04118dbb6fdbc7aece3146904208ab.1920x1080.jpg?t=1775727471",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/239120/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239120/ss_5117a06472c467f7c2ee48f4915b3a1bd91ad31f.1920x1080.jpg?t=1775727471",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/239120/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239120/ss_05acaa5c45a3f544accd11af66c3fc3ee84d08ab.1920x1080.jpg?t=1775727471",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/239120/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239120/ss_5a0e662ea8d489107e4b9530b1dd7452d91552e9.1920x1080.jpg?t=1775727471",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/239120/"
+    }
+  ]
 }

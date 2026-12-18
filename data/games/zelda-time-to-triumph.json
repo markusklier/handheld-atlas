@@ -42,7 +42,36 @@
       "status": "experimental",
       "verification": "ai-unverified",
       "testedOn": [],
-      "screenshots": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/Thesoim/Zelda-Time-to-Triumph---Port-Android-/HEAD/assets/cover-art.png",
+          "caption": "Zelda: Time to Triumph cover artwork",
+          "source": "https://github.com/Thesoim/Zelda-Time-to-Triumph---Port-Android-",
+          "credit": "Time to Triumph – Android-Port",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Thesoim/Zelda-Time-to-Triumph---Port-Android-/HEAD/assets/screenshots/gameplay-1.png",
+          "caption": "Gameplay scene with Android touch controls",
+          "source": "https://github.com/Thesoim/Zelda-Time-to-Triumph---Port-Android-",
+          "credit": "Time to Triumph – Android-Port",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Thesoim/Zelda-Time-to-Triumph---Port-Android-/HEAD/assets/screenshots/gameplay-2.png",
+          "caption": "Exploration gameplay with the on screen control layout",
+          "source": "https://github.com/Thesoim/Zelda-Time-to-Triumph---Port-Android-",
+          "credit": "Time to Triumph – Android-Port",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Thesoim/Zelda-Time-to-Triumph---Port-Android-/HEAD/assets/screenshots/gameplay-3.png",
+          "caption": "Adjustable touch controls over a gameplay scene",
+          "source": "https://github.com/Thesoim/Zelda-Time-to-Triumph---Port-Android-",
+          "credit": "Time to Triumph – Android-Port",
+          "check": "readme"
+        }
+      ],
       "links": [
         {
           "label": "GitHub",

@@ -51,6 +51,20 @@
           "credit": "showdown-ds",
           "check": "source-verified",
           "dual": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/castdrian/showdown-ds/HEAD/media/showdown-battle-live-both-sides.png?v=1afa7a1239302d36",
+          "caption": "Live Gen 9 battle with both Pokémon visible, paired with its matching move selec",
+          "source": "https://github.com/castdrian/showdown-ds",
+          "credit": "Showdown! für AYN Thor",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/castdrian/showdown-ds/HEAD/media/showdown-battle-party-live-both-sides.png?v=486dcecbe60d0d8b",
+          "caption": "The same live battle with both Pokémon visible, paired with its matching six Pok",
+          "source": "https://github.com/castdrian/showdown-ds",
+          "credit": "Showdown! für AYN Thor",
+          "check": "readme"
         }
       ],
       "links": [

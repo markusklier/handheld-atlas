@@ -15,7 +15,195 @@
       "platforms": [
         "Nintendo Switch"
       ],
-      "year": 2024
+      "year": 2024,
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/9454a2f4-9a1a-4ea4-8026-794c5a75d44a",
+          "device": "AYN Odin 2 Portal Max",
+          "emulator": "Sudachi",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "This game runs perfectly with Mesa Turnip Driver v25.2.0-R8-Auto 1x (720p/1080p) Docked Mode game runs at 30 FPS pinned.",
+          "votes": 3,
+          "date": "2025-07-12",
+          "settings": {
+            "Emulator Version": "Build c7431bd",
+            "Driver Version": "Mesa Turnip Driver v25.2.0-R8-Auto",
+            "Accuracy Level": "High",
+            "Resolution": "1x (720p/1080p) Docked Mode ( Emulated via toggle switch)",
+            "VSync Mode": "Immediate (Off)",
+            "Window adapting filter": "Bilinear",
+            "Anti-aliasing method": "None",
+            "Anisotropic filtering": "Default",
+            "Disk shader cache": "True",
+            "Docked Mode": "True"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/2059a487-a169-4172-a3ad-47bfc958841a",
+          "device": "AYN Thor Max",
+          "emulator": "Eden",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "Periodic stutters",
+          "votes": 4,
+          "date": "2025-11-04",
+          "settings": {
+            "Emulator Version": "0.0.4-rc1",
+            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T22hf-toasted.adpkg|||turnip_mrpurple_T22hf-",
+            "Docked Mode": "True",
+            "Limit Speed": "True",
+            "Accuracy Level": "Normal",
+            "Resolution": "1",
+            "Disk shader cache": "True",
+            "VSync Mode": "FIFO (On)",
+            "Anti-aliasing method": "None",
+            "Anisotropic filtering": "Default"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/ab4f8cfc-98e0-4648-bf04-f83227dd8a0d",
+          "device": "AYN Odin 2 Pro",
+          "emulator": "Eden",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "A few weird colors and shadows and occasional crash. Played all the way through the first island. Reactive flushing and high accuracy is required to get it working.",
+          "votes": 3,
+          "date": "2025-09-17",
+          "settings": {
+            "Emulator Version": "0.0.3",
+            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T22hf-toasted.adpkg|||turnip_mrpurple_T22hf-",
+            "Accuracy Level": "High",
+            "Resolution": "720p/1080p",
+            "VSync Mode": "FIFO (On)",
+            "Window adapting filter": "Bilinear",
+            "Anti-aliasing method": "None",
+            "Anisotropic filtering": "Default",
+            "Disk shader cache": "True",
+            "Use async shaders": "True"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/96226d42-1a10-446b-b084-b8e384254173",
+          "device": "AYN Odin 2 Max",
+          "emulator": "Eden",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "Seems to be stable with just \"Accuracy Level: High\" enabled, I played until the screenshot without freezing. However I saw small graphical bugs, and some slowdowns 2 screens: https://postimg.cc/gallery/jqF0XnR",
+          "votes": 1,
+          "date": "2025-08-29"
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/6db8b5e7-5da3-4ef5-9141-786dab2e68f1",
+          "device": "Retroid Pocket 6",
+          "emulator": "Eden",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "Enable \"Force maximum clock speed\" in the GPU settings.",
+          "votes": 0,
+          "date": "2026-06-11"
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/74fd58b2-1038-4cb2-8869-9b4923097031",
+          "device": "AYN Odin 2 Portal Max",
+          "emulator": "Eden",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "A few graphic glitches that doesn't affect experience at all. Game works fine.",
+          "votes": 0,
+          "date": "2026-01-22"
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/3c905c2c-08d4-4ea8-a698-0257802bac3e",
+          "device": "AYN Thor Pro",
+          "emulator": "Citron",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "Played first stage only. FPS graph fluctuates but feels like constant 30 fps. Alternative to Eden which doesnt boot at all for me.",
+          "votes": 0,
+          "date": "2025-11-15",
+          "settings": {
+            "Emulator Version": "0.11",
+            "Driver Version": "[KIMCHI Turnip]  v25.3.0 - Revision 6|||Turnip_v25.3.0_R6.zip",
+            "Accuracy Level": "Normal",
+            "Resolution": "1x (720p/1080p)",
+            "VSync Mode": "FIFO (On)",
+            "Window adapting filter": "Bilinear",
+            "Anti-aliasing method": "None",
+            "Anisotropic filtering": "Default",
+            "Disk shader cache": "True",
+            "Use async shaders": "True"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/650c7f0e-1b07-4d9a-85b6-a7acc0d8a2ae",
+          "device": "AYN Odin 2 Max",
+          "emulator": "Citron",
+          "rating": "Ingame",
+          "ratingDe": "Mit Fehlern",
+          "rank": 5,
+          "summary": "- Crashes when using any drivers other than 819.2 (so use 819.2...) - Can see the intro and title screen. But when you get into the game, the image is all glitchy, and it crashes if you touch a crab, even if you manage t",
+          "votes": 1,
+          "date": "2026-01-11",
+          "settings": {
+            "Emulator Version": "0.12.25",
+            "Driver Version": "[KIMCHI Turnip] Qualcomm v819.2|||8Elite2-842.6.zip",
+            "Accuracy Level": "Normal",
+            "Resolution": "1080p",
+            "VSync Mode": "FIFO (On)",
+            "Window adapting filter": "Bilinear",
+            "Anti-aliasing method": "None",
+            "Anisotropic filtering": "Default",
+            "Disk shader cache": "True",
+            "Use async shaders": "True"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/e1130b61-968a-4ba5-8922-435fbd2fc737",
+          "device": "AYN Odin 2 Max",
+          "emulator": "Kenji-NX",
+          "rating": "Loadable",
+          "ratingDe": "Lädt nur",
+          "rank": 7,
+          "summary": "Freeze when loading.",
+          "votes": 1,
+          "date": "2026-01-11",
+          "settings": {
+            "Emulator Version": "2.05",
+            "Game Version": "1.0.0",
+            "Docked Mode": "True",
+            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T22hf-toasted",
+            "VSync": "Switch",
+            "DRAM Size": "4GiB",
+            "Ignore Missing Services": "True",
+            "Performance Mode": "True",
+            "NCE (Native Code Execution)": "True",
+            "PPTC (Profiled Persistent Translation Cache)": "True"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/3746324b-d2e6-41ae-adb1-dc36b66df16f"
+        }
+      ]
     }
   ],
   "routes": [
@@ -74,5 +262,11 @@
     }
   ],
   "mods": [],
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "wikidata": "Q126722673",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mario_%26_Luigi%3A_Brothership",
+  "cover": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/0f/Mario_%26_Luigi_-_Brothership_%28cover_art%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/Mario_%26_Luigi%3A_Brothership"
+  }
 }

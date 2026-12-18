@@ -17,7 +17,39 @@
       "platforms": [
         "PC"
       ],
-      "year": 2010
+      "year": 2010,
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/071c85f1-7880-48e6-8f35-3b6776d3baea",
+          "device": "Xiaomi Poco F6 Pro",
+          "emulator": "GameHub",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "TextureStreamingMemoryLimit=2048.000000 in Bioshock2SP.ini located in AppData\\Roaming\\Bioshock2Steam\\ to fix low texture bug along with WINEESYNC=0 in variables.",
+          "votes": 0,
+          "date": "2026-01-27",
+          "settings": {
+            "Emulator Version": "v5.1.3",
+            "Using GameHub Lite": "True",
+            "Native Rendering+": "Disabled",
+            "Game Resolution": "1280 x 720",
+            "Environment Variables": "WINEESYNC=0",
+            "Compatibility Layer": "wine10.6-arm64x-2",
+            "Translation Parameters": "Game Preset",
+            "DInput Library": "Prefer Native",
+            "GPU Driver": "turnip_26.0.0_R4_mem",
+            "Surface Format": "RGBA8"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/b0d85a8a-88de-4caf-af5d-12a2d6524a07"
+        }
+      ]
     },
     {
       "id": "xbox-360",
@@ -95,5 +127,43 @@
     }
   ],
   "mods": [],
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "wikidata": "Q302839",
+  "wikipedia": "https://en.wikipedia.org/wiki/BioShock_2",
+  "cover": {
+    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/8850/library_600x900_2x.jpg",
+    "source": "https://store.steampowered.com/app/8850/"
+  },
+  "screenshots": [
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8850/ss_6bb369bee2bfb08d7486f39c4bb6e242375a6442.1920x1080.jpg?t=1796926904",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/8850/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8850/ss_c5a491a8211f060b5de8988b1fe10ecf49e53f87.1920x1080.jpg?t=1796926904",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/8850/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8850/ss_87a0cd2245cbe6d8462e1ff4df6bba5838e1dfe0.1920x1080.jpg?t=1796926904",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/8850/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8850/ss_b8021f110086fae1090ff64be9ebbdaffceee0bd.1920x1080.jpg?t=1796926904",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/8850/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8850/ss_202cdf1a67cab25a0d2c9c28270b0d683cd91f05.1920x1080.jpg?t=1796926904",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/8850/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8850/ss_3c1a818a8b75e8d95f1160cc5105ed12964b1cf2.1920x1080.jpg?t=1796926904",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/8850/"
+    }
+  ]
 }

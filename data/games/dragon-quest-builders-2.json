@@ -17,7 +17,123 @@
       "platforms": [
         "Nintendo Switch"
       ],
-      "year": 2018
+      "year": 2018,
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/7c6a127d-d039-426b-a928-aaca1c17a079",
+          "device": "AYN Thor Pro",
+          "emulator": "Eden",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Runs well at 45-60 fps, however the Thor heats up more than I'm comfortable with, hovering at 85-90ºC. Disabling docked mode helps a little, but I recommend limiting speed instead. The game runs with an unlocked framerat",
+          "votes": 1,
+          "date": "2025-12-20",
+          "settings": {
+            "Emulator Version": "0.0.4-rc3",
+            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T22hf-toasted.adpkg|||turnip_mrpurple_T22hf-",
+            "Docked Mode": "True",
+            "Limit Speed": "True",
+            "Accuracy Level": "Normal",
+            "Resolution": "1",
+            "Disk shader cache": "True",
+            "Use async shaders": "True",
+            "VSync Mode": "FIFO (On)",
+            "Anti-aliasing method": "None"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/2b2179db-d247-4e73-aed5-c63460d0a1ed",
+          "device": "AYN Thor Max",
+          "emulator": "Eden",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Runs pretty stable at 60fps with Vulkan",
+          "votes": 0,
+          "date": "2026-05-12",
+          "settings": {
+            "Average FPS": "60",
+            "Docked Mode": "True",
+            "Limit Speed": "True",
+            "GPU API": "Vulkan",
+            "CPU accuracy": "Auto",
+            "CPU backend": "Native code execution (NCE)",
+            "Enhanced Frame Pacing": "True",
+            "VRAM Usage Mode": "Conservative",
+            "NVDEC Emulation": "CPU",
+            "ASTC Recompression Method": "Uncompressed"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/81102f51-8d98-4a15-b63e-d71e897c1f86",
+          "device": "AYN Odin 2 Max",
+          "emulator": "Eden",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "45 to 60 fps in 1080p, depending on the viewing angle. But at the cost of a big heating of the console (in mode: Standard). So I advise rather to play in 720p+FSR (70%) and with the fan in mode: Smart. Activate in Eden V",
+          "votes": 3,
+          "date": "2025-09-14"
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/fd5603f1-8ef5-493d-9999-0fc75ef59071",
+          "device": "AYN Odin 2 Max",
+          "emulator": "Citron",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "A little slow at times, but perfectly playable. Screenshots available.",
+          "votes": 1,
+          "date": "2026-01-08",
+          "settings": {
+            "Emulator Version": "0.12.25",
+            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T22hf-toasted.adpkg|||turnip_mrpurple_T22hf-",
+            "Accuracy Level": "Normal",
+            "Resolution": "1080p",
+            "VSync Mode": "FIFO (On)",
+            "Window adapting filter": "Bilinear",
+            "Anti-aliasing method": "None",
+            "Anisotropic filtering": "Default",
+            "Disk shader cache": "True",
+            "Use async shaders": "True"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/dba78cdd-1e98-4c86-9b16-14d15f41df75",
+          "device": "AYN Odin 2 Max",
+          "emulator": "Kenji-NX",
+          "rating": "Loadable",
+          "ratingDe": "Lädt nur",
+          "rank": 7,
+          "summary": "Extremely slow to load; I waited over 5 minutes, and it wasn't even 50% loaded yet...",
+          "votes": 1,
+          "date": "2026-01-08",
+          "settings": {
+            "Emulator Version": "2.05",
+            "Game Version": "1.0.0 (Kenji-NX 2.05 and less does not support Upd/Dlc in .XCI)",
+            "Docked Mode": "True",
+            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T22hf-toasted",
+            "VSync": "Switch",
+            "DRAM Size": "4GiB",
+            "Ignore Missing Services": "True",
+            "Performance Mode": "True",
+            "NCE (Native Code Execution)": "True",
+            "PPTC (Profiled Persistent Translation Cache)": "True"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/5c0c8f7a-4546-4a86-9e9d-097a79600eaf"
+        }
+      ]
     },
     {
       "id": "playstation-4",
@@ -93,5 +209,44 @@
     }
   ],
   "mods": [],
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "wikidata": "Q52161838",
+  "website": "https://square-enix-games.com/en_EU/games/dragon-quest-builders-2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dragon_Quest_Builders_2",
+  "cover": {
+    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1072420/library_600x900_2x.jpg",
+    "source": "https://store.steampowered.com/app/1072420/"
+  },
+  "screenshots": [
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1072420/ss_47cc0703debbb8c0ed66b96fea2e164af5c548a7.1920x1080.jpg?t=1775724306",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1072420/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1072420/ss_d52a284f0afb2f56d88051870e8fc75aa31b12de.1920x1080.jpg?t=1775724306",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1072420/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1072420/ss_1007a35a45f4109046398fe4d39bce2a5a7885c7.1920x1080.jpg?t=1775724306",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1072420/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1072420/ss_317716627f3dfed40bcb1628274919527b2da0c0.1920x1080.jpg?t=1775724306",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1072420/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1072420/ss_ecb633121e7451cd354b0cb7b29edf48da51cfc3.1920x1080.jpg?t=1775724306",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1072420/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1072420/ss_b280692f08886dc01dacd7fe71661aeb5646c791.1920x1080.jpg?t=1775724306",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1072420/"
+    }
+  ]
 }

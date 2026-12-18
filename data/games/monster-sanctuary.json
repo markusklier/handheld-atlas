@@ -16,7 +16,87 @@
       "platforms": [
         "PC"
       ],
-      "year": 2020
+      "year": 2020,
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/15e31061-fc9d-45c8-983b-3067feb72797",
+          "device": "AYN Thor Max",
+          "emulator": "GameHub",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "",
+          "votes": 1,
+          "date": "2026-04-10",
+          "settings": {
+            "Emulator Version": "v5.3.5",
+            "Native Rendering+": "Disabled",
+            "Game Resolution": "1280 x 720",
+            "Compatibility Layer": "proton10.0-arm64x-2",
+            "Translation Parameters": "Game Preset",
+            "DInput Library": "Prefer Native",
+            "GPU Driver": "turnip_v26.1.0_R4",
+            "Surface Format": "RGBA8",
+            "Audio Driver": "Pulse",
+            "VKD3D Version": "vkd3d-2.12"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/4ad61d25-6135-4a9e-84f0-9a9e08573e40",
+          "device": "AYN Thor Max",
+          "emulator": "GameNative",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Perfect 60fps",
+          "votes": 0,
+          "date": "2026-04-19",
+          "settings": {
+            "Emulator Version": "0.9.0",
+            "Container Variant": "bionic",
+            "Wine Version": "proton-10.0-arm64ec",
+            "Resolution (Screen Size)": "1280x720 (16:9)",
+            "Audio Driver": "pulse",
+            "Steam Type": "normal",
+            "Graphics Driver": "Turnip (Adreno)",
+            "Dynamic Driver Version": "[KIMCHI Turnip] v26.0.0 - Revision 8 + super beta 8xx support|||turnip_a8xx.zip",
+            "DX Wrapper": "DXVK",
+            "DXVK Version": "2.4.1-gplasync"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/7b685041-5177-482c-ac31-fc3cf16fcc79",
+          "device": "AYN Thor Max",
+          "emulator": "GameHub",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Runs 60 fps locked default settings",
+          "votes": 0,
+          "date": "2025-12-10",
+          "settings": {
+            "Emulator Version": "V5. 1.3",
+            "Using GameHub Lite": "True",
+            "Native Rendering+": "Disabled",
+            "Game Resolution": "1280 x 720",
+            "Compatibility Layer": "proton10.0-x64x-1",
+            "Translation Parameters": "Intermediate",
+            "DInput Library": "Prefer Native",
+            "GPU Driver": "Turnip_v25. 0.0_R1",
+            "Surface Format": "RGBA8",
+            "Audio Driver": "Pulse"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/d6e86c21-d5de-4c57-abeb-cf57262b1c01"
+        }
+      ]
     },
     {
       "id": "nintendo-switch",
@@ -84,5 +164,43 @@
     }
   ],
   "mods": [],
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "wikidata": "Q68207044",
+  "wikipedia": "https://en.wikipedia.org/wiki/Monster_Sanctuary",
+  "cover": {
+    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/814370/library_600x900_2x.jpg",
+    "source": "https://store.steampowered.com/app/814370/"
+  },
+  "screenshots": [
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814370/ss_e3ab1f39569cd006a30b6b2d42167fbe82fe1366.1920x1080.jpg?t=1796050478",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/814370/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814370/ss_88390afe7108c67c2693c0cf11fd601d1e619c46.1920x1080.jpg?t=1796050478",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/814370/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814370/ss_4e67fbd67b2de4618855521d5e92a04abe3e5587.1920x1080.jpg?t=1796050478",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/814370/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814370/ss_d50027f09c2187eff9f8876b16b0a6a0c6d340eb.1920x1080.jpg?t=1796050478",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/814370/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814370/ss_88f4d38f5dac9a5cdb1cdeb9038932d68d7eb897.1920x1080.jpg?t=1796050478",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/814370/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814370/ss_f19282717bdaa4311989e361bf070b485a5f999b.1920x1080.jpg?t=1796050478",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/814370/"
+    }
+  ]
 }

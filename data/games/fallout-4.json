@@ -304,6 +304,13 @@
           "credit": "thor-pipboy",
           "check": "source-verified",
           "dual": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/harmssi/thor-pipboy/HEAD/docs/screenshots/fav.jpg",
+          "caption": "FAV tab: quick keys 1–12 as tiles with the 10 mm pistol on slot 4, Stimpak and R",
+          "source": "https://github.com/harmssi/thor-pipboy",
+          "credit": "Thor Pip-Boy",
+          "check": "readme"
         }
       ],
       "links": [

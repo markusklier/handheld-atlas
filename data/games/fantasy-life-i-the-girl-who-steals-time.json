@@ -6,7 +6,8 @@
     "PC",
     "Nintendo Switch",
     "PlayStation 5",
-    "Xbox Series"
+    "Xbox Series",
+    "PlayStation 4"
   ],
   "genre": "Rollenspiel",
   "summary": "Nachfolger des 3DS-Spiels; mit Eden Duo kehren Karte und Aufträge auf einen zweiten Bildschirm zurück.",
@@ -18,7 +19,99 @@
       "platforms": [
         "Nintendo Switch"
       ],
-      "year": 2025
+      "year": 2025,
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/83456880-71c6-4956-8478-c16a48d60e29",
+          "device": "AYN Odin 2 Portal Max",
+          "emulator": "Sudachi",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "This game runs perfectly with **Mesa Turnip Driver v25.2.0-R8-Auto (which is the same as) --> [KIMCHI Turnip] 06042025 1x (720p/1080p) Handheld, no need for Docked Mode,** game runs at 30FPS pinned but sits at about 31.5",
+          "votes": 1,
+          "date": "2025-07-30",
+          "settings": {
+            "Emulator Version": "Build c7431bd",
+            "Driver Version": "[K11MCH1/AdrenoToolsDrivers] 06042025",
+            "Accuracy Level": "High",
+            "Resolution": "1x (720p/1080p) Docked Mode ( Emulated via toggle switch)",
+            "VSync Mode": "FIFO (On)",
+            "Window adapting filter": "Bilinear",
+            "Anti-aliasing method": "None",
+            "Anisotropic filtering": "Default",
+            "Disk shader cache": "True",
+            "Docked Mode": "True"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/92903e47-a89c-45ea-adf2-2a53b83f6b79",
+          "device": "AYN Odin 2 Max",
+          "emulator": "Eden",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "30 fps stable with minor dips to the 28-25 range. No audio or graphic issues. This config is working on version 1.0.0 of the game, latest update has compatibility issues and won't start on any turnip driver I tried. Also",
+          "votes": 3,
+          "date": "2025-10-23",
+          "settings": {
+            "Emulator Version": "0.0.3",
+            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T22hf-toasted.adpkg|||turnip_mrpurple_T22hf-",
+            "Docked Mode": "True",
+            "Limit Speed": "True",
+            "Accuracy Level": "High",
+            "Resolution": "1",
+            "Disk shader cache": "True",
+            "Use reactive flushing": "True",
+            "VSync Mode": "Immediate (Off)",
+            "Anti-aliasing method": "None"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/4db998e8-94e2-4f73-b244-a647cc34d88c",
+          "device": "AYN Odin 2 Portal Max",
+          "emulator": "Eden",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "**Notes:** This game runs Great with **Mesa Turnip Driver v25.2.0-R8-Auto (which is the same as) --> [KIMCHI Turnip] 06042025** **1x (720p/1080p) Handheld**, *no need for Docked Mode*, game runs at **30FPS pinned**",
+          "votes": 1,
+          "date": "2025-08-22",
+          "settings": {
+            "Emulator Version": "0.0.3-rc2",
+            "Driver Version": "[KIMCHI Turnip] 06042025|||Turnip_v25.2.0_R8_Auto.zip",
+            "Accuracy Level": "High",
+            "Resolution": "1x (720p/1080p) Handheld Mode",
+            "VSync Mode": "FIFO (On)",
+            "Window adapting filter": "Bilinear",
+            "Anti-aliasing method": "None",
+            "Anisotropic filtering": "Default",
+            "Disk shader cache": "True",
+            "Use async shaders": "True"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/5f4b8afb-83f4-4a0f-a394-098c6328bbab",
+          "device": "AYN Thor Max",
+          "emulator": "Eden",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "I use Eden nightly for this",
+          "votes": 0,
+          "date": "2026-09-10"
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/3e09c265-18a2-4414-8dd0-e67101d9feb2"
+        }
+      ]
     },
     {
       "id": "pc",
@@ -27,7 +120,99 @@
       "platforms": [
         "PC"
       ],
-      "year": 2025
+      "year": 2025,
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/af136dac-f64f-48dc-a770-a93976161683",
+          "device": "AYN Thor Max",
+          "emulator": "GameHub",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "Had to go into the container desktop to change the launch file in the .ini file to get this game to skip the anti cheat",
+          "votes": 1,
+          "date": "2025-12-29",
+          "settings": {
+            "Emulator Version": "v5.3.5",
+            "Native Rendering+": "Auto",
+            "Game Resolution": "1366x768",
+            "Compatibility Layer": "proton10.0-arm64x-2",
+            "Translation Parameters": "Extreme",
+            "DInput Library": "Prefer Native",
+            "GPU Driver": "turnip_v26.0.0_R7",
+            "Surface Format": "BGRA8",
+            "Audio Driver": "Pulse",
+            "VKD3D Version": "vkd3d-2.12"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/10146694-5e5c-42ad-a2d0-a5de35ba2d4d",
+          "device": "AYN Odin 2 Mini Pro",
+          "emulator": "GameNative",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "The game runs around 40-60 fps on the low settings on 720p. You just have to keep in mind that in order to play the game you have to bypass the anti cheat by modifying the .ini to use the .exe inside the folder /Game/Bin",
+          "votes": 0,
+          "date": "2025-07-08",
+          "settings": {
+            "Emulator Version": "0.2.17",
+            "Graphics Driver": "Turnip 25.2.0",
+            "DX Wrapper": "DXVK",
+            "DX Wrapper Config (Version, Frame Rate, Max Memory)": "Version: 2.6.1-gplasync\nDefault configuration",
+            "Audio Driver": "ALSA",
+            "Environment Variables": "Default Configuration",
+            "Box64 Version": " 0.3.6",
+            "Box64 Preset": "Performance",
+            "Startup Selection": "Aggressive (Stop services on startup)",
+            "Resolution (Screen Size)": "1366x768"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/98cf6ebb-142d-4025-9cd1-6f04f3fd63eb",
+          "device": "AYN Thor Max",
+          "emulator": "GameHub",
+          "rating": "Playable",
+          "ratingDe": "Spielbar",
+          "rank": 3,
+          "summary": "Ayn Thor Max - GameHub Lite 5.1.8 - 30 FPS Important: EAC will block the startup if you just download and start the game. What I did to go around that: - Download (I did via GameHub Lite) - Press the 3 Dots for Options -",
+          "votes": 2,
+          "date": "2026-07-30",
+          "settings": {
+            "Emulator Version": "5.1.8",
+            "Using GameHub Lite": "True",
+            "Native Rendering+": "Disabled",
+            "Game Resolution": "1280 x 720",
+            "Command Line": "-dx11",
+            "Compatibility Layer": "proton10.0-arm64x-2",
+            "Translation Parameters": "Extreme",
+            "DInput Library": "Prefer Native",
+            "GPU Driver": "turnip_v26.1.0_R1",
+            "Surface Format": "RGBA8"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/15e12186-7869-4599-ac92-67fb157804f2",
+          "device": "AYN Thor Pro",
+          "emulator": "GameHub",
+          "rating": "Playable",
+          "ratingDe": "Spielbar",
+          "rank": 3,
+          "summary": "Runs fine on GameHub, just need to change the Gamebootstrap.ini to bypass EAC. The game does work in GameNative too, although cross-save doesnt work in it (it works just fine in GameHub). Also, it runs way smoother with ",
+          "votes": 0,
+          "date": "2026-07-18"
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/e73b6cb7-9bbf-40ba-9ec4-220085c493ac"
+        }
+      ]
     },
     {
       "id": "playstation-5",
@@ -38,6 +223,36 @@
         "Xbox Series"
       ],
       "year": 2025
+    },
+    {
+      "id": "playstation-4-2025",
+      "name": "PlayStation 4 (2025)",
+      "type": "original",
+      "year": 2025,
+      "platforms": [
+        "PlayStation 4"
+      ],
+      "links": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q116734047"
+        }
+      ]
+    },
+    {
+      "id": "android-2026",
+      "name": "Android (2026)",
+      "type": "android",
+      "year": 2026,
+      "platforms": [
+        "Android"
+      ],
+      "links": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q116734047"
+        }
+      ]
     }
   ],
   "routes": [
@@ -95,5 +310,44 @@
     }
   ],
   "mods": [],
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "wikidata": "Q116734047",
+  "website": "https://www.fantasylife.jp/fli/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Fantasy_Life_i%3A_The_Girl_Who_Steals_Time",
+  "cover": {
+    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2993780/library_600x900_2x.jpg",
+    "source": "https://store.steampowered.com/app/2993780/"
+  },
+  "screenshots": [
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2993780/ss_790f3c235f2be0dc4b35f5c271efa02acb4f8f80.1920x1080.jpg?t=1749900924",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/2993780/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2993780/ss_4ac41992dab42acaf83a66f9948ce599649ccdd0.1920x1080.jpg?t=1749900924",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/2993780/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2993780/0385421f8c5bf77431130704e0495a0701c617ca/ss_0385421f8c5bf77431130704e0495a0701c617ca.1920x1080.jpg?t=1749900924",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/2993780/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2993780/ss_37497e5f68ce3e1ff29d034d41b573056da3b9fd.1920x1080.jpg?t=1749900924",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/2993780/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2993780/ss_63033f1cf7e7aa540e4f50042b15835837d4fa79.1920x1080.jpg?t=1749900924",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/2993780/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2993780/ss_091d0e4e26efc16d2bd296b0535b7c706256aee3.1920x1080.jpg?t=1749900924",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/2993780/"
+    }
+  ]
 }

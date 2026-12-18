@@ -18,7 +18,110 @@
       "platforms": [
         "PC"
       ],
-      "year": 2013
+      "year": 2013,
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/45973ed4-8a6f-4377-a639-f072e909d890",
+          "device": "AYN Thor Pro",
+          "emulator": "GameHub",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Set launch parameter to -dx10",
+          "votes": 2,
+          "date": "2026-06-13",
+          "settings": {
+            "Emulator Version": "6.0.8_Overseas",
+            "Native Rendering+": "Disabled",
+            "Game Resolution": "960x544",
+            "Command Line": "-dx10",
+            "Compatibility Layer": "proton11.0-arm64x",
+            "Translation Parameters": "Extreme",
+            "DInput Library": "Prefer Native",
+            "GPU Driver": "Turnip_25.0.0_R1",
+            "Surface Format": "RGBA8",
+            "Audio Driver": "Pulse"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/204916f1-f9a5-4f85-9bd5-0ef70ee558b2",
+          "device": "Retroid Pocket 6",
+          "emulator": "Winlator",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Locate SinglePlayer/BMGame/Config/BmEngine.ini and Set \"AllowD3D10 and AllowD311\" = false.",
+          "votes": 0,
+          "date": "2026-06-12",
+          "settings": {
+            "Winlator Fork": "ludashi",
+            "Emulator Version": "7.1.4x-cmod",
+            "Controller Support": "True",
+            "Wine Version": "proton-9.0-x86_64",
+            "Turnip Driver Version ": "[StevenMXZ] Turnip v26.2.0-R6|||Turnip_v26.2.0-R6.zip",
+            "Graphics Driver": "Turnip",
+            "DX Wrapper": "DXVK",
+            "DX Wrapper Config (Version, Frame Rate, Max Memory)": "DXVK Version: 1.11.1-sarek",
+            "Audio Driver": "PulseAudio",
+            "Environment Variables": "BOX64_DYNAREC_STRONGMEM = 1\nBOX_DYNAREC_SAFEFLAGS = 0"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/a28d249f-457e-451e-9d95-3fbb5b7c8bc6",
+          "device": "AYN Odin 2 Pro",
+          "emulator": "GameNative",
+          "rating": "Nothing",
+          "ratingDe": "Läuft nicht",
+          "rank": 8,
+          "summary": "Sync Error at start. Can't open container either.",
+          "votes": 2,
+          "date": "2025-11-18",
+          "settings": {
+            "Emulator Version": "0.5.2",
+            "Graphics Driver": "Vortek (Universal)",
+            "DX Wrapper": "DXVK",
+            "DXVK Version": "2.6.1-gplasync",
+            "Audio Driver": "ALSA",
+            "Box64 Version": "0.3.6",
+            "Box64 Preset": "Intermediate",
+            "Startup Selection": "Aggressive (Stop services on startup)",
+            "Resolution (Screen Size)": "1280x720"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/affbb739-e1b4-49db-a553-1158c3595543",
+          "device": "AYN Thor Pro",
+          "emulator": "GameNative",
+          "rating": "Nothing",
+          "ratingDe": "Läuft nicht",
+          "rank": 8,
+          "summary": "Getting an application load error tried turning on unpack files and still nothing",
+          "votes": 1,
+          "date": "2026-05-20",
+          "settings": {
+            "Emulator Version": "V0.9.2",
+            "Container Variant": "bionic",
+            "Wine Version": "proton-11.0.-1-arm64ec-1",
+            "Resolution (Screen Size)": "1280x720 (16:9)",
+            "Audio Driver": "alsa",
+            "Steam Type": "normal",
+            "Startup Selection": "Aggressive (Stop services on startup)",
+            "32-bit Emulator": "fex",
+            "64-bit Emulator": "fex",
+            "Box64 Version": "0.3.6"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/919d407b-8ae8-4022-abfb-3d6644f3b93b"
+        }
+      ]
     },
     {
       "id": "playstation-3",
@@ -91,5 +194,40 @@
     }
   ],
   "mods": [],
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "wikidata": "Q10826261",
+  "website": "https://www.warnerbros.com/games-and-apps/batman-arkham-origins",
+  "playStore": "https://play.google.com/store/apps/details?id=com.wb.goog.batman.brawler2013",
+  "wikipedia": "https://en.wikipedia.org/wiki/Batman%3A_Arkham_Origins",
+  "cover": {
+    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/209000/library_600x900_2x.jpg",
+    "source": "https://store.steampowered.com/app/209000/"
+  },
+  "screenshots": [
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/209000/ss_41f68844251c4acbf5d8b68899b212705c6afc0e.1920x1080.jpg?t=1746562474",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/209000/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/209000/ss_1f444402878ebdef6d54386d2a0cdfacbc7b4ee4.1920x1080.jpg?t=1746562474",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/209000/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/209000/ss_462c48dd9fa9e76d1f3f8159eeadea3da6b0e43e.1920x1080.jpg?t=1746562474",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/209000/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/209000/ss_c627d2ffac1be5b846af610342ea99a0d2891434.1920x1080.jpg?t=1746562474",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/209000/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/209000/ss_16fcb3b8bdc21baa947adba5dced4f4cef398cfd.1920x1080.jpg?t=1746562474",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/209000/"
+    }
+  ]
 }

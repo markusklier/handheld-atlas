@@ -63,6 +63,34 @@
           "credit": "Fallout2Ce-Dualscreen-Android",
           "check": "source-verified",
           "dual": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sirbilliams/Fallout2Ce-Dualscreen-Android/HEAD/docs/screenshots/v2-pipboy-quests.jpg",
+          "caption": "Pip Boy 2000 quests (2.0)",
+          "source": "https://github.com/sirbilliams/Fallout2Ce-Dualscreen-Android",
+          "credit": "Fallout 2 Dualscreen",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sirbilliams/Fallout2Ce-Dualscreen-Android/HEAD/docs/screenshots/v2-world-map.jpg",
+          "caption": "World map travel on the bottom screen (2.0)",
+          "source": "https://github.com/sirbilliams/Fallout2Ce-Dualscreen-Android",
+          "credit": "Fallout 2 Dualscreen",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sirbilliams/Fallout2Ce-Dualscreen-Android/HEAD/docs/screenshots/thor-dialogue.jpg",
+          "caption": "Arroyo Elder dialogue on both screens",
+          "source": "https://github.com/sirbilliams/Fallout2Ce-Dualscreen-Android",
+          "credit": "Fallout 2 Dualscreen",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sirbilliams/Fallout2Ce-Dualscreen-Android/HEAD/docs/screenshots/thor-barter.jpg",
+          "caption": "Barter on both screens",
+          "source": "https://github.com/sirbilliams/Fallout2Ce-Dualscreen-Android",
+          "credit": "Fallout 2 Dualscreen",
+          "check": "readme"
         }
       ],
       "links": [
@@ -83,5 +111,11 @@
     }
   ],
   "mods": [],
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "wikidata": "Q910938",
+  "wikipedia": "https://en.wikipedia.org/wiki/Fallout_2",
+  "cover": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/c3/PC_Game_Fallout_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/Fallout_2"
+  }
 }

@@ -25,7 +25,38 @@
       "platforms": [
         "PlayStation 3"
       ],
-      "year": 2011
+      "year": 2011,
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/bacce6b0-0bf8-46cc-bf47-0223c07d1a3b",
+          "device": "AYN Odin 2 Mini Pro",
+          "emulator": "RPCSX",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Impeccable performance",
+          "votes": 0,
+          "date": "2025-12-11",
+          "settings": {
+            "Emulator Version": "v20251011-e27926d-armv8-a",
+            "Renderer": "Vulkan",
+            "Resolution Scale": "100",
+            "Anisotropic Filter": "Automatic",
+            "Anti-Aliasing": "Disabled",
+            "Frame Limit": "Auto",
+            "SPU Threads": "2",
+            "SPU Block Size": "Safe",
+            "Average FPS": "60, locked"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/5c9778be-609c-4fd3-8657-a9943c571c01"
+        }
+      ]
     }
   ],
   "routes": [
@@ -74,5 +105,11 @@
     }
   ],
   "mods": [],
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-17",
+  "wikidata": "Q2980741",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hard_Corps%3A_Uprising",
+  "cover": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/c/c6/Hard_Corps_Uprising_%28cover_art%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/Hard_Corps%3A_Uprising"
+  }
 }
