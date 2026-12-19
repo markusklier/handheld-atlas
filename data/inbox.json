@@ -1,6 +1,278 @@
 {
   "leads": [
     {
+      "url": "https://modrinth.com/modpack/create-complete-redroided",
+      "title": "Create : Complete Redroided",
+      "excerpt": "Modpack used by Shalz in his Create survival series Create: Complete. I Have Made it To Work On Android , All Other things Were Done By Shalz Himself , Credits To Him.",
+      "game": null,
+      "source": "modrinth",
+      "foundAt": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/Sting-DR/openmw-lua-check",
+      "title": "Sting-DR/openmw-lua-check (Fork von OpenMW/openmw)",
+      "excerpt": "OpenMW is an open-source open-world RPG game engine that supports playing Morrowind. Main repo and issue tracker can be found here: https://gitlab.com/OpenMW/openmw/",
+      "game": null,
+      "source": "github-fork",
+      "foundAt": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/Takumi123w/WinPhoneDS-appx",
+      "title": "Takumi123w/WinPhoneDS-appx (Fork von rafaelvcaetano/melonDS-android)",
+      "excerpt": "WinPhoneDS fork of melonDS",
+      "game": null,
+      "source": "github-fork",
+      "foundAt": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/fixikun/NusaDS",
+      "title": "fixikun/NusaDS (Fork von rafaelvcaetano/melonDS-android)",
+      "excerpt": "Android port of melonDS",
+      "game": null,
+      "source": "github-fork",
+      "foundAt": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/xeonID-62/melonDS-android",
+      "title": "xeonID-62/melonDS-android (Fork von rafaelvcaetano/melonDS-android)",
+      "excerpt": "Android port of melonDS",
+      "game": null,
+      "source": "github-fork",
+      "foundAt": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/michettd/MelonDS-ExVent-fork-Android",
+      "title": "michettd/MelonDS-ExVent-fork-Android (Fork von rafaelvcaetano/melonDS-android)",
+      "excerpt": "Android port of melonDS",
+      "game": null,
+      "source": "github-fork",
+      "foundAt": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/erikomis/punisher-recomp",
+      "title": "erikomis/punisher-recomp",
+      "excerpt": "The Punisher (Xbox, 2005) statically recompiled to native macOS/arm64 with Metal, built on xboxrecomp. Android/Vulkan next. No game data included.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/PrdnID/NSV3-Android",
+      "title": "PrdnID/NSV3-Android",
+      "excerpt": "Unofficial Android port of NBA Street V3 (Xbox) using static recompilation (XboxXBE-Recomp), Vulkan, and SDL3. Now playable. No game files included; requires your own legitimate disc of the supported region.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/EDGX73/KOn-Houkago-Live-Recompiled",
+      "title": "EDGX73/KOn-Houkago-Live-Recompiled",
+      "excerpt": "Native Windows and Android port of K-On! Houkago Live!! (PSP). Bring your own ISO.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/peepums-de/dqm-dwm-recomp",
+      "title": "peepums-de/dqm-dwm-recomp",
+      "excerpt": "Dragon Warrior Monsters (GBC) recompiled to run natively on Android and Windows, with HD Enhanced and HD-2D displays. Bring your own ROM.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/PaeoniaOS/uniodeck",
+      "title": "PaeoniaOS/uniodeck",
+      "excerpt": "Cross-platform device testing, 120Hz mirroring, and log forensics workbench",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/autcir/rattle-proof-engine",
+      "title": "autcir/rattle-proof-engine",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/Kaush10/ThorDDD",
+      "title": "Kaush10/ThorDDD",
+      "excerpt": "Thor Dual Display Docking solution for Windows",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/skyysilver1-code/BananaNative-Enhanced",
+      "title": "skyysilver1-code/BananaNative-Enhanced",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/robotdevl1/Cab603",
+      "title": "robotdevl1/Cab603",
+      "excerpt": "Native PC port of Sega's Model 3 racers: Daytona USA 2: Power Edition and Scud Race Plus. The PowerPC code is recompiled on your machine from your own ROMs; Vulkan renderer, true widescreen up to 32:9, LAN linked play. Clean-room, MIT. Linux, Windows, Android.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/AsgardOperationSystem/asgard-library-manager",
+      "title": "AsgardOperationSystem/asgard-library-manager",
+      "excerpt": "Archived 2026-12-19: Asgard OS moved off GitHub",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/Kongzilla/MataGnocchiWeb",
+      "title": "Kongzilla/MataGnocchiWeb",
+      "excerpt": "A small browser-based virtual pet game inspired by Tamagotchi. The name combines \"Tamagotchi\", \"gnocchi\" (the Italian pasta) and \"Mata ne!\" (Japanese for \"see you later\").  The player raises one pet at a time, a **MataGnocchi**: a cute gnocchi with small eyes, hands and feet.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/Tamilandineshwaran/ezhuthu-thottam",
+      "title": "Tamilandineshwaran/ezhuthu-thottam",
+      "excerpt": "Ezhuthu Thottam: Tamil letter garden app for children",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/CutWire-Studios/Drift",
+      "title": "CutWire-Studios/Drift",
+      "excerpt": "Drift is a free, open-source, beginner-friendly desktop video editor built with Qt 6 and FFmpeg.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/KeshavBansal0122/ClipSync",
+      "title": "KeshavBansal0122/ClipSync",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/mediaprophet/WIP",
+      "title": "mediaprophet/WIP",
+      "excerpt": "Work in Progress",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/CHANDAN4040/vishwamitra-vedh-engine",
+      "title": "CHANDAN4040/vishwamitra-vedh-engine",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/MrHumanRebel/airtizen",
+      "title": "MrHumanRebel/airtizen",
+      "excerpt": "AirTizen is a Samsung Tizen TV AirPlay receiver project for old Samsung TVs",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/learnerarchitecture-debug/tela",
+      "title": "learnerarchitecture-debug/tela",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/Senvor/Ember",
+      "title": "Senvor/Ember",
+      "excerpt": "Lightweight YouTube Music player for old PCs",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/aqbaloch6205/ThunderSystemUI",
+      "title": "aqbaloch6205/ThunderSystemUI",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/dafaaifiando/skydive-fold",
+      "title": "dafaaifiando/skydive-fold",
+      "excerpt": "Non-root real-time autonomous Android OS agent for Samsung Galaxy Z Fold 7 — 5-color Multi-Cursor, 2-finger Pinch-Zoom, Split-Screen, Sherpa-ONNX wake word & Gemini Live",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/timschneeb/awesome-shizuku",
+      "title": "timschneeb/awesome-shizuku",
+      "excerpt": "Curated list of awesome Android apps making use of Shizuku",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/aidilazharo/schoolday",
+      "title": "aidilazharo/schoolday",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/weidu-tpvision/FAHR-Face-Studio",
+      "title": "weidu-tpvision/FAHR-Face-Studio",
+      "excerpt": "Interactive Web Studio & Standalone On-Device Android App (ONNX Runtime) for AIM-Harvard's FAHR-Face & FAHR-FaceAge models — featuring Biological Age Gap ( Δ Age ΔAge), 12L×12H ViT Attention Rollout heatmaps, and 75% MAE reconstruction.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/amarsakore/BudsControl",
+      "title": "amarsakore/BudsControl",
+      "excerpt": "Universal macOS menu bar app for earbuds and headphones: noise control, battery, equalizer, gestures and phone switching. OnePlus, OPPO, realme, Samsung, Sony, Soundcore, Nothing, Bose and 12 more brands, plus battery and switching for any Bluetooth pair. Native SwiftUI.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/climin-ai/mothership-vibe",
+      "title": "climin-ai/mothership-vibe",
+      "excerpt": "AI Coding Agent for Linux desktop",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/timschneeb/changelog-awesome-shizuku",
+      "title": "timschneeb/changelog-awesome-shizuku",
+      "excerpt": "Automatically generated changelogs for the awesome-shizuku list",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-19"
+    },
+    {
+      "url": "https://github.com/qfpr/gx9-nova",
+      "title": "qfpr/gx9-nova",
+      "excerpt": "NOVA for Panasonic LUMIX DC-GX9 (V1.5): RAM-only Film LUTs, Open Gate 4:3 30p, Android USB-OTG Loader & Hardware QEMU Emulator (Zero Flashing / Zero Brick Risk)",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-19"
+    },
+    {
       "url": "https://github.com/Takumi123w/melonDS-appx",
       "title": "Takumi123w/melonDS-appx (Fork von rafaelvcaetano/melonDS-android)",
       "excerpt": "w10m port of melonDS",
@@ -6543,9 +6815,9 @@
     "summary": "Keine offenen Abo-Anfragen, Warteschlange leer. Alle 168 Leads vom 14.–17.12. gesichtet, Dual-Screen-Suchlauf nachgeholt (fällig seit 14.12.): 45 neue Spiele und 93 neue Spielwege, davon 80 mit zweitem Bildschirm. Schwerpunkte: 28 neue Eden-Duo-Companions (u. a. Resident Evil 4, Skyward Sword HD, Tears of the Kingdom, Xenoblade X/3, Hades II), FFPR Recomp für Final Fantasy I–VI (laut Projekt 60 FPS auf dem Thor), Ports aus dem Verzeichnis Dual-Screen-Games (Dark Souls III, Diablo II, Fallout 2, Omori, Caesar III, Theme Hospital, Thor Raider …), Kanto Gear für 11 Pokémon-Spiele, Rune Factory 3/4 Special, A Wonderful Life, Halo 2, BioShock 2/Infinite, Arkham Origins. Alles nur anhand der READMEs geprüft, nichts getestet. 117 Funde verworfen (fachfremd, Systemwerkzeuge; Bookworm Adventures und H.A.W.X, weil die APK das Spiel offenbar mitliefert; OpenFusion-Pocket wegen inoffizieller Server; FFXIV-Companion braucht Streaming vom PC und ein Dalamud-Plugin). Offen in der Inbox: noch nicht spielbar (Persona 3 Reload, Kung Fu Panda, Paper Mario: Color Splash, Simpsons), Elden Native (nur auf Adreno 840 getestet), UT2004 (Herkunft des Engine-Quellcodes unklar), UFC 3, X-Blades, Visual Novels ohne APK. Bildprüfung: 20 Bilder angesehen, 11 bestätigt, 9 entfernt; Reddit-, YouTube-, Google-Play- und user-attachments-Bilder sind aus der Sitzung gesperrt. Cover und Basisprofile der neuen Spiele ergänzt der Watcher."
   },
   "watcher": {
-    "lastRun": "2026-12-18T11:26:06Z",
-    "newLeads": 41,
-    "newEvents": 76
+    "lastRun": "2026-12-19T10:50:38Z",
+    "newLeads": 34,
+    "newEvents": 29
   },
   "aiResearch": {
     "tomb-raider": "2026-11-08",

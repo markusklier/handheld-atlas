@@ -18,7 +18,135 @@
       "platforms": [
         "Nintendo Switch"
       ],
-      "year": 2025
+      "year": 2025,
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/0cc44e5e-9182-4664-ad95-f90c1a12c463",
+          "device": "Xiaomi Poco F6 Pro",
+          "emulator": "Eden",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "",
+          "votes": 1,
+          "date": "2026-09-09",
+          "settings": {
+            "Game Version": "1.0.0",
+            "Average FPS": "30 FPS",
+            "Docked Mode": "True",
+            "GPU API": "Vulkan",
+            "CPU accuracy": "Auto",
+            "CPU backend": "Native code execution (NCE)",
+            "Provoking Vertex": "True",
+            "Descriptor Indexing": "True",
+            "Enhanced Frame Pacing": "True",
+            "VRAM Usage Mode": "Conservative"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/f6b279cd-de1a-4997-bbf3-54cb0461b47c",
+          "device": "AYN Thor Max",
+          "emulator": "Eden",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "newest turnip driver didn't start the game for me, but this runs fine after building some shaders.",
+          "votes": 1,
+          "date": "2026-05-01",
+          "settings": {
+            "Emulator Version": "0.2.0-rc2",
+            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T22hf-toasted.adpkg|||turnip_mrpurple_T22hf-",
+            "Limit Speed": "True",
+            "Accuracy Level": "Normal",
+            "Resolution": "1",
+            "Disk shader cache": "True",
+            "VSync Mode": "FIFO (On)",
+            "Anti-aliasing method": "None",
+            "Anisotropic filtering": "Default",
+            "Window adapting filter": "Bilinear"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/460c3aa7-03fd-4b31-ad14-93bf8786d059",
+          "device": "AYN Thor Max",
+          "emulator": "Eden",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "**Use Eden Nightly** and make sure you **turn on \"Anti-Flicker\"** in the graphics settings AND use Fast GPU mode. This solved the main issue I've had with this game which was graphic flickering and glitches, but made the",
+          "votes": 2,
+          "date": "2026-06-26"
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/c4d15fd4-f8f3-46c2-9697-ab43a20677e1",
+          "device": "AYN Odin 2 Max",
+          "emulator": "Eden",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "Lots of stuttering. But playable, I played 3 races without freezing or crashing. Video Accuracy: High Provocking Vertex: On RAII: On VRam Mode: Agressive LRU Cache: On",
+          "votes": 1,
+          "date": "2025-09-29"
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/f6fe91b1-ec93-492a-a27a-cd154a777522",
+          "device": "AYN Odin 2 Max",
+          "emulator": "Sumi",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "Lots of stuttering. But playable, I played 2 races without freezing or crashing.",
+          "votes": 1,
+          "date": "2025-09-29",
+          "settings": {
+            "Emulator Version": "9.4.0",
+            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple-T21-toasted.adpkg|||turnip_mrpurple-T21-toas",
+            "Accuracy Level": "Normal",
+            "Resolution": "1x",
+            "VSync Mode": "FIFO Relaxed",
+            "Window adapting filter": "Bilinear",
+            "Anti-aliasing method": "None",
+            "Anisotropic filtering": "Default",
+            "Disk shader cache": "True",
+            "Use async shaders": "True"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/95e6ecba-c6a4-406b-a883-a4cb5ba47dd1",
+          "device": "AYN Thor Pro",
+          "emulator": "Eden",
+          "rating": "Playable",
+          "ratingDe": "Spielbar",
+          "rank": 3,
+          "summary": "Lots of slowdowns due to shader building, can pause for a second during gameplay. Stable when shader cache is already built, stable 30 FPS. Also tested w/ 60 FPS mod (for v1.1.2), made the whole game models flicker. [EDI",
+          "votes": 3,
+          "date": "2025-12-21"
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/44565a7a-f0b5-4ac0-8e5e-06954b33b491",
+          "device": "AYN Thor Max",
+          "emulator": "Eden",
+          "rating": "Poor",
+          "ratingDe": "Schwach",
+          "rank": 4,
+          "summary": "Have yet to find a driver that runs the game without graphical issues and stuttering at a good fps.",
+          "votes": 0,
+          "date": "2026-10-23"
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/9c62fbfb-1451-45cd-aea0-a7e1ab0a13d5"
+        }
+      ]
     },
     {
       "id": "pc",
@@ -27,7 +155,67 @@
       "platforms": [
         "PC"
       ],
-      "year": 2025
+      "year": 2025,
+      "cover": {
+        "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2486820/library_600x900_2x.jpg",
+        "source": "https://store.steampowered.com/app/2486820/"
+      },
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/ba50e9ce-674a-48c1-b29f-b4512f21e364",
+          "device": "AYN Odin 2 Portal Pro",
+          "emulator": "GameHub",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "Game will get stuck at \"Logging into network\" unless you run Steam in Offline Mode. Can run higher than 30fps but feels slow. Capping the game to 30fps through the in game settings fixed this issue.",
+          "votes": 1,
+          "date": "2026-04-09",
+          "settings": {
+            "Emulator Version": "v5.1.4",
+            "Using GameHub Lite": "True",
+            "Native Rendering+": "Disabled",
+            "Game Resolution": "1280 x 720",
+            "Compatibility Layer": "proton10.0-arm64x-2",
+            "Translation Parameters": "Extreme",
+            "DInput Library": "Prefer Native",
+            "GPU Driver": "Turnip_v26.1.0_R4",
+            "Surface Format": "RGBA8",
+            "Audio Driver": "Pulse"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/9ca64792-0b4f-45a9-ba5b-76f5562f3a1b",
+          "device": "AYN Thor Max",
+          "emulator": "GameNative",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "Use Enable Experimental Bionic Steam in order to unlock free dlc characters and play online. I used clustertune with large underclock and it ran average 30 fps. Mods can work if you manually put the unzipped mod folder i",
+          "votes": 0,
+          "date": "2026-10-10",
+          "settings": {
+            "Emulator Version": "v1.3.0-prerelease",
+            "Container Variant": "bionic",
+            "Wine Version": "proton-10.0-arm64ec",
+            "Exec Arguments": "-dx11",
+            "Resolution (Screen Size)": "1920x1080 (16:9)",
+            "Audio Driver": "pulse",
+            "Steam Type": "normal",
+            "Graphics Driver": "Turnip (Adreno)",
+            "Dynamic Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T26-toasted.adpkg|||turnip_mrpurple_T26-toas",
+            "DX Wrapper": "VKD3D"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/33e69202-470e-4069-b236-eedb83ebb5fe"
+        }
+      ]
     },
     {
       "id": "playstation-5",

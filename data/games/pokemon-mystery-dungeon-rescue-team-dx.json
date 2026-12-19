@@ -15,7 +15,87 @@
       "platforms": [
         "Nintendo Switch"
       ],
-      "year": 2020
+      "year": 2020,
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/244b9a92-f7f1-4c40-b7ff-291846b7b866",
+          "device": "AYN Thor Pro",
+          "emulator": "Eden",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "May take a few attempts to get to start, once it's running it appears ok. Completed tutorial dungeon, got to the Pokemon square, completed rescues in thunderwave cave and returned successfully.",
+          "votes": 2,
+          "date": "2026-01-26",
+          "settings": {
+            "Emulator Version": "0.0.4",
+            "Driver Version": "[KIMCHI Turnip] v26.0.0 - Revision 7|||Turnip_v26.0.0_R7.zip",
+            "Limit Speed": "True",
+            "Accuracy Level": "Normal",
+            "Resolution": "1",
+            "Disk shader cache": "True",
+            "Use async shaders": "True",
+            "VSync Mode": "Immediate (Off)",
+            "Anti-aliasing method": "None",
+            "Anisotropic filtering": "Default"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/4ccf9e4c-68be-43b8-b4f0-44d77621c998",
+          "device": "Retroid Pocket 6",
+          "emulator": "Eden",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "",
+          "votes": 1,
+          "date": "2026-03-20",
+          "settings": {
+            "Average FPS": "60",
+            "Docked Mode": "True",
+            "GPU API": "Vulkan",
+            "CPU accuracy": "Auto",
+            "CPU backend": "Native code execution (NCE)",
+            "Enhanced Frame Pacing": "True",
+            "VRAM Usage Mode": "Conservative",
+            "NVDEC Emulation": "CPU",
+            "ASTC Recompression Method": "Uncompressed",
+            "Optimize SPIRV output": "On Load"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/f9ab6366-0994-42c5-98c0-aff4e3056a51",
+          "device": "Retroid Pocket 6",
+          "emulator": "Eden",
+          "rating": "Poor",
+          "ratingDe": "Schwach",
+          "rank": 4,
+          "summary": "Plays perfect when it loads, but it does not start consistently. Only worked 1 time out of 10 tries, immediately after a device full shutdown and fresh start. But, repeating that process also did not work a second time. ",
+          "votes": 0,
+          "date": "2026-12-13"
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/04d3a10c-b2e2-41e8-8251-83b5a949f9e0",
+          "device": "AYN Odin 2 Max",
+          "emulator": "Eden",
+          "rating": "Poor",
+          "ratingDe": "Schwach",
+          "rank": 4,
+          "summary": "Descriptor Indexing *MUST* be disabled. May take a couple tries to get it to boot. Running to the right at the first dungeon causes the game to freeze.",
+          "votes": 0,
+          "date": "2025-07-29"
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/19a68e10-ba9a-4e7e-ad04-3569d7a6ac64"
+        }
+      ]
     }
   ],
   "routes": [

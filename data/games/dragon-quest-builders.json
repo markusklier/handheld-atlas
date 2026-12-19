@@ -17,7 +17,14 @@
       "platforms": [
         "PlayStation Vita"
       ],
-      "year": 2016
+      "year": 2016,
+      "reports": [],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/d5fae80d-1b1e-48b6-bed2-84751df9b059"
+        }
+      ]
     },
     {
       "id": "playstation-3-2016",
@@ -42,7 +49,87 @@
       "platforms": [
         "Nintendo Switch"
       ],
-      "year": 2018
+      "year": 2018,
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/e50368b4-f11c-4669-832e-2bf0125b3473",
+          "device": "AYN Odin 2 Max",
+          "emulator": "Eden",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "Use driver version 819.2 to fix the 2D effect of text/bars. However, there are still bugs with shadows. (I haven't found a fix.) Screenshots available.",
+          "votes": 1,
+          "date": "2026-01-08",
+          "settings": {
+            "Emulator Version": "0.0.4",
+            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T21-AYANEO.adpkg|||turnip_mrpurple_T21-AYANE",
+            "Docked Mode": "True",
+            "Limit Speed": "True",
+            "Accuracy Level": "Normal",
+            "Resolution": "1",
+            "Disk shader cache": "True",
+            "Use async shaders": "True",
+            "VSync Mode": "FIFO (On)",
+            "Anti-aliasing method": "None"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/1825d533-5237-43b6-948c-2db78bbd4518",
+          "device": "AYN Odin 2 Max",
+          "emulator": "Kenji-NX",
+          "rating": "Playable",
+          "ratingDe": "Spielbar",
+          "rank": 3,
+          "summary": "Playable, but there are still some GFX bugs, and the sound is a bit choppy. Screenshots available.",
+          "votes": 1,
+          "date": "2026-01-08",
+          "settings": {
+            "Emulator Version": "2.05",
+            "Game Version": "1.0.0",
+            "Docked Mode": "True",
+            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T22hf-toasted",
+            "VSync": "Switch",
+            "DRAM Size": "4GiB",
+            "Ignore Missing Services": "True",
+            "Performance Mode": "True",
+            "NCE (Native Code Execution)": "True",
+            "PPTC (Profiled Persistent Translation Cache)": "True"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/6e9fdf34-1615-4f39-a54a-11892bebce40",
+          "device": "AYN Odin 2 Max",
+          "emulator": "Citron",
+          "rating": "Loadable",
+          "ratingDe": "Lädt nur",
+          "rank": 7,
+          "summary": "Black screen, can't play.",
+          "votes": 1,
+          "date": "2026-01-08",
+          "settings": {
+            "Emulator Version": "0.12.25",
+            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T22hf-toasted.adpkg|||turnip_mrpurple_T22hf-",
+            "Accuracy Level": "Normal",
+            "Resolution": "1080p",
+            "VSync Mode": "FIFO (On)",
+            "Window adapting filter": "Bilinear",
+            "Anti-aliasing method": "None",
+            "Anisotropic filtering": "Default",
+            "Disk shader cache": "True",
+            "Use async shaders": "True"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/8580e942-f976-46aa-b4d4-8c570bb00ed0"
+        }
+      ]
     }
   ],
   "routes": [

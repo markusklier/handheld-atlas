@@ -18,7 +18,39 @@
       "platforms": [
         "Nintendo Switch"
       ],
-      "year": 2023
+      "year": 2023,
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/90584b0a-7091-4d13-8884-c2996d742d30",
+          "device": "AYN Thor Pro",
+          "emulator": "Eden",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Only played up to the first save checkpoint, ~15 minutes. No issues.",
+          "votes": 0,
+          "date": "2025-11-23",
+          "settings": {
+            "Enhanced Frame Pacing": "True",
+            "Emulator Version": "0.0.4-rc2",
+            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T22hf-toasted.adpkg|||turnip_mrpurple_T22hf-",
+            "Docked Mode": "True",
+            "Accuracy Level": "Normal",
+            "Resolution": "1",
+            "Disk shader cache": "True",
+            "Use async shaders": "True",
+            "VSync Mode": "FIFO (On)",
+            "Anti-aliasing method": "None"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/caeae93c-165b-407f-abb8-8a14ded588c5"
+        }
+      ]
     },
     {
       "id": "pc",
@@ -27,7 +59,18 @@
       "platforms": [
         "PC"
       ],
-      "year": 2023
+      "year": 2023,
+      "cover": {
+        "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2238900/library_600x900_2x.jpg",
+        "source": "https://store.steampowered.com/app/2238900/"
+      },
+      "reports": [],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/34c97241-da7b-4b61-9028-f8fcccbb76fd"
+        }
+      ]
     },
     {
       "id": "playstation",

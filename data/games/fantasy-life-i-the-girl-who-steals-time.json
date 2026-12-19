@@ -212,7 +212,11 @@
           "label": "EmuReady",
           "url": "https://www.emuready.com/games/e73b6cb7-9bbf-40ba-9ec4-220085c493ac"
         }
-      ]
+      ],
+      "cover": {
+        "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2993780/library_600x900_2x.jpg",
+        "source": "https://store.steampowered.com/app/2993780/"
+      }
     },
     {
       "id": "playstation-5",

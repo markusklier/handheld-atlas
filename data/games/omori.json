@@ -17,7 +17,79 @@
       "platforms": [
         "PC"
       ],
-      "year": 2020
+      "year": 2020,
+      "cover": {
+        "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1150690/library_600x900_2x.jpg",
+        "source": "https://store.steampowered.com/app/1150690/"
+      },
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/b11bdd90-0a2c-4b46-a065-8663ddc1578a",
+          "device": "AYN Thor Max",
+          "emulator": "GameNative",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "> Using known config, on startup it'll get stuck on a black screen window and a black screen on the top left. Here are the following steps for a fix (**Note**: Omori doesn't have Steam Cloud sync so make sure to backup/t",
+          "votes": 2,
+          "date": "2026-07-02",
+          "settings": {
+            "Emulator Version": "v1.0.0",
+            "Container Variant": "bionic",
+            "Wine Version": "proton-10.0-arm64ec",
+            "Resolution (Screen Size)": "1920x1080",
+            "Audio Driver": "pulse",
+            "Steam Type": "ultra_light",
+            "Graphics Driver": "Turnip (Adreno)",
+            "Dynamic Driver Version": "[KIMCHI Turnip] v26.0.0 - Revision 8 + super beta 8xx support|||turnip_a8xx.zip",
+            "DX Wrapper": "DXVK",
+            "DXVK Version": "2.7.1"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/8d430cd0-2c32-4e0d-91ac-39ff4950bd2a",
+          "device": "Retroid Pocket 6",
+          "emulator": "GameNative",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "",
+          "votes": 2,
+          "date": "2026-03-24",
+          "settings": {
+            "Emulator Version": "v0.8.1",
+            "Container Variant": "bionic",
+            "Wine Version": "proton-9.0-arm64ec",
+            "Resolution (Screen Size)": "1280x720 (16:9)",
+            "Audio Driver": "alsa",
+            "Steam Type": "ultra_light",
+            "Startup Selection": "Aggressive (Stop services on startup)",
+            "32-bit Emulator": "fex",
+            "64-bit Emulator": "fex",
+            "Box64 Version": "0.3.6"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/5ab3f8b9-fd1b-4cd9-92fe-2b5d22f63de1",
+          "device": "AYN Thor Max",
+          "emulator": "GameNative",
+          "rating": "Nothing",
+          "ratingDe": "Läuft nicht",
+          "rank": 8,
+          "summary": "Was stuck on a black screen. Tried using latest turnip drivers and DXVK version, which didn't work.",
+          "votes": 1,
+          "date": "2026-05-07"
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/e906f2ad-eb1b-43a3-92ba-7187c40eed5c"
+        }
+      ]
     },
     {
       "id": "nintendo-switch",
@@ -26,7 +98,14 @@
       "platforms": [
         "Nintendo Switch"
       ],
-      "year": 2022
+      "year": 2022,
+      "reports": [],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/62faa8da-3e16-4b97-86e0-a6a004ae1b56"
+        }
+      ]
     },
     {
       "id": "macintosh-2020",
