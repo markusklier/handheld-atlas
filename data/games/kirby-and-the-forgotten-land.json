@@ -27,7 +27,7 @@
           "ratingDe": "Perfekt",
           "rank": 1,
           "summary": "",
-          "votes": 7,
+          "votes": 8,
           "date": "2025-11-02",
           "settings": {
             "Emulator Version": "0.0.4-rc1",
@@ -68,6 +68,18 @@
         },
         {
           "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/cd960569-3a8d-425d-b940-377dfa6708e5",
+          "device": "AYN Thor Pro",
+          "emulator": "Eden",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Driver: Apex Ultimate v2. Sync memory operations: off Using eden duo (light testing at the beginning map) Buffer history: on Asynchronous shaders: test to see if they work on or not Optimized vertex buffers: on",
+          "votes": 2,
+          "date": "2026-11-01"
+        },
+        {
+          "source": "EmuReady",
           "url": "https://www.emuready.com/listings/409ac0f1-dbbc-4355-8edf-2e9e57caa5aa",
           "device": "AYN Odin 2 Max",
           "emulator": "Eden",
@@ -77,18 +89,6 @@
           "summary": "",
           "votes": 2,
           "date": "2025-08-28"
-        },
-        {
-          "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/cd960569-3a8d-425d-b940-377dfa6708e5",
-          "device": "AYN Thor Pro",
-          "emulator": "Eden",
-          "rating": "Perfect",
-          "ratingDe": "Perfekt",
-          "rank": 1,
-          "summary": "Driver: Apex Ultimate v2. Sync memory operations: off Using eden duo (light testing at the beginning map) Buffer history: on Asynchronous shaders: test to see if they work on or not Optimized vertex buffers: on",
-          "votes": 1,
-          "date": "2026-11-01"
         },
         {
           "source": "EmuReady",

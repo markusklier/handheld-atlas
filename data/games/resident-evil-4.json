@@ -157,7 +157,39 @@
       "platforms": [
         "Nintendo Switch"
       ],
-      "year": 2019
+      "year": 2019,
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/4c77e12b-5683-4191-b004-07072a742653",
+          "device": "AYN Thor Pro",
+          "emulator": "Kenji-NX",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Mostly 60 fps with minor drops to the 50's in some sections (the village at the start of the game for example)",
+          "votes": 2,
+          "date": "2026-03-10",
+          "settings": {
+            "Emulator Version": "2.1.0-pr.1",
+            "VSync": "Switch",
+            "DRAM Size": "4GiB",
+            "Ignore Missing Services": "True",
+            "Performance Mode": "True",
+            "NCE (Native Code Execution)": "True",
+            "Memory Manager Mode": "Host Unchecked (fastest, unsafe)",
+            "Shader Cache": "True",
+            "Resolution Scale": "1.0x (720p/1080p)",
+            "Anisotropic Filtering": "8x"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/1f8998e8-8347-441b-aea1-4ac4a5bd8f8c"
+        }
+      ]
     }
   ],
   "routes": [
