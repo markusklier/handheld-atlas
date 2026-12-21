@@ -103,8 +103,50 @@
       ]
     }
   ],
-  "routes": [],
-  "updatedAt": "2026-11-08",
+  "routes": [
+    {
+      "id": "ac5-android",
+      "name": "Ace Combat 5 – Android-Port",
+      "release": "playstation-2",
+      "kind": "recomp",
+      "edition": "PlayStation 2, USA",
+      "runtime": "ARM64-JIT mit nativem Vulkan-Renderer",
+      "projects": [
+        "ac5-android"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "native-arm",
+        "touch",
+        "controller"
+      ],
+      "requires": [
+        "Eigene USA-Disc (SLUS-20851) als ISO",
+        "ARM64-Gerät mit Vulkan 1.3"
+      ],
+      "benefit": "ISO-Auswahl in der App, Gelände und Flugzeuge werden nativ gezeichnet.",
+      "caveat": "Sehr frühe Alpha: laut README noch Einbrüche unter 20 FPS im normalen Flug – zum Durchspielen ist Emulation derzeit die bessere Wahl.",
+      "steps": [],
+      "effort": "experimental",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ChunMargin/ac5-androidport_based-onAce-Combat-5-Static-recompilation"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-21",
+      "version": "v0.2.0-alpha"
+    }
+  ],
+  "updatedAt": "2026-12-21",
   "wikidata": "Q1112104",
   "wikipedia": "https://en.wikipedia.org/wiki/Ace_Combat_5%3A_The_Unsung_War",
   "genre": "combat flight simulator game",

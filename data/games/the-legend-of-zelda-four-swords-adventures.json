@@ -78,10 +78,54 @@
       ]
     }
   ],
-  "routes": [],
-  "updatedAt": "2026-11-08",
+  "routes": [
+    {
+      "id": "dolphin-duo",
+      "name": "Dolphin Duo (GBA Link)",
+      "release": "nintendo-gamecube",
+      "kind": "emulator-mod",
+      "edition": "Nintendo GameCube",
+      "runtime": "Dolphin-Fork mit GBA-Link",
+      "projects": [
+        "dolphin-duo"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen"
+      ],
+      "requires": [
+        "Eigene GameCube-Disc",
+        "Eigenes Game-Boy-Advance-BIOS (16 KB)",
+        "Zweiter Bildschirm, den Android als eigene Anzeige bereitstellt"
+      ],
+      "benefit": "Zeigt das Game-Boy-Advance-Bild auf dem unteren Bildschirm, wenn man Häuser oder Höhlen betritt – wie damals mit Link-Kabel.",
+      "caveat": "Vorabversion: laut README nur simuliert geprüft, ein Test auf einem echten Zwei-Bildschirm-Gerät steht aus. Eigene App mit getrennten Daten, Spielstände erst übertragen.",
+      "steps": [],
+      "effort": "advanced",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Krystovirus/Dolphin-Duo"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-21",
+      "dualScreenType": "integrated",
+      "dualScreen": "Bild des verbundenen Game Boy Advance (Häuser, Höhlen, Unterwelt).",
+      "version": "2609-398-duo.1"
+    }
+  ],
+  "updatedAt": "2026-12-21",
   "wikidata": "Q964997",
   "wikipedia": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Four_Swords_Adventures",
   "genre": "action-adventure game",
-  "website": "https://www.zelda.com/universe/game/fourswords/"
+  "website": "https://www.zelda.com/universe/game/fourswords/",
+  "summary": "Nutzte im Original einen Game Boy Advance als zweiten Bildschirm; Dolphin Duo legt ihn auf das untere Display."
 }

@@ -11,6 +11,15 @@
           "linux-x86_64"
         ],
         "note": "Android- und Desktop-Emulator für Nintendo 3DS; spielspezifische Kompatibilität, Version, Bildschirmaufteilung und Performance separat prüfen."
+      },
+      {
+        "name": "Zakuroishi",
+        "kind": "emulation",
+        "project": "zakuroishi",
+        "targets": [
+          "android"
+        ],
+        "note": "Entwicklervorschau für den AYN Thor: Spielcode muss je Spiel am PC vorab übersetzt werden. Bisher überwiegend mit einem Spiel (Pokémon Ultra Moon) getestet – Azahar bleibt die breitere Wahl."
       }
     ],
     "PlayStation": [
@@ -131,6 +140,15 @@
           "android"
         ],
         "note": "Dolphin bietet GameCube-Emulation auch für Android. Ob dieses Spiel auf deinem Gerät spielbar ist, muss getrennt geprüft werden."
+      },
+      {
+        "name": "Dolphin Duo",
+        "kind": "emulation",
+        "project": "dolphin-duo",
+        "targets": [
+          "android"
+        ],
+        "note": "Dolphin-Fork für zwei Bildschirme: zeigt einen verbundenen Game Boy Advance unten. Vorabversion, laut Projekt noch nicht auf einem echten Zwei-Bildschirm-Gerät geprüft."
       }
     ],
     "Wii": [
@@ -175,6 +193,15 @@
           "android"
         ],
         "note": "Experimentelle PS-Vita-Emulation auf Android. Nicht jeder Titel startet oder läuft stabil; aktuelle Kompatibilitätsdaten prüfen."
+      },
+      {
+        "name": "Vita3K Duo",
+        "kind": "emulation",
+        "project": "vita3k-duo",
+        "targets": [
+          "android"
+        ],
+        "note": "Vita3K-Fork: zweiter Bildschirm als rückseitiges Touchpad der Vita (bis zu zwei Finger). Kompatibilität wie Vita3K."
       }
     ],
     "Sega Mega Drive": [

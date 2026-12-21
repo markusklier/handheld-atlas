@@ -1,0 +1,73 @@
+{
+  "id": "mario-kart-world",
+  "title": "Mario Kart World",
+  "franchise": "Mario Kart",
+  "platforms": [
+    "Nintendo Switch 2"
+  ],
+  "genre": "Rennspiel",
+  "summary": "Switch-2-Spiel, das über eine native Android-Laufzeit gestartet werden kann; auf dem Thor noch nicht belegt.",
+  "versions": [
+    {
+      "id": "nintendo-switch-2",
+      "name": "Nintendo Switch 2 (2025)",
+      "type": "original",
+      "platforms": [
+        "Nintendo Switch 2"
+      ],
+      "year": 2025
+    }
+  ],
+  "routes": [
+    {
+      "id": "banana-native",
+      "name": "Banana Native",
+      "release": "nintendo-switch-2",
+      "kind": "recomp",
+      "edition": "Nintendo Switch 2, 1.8.0 oder 1.9.0",
+      "runtime": "Banana Native (nativer ARM64-Code, NVN2 → Vulkan)",
+      "projects": [
+        "banana-native"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "native-arm",
+        "controller"
+      ],
+      "requires": [
+        "Eigener Dump der Switch-2-Fassung, Version 1.8.0 oder 1.9.0",
+        "Android 13+, Snapdragon-GPU (Adreno), 16 GB RAM (Mario Kart World)",
+        "Windows-PC oder Mac zum Vorbereiten empfohlen"
+      ],
+      "benefit": "Kein Emulator im klassischen Sinn: Der ARM64-Code des Spiels läuft direkt auf dem Gerät; Rennen laut Projekt spielbar.",
+      "caveat": "Getestet laut README nur auf einem Snapdragon 8 Elite Gen 5 mit 16 GB – keine Messung auf dem AYN Thor (Snapdragon 8 Gen 2). Kühlung empfohlen.",
+      "steps": [],
+      "effort": "advanced",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub (Spiegel)",
+          "url": "https://github.com/Kaoz625/BananaNative"
+        },
+        {
+          "label": "Projektseite",
+          "url": "https://git.eden-emu.dev/Wick3dPhant0m/BananaNative"
+        },
+        {
+          "label": "Swap2-Native (Fork)",
+          "url": "https://github.com/mamcjr/Swap2-Native"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-21"
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-21"
+}

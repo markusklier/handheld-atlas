@@ -78,9 +78,62 @@
       ]
     }
   ],
-  "routes": [],
-  "updatedAt": "2026-11-08",
+  "routes": [
+    {
+      "id": "paper-cut",
+      "name": "Paper Cut",
+      "release": "nintendo-gamecube",
+      "kind": "decomp",
+      "edition": "Nintendo GameCube, alle Regionen",
+      "runtime": "Decompilation mit Aurora (GameCube-Schicht)",
+      "projects": [
+        "paper-cut"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "touch-inventory",
+        "native-arm",
+        "widescreen",
+        "high-fps",
+        "mods",
+        "touch",
+        "controller",
+        "online"
+      ],
+      "requires": [
+        "Eigene Disc (USA, Europa oder Japan) als ISO, GCM oder RVZ"
+      ],
+      "benefit": "Kein Emulator: jedes Bildformat, hohe Bildraten, Koop für bis zu vier Spieler auch online, Mods und Texturpakete.",
+      "caveat": "Den zweiten Bildschirm nennt das Verzeichnis Dual-Screen-Games, das README des Projekts beschreibt ihn nicht näher.",
+      "steps": [],
+      "effort": "guided",
+      "status": "active",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/LLCOOLT/paper-cut"
+        },
+        {
+          "label": "Dual-Screen-Games (Verzeichnis)",
+          "url": "https://github.com/codm2000/Dual-Screen-Games"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-21",
+      "dualScreenType": "integrated",
+      "dualScreen": "Laut Verzeichnis Dual-Screen-Games die spieleigenen Menüs: Werte, Team mit Partnerwechsel, Ausrüstung, Orden, Tagebuch und Karte."
+    }
+  ],
+  "updatedAt": "2026-12-21",
   "wikidata": "Q1075255",
   "wikipedia": "https://en.wikipedia.org/wiki/Paper_Mario%3A_The_Thousand-Year_Door",
-  "genre": "role-playing video game"
+  "genre": "role-playing video game",
+  "summary": "Als Decomp-Port nativ auf Android spielbar, laut Verzeichnis Dual-Screen-Games mit den Menüs auf dem zweiten Bildschirm."
 }

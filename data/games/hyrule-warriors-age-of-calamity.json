@@ -240,9 +240,49 @@
           "check": "readme"
         }
       ]
+    },
+    {
+      "id": "peanuts-native",
+      "name": "Peanuts Native",
+      "release": "nintendo-switch",
+      "kind": "recomp",
+      "edition": "Nintendo Switch, Spielversion 1.3.0, 1.4.1",
+      "runtime": "Peanuts Native (nativer ARM64-Code, NVN → Vulkan)",
+      "projects": [
+        "peanuts-native"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "native-arm",
+        "controller"
+      ],
+      "requires": [
+        "Eigener Dump des Spiels (NSP/XCI/NSZ/XCZ), Spielversion 1.3.0, 1.4.1",
+        "Eigene prod.keys und eigener Firmware-Dump",
+        "Android 13+, Snapdragon-GPU mit Vulkan 1.3, mindestens 12 GB RAM"
+      ],
+      "benefit": "Kein Switch-Emulator: Das Spiel wird einmalig auf dem Gerät umgebaut (laut README auf dem Thor meist 5–40 Minuten) und startet dann als eigene App. 60 FPS im Changelog genannt (ohne Geräteangabe).",
+      "caveat": "Projekt in Entwicklung; laut README auf dem AYN Thor entwickelt und getestet. Es zählt genau die genannte Spielversion. Ein Companion für dieses Spiel ist im README nicht aufgeführt; der untere Bildschirm zeigt dann Leistungswerte oder das Cover.",
+      "steps": [],
+      "effort": "advanced",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/igawa6/peanuts-native"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-21"
     }
   ],
-  "updatedAt": "2026-11-21",
+  "updatedAt": "2026-12-21",
   "wikidata": "Q98969837",
   "website": "https://www.zelda.com/hyrule-warriors",
   "wikipedia": "https://en.wikipedia.org/wiki/Hyrule_Warriors%3A_Age_of_Calamity",

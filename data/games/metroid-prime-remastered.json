@@ -431,11 +431,55 @@
       "dualScreen": "Nur lesend: Raumkarte, die sich mit Samus dreht, Energie und Raketen, Touch-Knöpfe für Strahlen und Visiere, Inventar, Logbuch.",
       "benefit": "Der obere Bildschirm bleibt beim Spiel, Karte und Menüs liegen live auf dem unteren.",
       "caveat": "Nur die genannte Spielversion wird unterstützt; Companion 1.0.1."
+    },
+    {
+      "id": "peanuts-native",
+      "name": "Peanuts Native + Companion",
+      "release": "nintendo-switch",
+      "kind": "recomp",
+      "edition": "Nintendo Switch, Spielversion 1.0.0",
+      "runtime": "Peanuts Native (nativer ARM64-Code, NVN → Vulkan)",
+      "projects": [
+        "peanuts-native",
+        "eden-companions"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "native-arm",
+        "controller"
+      ],
+      "requires": [
+        "Eigener Dump des Spiels (NSP/XCI/NSZ/XCZ), Spielversion 1.0.0",
+        "Eigene prod.keys und eigener Firmware-Dump",
+        "Android 13+, Snapdragon-GPU mit Vulkan 1.3, mindestens 12 GB RAM"
+      ],
+      "benefit": "Kein Switch-Emulator: Das Spiel wird einmalig auf dem Gerät umgebaut (laut README auf dem Thor meist 5–40 Minuten) und startet dann als eigene App, der Companion automatisch auf dem unteren Bildschirm.",
+      "caveat": "Projekt in Entwicklung; laut README auf dem AYN Thor entwickelt und getestet. Es zählt genau die genannte Spielversion.",
+      "steps": [],
+      "effort": "advanced",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/igawa6/peanuts-native"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-21",
+      "dualScreenType": "integrated",
+      "dualScreen": "Spielbezogener Companion live aus dem laufenden Spiel, per Touch bedienbar (Inhalte wie im Eden-Duo-Katalog)"
     }
   ],
   "mods": [],
   "screenshots": [],
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-21",
   "wikidata": "Q116734030",
   "website": "https://www.nintendo.co.jp/switch/a3sda/index.html",
   "wikipedia": "https://en.wikipedia.org/wiki/Metroid_Prime_Remastered",

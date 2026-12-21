@@ -1,0 +1,66 @@
+{
+  "id": "phantasy-star-nova",
+  "title": "Phantasy Star Nova",
+  "franchise": "Phantasy Star",
+  "platforms": [
+    "PlayStation Vita"
+  ],
+  "genre": "Action-Rollenspiel",
+  "summary": "Der nur in Japan erschienene Vita-Titel läuft als nativer Port auf Android, auch mit der englischen Fan-Übersetzung.",
+  "versions": [
+    {
+      "id": "playstation-vita",
+      "name": "PlayStation Vita (2014)",
+      "type": "original",
+      "platforms": [
+        "PlayStation Vita"
+      ],
+      "year": 2014
+    }
+  ],
+  "routes": [
+    {
+      "id": "re-nova",
+      "name": "Re:NOVA",
+      "release": "playstation-vita",
+      "kind": "recomp",
+      "edition": "PS Vita (Japan), Update 1.05",
+      "runtime": "Statische Recompilation in einem Vita3K-Fork",
+      "projects": [
+        "re-nova"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "native-arm",
+        "controller",
+        "crossplay"
+      ],
+      "requires": [
+        "Eigener Dump PCSG00351 mit Update 1.05",
+        "Android 9+, ARM64, Vulkan 1.1"
+      ],
+      "benefit": "Wird auf dem Gerät gebaut (auf dem AYN Thor laut README rund 25 Minuten). Japanisch oder Englisch über den Patch von Arks-Layer, Ad-hoc-Mehrspieler im Netzwerk mit einem PC.",
+      "caveat": "Erste öffentliche Alpha (0.1.0): 30 FPS empfohlen, 60 FPS experimentell; ein kompletter Durchgang ist nicht bestätigt.",
+      "steps": [],
+      "effort": "guided",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/vita-recomps/Re-NOVA"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-21",
+      "version": "0.1.0"
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-21"
+}

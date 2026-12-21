@@ -404,11 +404,56 @@
       "dualScreen": "Karte, Münzen/Bomben/Schlüssel, aktiver Gegenstand und Taschengegenstand zum Antippen, Werte und Gegenstandsbeschreibung.",
       "benefit": "Öffnet und schließt sich automatisch mit dem Spiel; Gegenstände lassen sich per Touch benutzen.",
       "caveat": "Auf dem Retroid Pocket Duo entwickelt; laut Autor von einer KI geschrieben und von ihm auf echter Hardware getestet."
+    },
+    {
+      "id": "peanuts-native",
+      "name": "Peanuts Native + Companion",
+      "release": "the-binding-of-isaac-afterbirth",
+      "kind": "recomp",
+      "edition": "Nintendo Switch, Spielversion 1.7.9b",
+      "runtime": "Peanuts Native (nativer ARM64-Code, NVN → Vulkan)",
+      "projects": [
+        "peanuts-native",
+        "eden-companions"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "native-arm",
+        "controller"
+      ],
+      "requires": [
+        "Eigener Dump des Spiels (NSP/XCI/NSZ/XCZ), Spielversion 1.7.9b",
+        "Eigene prod.keys und eigener Firmware-Dump",
+        "Android 13+, Snapdragon-GPU mit Vulkan 1.3, mindestens 12 GB RAM"
+      ],
+      "benefit": "Kein Switch-Emulator: Das Spiel wird einmalig auf dem Gerät umgebaut (laut README auf dem Thor meist 5–40 Minuten) und startet dann als eigene App, der Companion automatisch auf dem unteren Bildschirm.",
+      "caveat": "Projekt in Entwicklung; laut README auf dem AYN Thor entwickelt und getestet. Es zählt genau die genannte Spielversion.",
+      "steps": [],
+      "effort": "advanced",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/igawa6/peanuts-native"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-21",
+      "dualScreenType": "integrated",
+      "dualScreen": "Spielbezogener Companion live aus dem laufenden Spiel, per Touch bedienbar (Inhalte wie im Eden-Duo-Katalog)"
     }
   ],
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-21",
   "wikidata": "Q16267631",
   "wikipedia": "https://en.wikipedia.org/wiki/The_Binding_of_Isaac%3A_Rebirth",
   "genre": "action-adventure game",
-  "remakeOf": "the-binding-of-isaac"
+  "remakeOf": "the-binding-of-isaac",
+  "summary": "Nintendo-Switch-Fassung laut Projekt auch nativ über Peanuts Native spielbar."
 }

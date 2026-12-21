@@ -198,9 +198,53 @@
       "dualScreen": "Gebietskarte mit Schnellreise und Markierung, Gruppe, Charakterwerte, Aufträge und Gegenstände.",
       "benefit": "Der obere Bildschirm bleibt beim Spiel, Karte und Menüs liegen live auf dem unteren.",
       "caveat": "Nur die genannte Spielversion wird unterstützt; Companion 1.0.1. Der Companion greift ins Spiel ein – vorher Spielstand sichern."
+    },
+    {
+      "id": "peanuts-native",
+      "name": "Peanuts Native + Companion",
+      "release": "nintendo-switch",
+      "kind": "recomp",
+      "edition": "Nintendo Switch, Spielversion 2.2.1",
+      "runtime": "Peanuts Native (nativer ARM64-Code, NVN → Vulkan)",
+      "projects": [
+        "peanuts-native",
+        "eden-companions"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "native-arm",
+        "controller"
+      ],
+      "requires": [
+        "Eigener Dump des Spiels (NSP/XCI/NSZ/XCZ), Spielversion 2.2.1",
+        "Eigene prod.keys und eigener Firmware-Dump",
+        "Android 13+, Snapdragon-GPU mit Vulkan 1.3, mindestens 12 GB RAM"
+      ],
+      "benefit": "Kein Switch-Emulator: Das Spiel wird einmalig auf dem Gerät umgebaut (laut README auf dem Thor meist 5–40 Minuten) und startet dann als eigene App, der Companion automatisch auf dem unteren Bildschirm.",
+      "caveat": "Projekt in Entwicklung; laut README auf dem AYN Thor entwickelt und getestet. Es zählt genau die genannte Spielversion.",
+      "steps": [],
+      "effort": "advanced",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/igawa6/peanuts-native"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-21",
+      "dualScreenType": "integrated",
+      "dualScreen": "Spielbezogener Companion live aus dem laufenden Spiel, per Touch bedienbar (Inhalte wie im Eden-Duo-Katalog)"
     }
   ],
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-21",
   "cover": {
     "url": "https://upload.wikimedia.org/wikipedia/en/7/76/Xenoblade_3.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "source": "https://en.wikipedia.org/wiki/Xenoblade_Chronicles_3"
@@ -208,5 +252,6 @@
   "wikidata": "Q110875814",
   "wikipedia": "https://en.wikipedia.org/wiki/Xenoblade_Chronicles_3",
   "genre": "action role-playing game",
-  "website": "https://www.nintendo.co.jp/switch/az3ha/"
+  "website": "https://www.nintendo.co.jp/switch/az3ha/",
+  "summary": "Nintendo-Switch-Fassung laut Projekt auch nativ über Peanuts Native spielbar."
 }

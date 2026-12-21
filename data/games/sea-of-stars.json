@@ -1,0 +1,135 @@
+{
+  "id": "sea-of-stars",
+  "title": "Sea of Stars",
+  "franchise": "Sea of Stars",
+  "platforms": [
+    "PC",
+    "Nintendo Switch",
+    "PlayStation 4",
+    "PlayStation 5",
+    "Xbox One",
+    "Xbox Series"
+  ],
+  "genre": "Rollenspiel",
+  "summary": "Rundenbasiertes Rollenspiel; der untere Bildschirm zeigt Karte, Ausrüstung und Kampfwerte.",
+  "versions": [
+    {
+      "id": "pc",
+      "name": "PC (2023)",
+      "type": "original",
+      "platforms": [
+        "PC"
+      ],
+      "year": 2023
+    },
+    {
+      "id": "nintendo-switch",
+      "name": "Nintendo Switch (2023)",
+      "type": "original",
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "year": 2023
+    },
+    {
+      "id": "playstation-xbox",
+      "name": "PlayStation 4, PlayStation 5, Xbox One, Xbox Series (2023)",
+      "type": "original",
+      "platforms": [
+        "PlayStation 4",
+        "PlayStation 5",
+        "Xbox One",
+        "Xbox Series"
+      ],
+      "year": 2023
+    }
+  ],
+  "routes": [
+    {
+      "id": "eden-duo-companion",
+      "name": "Eden Duo + Companion",
+      "release": "nintendo-switch",
+      "kind": "emulator-mod",
+      "edition": "Nintendo Switch, Spielversion 3.0.60151a",
+      "runtime": "Eden Duo (Switch-Emulator mit Companion-Schnittstelle)",
+      "projects": [
+        "eden-companions",
+        "eden"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "live-map",
+        "touch-inventory"
+      ],
+      "requires": [
+        "Eigener Dump von Sea of Stars, Spielversion 3.0.60151a",
+        "Eigene Schlüssel und Firmware der eigenen Switch",
+        "Eden Duo und das passende Companion-Paket (.dsmod.zip)"
+      ],
+      "benefit": "Der obere Bildschirm bleibt beim Spiel, die Zusatzansicht liegt live auf dem unteren.",
+      "caveat": "Nur die genannte Spielversion wird unterstützt; Companion 1.0.0. Greift ins Spiel ein (Ausrüsten, Snacks, Aufstellung) – vorher Spielstand sichern. Karten und Bilder muss man einmalig aus dem eigenen Dump erzeugen.",
+      "steps": [],
+      "effort": "advanced",
+      "status": "active",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "Eden Duo Companions",
+          "url": "https://github.com/igawa6/eden-duo-companions"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-21",
+      "dualScreenType": "integrated",
+      "dualScreen": "Sieben Reiter: Karte, Ausrüstung, Fähigkeiten, Tasche, Relikte, Aufstellung und Bestiarium; im Kampf Gegner-HP, Zugzähler, Schlösser und Schwächen."
+    },
+    {
+      "id": "peanuts-native",
+      "name": "Peanuts Native",
+      "release": "nintendo-switch",
+      "kind": "recomp",
+      "edition": "Nintendo Switch, Spielversion 1.0.45861, 2.0.59001, 3.0.60151",
+      "runtime": "Peanuts Native (nativer ARM64-Code, NVN → Vulkan)",
+      "projects": [
+        "peanuts-native"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "native-arm",
+        "controller"
+      ],
+      "requires": [
+        "Eigener Dump des Spiels (NSP/XCI/NSZ/XCZ), Spielversion 1.0.45861, 2.0.59001, 3.0.60151",
+        "Eigene prod.keys und eigener Firmware-Dump",
+        "Android 13+, Snapdragon-GPU mit Vulkan 1.3, mindestens 12 GB RAM"
+      ],
+      "benefit": "Kein Switch-Emulator: Das Spiel wird einmalig auf dem Gerät umgebaut (laut README auf dem Thor meist 5–40 Minuten) und startet dann als eigene App.",
+      "caveat": "Projekt in Entwicklung; laut README auf dem AYN Thor entwickelt und getestet. Es zählt genau die genannte Spielversion. Ein Companion für dieses Spiel ist im README nicht aufgeführt; der untere Bildschirm zeigt dann Leistungswerte oder das Cover.",
+      "steps": [],
+      "effort": "advanced",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/igawa6/peanuts-native"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-21"
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-21"
+}

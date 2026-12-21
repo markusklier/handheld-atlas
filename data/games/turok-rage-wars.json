@@ -1,0 +1,70 @@
+{
+  "id": "turok-rage-wars",
+  "title": "Turok: Rage Wars",
+  "franchise": "Turok",
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genre": "Ego-Shooter",
+  "summary": "Port mit Online-Mehrspieler zwischen PC und Android.",
+  "versions": [
+    {
+      "id": "nintendo-64",
+      "name": "Nintendo 64 (1999)",
+      "type": "original",
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "year": 1999
+    }
+  ],
+  "routes": [
+    {
+      "id": "paxdino",
+      "name": "PaxDino",
+      "release": "nintendo-64",
+      "kind": "recomp",
+      "edition": "Nintendo 64, USA",
+      "runtime": "N64Recomp, RT64",
+      "projects": [
+        "paxdino"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "native-arm",
+        "widescreen",
+        "upscaling",
+        "high-fps",
+        "touch",
+        "controller",
+        "online",
+        "crossplay"
+      ],
+      "requires": [
+        "Eigene ROM von Turok: Rage Wars (USA)",
+        "Android 9+, ARM64"
+      ],
+      "benefit": "Breitbild, hohe Auflösungen und Bildraten, eigene GPU-Treiber (Turnip) und Online-Partien für 2–4 Spieler, auch zwischen PC und Android.",
+      "caveat": "Die Android-Fassung ist laut README experimentell; für Netzwerkspiele brauchen alle dieselbe Version.",
+      "steps": [],
+      "effort": "guided",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/wootbeer/PaxDino"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-21"
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-21"
+}

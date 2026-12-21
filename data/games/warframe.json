@@ -1,0 +1,88 @@
+{
+  "id": "warframe",
+  "title": "Warframe",
+  "franchise": "Warframe",
+  "platforms": [
+    "PC"
+  ],
+  "genre": "Action-Rollenspiel",
+  "summary": "Seit Februar 2026 offiziell für Android erhältlich; auf dem Thor passt ein Begleiter auf den unteren Bildschirm.",
+  "versions": [
+    {
+      "id": "pc",
+      "name": "PC (2013)",
+      "type": "original",
+      "platforms": [
+        "PC"
+      ],
+      "year": 2013
+    },
+    {
+      "id": "nintendo-switch",
+      "name": "Nintendo Switch (2018)",
+      "type": "port",
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "year": 2018
+    },
+    {
+      "id": "android",
+      "name": "Android (2026)",
+      "type": "android",
+      "platforms": [
+        "Android"
+      ],
+      "year": 2026
+    }
+  ],
+  "routes": [
+    {
+      "id": "orbiter-panel",
+      "name": "Warframe Mobile + Orbiter Panel",
+      "release": "android",
+      "kind": "companion",
+      "edition": "Offizielle Android-Fassung",
+      "runtime": "Native Android-App",
+      "projects": [
+        "orbiter-panel"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "online"
+      ],
+      "requires": [
+        "Warframe aus Google Play (kostenlos, Online-Konto)",
+        "Orbiter Panel (APK vom Projekt)"
+      ],
+      "benefit": "Weltzeiten, Risse, Missionen, Beutechancen und Marktpreise im Blick, ohne das Spiel zu verlassen.",
+      "caveat": "Der Begleiter liest nicht aus dem Spiel, sondern zeigt öffentliche Weltdaten. Inoffiziell und mit KI-Hilfe entwickelt.",
+      "steps": [],
+      "effort": "easy",
+      "status": "active",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "Orbiter Panel",
+          "url": "https://github.com/cr4mb/orbiterpanel"
+        },
+        {
+          "label": "Warframe Mobile: Android-FAQ",
+          "url": "https://support.warframe.com/hc/en-us/articles/38306679913229-Warframe-Mobile-Android-FAQ"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-21",
+      "dualScreenType": "companion",
+      "dualScreen": "Weltzeiten, Void-Risse, Events, Sortie und Suche mit Marktpreisen und Beutechancen."
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-21"
+}

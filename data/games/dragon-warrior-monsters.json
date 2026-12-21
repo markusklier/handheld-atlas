@@ -47,9 +47,53 @@
       ]
     }
   ],
-  "routes": [],
-  "updatedAt": "2026-11-08",
+  "routes": [
+    {
+      "id": "dqm-dwm-recomp",
+      "name": "DQM-DWM Recomp",
+      "release": "game-boy-game-boy-color",
+      "kind": "recomp",
+      "edition": "Game Boy Color, USA",
+      "runtime": "Rekompilierte Spielroutinen auf einem kleinen GBC-Kern",
+      "projects": [
+        "dqm-dwm-recomp"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "live-map",
+        "native-arm",
+        "widescreen"
+      ],
+      "requires": [
+        "Eigene ROM von Dragon Warrior Monsters (USA)"
+      ],
+      "benefit": "Zuerst für den AYN Thor gebaut: Original-, Breitbild- oder HD-2D-Darstellung, schnellerer Text, Zurückspulen, Spielstände und RetroAchievements.",
+      "caveat": "Frühe Testversionen, vor allem HD-2D hat laut README noch Ecken.",
+      "steps": [],
+      "effort": "guided",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/peepums-de/dqm-dwm-recomp"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-21",
+      "dualScreenType": "integrated",
+      "dualScreen": "Monsterteam mit Werten, Farm und Bibliothek, Zuchtplaner, Karte der aktuellen Tor-Ebene, Spielstände und Erfolge."
+    }
+  ],
+  "updatedAt": "2026-12-21",
   "wikidata": "Q2351151",
   "wikipedia": "https://en.wikipedia.org/wiki/Dragon_Warrior_Monsters",
-  "genre": "role-playing video game"
+  "genre": "role-playing video game",
+  "summary": "Für den AYN Thor gibt es einen nativen Port mit Team, Zuchtplaner und Karte auf dem unteren Bildschirm."
 }

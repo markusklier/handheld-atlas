@@ -1,0 +1,103 @@
+{
+  "id": "dragon-ball-z-sagas",
+  "title": "Dragon Ball Z: Sagas",
+  "franchise": "Dragon Ball",
+  "platforms": [
+    "PlayStation 2",
+    "Nintendo GameCube",
+    "Xbox"
+  ],
+  "genre": "Action-Adventure",
+  "summary": "Nativer Android-Port der GameCube-Fassung; laut Projekt auf dem Retroid Pocket 5 in voller Geschwindigkeit.",
+  "versions": [
+    {
+      "id": "playstation-2",
+      "name": "PlayStation 2 (2005)",
+      "type": "original",
+      "platforms": [
+        "PlayStation 2"
+      ],
+      "year": 2005
+    },
+    {
+      "id": "nintendo-gamecube",
+      "name": "Nintendo GameCube (2005)",
+      "type": "original",
+      "platforms": [
+        "Nintendo GameCube"
+      ],
+      "year": 2005
+    },
+    {
+      "id": "xbox",
+      "name": "Xbox (2005)",
+      "type": "original",
+      "platforms": [
+        "Xbox"
+      ],
+      "year": 2005
+    }
+  ],
+  "routes": [
+    {
+      "id": "dbz-sbk-recomp",
+      "name": "DBZ-Recomp (SBK)",
+      "release": "nintendo-gamecube",
+      "kind": "recomp",
+      "edition": "Nintendo GameCube, USA (GZEE70)",
+      "runtime": "Statische Recompilation, Vulkan-Renderer „Eye of Providence“",
+      "projects": [
+        "dbz-sbk-recomp"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "native-arm",
+        "touch",
+        "controller",
+        "upscaling"
+      ],
+      "requires": [
+        "Eigene USA-Disc von Dragon Ball Z: Sagas (GZEE70) als ISO, GCM oder NKit-ISO",
+        "Android-Gerät mit ARM64"
+      ],
+      "benefit": "Kein Emulator: Spielcode läuft nativ, dazu HD-Texturpakete und Koop zu zweit lokal oder im Netzwerk.",
+      "caveat": "Wird laut README gerade auf neue Werkzeuge umgestellt. Mehrspieler nur lokal oder im eigenen Netzwerk, nicht online.",
+      "steps": [],
+      "effort": "guided",
+      "status": "active",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/thebabyhippo303/SAGAS-BK-BK2-RECOMP-Rebuilt-on-the-new-Dev-Stack-to-feed-the-other-ports-made-with-it-/HEAD/docs/screenshots/gameplay-android-sagas.jpg",
+          "caption": "Sagas auf dem Retroid Pocket 5 mit Leistungsanzeige",
+          "source": "https://github.com/thebabyhippo303/SAGAS-BK-BK2-RECOMP-Rebuilt-on-the-new-Dev-Stack-to-feed-the-other-ports-made-with-it-",
+          "credit": "DBZ-Recomp",
+          "check": "source-verified"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/thebabyhippo303/SAGAS-BK-BK2-RECOMP-Rebuilt-on-the-new-Dev-Stack-to-feed-the-other-ports-made-with-it-"
+        }
+      ],
+      "reports": [],
+      "performance": [
+        {
+          "device": "Retroid Pocket 5",
+          "result": "30 FPS (Originaltempo), ohne Begrenzung im Median 79,6 FPS",
+          "settings": "3× interne Auflösung (1920×1440), v0.2.0, Messung des Projekts",
+          "source": "https://github.com/thebabyhippo303/SAGAS-BK-BK2-RECOMP-Rebuilt-on-the-new-Dev-Stack-to-feed-the-other-ports-made-with-it-",
+          "date": "2026-12-20"
+        }
+      ],
+      "checkedAt": "2026-12-21",
+      "version": "v0.2.0"
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-21"
+}

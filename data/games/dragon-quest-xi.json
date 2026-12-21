@@ -1,0 +1,139 @@
+{
+  "id": "dragon-quest-xi",
+  "title": "Dragon Quest XI: Echoes of an Elusive Age",
+  "franchise": "Dragon Quest",
+  "platforms": [
+    "PlayStation 4",
+    "Nintendo 3DS",
+    "PC",
+    "Nintendo Switch"
+  ],
+  "genre": "Rollenspiel",
+  "summary": "Die Definitive Edition der Switch zeigt mit Eden Duo die Gebietskarte auf dem unteren Bildschirm.",
+  "versions": [
+    {
+      "id": "playstation-4",
+      "name": "PlayStation 4 (2017)",
+      "type": "original",
+      "platforms": [
+        "PlayStation 4"
+      ],
+      "year": 2017
+    },
+    {
+      "id": "nintendo-3ds",
+      "name": "Nintendo 3DS (2017)",
+      "type": "original",
+      "platforms": [
+        "Nintendo 3DS"
+      ],
+      "year": 2017,
+      "note": "Eigene Fassung mit 2D- und 3D-Darstellung, nur in Japan erschienen."
+    },
+    {
+      "id": "pc",
+      "name": "PC (2018)",
+      "type": "port",
+      "platforms": [
+        "PC"
+      ],
+      "year": 2018
+    },
+    {
+      "id": "definitive-edition-nintendo-switch",
+      "name": "Dragon Quest XI S: Definitive Edition – Nintendo Switch (2019)",
+      "type": "rerelease",
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "year": 2019
+    }
+  ],
+  "routes": [
+    {
+      "id": "eden-duo-companion",
+      "name": "Eden Duo + Companion",
+      "release": "definitive-edition-nintendo-switch",
+      "kind": "emulator-mod",
+      "edition": "Nintendo Switch, Spielversion 1.0.3",
+      "runtime": "Eden Duo (Switch-Emulator mit Companion-Schnittstelle)",
+      "projects": [
+        "eden-companions",
+        "eden"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "live-map"
+      ],
+      "requires": [
+        "Eigener Dump von Dragon Quest XI S, Spielversion 1.0.3",
+        "Eigene Schlüssel und Firmware der eigenen Switch",
+        "Eden Duo und das passende Companion-Paket (.dsmod.zip)"
+      ],
+      "benefit": "Der obere Bildschirm bleibt beim Spiel, die Zusatzansicht liegt live auf dem unteren.",
+      "caveat": "Nur die genannte Spielversion wird unterstützt; Companion 1.0.0. Vom Autor auf einem AYN Thor Max nur im ersten Gebiet geprüft; Markierungen fehlen noch.",
+      "steps": [],
+      "effort": "advanced",
+      "status": "active",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "Eden Duo Companions",
+          "url": "https://github.com/igawa6/eden-duo-companions"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-21",
+      "dualScreenType": "integrated",
+      "dualScreen": "Karte des aktuellen Gebiets mit Position und Blickrichtung des Helden; wechselt automatisch, zoombar."
+    },
+    {
+      "id": "peanuts-native",
+      "name": "Peanuts Native",
+      "release": "definitive-edition-nintendo-switch",
+      "kind": "recomp",
+      "edition": "Nintendo Switch, Spielversion 1.0.4",
+      "runtime": "Peanuts Native (nativer ARM64-Code, NVN → Vulkan)",
+      "projects": [
+        "peanuts-native"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "native-arm",
+        "controller"
+      ],
+      "requires": [
+        "Eigener Dump des Spiels (NSP/XCI/NSZ/XCZ), Spielversion 1.0.4",
+        "Eigene prod.keys und eigener Firmware-Dump",
+        "Android 13+, Snapdragon-GPU mit Vulkan 1.3, mindestens 12 GB RAM"
+      ],
+      "benefit": "Kein Switch-Emulator: Das Spiel wird einmalig auf dem Gerät umgebaut (laut README auf dem Thor meist 5–40 Minuten) und startet dann als eigene App.",
+      "caveat": "Projekt in Entwicklung; laut README auf dem AYN Thor entwickelt und getestet. Es zählt genau die genannte Spielversion. Ein Companion für dieses Spiel ist im README nicht aufgeführt; der untere Bildschirm zeigt dann Leistungswerte oder das Cover. Der Eden-Duo-Companion verlangt dagegen Version 1.0.3.",
+      "steps": [],
+      "effort": "advanced",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/igawa6/peanuts-native"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-21"
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-21"
+}

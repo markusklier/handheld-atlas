@@ -326,7 +326,11 @@
         "final-fantasy-iii",
         "final-fantasy-iv",
         "final-fantasy-v",
-        "final-fantasy-vi"
+        "final-fantasy-vi",
+        "disney-dreamlight-valley",
+        "sea-of-stars",
+        "the-witcher-3-wild-hunt",
+        "dragon-quest-xi"
       ],
       "checkedAt": "2026-12-21",
       "latestRelease": {
@@ -399,7 +403,11 @@
         "final-fantasy-iii",
         "final-fantasy-iv",
         "final-fantasy-v",
-        "final-fantasy-vi"
+        "final-fantasy-vi",
+        "disney-dreamlight-valley",
+        "sea-of-stars",
+        "the-witcher-3-wild-hunt",
+        "dragon-quest-xi"
       ],
       "checkedAt": "2026-12-21",
       "latestRelease": {
@@ -4599,14 +4607,81 @@
       "kind": "runtime",
       "url": "https://github.com/igawa6/peanuts-native",
       "repo": "igawa6/peanuts-native",
-      "description": "Macht aus dem eigenen Dump eines Switch-Spiels eine native Android-App (ARM64-Code direkt, Grafik über Vulkan, Shader auf dem Gerät übersetzt); auf Dual-Screen-Handhelds wie dem AYN Thor läuft unten ein Live-Companion (Eden-Duo-Format). Laut README über 150 Spiele.",
+      "description": "Macht aus dem eigenen Dump eines Switch-Spiels eine native Android-App (ARM64-Code direkt, Grafik über Vulkan, Shader auf dem Gerät übersetzt); auf Dual-Screen-Handhelds wie dem AYN Thor läuft unten ein Live-Companion (Eden-Duo-Format). Laut README 197 Spiele (Version 0.2.2.1).",
       "games": [
         "mario-kart-8-deluxe",
         "metroid-dread",
         "persona-5-royal",
         "pokemon-legends-arceus",
         "pokemon-legends-z-a",
-        "the-legend-of-zelda-breath-of-the-wild"
+        "the-legend-of-zelda-breath-of-the-wild",
+        "animal-crossing-new-horizons",
+        "bayonetta-3",
+        "bioshock-infinite",
+        "brotato",
+        "castlevania-belmont-s-curse",
+        "chained-echoes",
+        "crash-team-racing-nitro-fueled",
+        "cult-of-the-lamb",
+        "dave-the-diver",
+        "diablo-iii",
+        "digimon-story-time-stranger",
+        "donkey-kong-country-returns",
+        "donkey-kong-country-tropical-freeze",
+        "dragon-ball-sparking-zero",
+        "dragon-quest-iii-hd-2d-remake",
+        "dragon-quest-xi",
+        "fantasy-life-i-the-girl-who-steals-time",
+        "final-fantasy",
+        "final-fantasy-resonance",
+        "fire-emblem-engage",
+        "fire-emblem-three-houses",
+        "hades",
+        "hades-ii",
+        "hollow-knight",
+        "hollow-knight-silksong",
+        "hyrule-warriors-age-of-calamity",
+        "kirby-and-the-forgotten-land",
+        "kirby-s-return-to-dream-land",
+        "luigi-s-mansion-3",
+        "mario-and-luigi-brothership",
+        "metroid-prime-remastered",
+        "monster-hunter-stories-2-wings-of-ruin",
+        "monster-sanctuary",
+        "my-time-at-sandrock",
+        "octopath-traveler-0",
+        "okami",
+        "persona-4-golden",
+        "pokemon-brilliant-diamond",
+        "pokemon-mystery-dungeon-rescue-team-dx",
+        "pokemon-scarlet",
+        "pokemon-shield",
+        "pokemon-shining-pearl",
+        "pokemon-sword",
+        "pokemon-violet",
+        "pokemon-lets-go-eevee",
+        "pokemon-lets-go-pikachu",
+        "resident-evil-4",
+        "resident-evil-6",
+        "sea-of-stars",
+        "star-ocean-the-second-story-r",
+        "story-of-seasons-a-wonderful-life",
+        "super-mario-3d-world-bowser-s-fury",
+        "super-mario-bros-wonder",
+        "super-mario-odyssey",
+        "super-smash-bros-ultimate",
+        "the-binding-of-isaac-rebirth",
+        "the-legend-of-zelda-echoes-of-wisdom",
+        "the-legend-of-zelda-links-awakening-2019",
+        "the-legend-of-zelda-skyward-sword",
+        "the-legend-of-zelda-tears-of-the-kingdom",
+        "the-witcher-3-wild-hunt",
+        "trails-in-the-sky-1st-chapter",
+        "xenoblade-chronicles-2",
+        "xenoblade-chronicles-3",
+        "xenoblade-chronicles-x",
+        "xenoblade-chronicles",
+        "yoru-tomosu"
       ],
       "checkedAt": "2026-12-21",
       "pushedAt": "2026-12-21",
@@ -6565,6 +6640,344 @@
         "url": "https://github.com/Thor-Wayfinder/thor-wayfinder/releases/tag/v1.5.1",
         "date": "2026-12-18"
       }
+    },
+    {
+      "id": "dbz-sbk-recomp",
+      "name": "DBZ Sagas / Budokai / Budokai 2 Recomp",
+      "kind": "port",
+      "url": "https://github.com/thebabyhippo303/SAGAS-BK-BK2-RECOMP-Rebuilt-on-the-new-Dev-Stack-to-feed-the-other-ports-made-with-it-",
+      "repo": "thebabyhippo303/SAGAS-BK-BK2-RECOMP-Rebuilt-on-the-new-Dev-Stack-to-feed-the-other-ports-made-with-it-",
+      "description": "Native Ports der GameCube-Fassungen von Dragon Ball Z: Sagas, Budokai und Budokai 2 in einer Android-App.",
+      "games": [
+        "dragon-ball-z-sagas",
+        "dragon-ball-z-budokai",
+        "dragon-ball-z-budokai-2"
+      ],
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "re-nova",
+      "name": "Re:NOVA",
+      "kind": "port",
+      "url": "https://github.com/vita-recomps/Re-NOVA",
+      "repo": "vita-recomps/Re-NOVA",
+      "description": "Nativer Port von Phantasy Star Nova (PS Vita) für Windows und Android per statischer Recompilation.",
+      "games": [
+        "phantasy-star-nova"
+      ],
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "paxdino",
+      "name": "PaxDino",
+      "kind": "port",
+      "url": "https://github.com/wootbeer/PaxDino",
+      "repo": "wootbeer/PaxDino",
+      "description": "Port von Turok: Rage Wars für PC und Android (N64Recomp, RT64) mit Online-Mehrspieler.",
+      "games": [
+        "turok-rage-wars"
+      ],
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "k-on-recomp",
+      "name": "K-On! Houkago Live!! Recompiled",
+      "kind": "port",
+      "url": "https://github.com/EDGX73/KOn-Houkago-Live-Recompiled",
+      "repo": "EDGX73/KOn-Houkago-Live-Recompiled",
+      "description": "Nativer Port von K-On! Houkago Live!! (PSP) für Windows und Android.",
+      "games": [
+        "k-on-houkago-live"
+      ],
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "64xgp2",
+      "name": "64xGP2",
+      "kind": "port",
+      "url": "https://github.com/hufurfufur/64xGP2",
+      "repo": "hufurfufur/64xGP2",
+      "description": "Inoffizieller ARM64-Android-Port von Grand Prix 2 (1996), angelehnt an x86GP2.",
+      "games": [
+        "grand-prix-2"
+      ],
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "lfs-android",
+      "name": "LFS Android",
+      "kind": "port",
+      "url": "https://github.com/LekFall/lfs-android",
+      "repo": "LekFall/lfs-android",
+      "description": "Android-Laufzeit und Launcher für die unveränderte PC-Fassung Live for Speed 0.7G.",
+      "games": [
+        "live-for-speed"
+      ],
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "hctp-recomp",
+      "name": "HCTP PS2 Recomp",
+      "kind": "port",
+      "url": "https://github.com/PotatoRecomp/HCTP-PS2Recomp",
+      "repo": "PotatoRecomp/HCTP-PS2Recomp",
+      "description": "Nativer Port von WWE SmackDown! Here Comes the Pain (PS2) für Windows und Android.",
+      "games": [
+        "wwe-smackdown-here-comes-the-pain"
+      ],
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "twinport-voidstranger",
+      "name": "Twinport: Void Stranger",
+      "kind": "port",
+      "url": "https://github.com/twinportgames/twinport-voidstranger",
+      "repo": "twinportgames/twinport-voidstranger",
+      "description": "Spielt die eigene Steam-Fassung von Void Stranger auf Android, mit Notizbuch auf dem zweiten Bildschirm.",
+      "games": [
+        "void-stranger"
+      ],
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "sisyphus",
+      "name": "Sisyphus (Twinport)",
+      "kind": "runtime",
+      "url": "https://github.com/twinportgames/twinport-sisyphus",
+      "repo": "twinportgames/twinport-sisyphus",
+      "description": "Spielt frei verfügbare PuzzleScript-Rätselspiele mit Gamepad; auf dem zweiten Bildschirm liegen Notizbuch, Rückgängig und Neustart. Enthält keine Spiele, lädt sie von den Seiten der Autoren.",
+      "games": [],
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "cab603",
+      "name": "Cab603",
+      "kind": "port",
+      "url": "https://github.com/robotdevl1/Cab603",
+      "repo": "robotdevl1/Cab603",
+      "description": "Nativer Port der Sega-Model-3-Rennspiele Daytona USA 2: Power Edition und Scud Race Plus; Android-Fassung in frühem Stadium.",
+      "games": [
+        "daytona-usa-2",
+        "scud-race"
+      ],
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "banana-native",
+      "name": "Banana Native",
+      "kind": "runtime",
+      "url": "https://github.com/Kaoz625/BananaNative",
+      "repo": "Kaoz625/BananaNative",
+      "description": "Führt eigene Dumps von Switch-2- und Switch-Spielen nativ auf Android aus (Port von nxnative). Verlinkt ist der GitHub-Spiegel; Entwicklung und Releases liegen auf git.eden-emu.dev.",
+      "games": [
+        "donkey-kong-bananza",
+        "mario-kart-world",
+        "pokemon-pokopia",
+        "fire-emblem-fortunes-weave",
+        "star-fox-2026",
+        "the-legend-of-zelda-ocarina-of-time-2026",
+        "hyrule-warriors-age-of-imprisonment",
+        "fast-fusion"
+      ],
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "elden-native",
+      "name": "Elden Native",
+      "kind": "port",
+      "url": "https://github.com/0xm3trix/elden-native",
+      "repo": "0xm3trix/elden-native",
+      "description": "Inoffizieller Android-Port von Elden Ring für eigene Dumps der Switch-2- oder PS4-Fassung (auf Basis von Banana Native und Daedalus).",
+      "games": [
+        "elden-ring"
+      ],
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "essentials-companion",
+      "name": "Essentials Companion",
+      "kind": "companion",
+      "url": "https://github.com/magicbanana666/essentials-companion",
+      "repo": "magicbanana666/essentials-companion",
+      "description": "Begleiter für den zweiten Bildschirm für Pokémon-Fanspiele (Fire Ash, Infinite Fusion, Uranium) in JoiPlay.",
+      "games": [
+        "pokemon-fire-ash",
+        "pokemon-infinite-fusion",
+        "pokemon-uranium"
+      ],
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "hollow-knight-peanuts-companion",
+      "name": "Hollow Knight Dual-Screen Companion",
+      "kind": "companion",
+      "url": "https://github.com/JackEstes06/HollowKnight_DualscreenCompanion",
+      "repo": "JackEstes06/HollowKnight_DualscreenCompanion",
+      "description": "Live-Begleiter für die Switch-Fassung von Hollow Knight in Peanuts Native.",
+      "games": [
+        "hollow-knight"
+      ],
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "orbiter-panel",
+      "name": "Orbiter Panel",
+      "kind": "companion",
+      "url": "https://github.com/cr4mb/orbiterpanel",
+      "repo": "cr4mb/orbiterpanel",
+      "description": "Inoffizieller Warframe-Begleiter für den unteren Bildschirm des AYN Thor: Weltzeiten, Risse, Events, Marktpreise.",
+      "games": [
+        "warframe"
+      ],
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "pokeguide",
+      "name": "PokéGuide",
+      "kind": "companion",
+      "url": "https://github.com/hythamjurdi/pokeguide-android",
+      "repo": "hythamjurdi/pokeguide-android",
+      "description": "Pokémon-Begleiter für den unteren Bildschirm des AYN Thor: Pokédex, Fortschritt je Spiel, Teamplaner. Ohne Verbindung zum laufenden Spiel.",
+      "games": [],
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "thor-raider-2",
+      "name": "Thor Raider IV–VI",
+      "kind": "port",
+      "url": "https://github.com/NiceKaleido/Thor_Raider_2",
+      "repo": "NiceKaleido/Thor_Raider_2",
+      "description": "Nativer Android-Port von Tomb Raider IV–VI Remastered für den AYN Thor mit Begleitansicht auf dem unteren Bildschirm.",
+      "games": [
+        "tomb-raider-the-last-revelation",
+        "tomb-raider-chronicles",
+        "tomb-raider-the-angel-of-darkness"
+      ],
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "sottr-android",
+      "name": "Shadow of the Tomb Raider – Android (AOT)",
+      "kind": "port",
+      "url": "https://github.com/Lostforever07/sekiro-android",
+      "repo": "Lostforever07/sekiro-android",
+      "description": "Android-Port der Steam-Fassung von Shadow of the Tomb Raider: x86-64-Code wird auf dem Gerät vorab nach ARM64 übersetzt. (Das Repository heißt trotz des Inhalts „sekiro-android“.)",
+      "games": [
+        "shadow-of-the-tomb-raider"
+      ],
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "re-revelations-android",
+      "name": "Resident Evil Revelations – Android-Port",
+      "kind": "port",
+      "url": "https://github.com/Betax24/Resident-Evil-Revelations-Native-Android-Port",
+      "repo": "Betax24/Resident-Evil-Revelations-Native-Android-Port",
+      "description": "Inoffizieller ARM64-Port der Switch-Fassung von Resident Evil: Revelations.",
+      "games": [
+        "resident-evil-revelations"
+      ],
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "nsv3-android",
+      "name": "NBA Street V3 für Android (PrdnID)",
+      "kind": "port",
+      "url": "https://github.com/PrdnID/NSV3-Android",
+      "repo": "PrdnID/NSV3-Android",
+      "description": "Zweiter Android-Port der Xbox-Fassung von NBA Street V3 (XboxXBE-Recomp, Vulkan, SDL3).",
+      "games": [
+        "nba-street-v3"
+      ],
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "ac5-android",
+      "name": "Ace Combat 5 – Android-Port",
+      "kind": "port",
+      "url": "https://github.com/ChunMargin/ac5-androidport_based-onAce-Combat-5-Static-recompilation",
+      "repo": "ChunMargin/ac5-androidport_based-onAce-Combat-5-Static-recompilation",
+      "description": "Sehr früher Android-Port von Ace Combat 5 (PS2, USA) auf Basis der statischen Recompilation von sal063.",
+      "games": [
+        "ace-combat-5-the-unsung-war"
+      ],
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "dqm-dwm-recomp",
+      "name": "DQM-DWM Recomp",
+      "kind": "port",
+      "url": "https://github.com/peepums-de/dqm-dwm-recomp",
+      "repo": "peepums-de/dqm-dwm-recomp",
+      "description": "Nativer Android-Port von Dragon Warrior Monsters (GBC), zuerst für den AYN Thor gebaut: Spiel oben, Begleitansicht unten.",
+      "games": [
+        "dragon-warrior-monsters"
+      ],
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "paper-cut",
+      "name": "Paper Cut",
+      "kind": "port",
+      "url": "https://github.com/LLCOOLT/paper-cut",
+      "repo": "LLCOOLT/paper-cut",
+      "description": "Decomp-Port von Paper Mario: The Thousand-Year Door (GameCube) für PC, iOS und Android.",
+      "games": [
+        "paper-mario-the-thousand-year-door"
+      ],
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "dolphin-duo",
+      "name": "Dolphin Duo",
+      "kind": "emulator-fork",
+      "url": "https://github.com/Krystovirus/Dolphin-Duo",
+      "repo": "Krystovirus/Dolphin-Duo",
+      "description": "Inoffizieller Dolphin-Build für Handhelds mit zwei Bildschirmen: GameCube oben, verbundener Game Boy Advance unten.",
+      "games": [
+        "the-legend-of-zelda-four-swords-adventures"
+      ],
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "vita3k-duo",
+      "name": "Vita3K Duo",
+      "kind": "emulator-fork",
+      "url": "https://github.com/Krystovirus/Vita3K-Duo",
+      "repo": "Krystovirus/Vita3K-Duo",
+      "description": "Inoffizieller Vita3K-Build: Der zweite Bildschirm dient als rückseitiges Touchpad der PS Vita.",
+      "games": [],
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "zakuroishi",
+      "name": "Zakuroishi",
+      "kind": "emulator-fork",
+      "url": "https://github.com/Sekyleky/Zakuroishi",
+      "repo": "Sekyleky/Zakuroishi",
+      "description": "3DS-Emulator (Zakuro-Fork) mit vorab übersetztem Spielcode, HD-Texturen und je einem 3DS-Bildschirm pro Display; nur auf einem AYN Thor getestet, Spielcode wird am PC gebaut.",
+      "games": [],
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "x1e",
+      "name": "X1E",
+      "kind": "emulator",
+      "url": "https://github.com/pandyCat/X1E",
+      "repo": "pandyCat/X1E",
+      "description": "Emulator für Sharp X1 und X1 turbo mit Blick auf den AYN Thor: Medienanzeige und Touch-Tastatur auf dem unteren Bildschirm. Eigene System-ROMs nötig.",
+      "games": [],
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "dwmg",
+      "name": "DWMG – Dude, Where’s My Game?",
+      "kind": "directory",
+      "url": "https://github.com/OldManGame/dwmg",
+      "repo": "OldManGame/dwmg",
+      "description": "Nach Spielen gruppiertes Verzeichnis von Recomp-, Decomp- und Source-Port-Repositories für Android (fasst Recompa, Quiver, Decomp Buddy, GAFT u. a. zusammen).",
+      "games": [],
+      "checkedAt": "2026-12-21"
     }
   ]
 }

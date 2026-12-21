@@ -45,9 +45,70 @@
       "note": "Sammlung der Survivor-Trilogie (Tomb Raider, Rise, Shadow) mit allen Erweiterungen."
     }
   ],
-  "routes": [],
+  "routes": [
+    {
+      "id": "sottr-android",
+      "name": "Shadow of the Tomb Raider – Android (AOT)",
+      "release": "pc",
+      "kind": "recomp",
+      "edition": "PC (Steam), DirectX 11",
+      "runtime": "x86-64 → ARM64 vorab auf dem Gerät übersetzt, DXVK 2.7.1",
+      "projects": [
+        "sottr-android"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "native-arm",
+        "controller",
+        "touch",
+        "fps-cap",
+        "upscaling"
+      ],
+      "requires": [
+        "Eigene Steam-Fassung (App 750920)",
+        "Turnip-Treiber (der getestete Weg)",
+        "Viel Speicher und Geduld für die erste Übersetzung"
+      ],
+      "benefit": "Kommt ohne Wine und Box64 aus; Frame-Generation und SGSR/FSR sind eingebaut.",
+      "caveat": "Laut README stark GPU-begrenzt und heiß; die Bestätigung für den AYN Thor steht noch aus.",
+      "steps": [],
+      "effort": "advanced",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/Lostforever07/sekiro-android/HEAD/docs/screenshots/06-gameplay-26fps.jpg",
+          "caption": "Spielszene mit Touch-Steuerung und Leistungsanzeige",
+          "source": "https://github.com/Lostforever07/sekiro-android",
+          "credit": "SOTTR Android",
+          "check": "source-verified"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Lostforever07/sekiro-android"
+        }
+      ],
+      "reports": [],
+      "performance": [
+        {
+          "device": "Redmi Turbo 4 Pro (Snapdragon 8s Gen 4)",
+          "result": "rund 12–25 FPS im Spiel ohne Frame-Generation (Projektangabe)",
+          "settings": "1560×720, Balanced, TAA, Turnip",
+          "source": "https://github.com/Lostforever07/sekiro-android",
+          "date": "2026-12-16"
+        }
+      ],
+      "checkedAt": "2026-12-21",
+      "version": "v1.2.0"
+    }
+  ],
   "mods": [],
-  "updatedAt": "2026-11-09",
+  "updatedAt": "2026-12-21",
   "cover": {
     "url": "https://upload.wikimedia.org/wikipedia/en/1/11/Shadow_of_the_Tomb_Raider_cover.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "source": "https://en.wikipedia.org/wiki/Shadow_of_the_Tomb_Raider"

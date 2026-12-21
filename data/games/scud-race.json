@@ -1,0 +1,75 @@
+{
+  "id": "scud-race",
+  "title": "Scud Race",
+  "franchise": "Scud Race",
+  "platforms": [
+    "Arcade"
+  ],
+  "genre": "Rennspiel",
+  "summary": "Sega-Model-3-Rennspiel als nativer Port, auch für Android.",
+  "versions": [
+    {
+      "id": "arcade",
+      "name": "Scud Race – Arcade (1996)",
+      "type": "original",
+      "platforms": [
+        "Arcade"
+      ],
+      "year": 1996
+    },
+    {
+      "id": "plus-arcade",
+      "name": "Scud Race Plus – Arcade (1997)",
+      "type": "rerelease",
+      "platforms": [
+        "Arcade"
+      ],
+      "year": 1997
+    }
+  ],
+  "routes": [
+    {
+      "id": "cab603",
+      "name": "Cab603",
+      "release": "plus-arcade",
+      "kind": "recomp",
+      "edition": "Scud Race Plus – Arcade (1997)",
+      "runtime": "PowerPC-Recompilation auf dem Gerät, Vulkan",
+      "projects": [
+        "cab603"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "native-arm",
+        "widescreen",
+        "upscaling",
+        "controller"
+      ],
+      "requires": [
+        "Eigene Arcade-ROMs von Scud Race Plus und Scud Race; laut README ist zusätzlich das ROM-Set der Daytona USA 2: Power Edition Pflicht",
+        "Android 12+, ARM64, Vulkan 1.1 und Gamepad"
+      ],
+      "benefit": "Breitbild bis 32:9, Kantenglättung und Bloom, verlinkte Rennen im Netzwerk.",
+      "caveat": "Android-Fassung laut README in frühem Stadium; für volles Tempo wird ein aktuelles Gerät empfohlen.",
+      "steps": [],
+      "effort": "guided",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/robotdevl1/Cab603"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-21"
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-21"
+}

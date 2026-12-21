@@ -103,10 +103,54 @@
       "version": "Android 1.0.0",
       "benefit": "Grafikvoreinstellungen für Mobilgeräte und Gyro-Lenkung.",
       "caveat": "Auf einem Snapdragon-8-Elite-Telefon gezeigt; für den AYN Thor gibt es keine Angaben. Das Spielpaket lässt sich nur unter Windows bauen."
+    },
+    {
+      "id": "banana-native",
+      "name": "Banana Native",
+      "release": "nintendo-switch-2",
+      "kind": "recomp",
+      "edition": "Nintendo Switch 2, v262144",
+      "runtime": "Banana Native (nativer ARM64-Code, NVN2 → Vulkan)",
+      "projects": [
+        "banana-native"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "native-arm",
+        "controller"
+      ],
+      "requires": [
+        "Eigener Dump der Switch-2-Fassung, Version v262144",
+        "Android 13+, Snapdragon-GPU (Adreno), mindestens 12 GB RAM",
+        "Windows-PC oder Mac zum Vorbereiten empfohlen"
+      ],
+      "benefit": "Kein Emulator im klassischen Sinn: Der ARM64-Code des Spiels läuft direkt auf dem Gerät; Menüs und Rennen laufen laut Projekt mit System- und Turnip-Treiber.",
+      "caveat": "Getestet laut README nur auf einem Snapdragon 8 Elite Gen 5 mit 16 GB – keine Messung auf dem AYN Thor (Snapdragon 8 Gen 2). Kühlung empfohlen. Als experimentell eingestuft.",
+      "steps": [],
+      "effort": "advanced",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub (Spiegel)",
+          "url": "https://github.com/Kaoz625/BananaNative"
+        },
+        {
+          "label": "Projektseite",
+          "url": "https://git.eden-emu.dev/Wick3dPhant0m/BananaNative"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-21"
     }
   ],
   "mods": [],
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-21",
   "wikidata": "Q133807542",
   "website": "https://fast.shinen.com/fusion/",
   "wikipedia": "https://en.wikipedia.org/wiki/Fast_Fusion",

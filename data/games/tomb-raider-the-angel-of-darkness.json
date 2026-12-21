@@ -92,9 +92,54 @@
       ]
     }
   ],
-  "routes": [],
+  "routes": [
+    {
+      "id": "thor-raider-2",
+      "name": "Thor Raider IV–VI",
+      "release": "remastered-2025",
+      "kind": "recomp",
+      "edition": "PC (Steam), Build 19923088",
+      "runtime": "Übersetzung auf dem Gerät (x86-64 → ARM64)",
+      "projects": [
+        "thor-raider-2"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "live-map",
+        "touch-inventory",
+        "native-arm",
+        "high-fps"
+      ],
+      "requires": [
+        "Eigene Steam-Fassung von Tomb Raider IV–VI Remastered (genau Build 19923088)",
+        "Rund 12,6 GB Speicher"
+      ],
+      "benefit": "Für den AYN Thor gebaut und dort laut Projekt spielbar; lädt den passenden Build auf Wunsch aus der eigenen Steam-Bibliothek und übernimmt Spielstände aus der Steam-Cloud.",
+      "caveat": "GOG, Epic und Konsolenfassungen werden nicht unterstützt. Bei The Angel of Darkness fehlen auf der Karte noch die Gegenstände. Die Steam-Anmeldung läuft über die inoffizielle Bibliothek JavaSteam; alternativ den Spielordner vom PC kopieren.",
+      "steps": [],
+      "effort": "guided",
+      "status": "active",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/NiceKaleido/Thor_Raider_2"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-21",
+      "dualScreenType": "integrated",
+      "dualScreen": "Statusleiste, Inventar, Karte, Spielstände, Statistik und Fotomodus auf dem unteren Bildschirm."
+    }
+  ],
   "mods": [],
-  "updatedAt": "2026-11-19",
+  "updatedAt": "2026-12-21",
   "cover": {
     "url": "https://upload.wikimedia.org/wikipedia/en/3/37/Tomb_Raider_-_The_Angel_of_Darkness.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "source": "https://en.wikipedia.org/wiki/Tomb_Raider%3A_The_Angel_of_Darkness"

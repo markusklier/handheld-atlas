@@ -1,0 +1,68 @@
+{
+  "id": "pokemon-uranium",
+  "title": "Pokémon Uranium",
+  "franchise": "Pokémon",
+  "platforms": [
+    "PC"
+  ],
+  "genre": "Rollenspiel",
+  "summary": "Pokémon-Fanspiel (kostenlos, inoffiziell); läuft auf Android in JoiPlay, mit Live-Begleiter auf dem unteren Bildschirm.",
+  "versions": [
+    {
+      "id": "pc",
+      "name": "PC (2016)",
+      "type": "original",
+      "platforms": [
+        "PC"
+      ],
+      "year": 2016
+    }
+  ],
+  "routes": [
+    {
+      "id": "essentials-companion",
+      "name": "JoiPlay + Essentials Companion",
+      "release": "pc",
+      "kind": "companion",
+      "edition": "PC, Version 1.4.x",
+      "runtime": "JoiPlay",
+      "projects": [
+        "essentials-companion"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "live-map",
+        "touch-inventory"
+      ],
+      "requires": [
+        "Eigene Kopie von Pokémon Uranium, Version 1.4.x",
+        "JoiPlay auf Android",
+        "Python auf einem Computer zum Einbauen des Plugins"
+      ],
+      "benefit": "Für Zwei-Bildschirm-Handhelds wie den AYN Thor gebaut: Die Begleit-App erkennt das laufende Spiel und behält den Controller beim Spiel. Der eigene Typ „Nuklear“ wird berücksichtigt.",
+      "caveat": "Das Plugin verändert den Spielordner – vorher sichern. Die App braucht Zugriff auf alle Dateien; das automatische Einblenden nutzt eine Bedienungshilfe.",
+      "steps": [],
+      "effort": "advanced",
+      "status": "active",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/magicbanana666/essentials-companion"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-21",
+      "dualScreenType": "companion",
+      "dualScreen": "Kampf mit Typvorteilen, wilde Pokémon der Route, Karte, Team, Beutel, PC und Cheats, live aus dem laufenden Spiel."
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-21"
+}

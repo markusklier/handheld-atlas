@@ -2,6 +2,575 @@
   "entries": [
     {
       "date": "2026-12-21",
+      "type": "project-added",
+      "by": "agent",
+      "text": "Peanuts Native: 67 weitere Spiele mit nativem Spielweg verknüpft (laut README 197 unterstützte Spiele)",
+      "url": "https://github.com/igawa6/peanuts-native"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "route-added",
+      "by": "agent",
+      "game": "hollow-knight",
+      "text": "Neuer Spielweg für Hollow Knight: Peanuts Native + Companion (KI-Fund)",
+      "url": "https://github.com/igawa6/peanuts-native"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "route-added",
+      "by": "agent",
+      "game": "the-legend-of-zelda-four-swords-adventures",
+      "text": "Neuer Spielweg für The Legend of Zelda: Four Swords Adventures: Dolphin Duo (GBA Link) (KI-Fund)",
+      "url": "https://github.com/Krystovirus/Dolphin-Duo"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "route-added",
+      "by": "agent",
+      "game": "paper-mario-the-thousand-year-door",
+      "text": "Neuer Spielweg für Paper Mario: The Thousand-Year Door: Paper Cut (KI-Fund)",
+      "url": "https://github.com/LLCOOLT/paper-cut"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "route-added",
+      "by": "agent",
+      "game": "dragon-warrior-monsters",
+      "text": "Neuer Spielweg für Dragon Warrior Monsters: DQM-DWM Recomp (KI-Fund)",
+      "url": "https://github.com/peepums-de/dqm-dwm-recomp"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "route-added",
+      "by": "agent",
+      "game": "ace-combat-5-the-unsung-war",
+      "text": "Neuer Spielweg für Ace Combat 5: The Unsung War: Ace Combat 5 – Android-Port (KI-Fund)",
+      "url": "https://github.com/ChunMargin/ac5-androidport_based-onAce-Combat-5-Static-recompilation"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "route-added",
+      "by": "agent",
+      "game": "nba-street-v3",
+      "text": "Neuer Spielweg für NBA Street V3: NBA Street V3 (PrdnID) (KI-Fund)",
+      "url": "https://github.com/PrdnID/NSV3-Android"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "route-added",
+      "by": "agent",
+      "game": "resident-evil-revelations",
+      "text": "Neuer Spielweg für Resident Evil: Revelations: Revelations – Android-Port (KI-Fund)",
+      "url": "https://github.com/Betax24/Resident-Evil-Revelations-Native-Android-Port"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "route-added",
+      "by": "agent",
+      "game": "shadow-of-the-tomb-raider",
+      "text": "Neuer Spielweg für Shadow of the Tomb Raider: Shadow of the Tomb Raider – Android (AOT) (KI-Fund)",
+      "url": "https://github.com/Lostforever07/sekiro-android"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "route-added",
+      "by": "agent",
+      "game": "tomb-raider-the-angel-of-darkness",
+      "text": "Neuer Spielweg für Tomb Raider: The Angel of Darkness: Thor Raider IV–VI (KI-Fund)",
+      "url": "https://github.com/NiceKaleido/Thor_Raider_2"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "route-added",
+      "by": "agent",
+      "game": "tomb-raider-chronicles",
+      "text": "Neuer Spielweg für Tomb Raider: Chronicles: Thor Raider IV–VI (KI-Fund)",
+      "url": "https://github.com/NiceKaleido/Thor_Raider_2"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "route-added",
+      "by": "agent",
+      "game": "tomb-raider-the-last-revelation",
+      "text": "Neuer Spielweg für Tomb Raider: The Last Revelation: Thor Raider IV–VI (KI-Fund)",
+      "url": "https://github.com/NiceKaleido/Thor_Raider_2"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "route-added",
+      "by": "agent",
+      "game": "warframe",
+      "text": "Neuer Spielweg für Warframe: Warframe Mobile + Orbiter Panel (KI-Fund)",
+      "url": "https://github.com/cr4mb/orbiterpanel"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "game-added",
+      "by": "agent",
+      "game": "warframe",
+      "text": "Neues Spiel: Warframe",
+      "url": "https://support.warframe.com/hc/en-us/articles/38306679913229-Warframe-Mobile-Android-FAQ"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "route-added",
+      "by": "agent",
+      "game": "pokemon-uranium",
+      "text": "Neuer Spielweg für Pokémon Uranium: JoiPlay + Essentials Companion (KI-Fund)",
+      "url": "https://github.com/magicbanana666/essentials-companion"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "game-added",
+      "by": "agent",
+      "game": "pokemon-uranium",
+      "text": "Neues Spiel: Pokémon Uranium",
+      "url": "https://github.com/magicbanana666/essentials-companion"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "route-added",
+      "by": "agent",
+      "game": "pokemon-infinite-fusion",
+      "text": "Neuer Spielweg für Pokémon Infinite Fusion: JoiPlay + Essentials Companion (KI-Fund)",
+      "url": "https://github.com/magicbanana666/essentials-companion"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "game-added",
+      "by": "agent",
+      "game": "pokemon-infinite-fusion",
+      "text": "Neues Spiel: Pokémon Infinite Fusion",
+      "url": "https://github.com/magicbanana666/essentials-companion"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "route-added",
+      "by": "agent",
+      "game": "pokemon-fire-ash",
+      "text": "Neuer Spielweg für Pokémon Fire Ash: JoiPlay + Essentials Companion (KI-Fund)",
+      "url": "https://github.com/magicbanana666/essentials-companion"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "game-added",
+      "by": "agent",
+      "game": "pokemon-fire-ash",
+      "text": "Neues Spiel: Pokémon Fire Ash",
+      "url": "https://github.com/magicbanana666/essentials-companion"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "route-added",
+      "by": "agent",
+      "game": "dragon-quest-xi",
+      "text": "Neuer Spielweg für Dragon Quest XI: Echoes of an Elusive Age: Eden Duo + Companion (KI-Fund)",
+      "url": "https://github.com/igawa6/eden-duo-companions"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "game-added",
+      "by": "agent",
+      "game": "dragon-quest-xi",
+      "text": "Neues Spiel: Dragon Quest XI: Echoes of an Elusive Age",
+      "url": "https://github.com/igawa6/eden-duo-companions"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "route-added",
+      "by": "agent",
+      "game": "the-witcher-3-wild-hunt",
+      "text": "Neuer Spielweg für The Witcher 3: Wild Hunt: Eden Duo + Companion (KI-Fund)",
+      "url": "https://github.com/igawa6/eden-duo-companions"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "route-added",
+      "by": "agent",
+      "game": "sea-of-stars",
+      "text": "Neuer Spielweg für Sea of Stars: Eden Duo + Companion (KI-Fund)",
+      "url": "https://github.com/igawa6/eden-duo-companions"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "game-added",
+      "by": "agent",
+      "game": "sea-of-stars",
+      "text": "Neues Spiel: Sea of Stars",
+      "url": "https://github.com/igawa6/eden-duo-companions"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "route-added",
+      "by": "agent",
+      "game": "disney-dreamlight-valley",
+      "text": "Neuer Spielweg für Disney Dreamlight Valley: Eden Duo + Companion (KI-Fund)",
+      "url": "https://github.com/igawa6/eden-duo-companions"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "game-added",
+      "by": "agent",
+      "game": "disney-dreamlight-valley",
+      "text": "Neues Spiel: Disney Dreamlight Valley",
+      "url": "https://github.com/igawa6/eden-duo-companions"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "route-added",
+      "by": "agent",
+      "game": "elden-ring",
+      "text": "Neuer Spielweg für Elden Ring: Elden Native (KI-Fund)",
+      "url": "https://github.com/0xm3trix/elden-native"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "game-added",
+      "by": "agent",
+      "game": "elden-ring",
+      "text": "Neues Spiel: Elden Ring",
+      "url": "https://github.com/0xm3trix/elden-native"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "route-added",
+      "by": "agent",
+      "game": "fast-fusion",
+      "text": "Neuer Spielweg für FAST Fusion: Banana Native (KI-Fund)",
+      "url": "https://github.com/Kaoz625/BananaNative"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "route-added",
+      "by": "agent",
+      "game": "hyrule-warriors-age-of-imprisonment",
+      "text": "Neuer Spielweg für Hyrule Warriors: Age of Imprisonment: Banana Native (KI-Fund)",
+      "url": "https://github.com/Kaoz625/BananaNative"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "route-added",
+      "by": "agent",
+      "game": "the-legend-of-zelda-ocarina-of-time-2026",
+      "text": "Neuer Spielweg für The Legend of Zelda: Ocarina of Time (2026): Banana Native (KI-Fund)",
+      "url": "https://github.com/Kaoz625/BananaNative"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "route-added",
+      "by": "agent",
+      "game": "star-fox-2026",
+      "text": "Neuer Spielweg für Star Fox (2026): Banana Native (KI-Fund)",
+      "url": "https://github.com/Kaoz625/BananaNative"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "game-added",
+      "by": "agent",
+      "game": "star-fox-2026",
+      "text": "Neues Spiel: Star Fox (2026)",
+      "url": "https://github.com/Kaoz625/BananaNative"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "route-added",
+      "by": "agent",
+      "game": "fire-emblem-fortunes-weave",
+      "text": "Neuer Spielweg für Fire Emblem: Fortune's Weave: Banana Native (KI-Fund)",
+      "url": "https://github.com/Kaoz625/BananaNative"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "game-added",
+      "by": "agent",
+      "game": "fire-emblem-fortunes-weave",
+      "text": "Neues Spiel: Fire Emblem: Fortune's Weave",
+      "url": "https://github.com/Kaoz625/BananaNative"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "route-added",
+      "by": "agent",
+      "game": "pokemon-pokopia",
+      "text": "Neuer Spielweg für Pokémon Pokopia: Banana Native (KI-Fund)",
+      "url": "https://github.com/Kaoz625/BananaNative"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "game-added",
+      "by": "agent",
+      "game": "pokemon-pokopia",
+      "text": "Neues Spiel: Pokémon Pokopia",
+      "url": "https://github.com/Kaoz625/BananaNative"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "route-added",
+      "by": "agent",
+      "game": "mario-kart-world",
+      "text": "Neuer Spielweg für Mario Kart World: Banana Native (KI-Fund)",
+      "url": "https://github.com/Kaoz625/BananaNative"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "game-added",
+      "by": "agent",
+      "game": "mario-kart-world",
+      "text": "Neues Spiel: Mario Kart World",
+      "url": "https://github.com/Kaoz625/BananaNative"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "route-added",
+      "by": "agent",
+      "game": "donkey-kong-bananza",
+      "text": "Neuer Spielweg für Donkey Kong Bananza: Banana Native (KI-Fund)",
+      "url": "https://github.com/Kaoz625/BananaNative"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "game-added",
+      "by": "agent",
+      "game": "donkey-kong-bananza",
+      "text": "Neues Spiel: Donkey Kong Bananza",
+      "url": "https://github.com/Kaoz625/BananaNative"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "route-added",
+      "by": "agent",
+      "game": "scud-race",
+      "text": "Neuer Spielweg für Scud Race: Cab603 (KI-Fund)",
+      "url": "https://github.com/robotdevl1/Cab603"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "game-added",
+      "by": "agent",
+      "game": "scud-race",
+      "text": "Neues Spiel: Scud Race",
+      "url": "https://github.com/robotdevl1/Cab603"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "route-added",
+      "by": "agent",
+      "game": "daytona-usa-2",
+      "text": "Neuer Spielweg für Daytona USA 2: Cab603 (KI-Fund)",
+      "url": "https://github.com/robotdevl1/Cab603"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "game-added",
+      "by": "agent",
+      "game": "daytona-usa-2",
+      "text": "Neues Spiel: Daytona USA 2",
+      "url": "https://github.com/robotdevl1/Cab603"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "route-added",
+      "by": "agent",
+      "game": "void-stranger",
+      "text": "Neuer Spielweg für Void Stranger: Twinport: Void Stranger (KI-Fund)",
+      "url": "https://github.com/twinportgames/twinport-voidstranger"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "game-added",
+      "by": "agent",
+      "game": "void-stranger",
+      "text": "Neues Spiel: Void Stranger",
+      "url": "https://github.com/twinportgames/twinport-voidstranger"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "route-added",
+      "by": "agent",
+      "game": "wwe-smackdown-here-comes-the-pain",
+      "text": "Neuer Spielweg für WWE SmackDown! Here Comes the Pain: HCTP PS2 Recomp (KI-Fund)",
+      "url": "https://github.com/PotatoRecomp/HCTP-PS2Recomp"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "game-added",
+      "by": "agent",
+      "game": "wwe-smackdown-here-comes-the-pain",
+      "text": "Neues Spiel: WWE SmackDown! Here Comes the Pain",
+      "url": "https://github.com/PotatoRecomp/HCTP-PS2Recomp"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "route-added",
+      "by": "agent",
+      "game": "live-for-speed",
+      "text": "Neuer Spielweg für Live for Speed: LFS Android (KI-Fund)",
+      "url": "https://github.com/LekFall/lfs-android"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "game-added",
+      "by": "agent",
+      "game": "live-for-speed",
+      "text": "Neues Spiel: Live for Speed",
+      "url": "https://github.com/LekFall/lfs-android"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "route-added",
+      "by": "agent",
+      "game": "grand-prix-2",
+      "text": "Neuer Spielweg für Grand Prix 2: 64xGP2 (KI-Fund)",
+      "url": "https://github.com/hufurfufur/64xGP2"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "game-added",
+      "by": "agent",
+      "game": "grand-prix-2",
+      "text": "Neues Spiel: Grand Prix 2",
+      "url": "https://github.com/hufurfufur/64xGP2"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "route-added",
+      "by": "agent",
+      "game": "k-on-houkago-live",
+      "text": "Neuer Spielweg für K-On! Houkago Live!!: K-On! Houkago Live!! Recompiled (KI-Fund)",
+      "url": "https://github.com/EDGX73/KOn-Houkago-Live-Recompiled"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "game-added",
+      "by": "agent",
+      "game": "k-on-houkago-live",
+      "text": "Neues Spiel: K-On! Houkago Live!!",
+      "url": "https://github.com/EDGX73/KOn-Houkago-Live-Recompiled"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "route-added",
+      "by": "agent",
+      "game": "turok-rage-wars",
+      "text": "Neuer Spielweg für Turok: Rage Wars: PaxDino (KI-Fund)",
+      "url": "https://github.com/wootbeer/PaxDino"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "game-added",
+      "by": "agent",
+      "game": "turok-rage-wars",
+      "text": "Neues Spiel: Turok: Rage Wars",
+      "url": "https://github.com/wootbeer/PaxDino"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "route-added",
+      "by": "agent",
+      "game": "phantasy-star-nova",
+      "text": "Neuer Spielweg für Phantasy Star Nova: Re:NOVA (KI-Fund)",
+      "url": "https://github.com/vita-recomps/Re-NOVA"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "game-added",
+      "by": "agent",
+      "game": "phantasy-star-nova",
+      "text": "Neues Spiel: Phantasy Star Nova",
+      "url": "https://github.com/vita-recomps/Re-NOVA"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "route-added",
+      "by": "agent",
+      "game": "dragon-ball-z-budokai-2",
+      "text": "Neuer Spielweg für Dragon Ball Z: Budokai 2: DBZ-Recomp (SBK) (KI-Fund)",
+      "url": "https://github.com/thebabyhippo303/SAGAS-BK-BK2-RECOMP-Rebuilt-on-the-new-Dev-Stack-to-feed-the-other-ports-made-with-it-"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "game-added",
+      "by": "agent",
+      "game": "dragon-ball-z-budokai-2",
+      "text": "Neues Spiel: Dragon Ball Z: Budokai 2",
+      "url": "https://github.com/thebabyhippo303/SAGAS-BK-BK2-RECOMP-Rebuilt-on-the-new-Dev-Stack-to-feed-the-other-ports-made-with-it-"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "route-added",
+      "by": "agent",
+      "game": "dragon-ball-z-budokai",
+      "text": "Neuer Spielweg für Dragon Ball Z: Budokai: DBZ-Recomp (SBK) (KI-Fund)",
+      "url": "https://github.com/thebabyhippo303/SAGAS-BK-BK2-RECOMP-Rebuilt-on-the-new-Dev-Stack-to-feed-the-other-ports-made-with-it-"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "game-added",
+      "by": "agent",
+      "game": "dragon-ball-z-budokai",
+      "text": "Neues Spiel: Dragon Ball Z: Budokai",
+      "url": "https://github.com/thebabyhippo303/SAGAS-BK-BK2-RECOMP-Rebuilt-on-the-new-Dev-Stack-to-feed-the-other-ports-made-with-it-"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "route-added",
+      "by": "agent",
+      "game": "dragon-ball-z-sagas",
+      "text": "Neuer Spielweg für Dragon Ball Z: Sagas: DBZ-Recomp (SBK) (KI-Fund)",
+      "url": "https://github.com/thebabyhippo303/SAGAS-BK-BK2-RECOMP-Rebuilt-on-the-new-Dev-Stack-to-feed-the-other-ports-made-with-it-"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "game-added",
+      "by": "agent",
+      "game": "dragon-ball-z-sagas",
+      "text": "Neues Spiel: Dragon Ball Z: Sagas",
+      "url": "https://github.com/thebabyhippo303/SAGAS-BK-BK2-RECOMP-Rebuilt-on-the-new-Dev-Stack-to-feed-the-other-ports-made-with-it-"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "project-added",
+      "by": "agent",
+      "text": "Neues Projekt: Zakuroishi – 3DS-Emulator (Zakuro-Fork) mit vorab übersetztem Spielcode, HD-Texturen und je einem 3DS-Bildschirm pro Display; nur auf einem AYN Thor getestet, Spielcode wird am PC gebaut",
+      "url": "https://github.com/Sekyleky/Zakuroishi"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "project-added",
+      "by": "agent",
+      "text": "Neues Projekt: Vita3K Duo – Inoffizieller Vita3K-Build: Der zweite Bildschirm dient als rückseitiges Touchpad der PS Vita",
+      "url": "https://github.com/Krystovirus/Vita3K-Duo"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "project-added",
+      "by": "agent",
+      "text": "Neues Projekt: DWMG – Dude, Where’s My Game? – Nach Spielen gruppiertes Verzeichnis von Recomp-, Decomp- und Source-Port-Repositories für Android (fasst Recompa, Quiver, Decomp Buddy, GAFT u",
+      "url": "https://github.com/OldManGame/dwmg"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "project-added",
+      "by": "agent",
+      "text": "Neues Projekt: X1E – Emulator für Sharp X1 und X1 turbo mit Blick auf den AYN Thor: Medienanzeige und Touch-Tastatur auf dem unteren Bildschirm",
+      "url": "https://github.com/pandyCat/X1E"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "project-added",
+      "by": "agent",
+      "text": "Neues Projekt: PokéGuide – Pokémon-Begleiter für den unteren Bildschirm des AYN Thor: Pokédex, Fortschritt je Spiel, Teamplaner",
+      "url": "https://github.com/hythamjurdi/pokeguide-android"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "project-added",
+      "by": "agent",
+      "text": "Neues Projekt: Sisyphus (Twinport) – Spielt frei verfügbare PuzzleScript-Rätselspiele mit Gamepad; auf dem zweiten Bildschirm liegen Notizbuch, Rückgängig und Neustart",
+      "url": "https://github.com/twinportgames/twinport-sisyphus"
+    },
+    {
+      "date": "2026-12-21",
       "type": "route-updated",
       "game": "pokemon-lets-go-pikachu",
       "text": "4 Community-Berichte von EmuReady für Pokémon: Let's Go, Pikachu! (Geräte mit dem Chip des AYN Thor)"

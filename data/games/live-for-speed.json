@@ -1,0 +1,64 @@
+{
+  "id": "live-for-speed",
+  "title": "Live for Speed",
+  "franchise": "Live for Speed",
+  "platforms": [
+    "PC"
+  ],
+  "genre": "Rennspiel",
+  "summary": "Rennsimulation für den PC, auf Android über eine eigene Laufzeit.",
+  "versions": [
+    {
+      "id": "pc",
+      "name": "PC",
+      "type": "original",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "lfs-android",
+      "name": "LFS Android",
+      "release": "pc",
+      "kind": "pc-runtime",
+      "edition": "PC, Version 0.7G",
+      "runtime": "Unicorn-JIT, Win32-Schicht, Direct3D 9 → OpenGL ES",
+      "projects": [
+        "lfs-android"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "touch",
+        "controller"
+      ],
+      "requires": [
+        "Eigene Installation von Live for Speed 0.7G (LFS.exe und data/)",
+        "Android 8+, 4 GB RAM, rund 1,6 GB Speicher"
+      ],
+      "benefit": "Startet die unveränderte PC-Fassung mit Lenkrad per Touch oder Neigung, Gamepad und drei Grafikstufen.",
+      "caveat": "Alpha: Der aktuelle Build ist laut README noch nicht auf einem Gerät geprüft; Online, KI-Gegner und Mods ohne Gewähr.",
+      "steps": [],
+      "effort": "guided",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/LekFall/lfs-android"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-21",
+      "version": "v1.0.0-alpha"
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-21"
+}

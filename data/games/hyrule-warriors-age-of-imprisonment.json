@@ -71,9 +71,57 @@
           "url": "https://github.com/P1R4N351/hwaoi-android"
         }
       ]
+    },
+    {
+      "id": "banana-native",
+      "name": "Banana Native",
+      "release": "nintendo-switch-2",
+      "kind": "recomp",
+      "edition": "Nintendo Switch 2, 1.0.3",
+      "runtime": "Banana Native (nativer ARM64-Code, NVN2 → Vulkan)",
+      "projects": [
+        "banana-native"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "native-arm",
+        "controller"
+      ],
+      "requires": [
+        "Eigener Dump der Switch-2-Fassung, Version 1.0.3",
+        "Android 13+, Snapdragon-GPU (Adreno), mindestens 12 GB RAM",
+        "Windows-PC oder Mac zum Vorbereiten empfohlen"
+      ],
+      "benefit": "Kein Emulator im klassischen Sinn: Der ARM64-Code des Spiels läuft direkt auf dem Gerät; laut Projekt 35–56 FPS in Feld- und Kampftests mit Turnip.",
+      "caveat": "Getestet laut README nur auf einem Snapdragon 8 Elite Gen 5 mit 16 GB – keine Messung auf dem AYN Thor (Snapdragon 8 Gen 2). Kühlung empfohlen.",
+      "steps": [],
+      "effort": "advanced",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub (Spiegel)",
+          "url": "https://github.com/Kaoz625/BananaNative"
+        },
+        {
+          "label": "Projektseite",
+          "url": "https://git.eden-emu.dev/Wick3dPhant0m/BananaNative"
+        },
+        {
+          "label": "Swap2-Native (Fork)",
+          "url": "https://github.com/mamcjr/Swap2-Native"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-21"
     }
   ],
-  "updatedAt": "2026-11-21",
+  "updatedAt": "2026-12-21",
   "wikidata": "Q133804382",
   "website": "https://www.gamecity.ne.jp/zelda-fuuin/jp/",
   "wikipedia": "https://en.wikipedia.org/wiki/Hyrule_Warriors%3A_Age_of_Imprisonment",

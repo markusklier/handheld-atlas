@@ -1,0 +1,88 @@
+{
+  "id": "elden-ring",
+  "title": "Elden Ring",
+  "franchise": "Elden Ring",
+  "platforms": [
+    "PC",
+    "PlayStation 4",
+    "PlayStation 5",
+    "Nintendo Switch 2"
+  ],
+  "genre": "Action-Rollenspiel",
+  "summary": "Für Android gibt es einen experimentellen inoffiziellen Port; die PC-Fassung ist der etabliertere Weg.",
+  "versions": [
+    {
+      "id": "pc",
+      "name": "PC (2022)",
+      "type": "original",
+      "platforms": [
+        "PC"
+      ],
+      "year": 2022
+    },
+    {
+      "id": "playstation-4-xbox",
+      "name": "PlayStation 4, PlayStation 5, Xbox One, Xbox Series (2022)",
+      "type": "original",
+      "platforms": [
+        "PlayStation 4",
+        "PlayStation 5",
+        "Xbox One",
+        "Xbox Series"
+      ],
+      "year": 2022
+    },
+    {
+      "id": "tarnished-edition-nintendo-switch-2",
+      "name": "Tarnished Edition – Nintendo Switch 2",
+      "type": "port",
+      "platforms": [
+        "Nintendo Switch 2"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "elden-native",
+      "name": "Elden Native",
+      "release": "tarnished-edition-nintendo-switch-2",
+      "kind": "recomp",
+      "edition": "Nintendo Switch 2, Version 1.0.1 (PS4 1.00/1.17 experimentell)",
+      "runtime": "Banana Native (Switch 2) / Daedalus (PS4)",
+      "projects": [
+        "elden-native"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "native-arm",
+        "touch",
+        "widescreen"
+      ],
+      "requires": [
+        "Eigener Dump der Tarnished Edition 1.0.1 (rund 44 GB) – alternativ experimentell die PS4-Fassung",
+        "Android 13+, ARM64"
+      ],
+      "benefit": "Eine App für beide Fassungen, Shader werden auf dem Gerät vorbereitet; Touch-Steuerung und Breitbild.",
+      "caveat": "Leistung und Stabilität sind laut README offen und stark geräteabhängig; kein Beleg für den AYN Thor.",
+      "steps": [],
+      "effort": "advanced",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/0xm3trix/elden-native"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-21"
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-21"
+}

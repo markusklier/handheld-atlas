@@ -1,0 +1,75 @@
+{
+  "id": "daytona-usa-2",
+  "title": "Daytona USA 2",
+  "franchise": "Daytona USA",
+  "platforms": [
+    "Arcade"
+  ],
+  "genre": "Rennspiel",
+  "summary": "Sega-Model-3-Rennspiel als nativer Port, auch für Android.",
+  "versions": [
+    {
+      "id": "arcade",
+      "name": "Battle on the Edge – Arcade (1998)",
+      "type": "original",
+      "platforms": [
+        "Arcade"
+      ],
+      "year": 1998
+    },
+    {
+      "id": "power-edition-arcade",
+      "name": "Power Edition – Arcade (1998)",
+      "type": "rerelease",
+      "platforms": [
+        "Arcade"
+      ],
+      "year": 1998
+    }
+  ],
+  "routes": [
+    {
+      "id": "cab603",
+      "name": "Cab603",
+      "release": "power-edition-arcade",
+      "kind": "recomp",
+      "edition": "Power Edition – Arcade (1998)",
+      "runtime": "PowerPC-Recompilation auf dem Gerät, Vulkan",
+      "projects": [
+        "cab603"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "native-arm",
+        "widescreen",
+        "upscaling",
+        "controller"
+      ],
+      "requires": [
+        "Eigene Arcade-ROMs der Power Edition (dayto2pe)",
+        "Android 12+, ARM64, Vulkan 1.1 und Gamepad"
+      ],
+      "benefit": "Für Daytona USA 2 gab es nie eine Heimfassung. Breitbild bis 32:9, flüssigere Darstellung, verlinkte Rennen im Netzwerk; mit Scud Race Plus fährt man auch dessen Strecken.",
+      "caveat": "Android-Fassung laut README in frühem Stadium; für volles Tempo wird ein aktuelles Gerät empfohlen.",
+      "steps": [],
+      "effort": "guided",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/robotdevl1/Cab603"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-21"
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-21"
+}

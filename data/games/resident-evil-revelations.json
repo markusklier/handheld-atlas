@@ -3,7 +3,8 @@
   "title": "Resident Evil: Revelations",
   "franchise": "Resident Evil",
   "platforms": [
-    "Nintendo 3DS"
+    "Nintendo 3DS",
+    "Nintendo Switch"
   ],
   "cover": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS/master/Named_Boxarts/Resident%20Evil%20-%20Revelations%20%28USA%29.png",
@@ -45,10 +46,62 @@
           "source": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_3DS"
         }
       ]
+    },
+    {
+      "id": "nintendo-switch",
+      "name": "Nintendo Switch (2017)",
+      "type": "port",
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "year": 2017
     }
   ],
-  "routes": [],
-  "updatedAt": "2026-11-08",
+  "routes": [
+    {
+      "id": "re-revelations-android",
+      "name": "Revelations – Android-Port",
+      "release": "nintendo-switch",
+      "kind": "recomp",
+      "edition": "Nintendo Switch",
+      "runtime": "Recompilation mit eigener Laufzeit, Vulkan",
+      "projects": [
+        "re-revelations-android"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "native-arm",
+        "touch",
+        "upscaling",
+        "fps-cap"
+      ],
+      "requires": [
+        "Eigene Switch-Fassung (entpackte Spieldaten, rund 12 GB)",
+        "Android 10+, ARM64, Vulkan 1.1, mindestens 6 GB RAM"
+      ],
+      "benefit": "540p bis 1080p, Wärmeprofile, Spielstand-Export und wechselbare Turnip-Treiber.",
+      "caveat": "Das Repository enthält laut README nur Dokumentation und Releases, keinen Quellcode. Keine Leistungsangaben für den Thor.",
+      "steps": [],
+      "effort": "guided",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Betax24/Resident-Evil-Revelations-Native-Android-Port"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-21",
+      "version": "v1.0"
+    }
+  ],
+  "updatedAt": "2026-12-21",
   "wikidata": "Q1138864",
   "wikipedia": "https://en.wikipedia.org/wiki/Resident_Evil%3A_Revelations",
   "genre": "third-person shooter"

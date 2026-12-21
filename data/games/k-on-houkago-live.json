@@ -1,0 +1,77 @@
+{
+  "id": "k-on-houkago-live",
+  "title": "K-On! Houkago Live!!",
+  "franchise": "K-On!",
+  "platforms": [
+    "PSP"
+  ],
+  "genre": "Musikspiel",
+  "summary": "Rhythmusspiel aus Japan; der native Port baut sich auf dem Gerät und nennt den AYN Thor ausdrücklich.",
+  "versions": [
+    {
+      "id": "psp",
+      "name": "PSP (2010)",
+      "type": "original",
+      "platforms": [
+        "PSP"
+      ],
+      "year": 2010
+    },
+    {
+      "id": "playstation-3",
+      "name": "K-On! Houkago Live!! HD Ver. – PlayStation 3 (2012)",
+      "type": "remaster",
+      "platforms": [
+        "PlayStation 3"
+      ],
+      "year": 2012
+    }
+  ],
+  "routes": [
+    {
+      "id": "k-on-recomp",
+      "name": "K-On! Houkago Live!! Recompiled",
+      "release": "psp",
+      "kind": "recomp",
+      "edition": "PSP, ULJM05709",
+      "runtime": "Statische Recompilation, auf dem Gerät gebaut",
+      "projects": [
+        "k-on-recomp"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "native-arm",
+        "high-fps",
+        "upscaling",
+        "touch",
+        "controller"
+      ],
+      "requires": [
+        "Eigene PSP-Disc ULJM05709 als ISO oder CSO (auch mit englischem Patch)",
+        "ARM64-Gerät"
+      ],
+      "benefit": "Höhere Auflösung und Bildrate, Texturpakete, Oberfläche auf Englisch und Spanisch. Für den AYN Thor gibt es im README einen Hinweis zur Einstellung „Flüssige Anzeige“.",
+      "caveat": "Beta; die PS3-HD-Fassung wird nicht unterstützt, einzelne Übersetzungsvarianten können scheitern.",
+      "steps": [],
+      "effort": "guided",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/EDGX73/KOn-Houkago-Live-Recompiled"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-21",
+      "version": "0.8.0 Beta"
+    }
+  ],
+  "mods": [],
+  "updatedAt": "2026-12-21"
+}

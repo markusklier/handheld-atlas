@@ -154,9 +154,49 @@
       "benefit": "Keine Switch-Emulation; 60 FPS in Welt, Kämpfen und Menüs; optional klassische Wildkämpfe und Fangen über das Kampfmenü.",
       "caveat": "Früh, aber spielbar; noch nicht von Anfang bis Ende durchgespielt. Einrichtung aus .xci/.nsp noch ungetestet. Mali-GPUs nur vorläufig unterstützt. Let's Go, Evoli! ist weniger getestet als Pikachu; einige Pikachu-Optionen funktionieren hier nicht. Laut Autor u. a. auf AYN Thor und Retroid Pocket 6 getestet.",
       "effort": "guided"
+    },
+    {
+      "id": "peanuts-native",
+      "name": "Peanuts Native",
+      "release": "nintendo-switch",
+      "kind": "recomp",
+      "edition": "Nintendo Switch, Spielversion 1.0.2",
+      "runtime": "Peanuts Native (nativer ARM64-Code, NVN → Vulkan)",
+      "projects": [
+        "peanuts-native"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "native-arm",
+        "controller"
+      ],
+      "requires": [
+        "Eigener Dump des Spiels (NSP/XCI/NSZ/XCZ), Spielversion 1.0.2",
+        "Eigene prod.keys und eigener Firmware-Dump",
+        "Android 13+, Snapdragon-GPU mit Vulkan 1.3, mindestens 12 GB RAM"
+      ],
+      "benefit": "Kein Switch-Emulator: Das Spiel wird einmalig auf dem Gerät umgebaut (laut README auf dem Thor meist 5–40 Minuten) und startet dann als eigene App.",
+      "caveat": "Projekt in Entwicklung; laut README auf dem AYN Thor entwickelt und getestet. Es zählt genau die genannte Spielversion. Ein Companion für dieses Spiel ist im README nicht aufgeführt; der untere Bildschirm zeigt dann Leistungswerte oder das Cover.",
+      "steps": [],
+      "effort": "advanced",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/igawa6/peanuts-native"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-21"
     }
   ],
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-21",
   "wikidata": "Q54456778",
   "website": "https://pokemonletsgo.pokemon.com/",
   "wikipedia": "https://en.wikipedia.org/wiki/Pok%C3%A9mon%3A_Let%27s_Go%2C_Pikachu%21_and_Let%27s_Go%2C_Eevee%21",
