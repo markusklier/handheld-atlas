@@ -19,6 +19,30 @@
       "reports": [
         {
           "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/1e3daf39-0e01-41dc-9aff-2410716a80d7",
+          "device": "AYN Odin 2 Portal Max",
+          "emulator": "Eden",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "",
+          "votes": 1,
+          "date": "2026-05-02",
+          "settings": {
+            "Emulator Version": "Nightly (1991bd18ef)",
+            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T26-toasted.adpkg|||turnip_mrpurple_T26-toas",
+            "Docked Mode": "True",
+            "Accuracy Level": "Normal",
+            "Resolution": "1",
+            "Disk shader cache": "True",
+            "VSync Mode": "FIFO (On)",
+            "Anti-aliasing method": "None",
+            "Anisotropic filtering": "Default",
+            "Window adapting filter": "Bilinear"
+          }
+        },
+        {
+          "source": "EmuReady",
           "url": "https://www.emuready.com/listings/9cbd663a-a40d-41a5-a4e1-e1d6f0112623",
           "device": "AYN Thor Max",
           "emulator": "Eden",
@@ -51,31 +75,7 @@
           "rank": 1,
           "summary": "Stable 30FPS no issues",
           "votes": 2,
-          "date": "2025-11-20",
-          "settings": {
-            "Emulator Version": "0.0.4-rc2",
-            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T22hf-toasted.adpkg|||turnip_mrpurple_T22hf-",
-            "Limit Speed": "True",
-            "Accuracy Level": "Normal",
-            "Resolution": "1",
-            "Disk shader cache": "True",
-            "VSync Mode": "FIFO (On)",
-            "Anti-aliasing method": "SMAA",
-            "Anisotropic filtering": "Default",
-            "Window adapting filter": "Bilinear"
-          }
-        },
-        {
-          "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/1e3daf39-0e01-41dc-9aff-2410716a80d7",
-          "device": "AYN Odin 2 Portal Max",
-          "emulator": "Eden",
-          "rating": "Perfect",
-          "ratingDe": "Perfekt",
-          "rank": 1,
-          "summary": "",
-          "votes": 1,
-          "date": "2026-05-02"
+          "date": "2025-11-20"
         },
         {
           "source": "EmuReady",

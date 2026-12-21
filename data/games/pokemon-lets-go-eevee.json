@@ -19,30 +19,6 @@
       "reports": [
         {
           "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/750c2e74-d9a4-4449-8232-64e7c459ce9d",
-          "device": "AYN Odin 2",
-          "emulator": "Eden",
-          "rating": "Perfect",
-          "ratingDe": "Perfekt",
-          "rank": 1,
-          "summary": "Runs 30 fps default game speed but you can adjust game speed 1.5x for 45 fps and 2x speed for 60 fps if you want faster gameplay",
-          "votes": 2,
-          "date": "2025-10-05",
-          "settings": {
-            "Emulator Version": "0.0.3",
-            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T22hf-toasted.adpkg|||turnip_mrpurple_T22hf-",
-            "Accuracy Level": "Normal",
-            "Resolution": "1080p",
-            "VSync Mode": "FIFO (On)",
-            "Window adapting filter": "Bilinear",
-            "Anti-aliasing method": "None",
-            "Anisotropic filtering": "Default",
-            "Disk shader cache": "True",
-            "Use async shaders": "True"
-          }
-        },
-        {
-          "source": "EmuReady",
           "url": "https://www.emuready.com/listings/1720c9b9-cc92-497a-8f58-0b89f7127965",
           "device": "AYN Odin 2 Portal Max",
           "emulator": "Eden",
@@ -75,7 +51,31 @@
           "rank": 1,
           "summary": "",
           "votes": 1,
-          "date": "2026-05-02"
+          "date": "2026-05-02",
+          "settings": {
+            "Emulator Version": "Nightly (1991bd18ef)",
+            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T26-toasted.adpkg|||turnip_mrpurple_T26-toas",
+            "Docked Mode": "True",
+            "Accuracy Level": "Normal",
+            "Resolution": "1",
+            "Disk shader cache": "True",
+            "VSync Mode": "FIFO (On)",
+            "Anti-aliasing method": "None",
+            "Anisotropic filtering": "Default",
+            "Window adapting filter": "Bilinear"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/750c2e74-d9a4-4449-8232-64e7c459ce9d",
+          "device": "AYN Odin 2",
+          "emulator": "Eden",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Runs 30 fps default game speed but you can adjust game speed 1.5x for 45 fps and 2x speed for 60 fps if you want faster gameplay",
+          "votes": 2,
+          "date": "2025-10-05"
         },
         {
           "source": "EmuReady",

@@ -648,6 +648,20 @@
           "source": "https://github.com/NaiSenshin/ShulkDS",
           "credit": "ShulkDS",
           "check": "source-verified"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/NaiSenshin/ShulkDS/HEAD/packaging/screenshots/gameplay_map.png",
+          "caption": "ShulkDS gameplay and live minimap",
+          "source": "https://github.com/NaiSenshin/ShulkDS",
+          "credit": "ShulkDS",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/NaiSenshin/ShulkDS/HEAD/packaging/screenshots/options_quality.png",
+          "caption": "ShulkDS split screen options with live preview",
+          "source": "https://github.com/NaiSenshin/ShulkDS",
+          "credit": "ShulkDS",
+          "check": "readme"
         }
       ],
       "links": [

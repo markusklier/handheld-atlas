@@ -20,30 +20,6 @@
       "reports": [
         {
           "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/4f0b8435-e914-4877-b66a-97666d0f7989",
-          "device": "AYN Odin 2 Portal Max",
-          "emulator": "Eden",
-          "rating": "Perfect",
-          "ratingDe": "Perfekt",
-          "rank": 1,
-          "summary": "",
-          "votes": 3,
-          "date": "2025-06-17",
-          "settings": {
-            "Emulator Version": "0.0.02-pre-alpha",
-            "Driver Version": "Mesa turnip driver v25.0.0 R8",
-            "Accuracy Level": "Normal",
-            "Resolution": "1X(720p/1080p)",
-            "VSync Mode": "FIFO (On)",
-            "Window adapting filter": "Bilinear",
-            "Anti-aliasing method": "None",
-            "Anisotropic filtering": "Default",
-            "Disk shader cache": "True",
-            "Use async shaders": "True"
-          }
-        },
-        {
-          "source": "EmuReady",
           "url": "https://www.emuready.com/listings/8b0494c7-27c8-40db-b930-88f035d3cb3d",
           "device": "AYN Odin 2",
           "emulator": "Sudachi",
@@ -64,6 +40,30 @@
             "Anisotropic filtering": "Default",
             "Disk shader cache": "True",
             "Audio output engine": "Auto"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/4f0b8435-e914-4877-b66a-97666d0f7989",
+          "device": "AYN Odin 2 Portal Max",
+          "emulator": "Eden",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "",
+          "votes": 3,
+          "date": "2025-06-17",
+          "settings": {
+            "Emulator Version": "0.0.02-pre-alpha",
+            "Driver Version": "Mesa turnip driver v25.0.0 R8",
+            "Accuracy Level": "Normal",
+            "Resolution": "1X(720p/1080p)",
+            "VSync Mode": "FIFO (On)",
+            "Window adapting filter": "Bilinear",
+            "Anti-aliasing method": "None",
+            "Anisotropic filtering": "Default",
+            "Disk shader cache": "True",
+            "Use async shaders": "True"
           }
         }
       ],
