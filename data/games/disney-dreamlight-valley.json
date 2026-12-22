@@ -20,7 +20,39 @@
       "platforms": [
         "PC"
       ],
-      "year": 2023
+      "year": 2023,
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/0656c3e9-51ca-4dba-879f-acfca9fea516",
+          "device": "AYN Thor Max",
+          "emulator": "GameHub",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "It runs at a consistent 60fps, I just needed to turn the graphics setting all the way down.",
+          "votes": 0,
+          "date": "2026-02-23",
+          "settings": {
+            "Emulator Version": "v5.3.3-rc2",
+            "Using GameHub Lite": "True",
+            "Native Rendering+": "Disabled",
+            "Game Resolution": "1280 x 720",
+            "Compatibility Layer": "proton10.0-x64x-1",
+            "Translation Parameters": "Game Preset",
+            "DInput Library": "Prefer Native",
+            "GPU Driver": "n/a",
+            "Surface Format": "RGBA8",
+            "Audio Driver": "Pulse"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/96ca65cc-4df9-451b-9a1e-44f62a78ce47"
+        }
+      ]
     },
     {
       "id": "nintendo-switch",
@@ -42,6 +74,21 @@
         "Xbox Series"
       ],
       "year": 2023
+    },
+    {
+      "id": "macintosh-2022",
+      "name": "Macintosh (2022)",
+      "type": "port",
+      "year": 2022,
+      "platforms": [
+        "Macintosh"
+      ],
+      "links": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q111828779"
+        }
+      ]
     }
   ],
   "routes": [
@@ -90,5 +137,44 @@
     }
   ],
   "mods": [],
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-21",
+  "wikidata": "Q111828779",
+  "website": "https://www.disneydreamlightvalley.com",
+  "wikipedia": "https://en.wikipedia.org/wiki/Disney_Dreamlight_Valley",
+  "cover": {
+    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1401590/library_600x900_2x.jpg",
+    "source": "https://store.steampowered.com/app/1401590/"
+  },
+  "screenshots": [
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1401590/c27dfdeb531337d0084e1894057209cb04fea3ff/ss_c27dfdeb531337d0084e1894057209cb04fea3ff.1920x1080.jpg?t=1796825933",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1401590/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1401590/c36174093fdf5f8222baf944f1bd6a943dd90d53/ss_c36174093fdf5f8222baf944f1bd6a943dd90d53.1920x1080.jpg?t=1796825933",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1401590/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1401590/203cf001ac8521d25ade5ffb8b0ddf819b2b3298/ss_203cf001ac8521d25ade5ffb8b0ddf819b2b3298.1920x1080.jpg?t=1796825933",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1401590/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1401590/8b005153317866ea951872049efb6bb123860f20/ss_8b005153317866ea951872049efb6bb123860f20.1920x1080.jpg?t=1796825933",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1401590/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1401590/157066322fdf71082d50f4d138782dc70cea987a/ss_157066322fdf71082d50f4d138782dc70cea987a.1920x1080.jpg?t=1796825933",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1401590/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1401590/1f03c36be3a42cdbf06a1894cb88a0f7d69b6682/ss_1f03c36be3a42cdbf06a1894cb88a0f7d69b6682.1920x1080.jpg?t=1796825933",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1401590/"
+    }
+  ]
 }

@@ -88,7 +88,36 @@
       "status": "experimental",
       "verification": "ai-unverified",
       "testedOn": [],
-      "screenshots": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/Betax24/Resident-Evil-Revelations-Native-Android-Port/HEAD/screenshots/launcher.jpg",
+          "caption": "Resident Evil Revelations Android Launcher",
+          "source": "https://github.com/Betax24/Resident-Evil-Revelations-Native-Android-Port",
+          "credit": "Resident Evil Revelations – Android-Port",
+          "check": "readme"
+        },
+        {
+          "url": "https://github.com/user-attachments/assets/5a2a14ef-074e-406e-8420-22a116388fdf",
+          "caption": "Corridor Gameplay",
+          "source": "https://github.com/Betax24/Resident-Evil-Revelations-Native-Android-Port",
+          "credit": "Resident Evil Revelations – Android-Port",
+          "check": "readme"
+        },
+        {
+          "url": "https://github.com/user-attachments/assets/23730350-c5db-430b-a257-6a9d69ea964b",
+          "caption": "Water and Storage Room",
+          "source": "https://github.com/Betax24/Resident-Evil-Revelations-Native-Android-Port",
+          "credit": "Resident Evil Revelations – Android-Port",
+          "check": "readme"
+        },
+        {
+          "url": "https://github.com/user-attachments/assets/ae29c5bd-1f1c-484b-bb08-efe016d32edf",
+          "caption": "Ship Interior Lighting",
+          "source": "https://github.com/Betax24/Resident-Evil-Revelations-Native-Android-Port",
+          "credit": "Resident Evil Revelations – Android-Port",
+          "check": "readme"
+        }
+      ],
       "links": [
         {
           "label": "GitHub",

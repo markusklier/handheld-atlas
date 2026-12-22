@@ -58,7 +58,50 @@
       "status": "experimental",
       "verification": "ai-unverified",
       "testedOn": [],
-      "screenshots": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/robotdevl1/Cab603/media/hero-scud-beginner-day.gif",
+          "caption": "Racing through Scud Race",
+          "source": "https://github.com/robotdevl1/Cab603",
+          "credit": "Cab603",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/robotdevl1/Cab603/media/daytona-beginner.gif",
+          "caption": "Daytona USA 2, BEGINNER",
+          "source": "https://github.com/robotdevl1/Cab603",
+          "credit": "Cab603",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/robotdevl1/Cab603/media/scud-beginner-night.gif",
+          "caption": "Scud Race, BEGINNER NIGHT",
+          "source": "https://github.com/robotdevl1/Cab603",
+          "credit": "Cab603",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/robotdevl1/Cab603/media/ultrawide-32x9.jpg",
+          "caption": "32:9 super ultrawide",
+          "source": "https://github.com/robotdevl1/Cab603",
+          "credit": "Cab603",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/robotdevl1/Cab603/media/scud-medium.gif",
+          "caption": "Scud Race, MEDIUM",
+          "source": "https://github.com/robotdevl1/Cab603",
+          "credit": "Cab603",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/robotdevl1/Cab603/media/scud-expert.gif",
+          "caption": "Scud Race, EXPERT",
+          "source": "https://github.com/robotdevl1/Cab603",
+          "credit": "Cab603",
+          "check": "readme"
+        }
+      ],
       "links": [
         {
           "label": "GitHub",
@@ -71,5 +114,11 @@
     }
   ],
   "mods": [],
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-21",
+  "wikidata": "Q1751719",
+  "wikipedia": "https://en.wikipedia.org/wiki/Scud_Race",
+  "cover": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/3/3f/Scud_Race_flyer.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/Scud_Race"
+  }
 }

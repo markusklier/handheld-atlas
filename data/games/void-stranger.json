@@ -15,7 +15,39 @@
       "platforms": [
         "PC"
       ],
-      "year": 2023
+      "year": 2023,
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/225e0acc-fbfe-449a-a9fa-4fa9719c287d",
+          "device": "AYN Thor Pro",
+          "emulator": "GameHub",
+          "rating": "Nothing",
+          "ratingDe": "Läuft nicht",
+          "rank": 8,
+          "summary": "Stuck on the splash screen.",
+          "votes": 1,
+          "date": "2026-03-26",
+          "settings": {
+            "Emulator Version": "v5.1.4",
+            "Using GameHub Lite": "True",
+            "Native Rendering+": "Disabled",
+            "Game Resolution": "1280 x 720",
+            "Compatibility Layer": "proton10.0-x64x-1",
+            "Translation Parameters": "Game Preset",
+            "DInput Library": "Prefer Native",
+            "GPU Driver": "Turnip_v26.1.0_R4",
+            "Surface Format": "RGBA8",
+            "Audio Driver": "Pulse"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/10838041-99a6-4f45-9844-4bc2969f8670"
+        }
+      ]
     }
   ],
   "routes": [
@@ -64,6 +96,13 @@
           "credit": "Twinport",
           "check": "source-verified",
           "dual": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/twinportgames/twinport-voidstranger/HEAD/docs/screenshots/01-launcher.png",
+          "caption": "The game's opening settings prompt, the first screen after PLAY",
+          "source": "https://github.com/twinportgames/twinport-voidstranger",
+          "credit": "Twinport: Void Stranger",
+          "check": "readme"
         }
       ],
       "links": [
@@ -80,5 +119,43 @@
     }
   ],
   "mods": [],
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-21",
+  "wikidata": "Q122234645",
+  "wikipedia": "https://en.wikipedia.org/wiki/Void_Stranger",
+  "cover": {
+    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2121980/library_600x900_2x.jpg",
+    "source": "https://store.steampowered.com/app/2121980/"
+  },
+  "screenshots": [
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2121980/ss_37d4a95f2a5d589b2750ce263914127aec6e4fe1.1920x1080.jpg?t=1735612860",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/2121980/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2121980/ss_80361dbd008ed66fe9a11b28685634ffd3a7cb11.1920x1080.jpg?t=1735612860",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/2121980/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2121980/ss_bd19c58f4835464a7cc8f5549dfbda902a04736a.1920x1080.jpg?t=1735612860",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/2121980/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2121980/ss_98f8e914c123f6a6e9884f902b8d854c7603aff3.1920x1080.jpg?t=1735612860",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/2121980/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2121980/ss_bf8f3cb3d171cd5fbd4a0bfc8e2be914af820dde.1920x1080.jpg?t=1735612860",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/2121980/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2121980/ss_c0d9e4e20d589ecf23107e6d31c984c775870099.1920x1080.jpg?t=1735612860",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/2121980/"
+    }
+  ]
 }

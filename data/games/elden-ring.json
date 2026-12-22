@@ -6,7 +6,9 @@
     "PC",
     "PlayStation 4",
     "PlayStation 5",
-    "Nintendo Switch 2"
+    "Nintendo Switch 2",
+    "Xbox One",
+    "Xbox Series"
   ],
   "genre": "Action-Rollenspiel",
   "summary": "Für Android gibt es einen experimentellen inoffiziellen Port; die PC-Fassung ist der etabliertere Weg.",
@@ -18,7 +20,63 @@
       "platforms": [
         "PC"
       ],
-      "year": 2022
+      "year": 2022,
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/19ab622e-3911-44ee-937e-89b17dda456f",
+          "device": "AYN Thor Max",
+          "emulator": "GameNative",
+          "rating": "Playable",
+          "ratingDe": "Spielbar",
+          "rank": 3,
+          "summary": "Chugs around 20-30 FPS on all Low settings. Game will slow down considerably under heavy load but then goes back to normal after a second or two. Inside dungeons runs much smoother than in the overworld. It's not ideal a",
+          "votes": 0,
+          "date": "2026-06-14",
+          "settings": {
+            "Emulator Version": "v1.0.0",
+            "Container Variant": "bionic",
+            "Wine Version": "proton-10.0-arm64ec",
+            "Resolution (Screen Size)": "1280x720 (16:9)",
+            "Audio Driver": "pulse",
+            "Steam Type": "normal",
+            "Startup Selection": "Aggressive (Stop services on startup)",
+            "32-bit Emulator": "fex",
+            "64-bit Emulator": "fex",
+            "Box64 Version": "0.3.6"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/b78a7226-018c-4b6a-9bd6-e15e6d9ae0fc",
+          "device": "AYN Odin 2 Max",
+          "emulator": "GameHub",
+          "rating": "Poor",
+          "ratingDe": "Schwach",
+          "rank": 4,
+          "summary": "Somewhat playable, albeit at low FPS and with some flickering graphical glitches.",
+          "votes": 0,
+          "date": "2026-02-24",
+          "settings": {
+            "Emulator Version": "GameHub Lite v5.3.3 RC-2 [PRE-RELEASE]",
+            "Using GameHub Lite": "True",
+            "Native Rendering+": "Auto",
+            "Game Resolution": "1280 x 720",
+            "Compatibility Layer": "proton9.0-arm64x-3",
+            "Translation Parameters": "Performance",
+            "DInput Library": "Prefer Native",
+            "GPU Driver": "Turnip_v26.0.0_M1",
+            "Surface Format": "RGBA8",
+            "Audio Driver": "Pulse"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/4af717ed-fede-46a9-a58a-26ceb87a8ed9"
+        }
+      ]
     },
     {
       "id": "playstation-4-xbox",
@@ -84,5 +142,44 @@
     }
   ],
   "mods": [],
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-21",
+  "wikidata": "Q64826862",
+  "website": "https://www.eldenring.com",
+  "wikipedia": "https://en.wikipedia.org/wiki/Elden_Ring",
+  "cover": {
+    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1245620/library_600x900_2x.jpg",
+    "source": "https://store.steampowered.com/app/1245620/"
+  },
+  "screenshots": [
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_943bf6fe62352757d9070c1d33e50b92fe8539f1.1920x1080.jpg?t=1790290043",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1245620/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_dcdac9e4b26ac0ee5248bfd2967d764fd00cdb42.1920x1080.jpg?t=1790290043",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1245620/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_3c41384a24d86dddd58a8f61db77f9dc0bfda8b5.1920x1080.jpg?t=1790290043",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1245620/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_e0316c76f8197405c1312d072b84331dd735d60b.1920x1080.jpg?t=1790290043",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1245620/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_ef61b771ee6b269b1f0cb484233e07a0bfb5f81b.1920x1080.jpg?t=1790290043",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1245620/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_b1b91299d7e4b94201ac840aa64de54d9f5cb7f3.1920x1080.jpg?t=1790290043",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1245620/"
+    }
+  ]
 }

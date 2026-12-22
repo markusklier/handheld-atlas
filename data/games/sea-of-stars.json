@@ -20,7 +20,75 @@
       "platforms": [
         "PC"
       ],
-      "year": 2023
+      "year": 2023,
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/0fc0208d-ce9e-4caa-a6fd-44b2626b23f2",
+          "device": "AYN Thor Max",
+          "emulator": "GameHub",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "",
+          "votes": 3,
+          "date": "2026-04-30",
+          "settings": {
+            "Emulator Version": "v5.3.5",
+            "Native Rendering+": "Disabled",
+            "Game Resolution": "1280 x 720",
+            "Compatibility Layer": "proton10.0-arm64x-2",
+            "Translation Parameters": "Game Preset",
+            "DInput Library": "Prefer Native",
+            "GPU Driver": "turnip_v26.1.0_R4",
+            "Surface Format": "RGBA8",
+            "Audio Driver": "Pulse",
+            "VKD3D Version": "vkd3d-2.12"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/df60edcd-3a79-4baa-acc1-188a11c56105",
+          "device": "AYN Odin 2 Portal",
+          "emulator": "GameHub",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Worked out of the box, no tweak needed.",
+          "votes": 3,
+          "date": "2025-10-24",
+          "settings": {
+            "Emulator Version": "v5.0.4",
+            "Using GameHub Lite": "True",
+            "Game Resolution": "1280 x 720",
+            "Compatibility Layer": "proton9.0-x64-3",
+            "Translation Parameters": "Intermediate",
+            "DInput Library": "Prefer Native",
+            "GPU Driver": "turnip_v25.0.0_R1",
+            "Surface Format": "RGBA8",
+            "Audio Driver": "Pulse",
+            "VKD3D Version": "vkd3d-2.12"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/5a284775-7ad9-4148-ae69-4ae636748475",
+          "device": "AYN Thor Max",
+          "emulator": "GameHub",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "Translation Params: TSO On, X87ReducePrec On, Multiblock On, SmallTCS On, Volatile MD On, Monohacks On",
+          "votes": 4,
+          "date": "2026-03-15"
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/525d16b4-f1b6-4497-8029-ad0d5f4b05ce"
+        }
+      ]
     },
     {
       "id": "nintendo-switch",
@@ -29,7 +97,99 @@
       "platforms": [
         "Nintendo Switch"
       ],
-      "year": 2023
+      "year": 2023,
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/3b37bdf9-367e-4a60-8600-8cf4ea2d52ed",
+          "device": "Retroid Pocket 6",
+          "emulator": "Eden",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Played the entire game without any glitches or slowdowns",
+          "votes": 0,
+          "date": "2026-09-24",
+          "settings": {
+            "Game Version": "1.0.45861",
+            "Limit Speed": "True",
+            "GPU API": "Vulkan",
+            "CPU accuracy": "Auto",
+            "CPU backend": "Native code execution (NCE)",
+            "Enhanced Frame Pacing": "True",
+            "VRAM Usage Mode": "Conservative",
+            "NVDEC Emulation": "CPU",
+            "ASTC Recompression Method": "Uncompressed",
+            "Optimize SPIRV output": "On Load"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/9496aa81-57a5-4940-ac1c-43c080c3bc5a",
+          "device": "AYN Odin 2 Portal Max",
+          "emulator": "Eden",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "",
+          "votes": 1,
+          "date": "2026-05-02",
+          "settings": {
+            "Emulator Version": "Nightly (1991bd18ef)",
+            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T26-toasted.adpkg|||turnip_mrpurple_T26-toas",
+            "Docked Mode": "True",
+            "Accuracy Level": "Normal",
+            "Resolution": "1",
+            "Disk shader cache": "True",
+            "VSync Mode": "FIFO (On)",
+            "Anti-aliasing method": "None",
+            "Anisotropic filtering": "Default",
+            "Window adapting filter": "Bilinear"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/1882bf05-efed-48ae-bda7-6ec7458568fa",
+          "device": "AYN Thor Max",
+          "emulator": "Eden",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "",
+          "votes": 2,
+          "date": "2026-05-02"
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/4816444f-e6bb-4bf7-a1c5-2916c2f6607a",
+          "device": "AYN Odin 2 Mini Pro",
+          "emulator": "Citron",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "**No issues whatsoever**. Got to the time skip part in the beginning of the game and finished the trials. I didn't run into a single problem. Hovers between 58.6 & 62.2 Fps on the higher end. Normally I'd put more time i",
+          "votes": 2,
+          "date": "2025-11-30",
+          "settings": {
+            "Emulator Version": "v0.11.0",
+            "Driver Version": "[KIMCHI Turnip] Mesa Turnip driver v25.0.0 - Revision 3|||turnip_v25.0.0_R3.zip",
+            "Accuracy Level": "Normal",
+            "Resolution": "1x (720p/1080p)",
+            "VSync Mode": "FIFO Relaxed",
+            "Window adapting filter": "AMD FidelityFX - Super Resolution",
+            "Anti-aliasing method": "None",
+            "Anisotropic filtering": "Default",
+            "Disk shader cache": "True",
+            "Use async shaders": "True"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/5efebe1b-e89e-46ae-a6c4-581ab2d8a169"
+        }
+      ]
     },
     {
       "id": "playstation-xbox",
@@ -42,6 +202,21 @@
         "Xbox Series"
       ],
       "year": 2023
+    },
+    {
+      "id": "android-2026",
+      "name": "Android (2026)",
+      "type": "android",
+      "year": 2026,
+      "platforms": [
+        "Android"
+      ],
+      "links": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q106974937"
+        }
+      ]
     }
   ],
   "routes": [
@@ -131,5 +306,12 @@
     }
   ],
   "mods": [],
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-21",
+  "wikidata": "Q106974937",
+  "website": "https://seaofstarsgame.co",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sea_of_Stars",
+  "cover": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/0/0e/Sea_of_Stars_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/Sea_of_Stars"
+  }
 }

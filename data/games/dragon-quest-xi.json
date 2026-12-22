@@ -37,7 +37,63 @@
       "platforms": [
         "PC"
       ],
-      "year": 2018
+      "year": 2018,
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/a7a4aabb-a9c7-4fcd-a9dc-91237d8f19ca",
+          "device": "AYN Thor Max",
+          "emulator": "GameNative",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "lower your ingame settings and set max fps to 30 for smooth experience and because emuready doesn't have the wine version i used, make sure to set it to proton 10.0 arm64ec-2, not sure if it matters entirely but its the ",
+          "votes": 1,
+          "date": "2026-08-04",
+          "settings": {
+            "Emulator Version": "1.1.1",
+            "Container Variant": "bionic",
+            "Wine Version": "proton-10.0-arm64ec",
+            "Resolution (Screen Size)": "1280x720",
+            "Audio Driver": "alsa",
+            "Steam Type": "normal",
+            "Graphics Driver": "Turnip (Adreno)",
+            "Dynamic Driver Version": "[StevenMXZ] Turnip v26.2.0 R4|||Turnio_v26.2.0_R4.zip",
+            "DX Wrapper": "VKD3D",
+            "DXVK Version": "2.7.1"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/c4da8cd2-12ee-4c25-96dd-7c5bd295c87e",
+          "device": "AYN Thor Max",
+          "emulator": "GameHub",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "Go into options and set it to 30fps and your golden with max graphic There is a slight shimmer inside caves on characters just rotate the camera a hair and it goes away.",
+          "votes": 1,
+          "date": "2026-04-18",
+          "settings": {
+            "Emulator Version": "v5.3.5",
+            "Native Rendering+": "Disabled",
+            "Game Resolution": "1280 x 720",
+            "Compatibility Layer": "proton10.0-arm64x-2",
+            "Translation Parameters": "Game Preset",
+            "DInput Library": "Prefer Native",
+            "GPU Driver": "turnip_v26.1.0_R4",
+            "Surface Format": "RGBA8",
+            "Audio Driver": "Pulse",
+            "VKD3D Version": "vkd3d-2.12"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/5d80a876-5373-4c41-93da-7de6167baf81"
+        }
+      ]
     },
     {
       "id": "definitive-edition-nintendo-switch",
@@ -135,5 +191,12 @@
     }
   ],
   "mods": [],
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-21",
+  "wikidata": "Q20736242",
+  "website": "https://dragonquest.square-enix-games.com/xi/en-us/home/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dragon_Quest_XI",
+  "cover": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/4/4c/Dragon_Quest_XI_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/Dragon_Quest_XI"
+  }
 }

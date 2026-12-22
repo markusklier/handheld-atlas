@@ -113,7 +113,15 @@
       "status": "active",
       "verification": "ai-unverified",
       "testedOn": [],
-      "screenshots": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/LLCOOLT/paper-cut/main/docs/images/banner@2x.png",
+          "caption": "Paper Cut",
+          "source": "https://github.com/LLCOOLT/paper-cut",
+          "credit": "Paper Cut",
+          "check": "readme"
+        }
+      ],
       "links": [
         {
           "label": "GitHub",

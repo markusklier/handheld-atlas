@@ -16,7 +16,23 @@
       "platforms": [
         "PlayStation 2"
       ],
-      "year": 2002
+      "year": 2002,
+      "cover": {
+        "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Dragon%20Ball%20Z%20-%20Budokai%20%28USA%29.png",
+        "source": "https://github.com/libretro-thumbnails/Sony_-_PlayStation_2"
+      },
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Dragon%20Ball%20Z%20-%20Budokai%20%28USA%29.png",
+          "caption": "PlayStation 2-Fassung",
+          "source": "https://github.com/libretro-thumbnails/Sony_-_PlayStation_2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Titles/Dragon%20Ball%20Z%20-%20Budokai%20%28USA%29.png",
+          "caption": "Titelbild",
+          "source": "https://github.com/libretro-thumbnails/Sony_-_PlayStation_2"
+        }
+      ]
     },
     {
       "id": "nintendo-gamecube",
@@ -25,7 +41,23 @@
       "platforms": [
         "Nintendo GameCube"
       ],
-      "year": 2003
+      "year": 2003,
+      "cover": {
+        "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Dragon%20Ball%20Z%20-%20Budokai%20%28USA%29.png",
+        "source": "https://github.com/libretro-thumbnails/Nintendo_-_GameCube"
+      },
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Dragon%20Ball%20Z%20-%20Budokai%20%28USA%29.png",
+          "caption": "Nintendo GameCube-Fassung",
+          "source": "https://github.com/libretro-thumbnails/Nintendo_-_GameCube"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Titles/Dragon%20Ball%20Z%20-%20Budokai%20%28USA%29.png",
+          "caption": "Titelbild",
+          "source": "https://github.com/libretro-thumbnails/Nintendo_-_GameCube"
+        }
+      ]
     }
   ],
   "routes": [
@@ -66,6 +98,41 @@
           "source": "https://github.com/thebabyhippo303/SAGAS-BK-BK2-RECOMP-Rebuilt-on-the-new-Dev-Stack-to-feed-the-other-ports-made-with-it-",
           "credit": "DBZ-Recomp",
           "check": "source-verified"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/thebabyhippo303/SAGAS-BK-BK2-RECOMP-Rebuilt-on-the-new-Dev-Stack-to-feed-the-other-ports-made-with-it-/HEAD/docs/screenshots/gameplay-budokai2.jpg",
+          "caption": "Dragon Ball Z: Budokai 2 live gameplay on Island at 60 FPS",
+          "source": "https://github.com/thebabyhippo303/SAGAS-BK-BK2-RECOMP-Rebuilt-on-the-new-Dev-Stack-to-feed-the-other-ports-made-with-it-",
+          "credit": "DBZ Sagas / Budokai / Budokai 2 Recomp",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/thebabyhippo303/SAGAS-BK-BK2-RECOMP-Rebuilt-on-the-new-Dev-Stack-to-feed-the-other-ports-made-with-it-/HEAD/docs/screenshots/gameplay-sagas.jpg",
+          "caption": "Dragon Ball Z: Sagas live Saiyan Saga field at 30 FPS",
+          "source": "https://github.com/thebabyhippo303/SAGAS-BK-BK2-RECOMP-Rebuilt-on-the-new-Dev-Stack-to-feed-the-other-ports-made-with-it-",
+          "credit": "DBZ Sagas / Budokai / Budokai 2 Recomp",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/thebabyhippo303/SAGAS-BK-BK2-RECOMP-Rebuilt-on-the-new-Dev-Stack-to-feed-the-other-ports-made-with-it-/HEAD/docs/screenshots/android-gamecube-touch.webp",
+          "caption": "Goku and Gohan fighting on Island in Budokai 2 with both sticks, the D pad, shou",
+          "source": "https://github.com/thebabyhippo303/SAGAS-BK-BK2-RECOMP-Rebuilt-on-the-new-Dev-Stack-to-feed-the-other-ports-made-with-it-",
+          "credit": "DBZ Sagas / Budokai / Budokai 2 Recomp",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/thebabyhippo303/SAGAS-BK-BK2-RECOMP-Rebuilt-on-the-new-Dev-Stack-to-feed-the-other-ports-made-with-it-/HEAD/docs/screenshots/android-sagas-hd-cel.webp",
+          "caption": "Sagas running on a Retroid Pocket 5 with HD scenery, cel shading and the GameCub",
+          "source": "https://github.com/thebabyhippo303/SAGAS-BK-BK2-RECOMP-Rebuilt-on-the-new-Dev-Stack-to-feed-the-other-ports-made-with-it-",
+          "credit": "DBZ Sagas / Budokai / Budokai 2 Recomp",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/thebabyhippo303/SAGAS-BK-BK2-RECOMP-Rebuilt-on-the-new-Dev-Stack-to-feed-the-other-ports-made-with-it-/HEAD/docs/screenshots/launcher-desktop.jpg",
+          "caption": "Linux GTK3 launcher with game picker, LAN buttons, and controller menu selector",
+          "source": "https://github.com/thebabyhippo303/SAGAS-BK-BK2-RECOMP-Rebuilt-on-the-new-Dev-Stack-to-feed-the-other-ports-made-with-it-",
+          "credit": "DBZ Sagas / Budokai / Budokai 2 Recomp",
+          "check": "readme"
         }
       ],
       "links": [
@@ -89,5 +156,23 @@
     }
   ],
   "mods": [],
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-21",
+  "wikidata": "Q587752",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dragon_Ball_Z%3A_Budokai_%28video_game%29",
+  "cover": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Dragon%20Ball%20Z%20-%20Budokai%20%28USA%29.png",
+    "source": "https://github.com/libretro-thumbnails/Sony_-_PlayStation_2"
+  },
+  "screenshots": [
+    {
+      "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Dragon%20Ball%20Z%20-%20Budokai%20%28USA%29.png",
+      "caption": "Originalspiel",
+      "source": "https://github.com/libretro-thumbnails/Sony_-_PlayStation_2"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Titles/Dragon%20Ball%20Z%20-%20Budokai%20%28USA%29.png",
+      "caption": "Titelbild",
+      "source": "https://github.com/libretro-thumbnails/Sony_-_PlayStation_2"
+    }
+  ]
 }

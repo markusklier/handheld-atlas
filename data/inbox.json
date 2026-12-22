@@ -1,6 +1,382 @@
 {
   "leads": [
     {
+      "url": "https://github.com/kagezenkyuu-debug/3folDS",
+      "title": "kagezenkyuu-debug/3folDS (Fork von rafaelvcaetano/melonDS-android)",
+      "excerpt": "Android port of melonDS, optimized for Galaxy Fold devices",
+      "game": null,
+      "source": "github-fork",
+      "foundAt": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/gizlet/installer-port",
+      "title": "gizlet/installer-port",
+      "excerpt": "Gizlet OS Store installer for PC / Android port game launchers",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/jhoward-embedded/battle-realms-android-public",
+      "title": "jhoward-embedded/battle-realms-android-public",
+      "excerpt": "Battle Realms Android port - public APK downloads, game mechanics and controls",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/henroids/black-mesa-tennis",
+      "title": "henroids/black-mesa-tennis",
+      "excerpt": "android port of pretty much the only table tennis game.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/saardude/cairn-android",
+      "title": "saardude/cairn-android",
+      "excerpt": "Unofficial native Android port of Cairn for the AYN Thor. Needs your own copy of the game.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/Rinto02/devil-may-cry-5-android",
+      "title": "Rinto02/devil-may-cry-5-android",
+      "excerpt": "Devil May Cry 5 Android port (single-game, Cherry Native based). Bring your own dump.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/Sorachi00/rezero-infinity",
+      "title": "Sorachi00/rezero-infinity",
+      "excerpt": "Unofficial PC and Android port of Re:Zero INFINITY, with its own server and multiplayer. The game files are not included.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/wootbeer/opcarnagedecomp",
+      "title": "wootbeer/opcarnagedecomp",
+      "excerpt": "Operation Carnage DOS Decomp and PC / Android Port",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/ASH2142/NFSProStreetRecompileAndroid",
+      "title": "ASH2142/NFSProStreetRecompileAndroid",
+      "excerpt": "Неофициальный порт NFS ProStreet RU TU2 для Android ARM64 · Аналоговый стик, мультитач и геймпад · Vulkan / Turnip · Нужна своя копия игры Xbox 360",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/MannyMor112/recomp-games",
+      "title": "MannyMor112/recomp-games",
+      "excerpt": "Playable Android builds from the x86-to-ARM64 static recompilation experiment: Serious Sam II (2005 demo) and Alien Arena 7.71.3.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/wootbeer/millianhero",
+      "title": "wootbeer/millianhero",
+      "excerpt": "Bomberman Hero Recomp and PC / Android port",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/MrZ626/ZenithClicker",
+      "title": "MrZ626/ZenithClicker",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/basvroegop/regiochecker",
+      "title": "basvroegop/regiochecker",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/darknigthmare/Mass-Effect-Relay-Chronicles",
+      "title": "darknigthmare/Mass-Effect-Relay-Chronicles",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/ghiusebbe/GTA-Galatina",
+      "title": "ghiusebbe/GTA-Galatina",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/DroidBridge/DroidBridgeLauncher",
+      "title": "DroidBridge/DroidBridgeLauncher",
+      "excerpt": "Official DroidBridgeLauncher",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/abba-byte/ChainSentinel",
+      "title": "abba-byte/ChainSentinel",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/WandersTest3/pojarush_test3",
+      "title": "WandersTest3/pojarush_test3",
+      "excerpt": "Android launcher for Horizon (Minecraft Java in Rust)",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/ballerburg9005/wikipedia-live-telnet",
+      "title": "ballerburg9005/wikipedia-live-telnet",
+      "excerpt": "paginated telnet browser for live Wikipedia with additional internet integration, pictures and dual screen support on vintage hardware and more",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/yuzhiqiang1993/antigravity-themes",
+      "title": "yuzhiqiang1993/antigravity-themes",
+      "excerpt": "Curated Light & Dark themes, animated SVG wallpapers, and composer pets for Antigravity App.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/liouly/PeanutStation",
+      "title": "liouly/PeanutStation",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/DEM-WORLD/aynthorlauncher_3ds",
+      "title": "DEM-WORLD/aynthorlauncher_3ds",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/hanyizz/TwinFrame",
+      "title": "hanyizz/TwinFrame",
+      "excerpt": "叠景 · Dual-screen image & video wallpapers for Android handhelds. Free edition; imports media you select or share, plus compatible package files.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/teddytang0206/thor-hub",
+      "title": "teddytang0206/thor-hub",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/Protinger/SaveDex",
+      "title": "Protinger/SaveDex",
+      "excerpt": "Completely Native Android Save File Manager for Pokémon games!",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/SolberLight/atomic-heart-native",
+      "title": "SolberLight/atomic-heart-native",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/Krystovirus/Flycast-Duo",
+      "title": "Krystovirus/Flycast-Duo",
+      "excerpt": "Unofficial dual-screen Flycast integration for Android ARM64. Live Dreamcast VMU displays and standalone LC8670 mini-games with libEVMU.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/Akspro2006/pulse",
+      "title": "Akspro2006/pulse",
+      "excerpt": "Fans, power modes and keyboard lighting for Acer Nitro, Predator and ALG gaming laptops. A NitroSense / PredatorSense replacement for Windows.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/PhilTBatt/home-server-docker",
+      "title": "PhilTBatt/home-server-docker",
+      "excerpt": "The docker files for my home server",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/sourmelee/ffseraph",
+      "title": "sourmelee/ffseraph",
+      "excerpt": "Native C++ reimplementation of the Android version of Final Fantasy Dimensions / Final Fantasy Legends, using player-provided retail game data.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/WilmerMouw/HakimOS",
+      "title": "WilmerMouw/HakimOS",
+      "excerpt": "Turns an old tablet into a Stream Deck-style control panel for Windows. Runs its own light Linux, no Android. Buttons, sliders, per-app volume, live meters, weather, music with cover art, second screen, drawing on your PC and extensions. Design it in the Studio on your PC. Connects over USB.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/floppyist/dotfiles",
+      "title": "floppyist/dotfiles",
+      "excerpt": "A complete i3wm desktop.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/sokolov-alex-1988/SysWidget",
+      "title": "sokolov-alex-1988/SysWidget",
+      "excerpt": "Compact Windows 11 system monitor widget and PC control center (freeware, no drivers, no installer) / Компактный системный монитор, виджет и центр управления ПК для Windows 11 (freeware, без драйверов)",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/javiyt/gridirontimer",
+      "title": "javiyt/gridirontimer",
+      "excerpt": "Wear OS app to control all the countdown timers needed by an American Football Referee",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/KVN-92/KoreDS",
+      "title": "KVN-92/KoreDS",
+      "excerpt": "Tidy front end",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/purushotthamnayak1-ui/PulseRoutines",
+      "title": "purushotthamnayak1-ui/PulseRoutines",
+      "excerpt": "100% offline Android automation app inspired by Samsung Modes & Routines — standalone Android Auto audio, secret-SMS Lost Phone Rescue, siren, temp wallpaper & private vault",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/sanjoyingti/sanjoy-ingti-sleep",
+      "title": "sanjoyingti/sanjoy-ingti-sleep",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/Taffer2645/ProjectPollyanna",
+      "title": "Taffer2645/ProjectPollyanna",
+      "excerpt": "Native PC port of Mother/Earthbound Zero built from public disassembly.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/Recoi1/omnis",
+      "title": "Recoi1/omnis",
+      "excerpt": "All-in-One Native Windows Emulator — 46 Systems, Rust/Tauri v2, WebGL2 CRT Studio, Cloud Sync, Room-Code Netplay, Browser Co-Op, Big Picture OS, Zero GPL",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/mateusseiboth/lineage-pc-updates",
+      "title": "mateusseiboth/lineage-pc-updates",
+      "excerpt": "LineageOS for PCs: the update and patch list the System updates app reads",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/doldolma/Dolgate",
+      "title": "doldolma/Dolgate",
+      "excerpt": "Connect to private servers without installing Tailscale or AWS CLI — SSH, RDP, VNC and containers in one workspace with E2EE sync you can self-host.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/ShadowOrgs/raydrop",
+      "title": "ShadowOrgs/raydrop",
+      "excerpt": "Fast, Resumable, End-to-End Encrypted File Sharing, Remote Desktop & Online Meeting Across Devices with Zero Server Storage.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/Engemaa-png/BI-file-manager",
+      "title": "Engemaa-png/BI-file-manager",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/fejkone/MeshDeck",
+      "title": "fejkone/MeshDeck",
+      "excerpt": "Standalone touchscreen desktop & field companion for MeshCore LoRa radios (ESP32-C5 / RockBase NM-CYD-C5, BLE + Wi-Fi TCP, LVGL 8.4)",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/DevlopersField/mycro",
+      "title": "DevlopersField/mycro",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/Laskco/mpvNova",
+      "title": "Laskco/mpvNova",
+      "excerpt": "Android TV-first fork of mpv-android with a custom TV UI, audio controls, and decoder tools.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-22"
+    },
+    {
+      "url": "https://github.com/VoltAgent/awesome-ai-agent-papers",
+      "title": "VoltAgent/awesome-ai-agent-papers",
+      "excerpt": "A curated collection of AI agent research papers released in 2026, covering agent engineering, memory, evaluation, workflows, and autonomous systems.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-22"
+    },
+    {
       "url": "https://github.com/almost-drowned-rat/God-of-War-Recompiled-Android",
       "title": "almost-drowned-rat/God-of-War-Recompiled-Android",
       "excerpt": "God of War Recompiled for Android - built on your device from your own disc",
@@ -6259,9 +6635,9 @@
     "summary": "Keine offenen Abo-Anfragen, Warteschlange leer. Alle 178 Leads vom 17.–21.12. gesichtet: 25 neue Spiele und 106 neue Spielwege, davon 56 mit zweitem Bildschirm. Schwerpunkte: Peanuts Native mit 67 weiteren Switch-Spielen verknüpft (README nennt 197 unterstützte Spiele), Dragon Warrior Monsters und Tomb Raider IV–VI als Ports für den AYN Thor, Paper Mario: Die Legende vom Äonentor (Paper Cut), Four Swords Adventures mit GBA auf dem unteren Bildschirm, Begleiter für The Witcher 3, Dragon Quest XI S, Sea of Stars, Dreamlight Valley, Hollow Knight, drei Pokémon-Fanspiele und Warframe, Switch-2-Spiele über Banana Native (auf dem Thor nicht belegt), Dragon Ball Z: Sagas/Budokai 1–2, Phantasy Star Nova, Void Stranger. Alles nur anhand der READMEs geprüft, nichts getestet. 148 Funde verworfen (fachfremd, Systemwerkzeuge, Forks ohne eigenen Nutzen wie ZeldaWWHD-Android; Dat Boi, Zombie Cat und der zweite Futurama-Port, weil die APK das Spiel offenbar mitliefert oder die Herkunft der Daten offen ist). Offen in der Inbox, noch ohne nutzbare Android-Fassung: God of War Recompiled, re1-recomp, The Punisher, NFS Most Wanted (2012), Heart of Darkness und Harvest Moon: A Wonderful Life (beide nur Selbstbau); README fehlt bei re0-recomp, Sleeping Dogs, Digimon Battle Chronicle. Bildprüfung: 23 Bilder angesehen, 21 bestätigt, 2 entfernt; die 25 als „ai-unclear“ markierten Bilder liegen auf Servern, die aus der Sitzung gesperrt sind."
   },
   "watcher": {
-    "lastRun": "2026-12-21T13:04:07Z",
-    "newLeads": 49,
-    "newEvents": 29
+    "lastRun": "2026-12-22T12:46:55Z",
+    "newLeads": 47,
+    "newEvents": 47
   },
   "aiResearch": {
     "tomb-raider": "2026-11-08",
