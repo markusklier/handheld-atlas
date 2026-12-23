@@ -1,6 +1,406 @@
 {
   "leads": [
     {
+      "url": "https://github.com/Brentenbrood/melonDS-android",
+      "title": "Brentenbrood/melonDS-android (Fork von rafaelvcaetano/melonDS-android)",
+      "excerpt": "Android port of melonDS",
+      "game": null,
+      "source": "github-fork",
+      "foundAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/SlopPort/fable-tlc-android",
+      "title": "SlopPort/fable-tlc-android",
+      "excerpt": "Unofficial native Android port of Fable: The Lost Chapters, LLM-built. Work in progress. Bring your own game data. Uses research from FableDecomp (MIT).",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/Araregi/saya-no-uta-br",
+      "title": "Araregi/saya-no-uta-br",
+      "excerpt": "A web and Android port of Saya no Uta, featuring a custom JavaScript runtime, Brazilian Portuguese translation, and offline support. Original game assets required.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/ialshareef/CTR-NF-android-port",
+      "title": "ialshareef/CTR-NF-android-port",
+      "excerpt": "Run your own PS4 copy of Crash Team Racing Nitro-Fueled (USA CUSA13795, Europe CUSA14876 experimental) on Snapdragon Android phones, using OCTR, FEX, the shadPS4 renderer and Mesa Turnip (Vulkan). Public beta. No game files included.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/Nugwa628/d2pocket",
+      "title": "Nugwa628/d2pocket",
+      "excerpt": "Android port of Redivivus (Diablo II 1.14d recovered as C++ source). Bring your own game data.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/WinterFarmer/bounce-android",
+      "title": "WinterFarmer/bounce-android",
+      "excerpt": "Native Android port of the classic Nokia J2ME game Bounce. Pure Java & Android Canvas, zero external dependencies, pixel-perfect scaling, original level binary parser, and ultra-lightweight (~96 KB APK).",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/mexicanbr0auth/f1-2013-recomp-android",
+      "title": "mexicanbr0auth/f1-2013-recomp-android",
+      "excerpt": "Recompilacao estatica experimental F1 2013 Xbox 360 para Android ARM64 (PPC->ARM64, PM4/Xenos->Vulkan 1.1)..",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/MolotovMan1263/competingworlds-recomp",
+      "title": "MolotovMan1263/competingworlds-recomp",
+      "excerpt": "Unofficial recompilation of Tales of Symphonia (GameCube, USA) for Windows and Android. Bring your own discs.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/ZloiKILLER/nfs3ps1recompiled-android",
+      "title": "ZloiKILLER/nfs3ps1recompiled-android",
+      "excerpt": "NFS Hot Pursuit PS1 version recompiled on Android",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/thebabyhippo303/Darkened-Sky-Recomp-Bring-Up",
+      "title": "thebabyhippo303/Darkened-Sky-Recomp-Bring-Up",
+      "excerpt": "Darkened Skye: GC Recomp Windows-Linux-Android | Experimental v.0.1.0",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/muyrec/Mission-impossible-64-recomp",
+      "title": "muyrec/Mission-impossible-64-recomp",
+      "excerpt": "Android and native builds of mission impossible 64.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/GreenStrangerJr/AljibaXC-Recomp",
+      "title": "GreenStrangerJr/AljibaXC-Recomp",
+      "excerpt": "Castlevania: The Dracula X Chronicles on Windows, Linux and Android. Recompiled from the PSP original, with true 60 fps.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/Tomoe888/hen-em-duoi-vom-hoa",
+      "title": "Tomoe888/hen-em-duoi-vom-hoa",
+      "excerpt": "Hẹn Em Dưới Vòm Hoa · Game pixel song ngữ Việt – Anh về Elysia và Eden. Mười chương, mười tấm ảnh và một đám cưới. Chạy bằng VS Code hoặc Node.js.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/KinGao294/awesome-opus5-6-videos",
+      "title": "KinGao294/awesome-opus5-6-videos",
+      "excerpt": "A growing collection of viral videos made with Claude Opus 5.6 and the prompts behind them.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/YuxuanZHO/muse-phone-agent",
+      "title": "YuxuanZHO/muse-phone-agent",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/VanarTechlab/VanarTechlab",
+      "title": "VanarTechlab/VanarTechlab",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/Junepo9/DSDOU",
+      "title": "Junepo9/DSDOU",
+      "excerpt": "Native Nintendo DS emulator research project for Android 10+, using a C++ core and Kotlin Android shell. Clean-room implementation; no proprietary firmware or ROMs included.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/DEM-WORLD/DEM-OS_Android",
+      "title": "DEM-WORLD/DEM-OS_Android",
+      "excerpt": "DEM//OS is an os for oden, phone, or any other android device with one screen.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/0sour/DuoGlide",
+      "title": "0sour/DuoGlide",
+      "excerpt": "下屏手势控制中心 + 最近任务 + 应用抽屉 + 实用工具 · 为双屏安卓掌机设计的手势面板（Shizuku + 无障碍，免 root）",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/SirTobyGirl/Chronicle2-Dual-Screen",
+      "title": "SirTobyGirl/Chronicle2-Dual-Screen",
+      "excerpt": "AYN Thor dual-screen Android port of ChronicleTwo (fork of TheMoonPeople/ChronicleTwo)",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/AlPeFe/agent-skills",
+      "title": "AlPeFe/agent-skills",
+      "excerpt": "Skills portables (SKILL.md), branding bajo demanda y harness determinista para Antigravity (T3 Code) y Claude Code",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/Rinto02/devil-may-cry-5-android-aot",
+      "title": "Rinto02/devil-may-cry-5-android-aot",
+      "excerpt": "Devil May Cry 5 Android AOT port fork (own Rise/Shadow runtime, no Wine/Proton)",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/kevindupas/pokehop",
+      "title": "kevindupas/pokehop",
+      "excerpt": "Move your old Pokémon to newer games in one hop. macOS, Windows, Linux, Android and both screens of the AYN Thor. Legit transfers with PKHeX.Core.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/PatchDev-AM2ARM/AM2ARM",
+      "title": "PatchDev-AM2ARM/AM2ARM",
+      "excerpt": "AM2ARM — The unified AM2R launcher for Android and Linux",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/ThePrismSystem/savehalla",
+      "title": "ThePrismSystem/savehalla",
+      "excerpt": "Backs up the saves and save states of Android emulators to RomM, using root",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/Gmoney8129/dead-orbit",
+      "title": "Gmoney8129/dead-orbit",
+      "excerpt": "Star Citizen crew app for Windows, Linux and phones: missions, trading, mining, DPS and a built-in AI",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/yazeedbdourwork/OmniBeam",
+      "title": "yazeedbdourwork/OmniBeam",
+      "excerpt": "Send files, photos and text between any devices in the browser. No app, no account. Direct peer-to-peer and end-to-end encrypted. Free and open source.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/EstebanTet/El-tesoro-de-los-Rudras",
+      "title": "EstebanTet/El-tesoro-de-los-Rudras",
+      "excerpt": "El Tesoro de los Rudras: Rudra no Hihou (SNES) en Android. Se juega bien en dispositivos de doble pantalla y de pantalla única; totalmente táctil, pensado también para teléfonos móviles. No incluye el juego.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/jvdwijk/Omori-Dual-Space",
+      "title": "jvdwijk/Omori-Dual-Space",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/NoName4U/TycoonRunner",
+      "title": "NoName4U/TycoonRunner",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/ASCoding11/ASCoding11.github.io",
+      "title": "ASCoding11/ASCoding11.github.io",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/Delete228/japan_horizon",
+      "title": "Delete228/japan_horizon",
+      "excerpt": "Open-source driving sandbox built with Rust and wgpu. Drive four cars through Japan-inspired city streets, gravel roads and mountain switchbacks on Android, macOS, Windows and Linux.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/thisisbribery/deluge-bribes-v1",
+      "title": "thisisbribery/deluge-bribes-v1",
+      "excerpt": "BRIBELUGE: Deluge Bribes custom firmware, built on the Deluge Community Firmware. Releases and manual here; full source at thisisbribery/DelugeFirmware.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/Bu9abi-dev/The-ultimate-interactive-map",
+      "title": "Bu9abi-dev/The-ultimate-interactive-map",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/ahinore/seamoon",
+      "title": "ahinore/seamoon",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/AlexSanroe/LogicZip-Genesis",
+      "title": "AlexSanroe/LogicZip-Genesis",
+      "excerpt": "LogicZip Genesis 5.0 Sovereign AI - offline-first local AI",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/chaiz64/StrataFS",
+      "title": "chaiz64/StrataFS",
+      "excerpt": "StrataFS: Next-gen Android File Commander + VS Code-Lite Read-First Workbench + Rust NDK Core (successor to FX File Explorer)",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/dandelionagentbot/dandelion-reader",
+      "title": "dandelionagentbot/dandelion-reader",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/AhmedBelal31/portfolio",
+      "title": "AhmedBelal31/portfolio",
+      "excerpt": "Portfolio",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/Ridd1kulusC0d3r/LLmInjection",
+      "title": "Ridd1kulusC0d3r/LLmInjection",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/TheRealMatthew4/mt6835-mainline",
+      "title": "TheRealMatthew4/mt6835-mainline",
+      "excerpt": "MediaTek MT6835 / Motorola Moto G Power 2026 (vegas) mainline Linux 6.19 bring-up scripts, docs, camera & display ports",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/yuzhongqi/NooMesh",
+      "title": "yuzhongqi/NooMesh",
+      "excerpt": "NooMesh — Human-readable doctrine. Machine-executable contracts. One session across macOS, Windows & every agent. Dual-layer verified memory, zero-model P/R/Q execution, native macOS Menu Bar & Windows System Tray HUD with Token/Time Gas Gauges, and Teams mobile relay for VS Code & Codex.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/nathanstitt/ferrobase",
+      "title": "nathanstitt/ferrobase",
+      "excerpt": "One Rust binary for web and native apps, made for coding agents to drive: database, live sync, auth, server code, app builds and native updates.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/Master2388/Samsung_Galaxy_J320FN_iOS",
+      "title": "Master2388/Samsung_Galaxy_J320FN_iOS",
+      "excerpt": "Samsung Galaxy J3 J320FN full iOS 9.3.5 port from iPhone 4s 9.3.5 IPSW",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/basitghanidev/guardian_track",
+      "title": "basitghanidev/guardian_track",
+      "excerpt": "Transparent, consent-based family safety & location tracker built with Flutter + Kotlin (Firebase E2EE, SQLite offline queue, HMAC+TOTP SMS fallback, and Web Command Viewer).",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/lin-community/awesome-lin",
+      "title": "lin-community/awesome-lin",
+      "excerpt": "A curated list of Lin packages, tools, showcase projects, and missing ecosystem pieces",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
+      "title": "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
+      "excerpt": "🟢 2026 Deals Live - Black Friday & Cyber Monday, Christmas & Holidays Deals for Developers, Techies & Entrepreneurs",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/thummayuvaraja/Maya-Ai",
+      "title": "thummayuvaraja/Maya-Ai",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/RetroViking/research-linux",
+      "title": "RetroViking/research-linux",
+      "excerpt": "A Linux system in the shape of v7, the Research Unix of 1979",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/dar9617/S8Lite",
+      "title": "dar9617/S8Lite",
+      "excerpt": "Lighter One UI 8 (Android 16) for the Galaxy S8+ (dream2lte), based on UN1GAGA and UN1CA",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-23"
+    },
+    {
       "url": "https://github.com/kagezenkyuu-debug/3folDS",
       "title": "kagezenkyuu-debug/3folDS (Fork von rafaelvcaetano/melonDS-android)",
       "excerpt": "Android port of melonDS, optimized for Galaxy Fold devices",
@@ -6635,9 +7035,9 @@
     "summary": "Keine offenen Abo-Anfragen, Warteschlange leer. Alle 178 Leads vom 17.–21.12. gesichtet: 25 neue Spiele und 106 neue Spielwege, davon 56 mit zweitem Bildschirm. Schwerpunkte: Peanuts Native mit 67 weiteren Switch-Spielen verknüpft (README nennt 197 unterstützte Spiele), Dragon Warrior Monsters und Tomb Raider IV–VI als Ports für den AYN Thor, Paper Mario: Die Legende vom Äonentor (Paper Cut), Four Swords Adventures mit GBA auf dem unteren Bildschirm, Begleiter für The Witcher 3, Dragon Quest XI S, Sea of Stars, Dreamlight Valley, Hollow Knight, drei Pokémon-Fanspiele und Warframe, Switch-2-Spiele über Banana Native (auf dem Thor nicht belegt), Dragon Ball Z: Sagas/Budokai 1–2, Phantasy Star Nova, Void Stranger. Alles nur anhand der READMEs geprüft, nichts getestet. 148 Funde verworfen (fachfremd, Systemwerkzeuge, Forks ohne eigenen Nutzen wie ZeldaWWHD-Android; Dat Boi, Zombie Cat und der zweite Futurama-Port, weil die APK das Spiel offenbar mitliefert oder die Herkunft der Daten offen ist). Offen in der Inbox, noch ohne nutzbare Android-Fassung: God of War Recompiled, re1-recomp, The Punisher, NFS Most Wanted (2012), Heart of Darkness und Harvest Moon: A Wonderful Life (beide nur Selbstbau); README fehlt bei re0-recomp, Sleeping Dogs, Digimon Battle Chronicle. Bildprüfung: 23 Bilder angesehen, 21 bestätigt, 2 entfernt; die 25 als „ai-unclear“ markierten Bilder liegen auf Servern, die aus der Sitzung gesperrt sind."
   },
   "watcher": {
-    "lastRun": "2026-12-22T12:46:55Z",
-    "newLeads": 47,
-    "newEvents": 47
+    "lastRun": "2026-12-23T12:25:03Z",
+    "newLeads": 50,
+    "newEvents": 36
   },
   "aiResearch": {
     "tomb-raider": "2026-11-08",

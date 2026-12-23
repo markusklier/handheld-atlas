@@ -54,7 +54,39 @@
       "platforms": [
         "Nintendo Switch"
       ],
-      "year": 2017
+      "year": 2017,
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/cc68b557-5e5c-44fb-b76a-9867ae71d229",
+          "device": "Samsung Galaxy S23+ (SD)",
+          "emulator": "Sudachi",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "Has no heating issues",
+          "votes": 0,
+          "date": "2025-06-17",
+          "settings": {
+            "Emulator Version": "c7431bd",
+            "Driver Version": "Mesa Turnip Driver v25.2.0 R7 [auto]",
+            "Accuracy Level": "Normal",
+            "Resolution": "1x (720px1080p)",
+            "VSync Mode": "Immediate (Off)",
+            "Window adapting filter": "Bilinear",
+            "Anti-aliasing method": "None",
+            "Anisotropic filtering": "Default",
+            "Disk shader cache": "True",
+            "Audio output engine": "Auto"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/8dc87dda-0507-47e1-a1f1-812b96d2e39b"
+        }
+      ]
     }
   ],
   "routes": [

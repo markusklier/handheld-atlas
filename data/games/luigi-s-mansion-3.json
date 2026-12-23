@@ -75,7 +75,7 @@
           "ratingDe": "Sehr gut",
           "rank": 2,
           "summary": "The game is really demanding in the lobby area, but once you pass that, the frame rate is more stable at 30/60fps I am playing the game with 3 mods from https://github.com/ADEMOLA200/Switch-Emulator-Mod-Database I have t",
-          "votes": 1,
+          "votes": 2,
           "date": "2026-08-28"
         },
         {
@@ -99,7 +99,7 @@
           "ratingDe": "Spielbar",
           "rank": 3,
           "summary": "Playing with 60 FPS Mod & Disable Dynamic Resolution Mod found from https://github.com/yuzu-mirror/yuzu-mod-archive , in most areas getting a full 60 fps but it does drop down sometimes. Also using Mesa Turnip Driver v26",
-          "votes": 1,
+          "votes": 2,
           "date": "2026-09-15"
         },
         {
@@ -128,27 +128,27 @@
         },
         {
           "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/d7e2dfe5-01ec-4156-9521-f2135f732af3",
-          "device": "AYN Thor Pro",
-          "emulator": "Citron",
+          "url": "https://www.emuready.com/listings/79dfce79-b2cd-413b-8593-cda8579d10e4",
+          "device": "Retroid Pocket 6",
+          "emulator": "Eden",
           "rating": "Poor",
           "ratingDe": "Schwach",
           "rank": 4,
-          "summary": "High performance mode. Still drops to 20 fps, even lower and slows down, audio crackling.",
-          "votes": 2,
-          "date": "2025-11-15",
-          "settings": {
-            "Emulator Version": "0.11",
-            "Driver Version": "[KIMCHI Turnip]  v25.3.0 - Revision 6|||Turnip_v25.3.0_R6.zip",
-            "Accuracy Level": "Normal",
-            "Resolution": "540p",
-            "VSync Mode": "FIFO (On)",
-            "Window adapting filter": "Bilinear",
-            "Anti-aliasing method": "None",
-            "Anisotropic filtering": "Default",
-            "Disk shader cache": "True",
-            "Audio output engine": "Auto"
-          }
+          "summary": "Major graphical glitches: shader pop-in, half of screen covered by filler shaders, object border outlines. Also has significant stutters, pauses, and audio crackling. Identical results with the following drivers: Mr. Pur",
+          "votes": 0,
+          "date": "2026-12-13"
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/65ee3b39-284d-4662-8ff6-4625d834e6cc",
+          "device": "Retroid Pocket 6",
+          "emulator": "Eden",
+          "rating": "Poor",
+          "ratingDe": "Schwach",
+          "rank": 4,
+          "summary": "Just like with other models, changing any settings doesn't seem to improve its performance at the moment.",
+          "votes": 0,
+          "date": "2026-04-08"
         },
         {
           "source": "EmuReady",
@@ -176,15 +176,27 @@
         },
         {
           "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/65ee3b39-284d-4662-8ff6-4625d834e6cc",
-          "device": "Retroid Pocket 6",
-          "emulator": "Eden",
+          "url": "https://www.emuready.com/listings/d7e2dfe5-01ec-4156-9521-f2135f732af3",
+          "device": "AYN Thor Pro",
+          "emulator": "Citron",
           "rating": "Poor",
           "ratingDe": "Schwach",
           "rank": 4,
-          "summary": "Just like with other models, changing any settings doesn't seem to improve its performance at the moment.",
-          "votes": 0,
-          "date": "2026-04-08"
+          "summary": "High performance mode. Still drops to 20 fps, even lower and slows down, audio crackling.",
+          "votes": 2,
+          "date": "2025-11-15",
+          "settings": {
+            "Emulator Version": "0.11",
+            "Driver Version": "[KIMCHI Turnip]  v25.3.0 - Revision 6|||Turnip_v25.3.0_R6.zip",
+            "Accuracy Level": "Normal",
+            "Resolution": "540p",
+            "VSync Mode": "FIFO (On)",
+            "Window adapting filter": "Bilinear",
+            "Anti-aliasing method": "None",
+            "Anisotropic filtering": "Default",
+            "Disk shader cache": "True",
+            "Audio output engine": "Auto"
+          }
         },
         {
           "source": "EmuReady",
@@ -195,7 +207,7 @@
           "ratingDe": "Nur Intro/Menü",
           "rank": 6,
           "summary": "Crashes on menu",
-          "votes": 3,
+          "votes": 4,
           "date": "2025-11-04"
         }
       ],

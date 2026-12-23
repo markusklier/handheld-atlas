@@ -53,6 +53,54 @@
       "reports": [
         {
           "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/c0e50bbe-8ec7-43ee-bff0-a2f15e138c90",
+          "device": "Retroid Pocket 6",
+          "emulator": "Eden",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "It's just perfect! maybe there is a way to improve displayed graphics. there is much more juice in the console. My playtime 30min so far",
+          "votes": 1,
+          "date": "2026-06-14",
+          "settings": {
+            "Emulator Version": "0.2.1",
+            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T28-toasted.adpkg|||turnip_mrpurple_T28-toas",
+            "Docked Mode": "True",
+            "Limit Speed": "True",
+            "Accuracy Level": "High",
+            "Resolution": "1",
+            "Disk shader cache": "True",
+            "Use async shaders": "True",
+            "VSync Mode": "FIFO (On)",
+            "Anti-aliasing method": "None"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/50bc8dcc-1a13-4c3d-9baf-cb7b4e643131",
+          "device": "AYN Odin 2 Pro",
+          "emulator": "Eden",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Great out of the box. Using Turnip T26 originally. Updated to T28 and works even better.",
+          "votes": 0,
+          "date": "2026-05-20",
+          "settings": {
+            "Emulator Version": "0.2.0-rc1",
+            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T28-toasted.adpkg|||turnip_mrpurple_T28-toas",
+            "Docked Mode": "True",
+            "Limit Speed": "True",
+            "Accuracy Level": "Normal",
+            "Resolution": "1",
+            "Disk shader cache": "True",
+            "VSync Mode": "FIFO (On)",
+            "Anti-aliasing method": "FXAA",
+            "Anisotropic filtering": "Default"
+          }
+        },
+        {
+          "source": "EmuReady",
           "url": "https://www.emuready.com/listings/705ebe5e-5f22-4158-82f6-4ef21b46e0e0",
           "device": "AYN Thor Max",
           "emulator": "Eden",
@@ -61,19 +109,7 @@
           "rank": 1,
           "summary": "80hrs played. Zero issues.",
           "votes": 5,
-          "date": "2026-03-01",
-          "settings": {
-            "Emulator Version": "0.2.0-rc1",
-            "Driver Version": "Default System Driver",
-            "Docked Mode": "True",
-            "Limit Speed": "True",
-            "Accuracy Level": "Normal",
-            "Resolution": "1",
-            "Disk shader cache": "True",
-            "Use reactive flushing": "True",
-            "VSync Mode": "FIFO (On)",
-            "Anti-aliasing method": "None"
-          }
+          "date": "2026-03-01"
         },
         {
           "source": "EmuReady",
@@ -85,19 +121,7 @@
           "rank": 1,
           "summary": "v1.0.38233",
           "votes": 5,
-          "date": "2025-12-05",
-          "settings": {
-            "Emulator Version": "0.0.4-rc3",
-            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T22hf-toasted.adpkg|||turnip_mrpurple_T22hf-",
-            "Docked Mode": "True",
-            "Limit Speed": "True",
-            "Accuracy Level": "Normal",
-            "Resolution": "1",
-            "Disk shader cache": "True",
-            "Use reactive flushing": "True",
-            "VSync Mode": "FIFO (On)",
-            "Anti-aliasing method": "None"
-          }
+          "date": "2025-12-05"
         },
         {
           "source": "EmuReady",
@@ -110,18 +134,6 @@
           "summary": "This game runs perfectly with Mesa Turnip Driver v25.2.0-R8-Auto 1x (720p/1080p) Docked Mode (Emulated via toggle switch) *When running* **AMD FidelityFX - Super Resolution** *Change the Audio output engine to* **Cubeb**",
           "votes": 2,
           "date": "2025-08-23"
-        },
-        {
-          "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/c0e50bbe-8ec7-43ee-bff0-a2f15e138c90",
-          "device": "Retroid Pocket 6",
-          "emulator": "Eden",
-          "rating": "Perfect",
-          "ratingDe": "Perfekt",
-          "rank": 1,
-          "summary": "It's just perfect! maybe there is a way to improve displayed graphics. there is much more juice in the console. My playtime 30min so far",
-          "votes": 1,
-          "date": "2026-06-14"
         },
         {
           "source": "EmuReady",
@@ -161,18 +173,6 @@
         },
         {
           "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/50bc8dcc-1a13-4c3d-9baf-cb7b4e643131",
-          "device": "AYN Odin 2 Pro",
-          "emulator": "Eden",
-          "rating": "Perfect",
-          "ratingDe": "Perfekt",
-          "rank": 1,
-          "summary": "Great out of the box. Using Turnip T26 originally. Updated to T28 and works even better.",
-          "votes": 0,
-          "date": "2026-05-20"
-        },
-        {
-          "source": "EmuReady",
           "url": "https://www.emuready.com/listings/b7d97aea-83bc-4be6-be7e-14b67aea96dd",
           "device": "Samsung Galaxy S23 (SD)",
           "emulator": "Eden",
@@ -201,26 +201,26 @@
       "reports": [
         {
           "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/218dda02-ffe7-483c-ac93-08401cf84bb5",
+          "url": "https://www.emuready.com/listings/83b3f981-697d-45e9-86aa-0bb1c381bf4b",
           "device": "AYN Odin 2 Portal",
-          "emulator": "GameHub",
+          "emulator": "GameNative",
           "rating": "Perfect",
           "ratingDe": "Perfekt",
           "rank": 1,
-          "summary": "The game runs perfectly fine with a stable 60 FPS, stability wise it seems great with no crashes, i don't know about very long (2hr+) sessions as i only play in small sessions, usually one or two runs max. With steam cli",
-          "votes": 6,
-          "date": "2025-11-11",
+          "summary": "",
+          "votes": 0,
+          "date": "2026-07-04",
           "settings": {
-            "Emulator Version": "v5.1.0",
-            "Using GameHub Lite": "True",
-            "Native Rendering+": "Auto",
-            "Game Resolution": "1280 x 720",
-            "Compatibility Layer": "proton9.0-arm64x-3",
-            "Translation Parameters": "Compatibility",
-            "DInput Library": "Prefer Native",
-            "GPU Driver": "turnip_v25.0.0_R8",
-            "Surface Format": "BGRA8",
-            "Audio Driver": "Pulse"
+            "Emulator Version": "1.1.0",
+            "Container Variant": "bionic",
+            "Wine Version": "proton-11.0.-1-arm64ec-1",
+            "Resolution (Screen Size)": "1920x1080",
+            "Audio Driver": "pulse",
+            "Steam Type": "normal",
+            "Graphics Driver": "Turnip (Adreno)",
+            "Dynamic Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T26-toasted.adpkg|||turnip_mrpurple_T26-toas",
+            "DX Wrapper": "DXVK",
+            "DXVK Version": "2.4.1-gplasync"
           }
         },
         {
@@ -246,6 +246,18 @@
             "DX Wrapper": "DXVK",
             "DXVK Version": "async-1.10.3"
           }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/b5f4d6aa-9762-4a03-b8df-81b95ba1ecea",
+          "device": "AYN Thor Pro",
+          "emulator": "GameNative",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "",
+          "votes": 0,
+          "date": "2026-05-05"
         },
         {
           "source": "EmuReady",
@@ -281,7 +293,19 @@
           "rank": 1,
           "summary": "got constant 120 fps at 80 degrees max in 1920 x 1025. No data on battery life though since I only play short session. (FG repack)",
           "votes": 3,
-          "date": "2025-12-21"
+          "date": "2025-12-21",
+          "settings": {
+            "Emulator Version": "5.3.5",
+            "Native Rendering+": "Disabled",
+            "Game Resolution": "1920 X 1025",
+            "Disable Graphics Enhancement Plugin": "True",
+            "Compatibility Layer": "proton9.0-x64-3",
+            "Translation Parameters": "Game Preset",
+            "DInput Library": "Prefer Native",
+            "GPU Driver": "turnip_v25.0.0_R1",
+            "Surface Format": "BGRA8",
+            "Audio Driver": "Pulse"
+          }
         },
         {
           "source": "EmuReady",
@@ -293,55 +317,19 @@
           "rank": 1,
           "summary": "Around 80-100fps Capped at 60 by default, but I recommend to unlock it to 120 and use the 120fps screen mode, so in case of framedrops, are less painful/noticable. (See Environment Variables)",
           "votes": 2,
-          "date": "2025-11-15",
-          "settings": {
-            "Emulator Version": "0.5.1",
-            "Graphics Driver": "Turnip (Adreno)",
-            "DX Wrapper": "DXVK",
-            "DXVK Version": "2.6.1-gplasync",
-            "Audio Driver": "PulseAudio",
-            "Environment Variables": "#For 120fps:\nDXVK_FRAME_RATE = 120",
-            "Box64 Version": "0.3.6",
-            "Box64 Preset": "Compatibility",
-            "Startup Selection": "Essential (Load only essential services)",
-            "Resolution (Screen Size)": "1920x1080"
-          }
+          "date": "2025-11-15"
         },
         {
           "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/0464f16b-2cf3-433f-abb7-9c39705a89e4",
-          "device": "Samsung Galaxy Tab S9",
+          "url": "https://www.emuready.com/listings/218dda02-ffe7-483c-ac93-08401cf84bb5",
+          "device": "AYN Odin 2 Portal",
           "emulator": "GameHub",
           "rating": "Perfect",
           "ratingDe": "Perfekt",
           "rank": 1,
-          "summary": "",
-          "votes": 1,
-          "date": "2025-10-13"
-        },
-        {
-          "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/83b3f981-697d-45e9-86aa-0bb1c381bf4b",
-          "device": "AYN Odin 2 Portal",
-          "emulator": "GameNative",
-          "rating": "Perfect",
-          "ratingDe": "Perfekt",
-          "rank": 1,
-          "summary": "",
-          "votes": 0,
-          "date": "2026-07-04"
-        },
-        {
-          "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/b5f4d6aa-9762-4a03-b8df-81b95ba1ecea",
-          "device": "AYN Thor Pro",
-          "emulator": "GameNative",
-          "rating": "Perfect",
-          "ratingDe": "Perfekt",
-          "rank": 1,
-          "summary": "",
-          "votes": 0,
-          "date": "2026-05-05"
+          "summary": "The game runs perfectly fine with a stable 60 FPS, stability wise it seems great with no crashes, i don't know about very long (2hr+) sessions as i only play in small sessions, usually one or two runs max. With steam cli",
+          "votes": 6,
+          "date": "2025-11-11"
         },
         {
           "source": "EmuReady",
@@ -354,6 +342,18 @@
           "summary": "",
           "votes": 0,
           "date": "2025-11-01"
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/0464f16b-2cf3-433f-abb7-9c39705a89e4",
+          "device": "Samsung Galaxy Tab S9",
+          "emulator": "GameHub",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "",
+          "votes": 1,
+          "date": "2025-10-13"
         },
         {
           "source": "EmuReady",

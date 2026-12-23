@@ -16,14 +16,14 @@
       "reports": [
         {
           "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/96991c06-146b-46da-bb1e-ee09667a78f2",
-          "device": "AYN Thor Max",
+          "url": "https://www.emuready.com/listings/8dec0ebc-16c5-47ac-bdb4-f290b0ea54b4",
+          "device": "AYN Odin 2 Portal Max",
           "emulator": "Eden",
           "rating": "Perfect",
           "ratingDe": "Perfekt",
           "rank": 1,
           "summary": "",
-          "votes": 3,
+          "votes": 2,
           "date": "2026-05-02",
           "settings": {
             "Emulator Version": "Nightly (1991bd18ef)",
@@ -40,14 +40,14 @@
         },
         {
           "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/8dec0ebc-16c5-47ac-bdb4-f290b0ea54b4",
-          "device": "AYN Odin 2 Portal Max",
+          "url": "https://www.emuready.com/listings/96991c06-146b-46da-bb1e-ee09667a78f2",
+          "device": "AYN Thor Max",
           "emulator": "Eden",
           "rating": "Perfect",
           "ratingDe": "Perfekt",
           "rank": 1,
           "summary": "",
-          "votes": 2,
+          "votes": 3,
           "date": "2026-05-02",
           "settings": {
             "Emulator Version": "Nightly (1991bd18ef)",
@@ -73,6 +73,18 @@
           "summary": "the game runs on the standard performance profile with zero issue",
           "votes": 1,
           "date": "2026-03-23"
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/0376c1e7-5e6d-4f5d-a2f9-69e1246094ec",
+          "device": "AYN Odin 2 Portal Pro",
+          "emulator": "Eden",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "GPU Driver = Mesa Turnip Driver v26.0.0 - R7",
+          "votes": 0,
+          "date": "2026-01-01"
         },
         {
           "source": "EmuReady",
@@ -112,15 +124,15 @@
         },
         {
           "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/0376c1e7-5e6d-4f5d-a2f9-69e1246094ec",
-          "device": "AYN Odin 2 Portal Pro",
+          "url": "https://www.emuready.com/listings/a36d1aa7-5096-4801-a980-638e46e2a275",
+          "device": "AYN Thor Pro",
           "emulator": "Eden",
-          "rating": "Perfect",
-          "ratingDe": "Perfekt",
-          "rank": 1,
-          "summary": "GPU Driver = Mesa Turnip Driver v26.0.0 - R7",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "",
           "votes": 0,
-          "date": "2026-01-01"
+          "date": "2026-10-27"
         },
         {
           "source": "EmuReady",
@@ -133,18 +145,6 @@
           "summary": "Some frame drops every now and again while it's compiling shaders but not really noticeable.",
           "votes": 1,
           "date": "2025-06-08"
-        },
-        {
-          "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/a36d1aa7-5096-4801-a980-638e46e2a275",
-          "device": "AYN Thor Pro",
-          "emulator": "Eden",
-          "rating": "Great",
-          "ratingDe": "Sehr gut",
-          "rank": 2,
-          "summary": "",
-          "votes": 0,
-          "date": "2026-10-27"
         },
         {
           "source": "EmuReady",
