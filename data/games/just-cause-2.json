@@ -31,30 +31,6 @@
       "reports": [
         {
           "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/c63158b0-8807-4130-ac77-c3ba415d79a6",
-          "device": "AYN Odin 2 Portal Pro",
-          "emulator": "GameHub",
-          "rating": "Perfect",
-          "ratingDe": "Perfekt",
-          "rank": 1,
-          "summary": "Getting 70-120fps with high settings. Benchmarks show 88FPS average. Texture details High, Shadows medium, 4x AA, 16x Anisotropic, Very High Water, High Object, V-Sync Off, High-Res Shadows Off, SSAO High, Point Light On",
-          "votes": 2,
-          "date": "2025-11-28",
-          "settings": {
-            "Emulator Version": "v5.1.4",
-            "Using GameHub Lite": "True",
-            "Native Rendering+": "Disabled",
-            "Game Resolution": "1280 x 720",
-            "Compatibility Layer": "proton10.0-x64x-1",
-            "Translation Parameters": "Performance",
-            "DInput Library": "Prefer Native",
-            "GPU Driver": "turnip_v26.0.0_R2",
-            "Surface Format": "RGBA8",
-            "Audio Driver": "Pulse"
-          }
-        },
-        {
-          "source": "EmuReady",
           "url": "https://www.emuready.com/listings/0255851f-5630-49a3-8ee5-9902f7a998fe",
           "device": "Retroid Pocket 6",
           "emulator": "Winlator",
@@ -111,7 +87,31 @@
           "rank": 1,
           "summary": "Runs with 60 FPS on turnip v25.0.0 R3 and beyond",
           "votes": 0,
-          "date": "2026-01-16"
+          "date": "2026-01-16",
+          "settings": {
+            "Emulator Version": "V5.1.3",
+            "Using GameHub Lite": "True",
+            "Native Rendering+": "Force Enabled",
+            "Game Resolution": "1280 x 720",
+            "Disable Graphics Enhancement Plugin": "True",
+            "Compatibility Layer": "proton10.0-x64x-1",
+            "Translation Parameters": "Performance",
+            "DInput Library": "Prefer Native",
+            "GPU Driver": "V25.0.0 R3",
+            "Surface Format": "RGBA8"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/c63158b0-8807-4130-ac77-c3ba415d79a6",
+          "device": "AYN Odin 2 Portal Pro",
+          "emulator": "GameHub",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Getting 70-120fps with high settings. Benchmarks show 88FPS average. Texture details High, Shadows medium, 4x AA, 16x Anisotropic, Very High Water, High Object, V-Sync Off, High-Res Shadows Off, SSAO High, Point Light On",
+          "votes": 2,
+          "date": "2025-11-28"
         },
         {
           "source": "EmuReady",

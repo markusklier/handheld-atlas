@@ -1,6 +1,422 @@
 {
   "leads": [
     {
+      "url": "https://modrinth.com/project/e4all",
+      "title": "e4all",
+      "excerpt": "The e4mc fork that lets anyone join your LAN world from anywhere, even with offline accounts. Supports Simple Voice Chat, Android, and more!",
+      "game": null,
+      "source": "modrinth",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/mywebonly/openmw",
+      "title": "mywebonly/openmw (Fork von OpenMW/openmw)",
+      "excerpt": "OpenMW is an open-source open-world RPG game engine that supports playing Morrowind. Main repo and issue tracker can be found here: https://gitlab.com/OpenMW/openmw/",
+      "game": null,
+      "source": "github-fork",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/Drakircen/melonDSKids",
+      "title": "Drakircen/melonDSKids (Fork von rafaelvcaetano/melonDS-android)",
+      "excerpt": "Android port of melonDS",
+      "game": null,
+      "source": "github-fork",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/rafaelmascapito/melonDSlite-android",
+      "title": "rafaelmascapito/melonDSlite-android (Fork von rafaelvcaetano/melonDS-android)",
+      "excerpt": "a mod of melonDs for Android ",
+      "game": null,
+      "source": "github-fork",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/ysosrsss/mewgenics-android",
+      "title": "ysosrsss/mewgenics-android",
+      "excerpt": "Unofficial Android port of the PC game Mewgenics (arm64, no emulator). Bring your own copy of the game.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/yaqzans/gladiator-kricket-port",
+      "title": "yaqzans/gladiator-kricket-port",
+      "excerpt": "Android port of a 2011 Java phone cricket game, played by touch. Source only: bring your own copy of the game.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/PrdnID/FS2-Android",
+      "title": "PrdnID/FS2-Android",
+      "excerpt": "Unofficial Android port of Fifa Street 2 (Xbox) using static recompilation (XboxXBE-Recomp), Vulkan, and SDL3. Now playable. No game files included; requires your own legitimate disc of the supported region.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/PrdnID/Street-Android",
+      "title": "PrdnID/Street-Android",
+      "excerpt": "Unofficial Android port of Fifa Street (Xbox) using static recompilation (XboxXBE-Recomp), Vulkan, and SDL3. Now playable. No game files included; requires your own legitimate disc of the supported region.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/mnarvaezl1999/Serious-Android",
+      "title": "mnarvaezl1999/Serious-Android",
+      "excerpt": "Enhanced native Android port of Serious Sam Classic, focused on advanced controller support, handheld gaming, performance optimization, and quality-of-life improvements for TFE and TSE.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/PotatoRecomp/Burnout-3-Takedown-Android",
+      "title": "PotatoRecomp/Burnout-3-Takedown-Android",
+      "excerpt": "Unofficial native Android port of Burnout 3: Takedown (Original Xbox), built by static recompilation. Bring your own game files.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/CodaLilitari/OpenWaterballoonDrop3",
+      "title": "CodaLilitari/OpenWaterballoonDrop3",
+      "excerpt": "Clean-room Android port and Macromedia Director 6 (.dcr) asset loader for Waterballoon Drop 3 (3D Joe / Shockwave.com, 1999-2001). Bring your own waterballoon3.dcr; no game files here.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/thebabyhippo303/Finding-Nemo-Recomp",
+      "title": "thebabyhippo303/Finding-Nemo-Recomp",
+      "excerpt": "Finding Nemo: GameCube Recomp Win-Lin-Android",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/thebabyhippo303/TMNT3-GC-RECOMP",
+      "title": "thebabyhippo303/TMNT3-GC-RECOMP",
+      "excerpt": "Windows, Linux, Android",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/thebabyhippo303/Samurai-Jack-The-Shadow-of-Aku-GC-Recomp",
+      "title": "thebabyhippo303/Samurai-Jack-The-Shadow-of-Aku-GC-Recomp",
+      "excerpt": "Win, Lin, Android | Early Release",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/NoxiousGit/SporeCreatures-Recomp",
+      "title": "NoxiousGit/SporeCreatures-Recomp",
+      "excerpt": "Native Android ARM64 static recompilation and portable builder for Spore Creatures.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/NoxiousGit/WorldOfGoo-Recomp",
+      "title": "NoxiousGit/WorldOfGoo-Recomp",
+      "excerpt": "Native Android ARM64 static recompilation and portable builder for World of Goo.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/PotatoRecomp/MotoGP08-PS2Recomp",
+      "title": "PotatoRecomp/MotoGP08-PS2Recomp",
+      "excerpt": "An unofficial native Android (ARM64) and PC (Windows x64) port of MotoGP 08 (PS2) via static recompilation. Bring your own game files.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/simonizer2409/EverybodysTennis-Recomp",
+      "title": "simonizer2409/EverybodysTennis-Recomp",
+      "excerpt": "A static recompilation of the PSP game Everybody's Tennis (European version, UCES01420) for Windows and Android.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/remz25/YGO-Recomp-Android-port-and-mods",
+      "title": "remz25/YGO-Recomp-Android-port-and-mods",
+      "excerpt": "Moding the the game",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/CrossWeq/DropPool",
+      "title": "CrossWeq/DropPool",
+      "excerpt": "Kick ve Twitch yayınları için hazırlanan bu eklenti, izleyicilerin sohbete komut yazarak paraşütle atlamasını sağlayan eğlenceli bir canlı yayın oyunudur. Farklı atlama türleri ve toplu atlama seçenekleri mevcuttur.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/NyteRyzer/RyzerOS",
+      "title": "NyteRyzer/RyzerOS",
+      "excerpt": "RyzerOS is a customizable, console-style frontend for the Anbernic RG DS, featuring a dual-screen dashboard, 20 built-in themes, an on-device theme editor, game library management, and per-system performance profiles for retro gaming.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/dhanush-raja-a/DroidBridge",
+      "title": "dhanush-raja-a/DroidBridge",
+      "excerpt": "Transfer Android files to and from Apple Silicon Macs over USB. Native SwiftUI file manager with MTP, persistent queues and optional SHA-256 verification.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/Froloth/GestureKit",
+      "title": "Froloth/GestureKit",
+      "excerpt": "Modular Swift 6.2 SDK, gesturectl CLI, and MCP v2 automation engine for Apple Simulators & physical devices (macOS 15+, GPL-3.0)",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/BetterCallShiv/AlphaLemuroid",
+      "title": "BetterCallShiv/AlphaLemuroid",
+      "excerpt": "All in one emulator for Android!",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/ULspecialops/DexTactics",
+      "title": "ULspecialops/DexTactics",
+      "excerpt": "A all in 1 unofficial pokedex",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/twinportgames/twinport-zeroranger",
+      "title": "twinportgames/twinport-zeroranger",
+      "excerpt": "Plays ZeroRanger from your own Steam copy on Android handhelds, with a companion screen on dual-screen devices",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/Beefnasty96/Ayn-thor-michigan-rpg",
+      "title": "Beefnasty96/Ayn-thor-michigan-rpg",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/KramerJeff/rogue_squadron64_port",
+      "title": "KramerJeff/rogue_squadron64_port",
+      "excerpt": "Native port of Star Wars: Rogue Squadron (N64) for the AYN Thor and desktop, built on the rogue_squadron64 decompilation",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/aaron4567891-prog/file-organiser",
+      "title": "aaron4567891-prog/file-organiser",
+      "excerpt": "Android app that converts multi-disc PS1 games (CHD, CUE/BIN) to PBP and makes M3U playlists",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/mrsnicoleahall/banana-native-android-fixes",
+      "title": "mrsnicoleahall/banana-native-android-fixes",
+      "excerpt": "Source patches for Banana Native on Android, each with its cause and evidence. First: Persona 3 Reload's white-glow lighting (compute image handles).",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/Decryptu/pokerecomp",
+      "title": "Decryptu/pokerecomp",
+      "excerpt": "A native Godot 4 reimplementation of the Gen 1 and 2 Game Boy Color games. Not an emulator, bring your own ROM.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/seanrb93/Snatcher-Sega-CD-Disassembly",
+      "title": "seanrb93/Snatcher-Sega-CD-Disassembly",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/Shrey113/Android-Dex",
+      "title": "Shrey113/Android-Dex",
+      "excerpt": "Universal Samsung DeX alternative for all Android devices. Run Android apps on Windows, Linux & macOS with resizable windows, advanced FPS gaming controls, and high-performance wireless ADB mirroring.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/illanrego/cestinha",
+      "title": "illanrego/cestinha",
+      "excerpt": "Cestinha - personal NBA companion app for Android (Kotlin + Jetpack Compose)",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/nixoslinuxb/omarchy-remote-plugin",
+      "title": "nixoslinuxb/omarchy-remote-plugin",
+      "excerpt": "Omarchy bar widget: control this computer from an Android phone over a paired LAN connection (media, trackpad, clipboard, files, messages)",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/parsec-voyager/eternal_tide",
+      "title": "parsec-voyager/eternal_tide",
+      "excerpt": "FPV drone sim with worlds you can zoom into forever, on desktop and Meta Quest 3. Rust engine, Godot game.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/samuelling/flowscape",
+      "title": "samuelling/flowscape",
+      "excerpt": "Ambient psychedelic projection mapping: scan any surface, then let light flow over it",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/Link1565v2/StormAmp-Public",
+      "title": "Link1565v2/StormAmp-Public",
+      "excerpt": "An alternative to PlexAmp, that runs alongside Plex Media Server. With a lot more features, more indepth playlist editing and navigation, vizualisers, service integrations, and much more.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/aftab234/YakitateCalorieTracker",
+      "title": "aftab234/YakitateCalorieTracker",
+      "excerpt": "🎄 Freshly baked (appena sfornato) student-first, offline Android calorie, macro & micronutrient tracker for Bologna, Italy — 447 UniBo Mensa, Italian bakery & Indian foods, barcode/OCR/BYOK AI scanner & EN/IT UI.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/grittymcduff/FocusProject",
+      "title": "grittymcduff/FocusProject",
+      "excerpt": "FocusProject",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/English-Hub1/SGSS-Books-Reader",
+      "title": "English-Hub1/SGSS-Books-Reader",
+      "excerpt": "SGSS Books Reader - Fast, feature-rich offline ebook and PDF reader for Android.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/linkspreed/smm",
+      "title": "linkspreed/smm",
+      "excerpt": "Now you can find all Social Media Posts from Linkspreed in this Github Repository! 📱",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/farena-ai/noetrel",
+      "title": "farena-ai/noetrel",
+      "excerpt": "Free, open-source AI companion and coding partner. Self-host Sara with your own models: memory, voice, documents, coding tools and optional shared business workspaces. MIT licensed.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/kushalkj-developer/ZIO",
+      "title": "kushalkj-developer/ZIO",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/tangfengsh/AgentTether",
+      "title": "tangfengsh/AgentTether",
+      "excerpt": "Self-hosted console for coding agents on Windows and macOS. Follow sessions, dispatch tasks and handle approvals from a browser or phone.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/ConcatenaLabs/ambra",
+      "title": "ConcatenaLabs/ambra",
+      "excerpt": "Ambra: non-custodial dual-chain (Bitcoin testnet4 + Sequentia) mobile wallet. Flutter UI over a Rust core (ambra_core) built on SWK: balances, send/receive, any-asset fees, RBF/CPFP, staking, asset issuance, and SeqDEX swaps.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/itsluminous/ClearSMS",
+      "title": "itsluminous/ClearSMS",
+      "excerpt": "Privacy-first Smart SMS app for Android that automatically organizes your inbox. It categorizes messages, extracts transactions into a personal finance dashboard, surfaces bill reminders, and handles OTPs intelligently - all completely offline, on your device.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/beberofenice-code/Godo3d",
+      "title": "beberofenice-code/Godo3d",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/ElvanParthasarathy/bsnl-voice",
+      "title": "ElvanParthasarathy/bsnl-voice",
+      "excerpt": "Free no-sign-in Android BSNL FTTH SIP dialer client (VoIP landline) — native Telecom dialer integration, stereo WAV call recording, iraps-sip engine & FTTH LAN/multi-router AP setup guide.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/dsidxavekko/duress-vault",
+      "title": "dsidxavekko/duress-vault",
+      "excerpt": "Open plausible-deniability vault for wallets: duress PIN opens a decoy, panic PIN silently wipes the real wallet. Rust core with Kotlin, Swift, Dart and Python bindings.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/asticore/app-examples",
+      "title": "asticore/app-examples",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-24"
+    },
+    {
+      "url": "https://github.com/nagarjunavenkatesan/kurinji-war",
+      "title": "nagarjunavenkatesan/kurinji-war",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2026-12-24"
+    },
+    {
       "url": "https://github.com/Brentenbrood/melonDS-android",
       "title": "Brentenbrood/melonDS-android (Fork von rafaelvcaetano/melonDS-android)",
       "excerpt": "Android port of melonDS",
@@ -7035,9 +7451,9 @@
     "summary": "Keine offenen Abo-Anfragen, Warteschlange leer. Alle 178 Leads vom 17.–21.12. gesichtet: 25 neue Spiele und 106 neue Spielwege, davon 56 mit zweitem Bildschirm. Schwerpunkte: Peanuts Native mit 67 weiteren Switch-Spielen verknüpft (README nennt 197 unterstützte Spiele), Dragon Warrior Monsters und Tomb Raider IV–VI als Ports für den AYN Thor, Paper Mario: Die Legende vom Äonentor (Paper Cut), Four Swords Adventures mit GBA auf dem unteren Bildschirm, Begleiter für The Witcher 3, Dragon Quest XI S, Sea of Stars, Dreamlight Valley, Hollow Knight, drei Pokémon-Fanspiele und Warframe, Switch-2-Spiele über Banana Native (auf dem Thor nicht belegt), Dragon Ball Z: Sagas/Budokai 1–2, Phantasy Star Nova, Void Stranger. Alles nur anhand der READMEs geprüft, nichts getestet. 148 Funde verworfen (fachfremd, Systemwerkzeuge, Forks ohne eigenen Nutzen wie ZeldaWWHD-Android; Dat Boi, Zombie Cat und der zweite Futurama-Port, weil die APK das Spiel offenbar mitliefert oder die Herkunft der Daten offen ist). Offen in der Inbox, noch ohne nutzbare Android-Fassung: God of War Recompiled, re1-recomp, The Punisher, NFS Most Wanted (2012), Heart of Darkness und Harvest Moon: A Wonderful Life (beide nur Selbstbau); README fehlt bei re0-recomp, Sleeping Dogs, Digimon Battle Chronicle. Bildprüfung: 23 Bilder angesehen, 21 bestätigt, 2 entfernt; die 25 als „ai-unclear“ markierten Bilder liegen auf Servern, die aus der Sitzung gesperrt sind."
   },
   "watcher": {
-    "lastRun": "2026-12-23T12:25:03Z",
-    "newLeads": 50,
-    "newEvents": 36
+    "lastRun": "2026-12-24T12:35:38Z",
+    "newLeads": 52,
+    "newEvents": 35
   },
   "aiResearch": {
     "tomb-raider": "2026-11-08",

@@ -41,51 +41,27 @@
         },
         {
           "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/a85eae7f-af57-48f7-a883-d677f4bdf0b8",
-          "device": "AYN Odin 2 Max",
-          "emulator": "Eden",
-          "rating": "Great",
-          "ratingDe": "Sehr gut",
-          "rank": 2,
-          "summary": "**Do not use an update higher than 1.2.0, otherwise the game will not launch or will crash (example: 1.4.2.)** I'm deliberately staying at 720p + FSR (80%). Plus these settings in Eden Veil: RAII (ON) Speed ​​GPU Time (O",
-          "votes": 13,
-          "date": "2025-09-04",
-          "settings": {
-            "Emulator Version": "0.0.3 RC3",
-            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T22hf-toasted.adpkg|||turnip_mrpurple_T22hf-",
-            "Accuracy Level": "Normal",
-            "Resolution": "1x",
-            "VSync Mode": "FIFO (On)",
-            "Window adapting filter": "AMD FidelityFX - Super Resolution",
-            "Anti-aliasing method": "None",
-            "Anisotropic filtering": "Default",
-            "Disk shader cache": "True",
-            "Use async shaders": "True"
-          }
-        },
-        {
-          "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/e768db3b-f5ca-4efb-ae88-13825165d52c",
-          "device": "AYN Thor Pro",
-          "emulator": "Eden",
-          "rating": "Great",
-          "ratingDe": "Sehr gut",
-          "rank": 2,
-          "summary": "",
-          "votes": 8,
-          "date": "2025-11-26"
-        },
-        {
-          "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/d030e729-47b4-4edf-93e9-bcaacfc593fd",
+          "url": "https://www.emuready.com/listings/2d5e4b82-2085-4447-91b9-444e34036e33",
           "device": "AYN Thor Max",
           "emulator": "Eden",
           "rating": "Great",
           "ratingDe": "Sehr gut",
           "rank": 2,
-          "summary": "Game runs at stable 30 fps, only during shader compilation the fps drops to 25 fps for a second. Use the Turnip 26.0.0 R4 for this game, it gives the best result of all tested drivers. The game has still some black artif",
-          "votes": 7,
-          "date": "2026-06-07"
+          "summary": "",
+          "votes": 1,
+          "date": "2026-08-04",
+          "settings": {
+            "Emulator Version": "v0.2.0",
+            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T29-toasted.adpkg|||turnip_mrpurple_T29-toas",
+            "Limit Speed": "True",
+            "Accuracy Level": "Normal",
+            "Resolution": "1",
+            "Disk shader cache": "True",
+            "VSync Mode": "FIFO (On)",
+            "Anti-aliasing method": "None",
+            "Anisotropic filtering": "Default",
+            "Window adapting filter": "Bilinear"
+          }
         },
         {
           "source": "EmuReady",
@@ -101,6 +77,18 @@
         },
         {
           "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/d030e729-47b4-4edf-93e9-bcaacfc593fd",
+          "device": "AYN Thor Max",
+          "emulator": "Eden",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "Game runs at stable 30 fps, only during shader compilation the fps drops to 25 fps for a second. Use the Turnip 26.0.0 R4 for this game, it gives the best result of all tested drivers. The game has still some black artif",
+          "votes": 7,
+          "date": "2026-06-07"
+        },
+        {
+          "source": "EmuReady",
           "url": "https://www.emuready.com/listings/40009a09-c4e5-4c44-8d8d-e85111dcc7ff",
           "device": "Retroid Pocket 6",
           "emulator": "Eden",
@@ -110,18 +98,6 @@
           "summary": "8GB Model. Stable 30fps. Dips when loading shaders and new areas. Performance mode set to performance. Minor graphical issues",
           "votes": 5,
           "date": "2026-05-02"
-        },
-        {
-          "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/2d5e4b82-2085-4447-91b9-444e34036e33",
-          "device": "AYN Thor Max",
-          "emulator": "Eden",
-          "rating": "Great",
-          "ratingDe": "Sehr gut",
-          "rank": 2,
-          "summary": "",
-          "votes": 1,
-          "date": "2026-08-04"
         },
         {
           "source": "EmuReady",
@@ -170,6 +146,30 @@
             "Disk shader cache": "True",
             "Use async shaders": "True"
           }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/e768db3b-f5ca-4efb-ae88-13825165d52c",
+          "device": "AYN Thor Pro",
+          "emulator": "Eden",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "",
+          "votes": 8,
+          "date": "2025-11-26"
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/a85eae7f-af57-48f7-a883-d677f4bdf0b8",
+          "device": "AYN Odin 2 Max",
+          "emulator": "Eden",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "**Do not use an update higher than 1.2.0, otherwise the game will not launch or will crash (example: 1.4.2.)** I'm deliberately staying at 720p + FSR (80%). Plus these settings in Eden Veil: RAII (ON) Speed ​​GPU Time (O",
+          "votes": 13,
+          "date": "2025-09-04"
         },
         {
           "source": "EmuReady",

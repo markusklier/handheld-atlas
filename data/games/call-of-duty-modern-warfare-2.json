@@ -31,30 +31,6 @@
       "reports": [
         {
           "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/af2dfc3e-1865-4d2c-9b5a-feda21973bfc",
-          "device": "AYN Thor Pro",
-          "emulator": "GameHub",
-          "rating": "Perfect",
-          "ratingDe": "Perfekt",
-          "rank": 1,
-          "summary": "This is how to get controls working. Download this zip: https://drive.google.com/file/d/1xl801tVDTnIMuNj6offCiH7nHmfLmyaO/view?usp=sharing In your container copy the antimicrox folder to your game folder. Copy the start2",
-          "votes": 2,
-          "date": "2025-11-05",
-          "settings": {
-            "Emulator Version": "V4",
-            "Using GameHub Lite": "True",
-            "Native Rendering+": "Disabled",
-            "Game Resolution": "1280 x 720",
-            "Compatibility Layer": "proton9.0-arm64x-3",
-            "Translation Parameters": "Other/Custom",
-            "DInput Library": "Prefer Native",
-            "GPU Driver": "turnip_v25.0.0_r1",
-            "Surface Format": "RGBA8",
-            "Audio Driver": "Pulse"
-          }
-        },
-        {
-          "source": "EmuReady",
           "url": "https://www.emuready.com/listings/d21c4ede-8537-4d3a-9a53-6aa0bc9ecc2c",
           "device": "AYN Thor Pro",
           "emulator": "GameHub",
@@ -71,6 +47,30 @@
             "Game Resolution": "1280 x 720",
             "Compatibility Layer": "proton10.0-arm64x-2",
             "Translation Parameters": "Intermediate",
+            "DInput Library": "Prefer Native",
+            "GPU Driver": "turnip_v25.0.0_r1",
+            "Surface Format": "RGBA8",
+            "Audio Driver": "Pulse"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/af2dfc3e-1865-4d2c-9b5a-feda21973bfc",
+          "device": "AYN Thor Pro",
+          "emulator": "GameHub",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "This is how to get controls working. Download this zip: https://drive.google.com/file/d/1xl801tVDTnIMuNj6offCiH7nHmfLmyaO/view?usp=sharing In your container copy the antimicrox folder to your game folder. Copy the start2",
+          "votes": 2,
+          "date": "2025-11-05",
+          "settings": {
+            "Emulator Version": "V4",
+            "Using GameHub Lite": "True",
+            "Native Rendering+": "Disabled",
+            "Game Resolution": "1280 x 720",
+            "Compatibility Layer": "proton9.0-arm64x-3",
+            "Translation Parameters": "Other/Custom",
             "DInput Library": "Prefer Native",
             "GPU Driver": "turnip_v25.0.0_r1",
             "Surface Format": "RGBA8",
