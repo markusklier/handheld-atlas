@@ -128,10 +128,52 @@
       "caveat": "Laut README stark KI-gestützt entwickelt. Für Android gibt es laut README keine fertige APK – sie muss selbst gebaut werden (Release-Build verwenden). Stellenweise Ruckler (~20 FPS) durch die CPU-Last des Spiels.",
       "effort": "advanced",
       "status": "experimental"
+    },
+    {
+      "id": "rogue-squadron64-port",
+      "name": "Rogue Squadron – nativer Thor-Port",
+      "release": "n64",
+      "kind": "decomp",
+      "edition": "N64 (USA v1.0)",
+      "runtime": "Decomp + eigene libultra-Schicht, SDL2, OpenGL ES 3",
+      "projects": [
+        "rogue-squadron64-port"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "native-arm",
+        "controller"
+      ],
+      "requires": [
+        "Eigene ROM von Star Wars: Rogue Squadron (USA v1.0)",
+        "PC mit Linux oder WSL zum Selbstbauen der APK"
+      ],
+      "benefit": "Eigens für den AYN Thor gebaut: der untere Bildschirm übernimmt Flug-HUD, Medaillenseite und Logo; die ROM wird nur zur Laufzeit gelesen.",
+      "caveat": "Noch in Entwicklung, keine fertige APK belegt – Bau und Installation laut Doku per WSL und adb. Bekannte Fehler stehen in docs/ISSUES.md.",
+      "steps": [],
+      "effort": "experimental",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/KramerJeff/rogue_squadron64_port"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-24",
+      "dualScreenType": "integrated",
+      "dualScreen": "Flug-HUD, Medaillenseite und Logo auf dem unteren Bildschirm (1240×1080)."
     }
   ],
   "mods": [],
-  "updatedAt": "2026-11-09",
+  "updatedAt": "2026-12-24",
   "wikidata": "Q54297",
   "wikipedia": "https://en.wikipedia.org/wiki/Star_Wars%3A_Rogue_Squadron",
   "cover": {

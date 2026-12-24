@@ -1,0 +1,146 @@
+{
+  "id": "mewgenics",
+  "title": "Mewgenics",
+  "franchise": "Mewgenics",
+  "platforms": [
+    "PC",
+    "PlayStation 5",
+    "Nintendo Switch 2",
+    "Xbox Series"
+  ],
+  "genre": "Taktik-Roguelike",
+  "summary": "Katzenzucht-Taktikspiel von Edmund McMillen und Tyler Glaiel – auf Android als inoffizieller nativer Port der eigenen Steam-Fassung.",
+  "versions": [
+    {
+      "id": "pc",
+      "name": "PC (2026)",
+      "type": "original",
+      "year": 2026,
+      "platforms": [
+        "PC"
+      ],
+      "note": "Erschienen am 10. Februar 2026 auf Steam.",
+      "links": [
+        {
+          "label": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/roguelike/mewgenics-launch-time-release-date"
+        }
+      ]
+    },
+    {
+      "id": "konsolen",
+      "name": "PS5 / Nintendo Switch 2 / Xbox Series (2026)",
+      "type": "port",
+      "year": 2026,
+      "platforms": [
+        "PlayStation 5",
+        "Nintendo Switch 2",
+        "Xbox Series"
+      ],
+      "note": "Digitale Konsolenfassungen ab September 2026 (laut RPG Site).",
+      "links": [
+        {
+          "label": "RPG Site",
+          "url": "https://www.rpgsite.net/feature/21311-mewgenics-full-game-ps5-vs-switch-2-review-steam-deck-pc-rog-ally-ayn-thor-comparison"
+        }
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "mewgenics-android",
+      "name": "Mewgenics Android-Port",
+      "release": "pc",
+      "kind": "native",
+      "edition": "PC (Steam)",
+      "runtime": "Eigene Win64-Laufzeit + JIT (Cranelift ARM64), SDL3, OpenGL ES",
+      "projects": [
+        "mewgenics-android"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "native-arm",
+        "touch",
+        "controller",
+        "mods"
+      ],
+      "requires": [
+        "Eigene Steam-Fassung von Mewgenics (Mewgenics.exe und resources.gpak)",
+        "Android-Gerät mit ARM64"
+      ],
+      "benefit": "Läuft ohne Emulator, Wine oder Box64; der Code wird beim ersten Start aus der eigenen Mewgenics.exe übersetzt und zwischengespeichert. Mods lassen sich im Startmenü an- und abschalten.",
+      "caveat": "Laut README nur auf einem OnePlus 12 getestet (große Kämpfe, Höhlen und andere Geräte noch nicht); Änderungen wurden mit KI-Hilfe gemacht.",
+      "steps": [],
+      "effort": "guided",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ysosrsss/mewgenics-android"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "id": "mewgenics-gamenative",
+      "name": "Steam-Fassung über GameNative",
+      "release": "pc",
+      "kind": "pc-runtime",
+      "edition": "PC (Steam)",
+      "runtime": "GameNative",
+      "projects": [
+        "gamenative"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "controller"
+      ],
+      "requires": [
+        "Eigene Steam-Fassung von Mewgenics",
+        "Steam-Anmeldung in GameNative"
+      ],
+      "benefit": "Laut RPG Site auf dem AYN Thor gut spielbar, sobald die FPS-Begrenzung von GameNative abgeschaltet ist.",
+      "caveat": "Mit aktiver FPS-Begrenzung in GameNative gab es im Test Leistungsprobleme; mit 2× Kantenglättung bei 1080p sind Einbrüche unter 60 FPS möglich.",
+      "steps": [],
+      "effort": "guided",
+      "status": "active",
+      "verification": "community",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "RPG Site: Vergleich inkl. AYN Thor",
+          "url": "https://www.rpgsite.net/feature/21311-mewgenics-full-game-ps5-vs-switch-2-review-steam-deck-pc-rog-ally-ayn-thor-comparison"
+        }
+      ],
+      "reports": [
+        {
+          "url": "https://www.rpgsite.net/feature/21311-mewgenics-full-game-ps5-vs-switch-2-review-steam-deck-pc-rog-ally-ayn-thor-comparison",
+          "device": "AYN Thor",
+          "summary": "Mit GameNative ohne FPS-Begrenzung „a joy to play“, bei 1080p mit 2× AA gelegentlich unter 60 FPS.",
+          "date": "2026-09-08"
+        }
+      ],
+      "performance": [
+        {
+          "device": "AYN Thor",
+          "result": "1080p ohne Kantenglättung und mit reduzierter Render-Skalierung: nie unter 60 FPS; mit 2× AA gelegentlich darunter",
+          "settings": "GameNative, FPS-Begrenzung aus",
+          "source": "https://www.rpgsite.net/feature/21311-mewgenics-full-game-ps5-vs-switch-2-review-steam-deck-pc-rog-ally-ayn-thor-comparison",
+          "date": "2026-09-08"
+        }
+      ],
+      "checkedAt": "2026-12-24"
+    }
+  ],
+  "updatedAt": "2026-12-24"
+}

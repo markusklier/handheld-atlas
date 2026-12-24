@@ -2,6 +2,300 @@
   "entries": [
     {
       "date": "2026-12-24",
+      "type": "route-added",
+      "by": "agent",
+      "game": "mewgenics",
+      "text": "Neuer Spielweg: Mewgenics über GameNative, mit Erfahrungsbericht vom AYN Thor (RPG Site)",
+      "url": "https://www.rpgsite.net/feature/21311-mewgenics-full-game-ps5-vs-switch-2-review-steam-deck-pc-rog-ally-ayn-thor-comparison"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "route-added",
+      "by": "agent",
+      "game": "burnout-3-takedown",
+      "text": "Neuer Spielweg: Takedawn – Burnout 3 (Xbox) als Recompilation, experimentelle Android-APK (KI-Fund)",
+      "url": "https://github.com/xenophobentx/takedawn"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "screenshot-added",
+      "by": "agent",
+      "text": "Bildprüfung: 10 README-Bilder angesehen und bestätigt (Tropical Freeze, Fallout 2, Final Fantasy VI, Half-Life, Harvest Moon, Final Fantasy III); OpenFF3-Bilder auf funktionierende LFS-Adressen umgestellt, Werbebanner entfernt"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "project-added",
+      "by": "agent",
+      "text": "Neues Projekt: Mewgenics – Android-Port (KI-Fund)",
+      "url": "https://github.com/ysosrsss/mewgenics-android"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "game-added",
+      "by": "agent",
+      "game": "mewgenics",
+      "text": "Neues Spiel: Mewgenics – Mewgenics Android-Port (KI-Fund)",
+      "url": "https://github.com/ysosrsss/mewgenics-android"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "project-added",
+      "by": "agent",
+      "text": "Neues Projekt: FIFA Street 2 für Android (KI-Fund)",
+      "url": "https://github.com/PrdnID/FS2-Android"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "project-added",
+      "by": "agent",
+      "text": "Neues Projekt: FIFA Street für Android (KI-Fund)",
+      "url": "https://github.com/PrdnID/Street-Android"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "game-added",
+      "by": "agent",
+      "game": "fifa-street-2",
+      "text": "Neues Spiel: FIFA Street 2 – FIFA Street 2 für Android (KI-Fund)",
+      "url": "https://github.com/PrdnID/FS2-Android"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "game-added",
+      "by": "agent",
+      "game": "fifa-street",
+      "text": "Neues Spiel: FIFA Street – FIFA Street für Android (KI-Fund)",
+      "url": "https://github.com/PrdnID/Street-Android"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "project-added",
+      "by": "agent",
+      "text": "Neues Projekt: SeriousAndroid (KI-Fund)",
+      "url": "https://github.com/mnarvaezl1999/Serious-Android"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "game-added",
+      "by": "agent",
+      "game": "serious-sam-the-first-encounter",
+      "text": "Neues Spiel: Serious Sam: The First Encounter – SeriousAndroid (KI-Fund)",
+      "url": "https://github.com/mnarvaezl1999/Serious-Android"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "game-added",
+      "by": "agent",
+      "game": "serious-sam-the-second-encounter",
+      "text": "Neues Spiel: Serious Sam: The Second Encounter – SeriousAndroid (KI-Fund)",
+      "url": "https://github.com/mnarvaezl1999/Serious-Android"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "project-added",
+      "by": "agent",
+      "text": "Neues Projekt: Burnout 3: Takedown für Android (KI-Fund)",
+      "url": "https://github.com/PotatoRecomp/Burnout-3-Takedown-Android"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "route-added",
+      "by": "agent",
+      "game": "burnout-3-takedown",
+      "text": "Neuer Spielweg: Burnout 3: Takedown für Android (KI-Fund)",
+      "url": "https://github.com/PotatoRecomp/Burnout-3-Takedown-Android"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "project-added",
+      "by": "agent",
+      "text": "Neues Projekt: Twinport ZeroRanger (KI-Fund)",
+      "url": "https://github.com/twinportgames/twinport-zeroranger"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "game-added",
+      "by": "agent",
+      "game": "zeroranger",
+      "text": "Neues Spiel: ZeroRanger – Twinport: ZeroRanger (KI-Fund)",
+      "url": "https://github.com/twinportgames/twinport-zeroranger"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "project-added",
+      "by": "agent",
+      "text": "Neues Projekt: Star Wars: Rogue Squadron – nativer Port (Thor) (KI-Fund)",
+      "url": "https://github.com/KramerJeff/rogue_squadron64_port"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "route-added",
+      "by": "agent",
+      "game": "star-wars-rogue-squadron",
+      "text": "Neuer Spielweg: Rogue Squadron – nativer Thor-Port (KI-Fund)",
+      "url": "https://github.com/KramerJeff/rogue_squadron64_port"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "project-added",
+      "by": "agent",
+      "text": "Neues Projekt: Findet Nemo – GameCube-Recomp (KI-Fund)",
+      "url": "https://github.com/thebabyhippo303/Finding-Nemo-Recomp"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "game-added",
+      "by": "agent",
+      "game": "finding-nemo",
+      "text": "Neues Spiel: Finding Nemo – GameCube-Recomp (Recomp Die Press) (KI-Fund)",
+      "url": "https://github.com/thebabyhippo303/Finding-Nemo-Recomp"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "project-added",
+      "by": "agent",
+      "text": "Neues Projekt: Teenage Mutant Ninja Turtles 3: Mutant Nightmare – GameCube-Recomp (KI-Fund)",
+      "url": "https://github.com/thebabyhippo303/TMNT3-GC-RECOMP"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "game-added",
+      "by": "agent",
+      "game": "teenage-mutant-ninja-turtles-3-mutant-nightmare",
+      "text": "Neues Spiel: Teenage Mutant Ninja Turtles 3: Mutant Nightmare – GameCube-Recomp (Recomp Die Press) (KI-Fund)",
+      "url": "https://github.com/thebabyhippo303/TMNT3-GC-RECOMP"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "project-added",
+      "by": "agent",
+      "text": "Neues Projekt: Samurai Jack: The Shadow of Aku – GameCube-Recomp (KI-Fund)",
+      "url": "https://github.com/thebabyhippo303/Samurai-Jack-The-Shadow-of-Aku-GC-Recomp"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "game-added",
+      "by": "agent",
+      "game": "samurai-jack-the-shadow-of-aku",
+      "text": "Neues Spiel: Samurai Jack: The Shadow of Aku – GameCube-Recomp (Recomp Die Press) (KI-Fund)",
+      "url": "https://github.com/thebabyhippo303/Samurai-Jack-The-Shadow-of-Aku-GC-Recomp"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "project-added",
+      "by": "agent",
+      "text": "Neues Projekt: MotoGP 08 – PS2 Recomp (KI-Fund)",
+      "url": "https://github.com/PotatoRecomp/MotoGP08-PS2Recomp"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "game-added",
+      "by": "agent",
+      "game": "motogp-08",
+      "text": "Neues Spiel: MotoGP 08 – MotoGP 08 PS2 Recomp (KI-Fund)",
+      "url": "https://github.com/PotatoRecomp/MotoGP08-PS2Recomp"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "project-added",
+      "by": "agent",
+      "text": "Neues Projekt: Everybody's Tennis Recomp (KI-Fund)",
+      "url": "https://github.com/simonizer2409/EverybodysTennis-Recomp"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "game-added",
+      "by": "agent",
+      "game": "hot-shots-tennis-get-a-grip",
+      "text": "Neues Spiel: Hot Shots Tennis: Get a Grip – Everybody's Tennis Recomp (KI-Fund)",
+      "url": "https://github.com/simonizer2409/EverybodysTennis-Recomp"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "project-added",
+      "by": "agent",
+      "text": "Neues Projekt: Project Junker (Snatcher) (KI-Fund)",
+      "url": "https://github.com/seanrb93/Snatcher-Sega-CD-Disassembly"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "game-added",
+      "by": "agent",
+      "game": "snatcher",
+      "text": "Neues Spiel: Snatcher – Project Junker (KI-Fund)",
+      "url": "https://github.com/seanrb93/Snatcher-Sega-CD-Disassembly"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "project-added",
+      "by": "agent",
+      "text": "Neues Projekt: pokerecomp (KI-Fund)",
+      "url": "https://github.com/Decryptu/pokerecomp"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "route-added",
+      "by": "agent",
+      "game": "pokemon-red",
+      "text": "Neuer Spielweg: pokerecomp (KI-Fund)",
+      "url": "https://github.com/Decryptu/pokerecomp"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "route-added",
+      "by": "agent",
+      "game": "pokemon-blue",
+      "text": "Neuer Spielweg: pokerecomp (KI-Fund)",
+      "url": "https://github.com/Decryptu/pokerecomp"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "route-added",
+      "by": "agent",
+      "game": "pokemon-yellow",
+      "text": "Neuer Spielweg: pokerecomp (KI-Fund)",
+      "url": "https://github.com/Decryptu/pokerecomp"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "route-added",
+      "by": "agent",
+      "game": "pokemon-gold",
+      "text": "Neuer Spielweg: pokerecomp (KI-Fund)",
+      "url": "https://github.com/Decryptu/pokerecomp"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "route-added",
+      "by": "agent",
+      "game": "pokemon-silver",
+      "text": "Neuer Spielweg: pokerecomp (KI-Fund)",
+      "url": "https://github.com/Decryptu/pokerecomp"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "route-added",
+      "by": "agent",
+      "game": "pokemon-crystal",
+      "text": "Neuer Spielweg: pokerecomp (KI-Fund)",
+      "url": "https://github.com/Decryptu/pokerecomp"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "project-added",
+      "by": "agent",
+      "text": "Neues Projekt: Ryzer OS (KI-Fund)",
+      "url": "https://github.com/NyteRyzer/RyzerOS"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "project-added",
+      "by": "agent",
+      "text": "Neues Projekt: AlphaLemuroid (KI-Fund)",
+      "url": "https://github.com/BetterCallShiv/AlphaLemuroid"
+    },
+    {
+      "date": "2026-12-24",
       "type": "route-updated",
       "game": "xenoblade-chronicles",
       "text": "1 Community-Berichte von EmuReady für Xenoblade Chronicles (Geräte mit dem Chip des AYN Thor)"

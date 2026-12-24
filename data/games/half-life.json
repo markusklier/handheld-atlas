@@ -160,10 +160,11 @@
         },
         {
           "url": "https://raw.githubusercontent.com/harmssi/thor-halflife/HEAD/thor/screenshots/deck-saves.jpg",
-          "caption": "HEV deck with the Saves tab: save games with save shot, chapter, map and date",
+          "caption": "HEV-Anzeige mit Spielständen auf dem unteren Bildschirm",
           "source": "https://github.com/harmssi/thor-halflife",
           "credit": "Thor Half-Life",
-          "check": "readme"
+          "check": "source-verified",
+          "dual": true
         }
       ],
       "links": [

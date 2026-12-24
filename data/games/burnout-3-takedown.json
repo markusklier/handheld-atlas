@@ -3,7 +3,8 @@
   "title": "Burnout 3: Takedown",
   "franchise": "Burnout",
   "platforms": [
-    "PlayStation 2"
+    "PlayStation 2",
+    "Xbox"
   ],
   "cover": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Burnout%203%20-%20Takedown%20%28USA%29.png",
@@ -76,10 +77,102 @@
           "source": "https://github.com/libretro-thumbnails/Sony_-_PlayStation_2"
         }
       ]
+    },
+    {
+      "id": "xbox",
+      "name": "Xbox (2004)",
+      "type": "original",
+      "year": 2004,
+      "platforms": [
+        "Xbox"
+      ]
     }
   ],
-  "routes": [],
-  "updatedAt": "2026-11-08",
+  "routes": [
+    {
+      "id": "burnout-3-android",
+      "name": "Burnout 3: Takedown für Android",
+      "release": "xbox",
+      "kind": "recomp",
+      "edition": "Xbox (NTSC-U)",
+      "runtime": "Statische Recompilation, Vulkan 1.1",
+      "projects": [
+        "burnout-3-android"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "native-arm",
+        "widescreen",
+        "upscaling",
+        "touch",
+        "controller",
+        "mods"
+      ],
+      "requires": [
+        "Eigene NTSC-U-Xbox-Fassung (ISO oder entpackte Dateien)",
+        "Android 10+, ARM64, Vulkan 1.1"
+      ],
+      "benefit": "Auflösung 35–150 %, 16:9, FSR 1/CAS, 30/60-FPS-Grenze; Mods als ZIP direkt in der App installierbar, Cheats und Sicherungsexport.",
+      "caveat": "Keine Geräteliste im README; nur die US-Fassung wird unterstützt.",
+      "steps": [],
+      "effort": "guided",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/PotatoRecomp/Burnout-3-Takedown-Android"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "id": "takedawn",
+      "name": "Takedawn",
+      "release": "xbox",
+      "kind": "recomp",
+      "edition": "Xbox (NTSC-U, Europa, Europa/Australien)",
+      "runtime": "Statische Recompilation, Vulkan 1.3",
+      "projects": [
+        "takedawn"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "native-arm",
+        "controller"
+      ],
+      "requires": [
+        "Eigene Xbox-Disc von Burnout 3: Takedown (nicht die japanische)",
+        "Android 13+, Snapdragon mit Adreno, Vulkan 1.3"
+      ],
+      "benefit": "Läuft plattformübergreifend; laut README auf dem Retroid Pocket 5 (gleiche Chip-Klasse wie der Thor) getestet.",
+      "caveat": "Android-APK laut README noch experimentell (Version 0.3.1, vor 1.0); manche Telefone halten keine 60 FPS.",
+      "steps": [],
+      "effort": "guided",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/xenophobentx/takedawn"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-24"
+    }
+  ],
+  "updatedAt": "2026-12-24",
   "wikidata": "Q2079604",
   "wikipedia": "https://en.wikipedia.org/wiki/Burnout_3%3A_Takedown",
   "genre": "racing video game"

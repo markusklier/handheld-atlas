@@ -1,0 +1,115 @@
+{
+  "id": "snatcher",
+  "title": "Snatcher",
+  "franchise": "Snatcher",
+  "platforms": [
+    "PC-8801",
+    "MSX2",
+    "PC Engine CD",
+    "Sega CD",
+    "PlayStation",
+    "Sega Saturn"
+  ],
+  "genre": "Adventure",
+  "summary": "Hideo Kojimas Cyberpunk-Adventure – die Sega-CD-Fassung läuft auf Android als nativer Port mit Dialogprotokoll auf dem zweiten Bildschirm.",
+  "versions": [
+    {
+      "id": "pc-8801",
+      "name": "PC-8801 (1988)",
+      "type": "original",
+      "year": 1988,
+      "platforms": [
+        "PC-8801"
+      ]
+    },
+    {
+      "id": "msx2",
+      "name": "MSX2 (1988)",
+      "type": "original",
+      "year": 1988,
+      "platforms": [
+        "MSX2"
+      ]
+    },
+    {
+      "id": "pc-engine-cd",
+      "name": "PC Engine CD (1992)",
+      "type": "port",
+      "year": 1992,
+      "platforms": [
+        "PC Engine CD"
+      ]
+    },
+    {
+      "id": "sega-cd",
+      "name": "Sega CD (1994)",
+      "type": "port",
+      "year": 1994,
+      "platforms": [
+        "Sega CD"
+      ]
+    },
+    {
+      "id": "playstation",
+      "name": "PlayStation (1996)",
+      "type": "port",
+      "year": 1996,
+      "platforms": [
+        "PlayStation"
+      ]
+    },
+    {
+      "id": "sega-saturn",
+      "name": "Sega Saturn (1996)",
+      "type": "port",
+      "year": 1996,
+      "platforms": [
+        "Sega Saturn"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "project-junker",
+      "name": "Project Junker",
+      "release": "sega-cd",
+      "kind": "source-port",
+      "edition": "Sega CD (USA)",
+      "runtime": "Nach Rust übersetzter 68000-Code, Video/Sound in Software",
+      "projects": [
+        "project-junker"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "native-arm",
+        "controller"
+      ],
+      "requires": [
+        "Eigenes Disc-Abbild der US-Sega-CD-Fassung (.chd oder .cue/.bin)"
+      ],
+      "benefit": "Kein Emulator und kein BIOS nötig; ergänzt Untertitel, Hinweise, moderne Steuerung und Anzeigeoptionen.",
+      "caveat": "Laut README sind Controller und Dual Screen auf Android-Hardware noch nicht getestet.",
+      "steps": [],
+      "effort": "guided",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/seanrb93/Snatcher-Sega-CD-Disassembly"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-24",
+      "dualScreenType": "integrated",
+      "dualScreen": "Dialogprotokoll auf dem zweiten Bildschirm (z. B. AYN Thor)."
+    }
+  ],
+  "updatedAt": "2026-12-24"
+}

@@ -1,0 +1,83 @@
+{
+  "id": "finding-nemo",
+  "title": "Finding Nemo",
+  "franchise": "Finding Nemo",
+  "platforms": [
+    "Nintendo GameCube",
+    "PlayStation 2",
+    "Xbox"
+  ],
+  "genre": "Action-Adventure",
+  "summary": "Pixar-Lizenzspiel (dt. „Findet Nemo“) – die GameCube-Fassung läuft auf Android als native Recompilation ohne Emulator.",
+  "versions": [
+    {
+      "id": "gamecube",
+      "name": "Nintendo GameCube (2003)",
+      "type": "original",
+      "year": 2003,
+      "platforms": [
+        "Nintendo GameCube"
+      ]
+    },
+    {
+      "id": "playstation-2",
+      "name": "PlayStation 2 (2003)",
+      "type": "original",
+      "year": 2003,
+      "platforms": [
+        "PlayStation 2"
+      ]
+    },
+    {
+      "id": "xbox",
+      "name": "Xbox (2003)",
+      "type": "original",
+      "year": 2003,
+      "platforms": [
+        "Xbox"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "finding-nemo-recomp",
+      "name": "GameCube-Recomp (Recomp Die Press)",
+      "release": "gamecube",
+      "kind": "recomp",
+      "edition": "GameCube (USA, GNEE78)",
+      "runtime": "Statische Recompilation, Aurora/Vulkan",
+      "projects": [
+        "finding-nemo-recomp"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "native-arm",
+        "controller"
+      ],
+      "requires": [
+        "Eigene GameCube-Disc (USA, GNEE78)",
+        "Android-Gerät mit ARM64"
+      ],
+      "benefit": "Ein eigenständiger Launcher je Spiel, liest das Disc-Abbild direkt; Shader werden vorab aufgewärmt.",
+      "caveat": "Laut README „größtenteils spielbar“, ein vollständiger Durchlauf steht noch aus.",
+      "steps": [],
+      "effort": "guided",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/thebabyhippo303/Finding-Nemo-Recomp"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-24"
+    }
+  ],
+  "updatedAt": "2026-12-24"
+}

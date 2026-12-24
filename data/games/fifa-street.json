@@ -1,0 +1,84 @@
+{
+  "id": "fifa-street",
+  "title": "FIFA Street",
+  "franchise": "FIFA Street",
+  "platforms": [
+    "Xbox",
+    "PlayStation 2",
+    "Nintendo GameCube"
+  ],
+  "genre": "Sport (Fußball)",
+  "summary": "Erster Teil der Straßenfußball-Reihe – die Xbox-Fassung gibt es als frühen nativen Recompilation-Port für Android.",
+  "versions": [
+    {
+      "id": "xbox",
+      "name": "Xbox (2005)",
+      "type": "original",
+      "year": 2005,
+      "platforms": [
+        "Xbox"
+      ]
+    },
+    {
+      "id": "playstation-2",
+      "name": "PlayStation 2 (2005)",
+      "type": "original",
+      "year": 2005,
+      "platforms": [
+        "PlayStation 2"
+      ]
+    },
+    {
+      "id": "gamecube",
+      "name": "Nintendo GameCube (2005)",
+      "type": "original",
+      "year": 2005,
+      "platforms": [
+        "Nintendo GameCube"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "fifa-street-android",
+      "name": "FIFA Street für Android",
+      "release": "xbox",
+      "kind": "recomp",
+      "edition": "Xbox (Title ID 0x45410072)",
+      "runtime": "XboxXBE-Recomp, Vulkan, SDL3",
+      "projects": [
+        "fifa-street-android"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "native-arm",
+        "touch",
+        "controller"
+      ],
+      "requires": [
+        "Eigene Xbox-Disc von FIFA Street (default.xbe mit passender SHA-1)",
+        "Android 10+, ARM64, Vulkan 1.1"
+      ],
+      "benefit": "Basiert auf dem Port von NBA Street V3 desselben Autors; frei belegbare Touch-Steuerung, Gamepad, Vibration.",
+      "caveat": "Laut README noch frühes Stadium mit Fehlern; die Mindestanforderungen sind vom NBA-Street-Port übernommen und nicht eigens getestet.",
+      "steps": [],
+      "effort": "guided",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/PrdnID/Street-Android"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-24"
+    }
+  ],
+  "updatedAt": "2026-12-24"
+}

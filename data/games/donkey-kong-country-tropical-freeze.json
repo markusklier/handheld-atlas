@@ -204,6 +204,22 @@
       "testedOn": [],
       "screenshots": [
         {
+          "url": "https://raw.githubusercontent.com/Sauce4117/Eden-Duo-DKCTropicalFreeze/HEAD/images/Screenshot_Level-main-a_v1.0.0.png",
+          "caption": "Level-Übersicht mit K-O-N-G-Buchstaben und Puzzleteilen auf dem zweiten Bildschirm",
+          "source": "https://github.com/Sauce4117/Eden-Duo-DKCTropicalFreeze",
+          "credit": "TropicalFreeze Dual-Screen Companion",
+          "check": "source-verified",
+          "dual": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Sauce4117/Eden-Duo-DKCTropicalFreeze/HEAD/images/Screenshot_Level-tracker-a_v1.0.0.png",
+          "caption": "Live-Fortschritt im Level auf dem zweiten Bildschirm",
+          "source": "https://github.com/Sauce4117/Eden-Duo-DKCTropicalFreeze",
+          "credit": "TropicalFreeze Dual-Screen Companion",
+          "check": "source-verified",
+          "dual": true
+        },
+        {
           "url": "https://github.com/user-attachments/assets/1965efbe-e806-4557-bca9-b7a51ae8a5c4",
           "caption": "Screenshot Level main a v0 6 4",
           "source": "https://github.com/Sauce4117/Eden-Duo-DKCTropicalFreeze",
@@ -227,20 +243,6 @@
         {
           "url": "https://github.com/user-attachments/assets/93d61b19-21b1-4e8e-8e68-f01fc005d8d2",
           "caption": "Screenshot Cheats v0 6 4",
-          "source": "https://github.com/Sauce4117/Eden-Duo-DKCTropicalFreeze",
-          "credit": "TropicalFreeze Dual-Screen Companion",
-          "check": "readme"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/Sauce4117/Eden-Duo-DKCTropicalFreeze/HEAD/images/Screenshot_Level-main-a_v1.0.0.png",
-          "caption": "Level",
-          "source": "https://github.com/Sauce4117/Eden-Duo-DKCTropicalFreeze",
-          "credit": "TropicalFreeze Dual-Screen Companion",
-          "check": "readme"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/Sauce4117/Eden-Duo-DKCTropicalFreeze/HEAD/images/Screenshot_Level-tracker-a_v1.0.0.png",
-          "caption": "Live Tracker",
           "source": "https://github.com/Sauce4117/Eden-Duo-DKCTropicalFreeze",
           "credit": "TropicalFreeze Dual-Screen Companion",
           "check": "readme"

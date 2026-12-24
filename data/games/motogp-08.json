@@ -1,0 +1,66 @@
+{
+  "id": "motogp-08",
+  "title": "MotoGP 08",
+  "franchise": "MotoGP",
+  "platforms": [
+    "PlayStation 2"
+  ],
+  "genre": "Rennspiel",
+  "summary": "Motorrad-Rennspiel von Milestone/Capcom – die PS2-Fassung läuft auf Android als native Recompilation mit Breitbild.",
+  "versions": [
+    {
+      "id": "playstation-2",
+      "name": "PlayStation 2 (2008)",
+      "type": "original",
+      "year": 2008,
+      "platforms": [
+        "PlayStation 2"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "motogp08-ps2recomp",
+      "name": "MotoGP 08 PS2 Recomp",
+      "release": "playstation-2",
+      "kind": "recomp",
+      "edition": "PS2 (NTSC-U, SLUS_218.11)",
+      "runtime": "PS2-ELF-Recomp",
+      "projects": [
+        "motogp08-ps2recomp"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "native-arm",
+        "widescreen",
+        "upscaling",
+        "touch",
+        "controller"
+      ],
+      "requires": [
+        "Eigenes NTSC-U-Disc-Abbild (.iso, .chd oder .bin/.cue)",
+        "Android-Gerät mit ARM64"
+      ],
+      "benefit": "Echtes Breitbild mit HUD am Rand, höhere interne Auflösung (optional dynamisch), Touch-Layout fürs Rennen, Gamepad mit Vibration.",
+      "caveat": "Laut README in aktiver Entwicklung; Grafikfehler und Einbrüche möglich.",
+      "steps": [],
+      "effort": "guided",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/PotatoRecomp/MotoGP08-PS2Recomp"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-24"
+    }
+  ],
+  "updatedAt": "2026-12-24"
+}

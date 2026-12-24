@@ -1,0 +1,66 @@
+{
+  "id": "zeroranger",
+  "title": "ZeroRanger",
+  "franchise": "ZeroRanger",
+  "platforms": [
+    "PC"
+  ],
+  "genre": "Shoot ’em up",
+  "summary": "Vertikaler Shooter von System Erasure – auf Android mit eigenem HUD auf dem zweiten Bildschirm.",
+  "versions": [
+    {
+      "id": "pc",
+      "name": "PC (2018)",
+      "type": "original",
+      "year": 2018,
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "twinport-zeroranger",
+      "name": "Twinport: ZeroRanger",
+      "release": "pc",
+      "kind": "native",
+      "edition": "PC (Steam, App 809020)",
+      "runtime": "Butterscotch (GameMaker-Runner)",
+      "projects": [
+        "twinport-zeroranger"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "dual-screen",
+        "controller",
+        "touch"
+      ],
+      "requires": [
+        "Eigene Steam-Fassung von ZeroRanger (Windows, data.win)",
+        "Android 11+, ARM64, rund 140 MB Speicher"
+      ],
+      "benefit": "Läuft ohne Windows-Emulation; der zweite Bildschirm zeigt Leben, Bomben, Multiplikator, Waffen und Songtitel im Stil des Spiels. Mit einem Bildschirm wird der Begleiter zur Schublade.",
+      "caveat": "Laut README nur auf dem Retroid Pocket Duo getestet; kein eingebauter Updater.",
+      "steps": [],
+      "effort": "guided",
+      "status": "active",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/twinportgames/twinport-zeroranger"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-24",
+      "dualScreenType": "integrated",
+      "dualScreen": "HUD-Kopie (Leben, Bomben, Multiplikator, Zeit), Waffensymbole, Sammelplätze und Songtitel; nur per Touch."
+    }
+  ],
+  "updatedAt": "2026-12-24"
+}

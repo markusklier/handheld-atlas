@@ -66,10 +66,11 @@
         },
         {
           "url": "https://raw.githubusercontent.com/sirbilliams/Fallout2Ce-Dualscreen-Android/HEAD/docs/screenshots/v2-pipboy-quests.jpg",
-          "caption": "Pip Boy 2000 quests (2.0)",
+          "caption": "Pip-Boy 2000 mit Questliste auf dem unteren Bildschirm",
           "source": "https://github.com/sirbilliams/Fallout2Ce-Dualscreen-Android",
           "credit": "Fallout 2 Dualscreen",
-          "check": "readme"
+          "check": "source-verified",
+          "dual": true
         },
         {
           "url": "https://raw.githubusercontent.com/sirbilliams/Fallout2Ce-Dualscreen-Android/HEAD/docs/screenshots/v2-world-map.jpg",

@@ -500,7 +500,8 @@
         "the-elder-scrolls-v-skyrim",
         "hollow-knight",
         "tomb-raider-chronicles",
-        "wizard101"
+        "wizard101",
+        "mewgenics"
       ],
       "checkedAt": "2026-12-24",
       "latestRelease": {
@@ -7131,6 +7132,212 @@
       "games": [],
       "checkedAt": "2026-12-24",
       "pushedAt": "2026-12-24"
+    },
+    {
+      "id": "mewgenics-android",
+      "name": "Mewgenics – Android-Port",
+      "kind": "port",
+      "url": "https://github.com/ysosrsss/mewgenics-android",
+      "repo": "ysosrsss/mewgenics-android",
+      "description": "Inoffizieller ARM64-Port der PC-Fassung von Mewgenics mit eigener kleiner Win64-Laufzeit (SDL3, OpenGL ES), ohne Emulator; Fortsetzung des Ports von zwaetschge.",
+      "games": [
+        "mewgenics"
+      ],
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "id": "fs2-android",
+      "name": "FIFA Street 2 für Android",
+      "kind": "port",
+      "url": "https://github.com/PrdnID/FS2-Android",
+      "repo": "PrdnID/FS2-Android",
+      "description": "Inoffizieller nativer Android-Port der Xbox-Fassung (USA) von FIFA Street 2, statisch rekompiliert mit XboxXBE-Recomp (Vulkan, SDL3).",
+      "games": [
+        "fifa-street-2"
+      ],
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "id": "fifa-street-android",
+      "name": "FIFA Street für Android",
+      "kind": "port",
+      "url": "https://github.com/PrdnID/Street-Android",
+      "repo": "PrdnID/Street-Android",
+      "description": "Inoffizieller nativer Android-Port der Xbox-Fassung von FIFA Street, statisch rekompiliert mit XboxXBE-Recomp (Vulkan, SDL3); frühes Stadium.",
+      "games": [
+        "fifa-street"
+      ],
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "id": "serious-android",
+      "name": "SeriousAndroid",
+      "kind": "port",
+      "url": "https://github.com/mnarvaezl1999/Serious-Android",
+      "repo": "mnarvaezl1999/Serious-Android",
+      "description": "Nativer Android-Port von Serious Sam Classic (The First und The Second Encounter) auf Basis der offenen Serious Engine, ausgelegt auf Handhelds mit Controller.",
+      "games": [
+        "serious-sam-the-first-encounter",
+        "serious-sam-the-second-encounter"
+      ],
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "id": "burnout-3-android",
+      "name": "Burnout 3: Takedown für Android",
+      "kind": "port",
+      "url": "https://github.com/PotatoRecomp/Burnout-3-Takedown-Android",
+      "repo": "PotatoRecomp/Burnout-3-Takedown-Android",
+      "description": "Inoffizieller nativer Android-Port der Xbox-Fassung von Burnout 3: Takedown, statisch rekompiliert (Vulkan).",
+      "games": [
+        "burnout-3-takedown"
+      ],
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "id": "twinport-zeroranger",
+      "name": "Twinport ZeroRanger",
+      "kind": "port",
+      "url": "https://github.com/twinportgames/twinport-zeroranger",
+      "repo": "twinportgames/twinport-zeroranger",
+      "description": "Spielt die eigene Steam-Fassung von ZeroRanger auf Android (Butterscotch-GameMaker-Runner), mit Begleitbildschirm auf Dual-Screen-Handhelds.",
+      "games": [
+        "zeroranger"
+      ],
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "id": "rogue-squadron64-port",
+      "name": "Star Wars: Rogue Squadron – nativer Port (Thor)",
+      "kind": "port",
+      "url": "https://github.com/KramerJeff/rogue_squadron64_port",
+      "repo": "KramerJeff/rogue_squadron64_port",
+      "description": "Nativer Port der Rogue-Squadron-Decompilation für den AYN Thor (Android, zwei Bildschirme) und Linux; der untere Bildschirm zeigt Flug-HUD und Medaillen.",
+      "games": [
+        "star-wars-rogue-squadron"
+      ],
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "id": "finding-nemo-recomp",
+      "name": "Finding Nemo – GameCube-Recomp",
+      "kind": "port",
+      "url": "https://github.com/thebabyhippo303/Finding-Nemo-Recomp",
+      "repo": "thebabyhippo303/Finding-Nemo-Recomp",
+      "description": "Native statische Recompilation der GameCube-Fassung (USA, GNEE78) für Linux, Windows und Android, gebaut mit „Recomp Die Press“.",
+      "games": [
+        "finding-nemo"
+      ],
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "id": "tmnt3-gc-recomp",
+      "name": "Teenage Mutant Ninja Turtles 3: Mutant Nightmare – GameCube-Recomp",
+      "kind": "port",
+      "url": "https://github.com/thebabyhippo303/TMNT3-GC-RECOMP",
+      "repo": "thebabyhippo303/TMNT3-GC-RECOMP",
+      "description": "Native statische Recompilation der GameCube-Fassung (USA, G3QEA4) für Linux, Windows und Android, gebaut mit „Recomp Die Press“.",
+      "games": [
+        "teenage-mutant-ninja-turtles-3-mutant-nightmare"
+      ],
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "id": "samurai-jack-gc-recomp",
+      "name": "Samurai Jack: The Shadow of Aku – GameCube-Recomp",
+      "kind": "port",
+      "url": "https://github.com/thebabyhippo303/Samurai-Jack-The-Shadow-of-Aku-GC-Recomp",
+      "repo": "thebabyhippo303/Samurai-Jack-The-Shadow-of-Aku-GC-Recomp",
+      "description": "Native statische Recompilation der GameCube-Fassung (USA, GJCE8P) für Linux, Windows und Android, gebaut mit „Recomp Die Press“.",
+      "games": [
+        "samurai-jack-the-shadow-of-aku"
+      ],
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "id": "motogp08-ps2recomp",
+      "name": "MotoGP 08 – PS2 Recomp",
+      "kind": "port",
+      "url": "https://github.com/PotatoRecomp/MotoGP08-PS2Recomp",
+      "repo": "PotatoRecomp/MotoGP08-PS2Recomp",
+      "description": "Inoffizieller nativer Android- und Windows-Port der PS2-Fassung von MotoGP 08 (NTSC-U), gebaut mit dem PS2-ELF-Recomp-SDK.",
+      "games": [
+        "motogp-08"
+      ],
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "id": "everybodys-tennis-recomp",
+      "name": "Everybody's Tennis Recomp",
+      "kind": "port",
+      "url": "https://github.com/simonizer2409/EverybodysTennis-Recomp",
+      "repo": "simonizer2409/EverybodysTennis-Recomp",
+      "description": "Statische Recompilation der europäischen PSP-Fassung von Everybody's Tennis für Windows und Android; die APK wird auf dem eigenen PC aus der eigenen UMD erzeugt.",
+      "games": [
+        "hot-shots-tennis-get-a-grip"
+      ],
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "id": "project-junker",
+      "name": "Project Junker (Snatcher)",
+      "kind": "port",
+      "url": "https://github.com/seanrb93/Snatcher-Sega-CD-Disassembly",
+      "repo": "seanrb93/Snatcher-Sega-CD-Disassembly",
+      "description": "Inoffizieller nativer Port der US-Sega-CD-Fassung von Snatcher (68000-Code nach Rust übersetzt) für Windows, Linux und Android, mit Dialogprotokoll auf dem zweiten Bildschirm.",
+      "games": [
+        "snatcher"
+      ],
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "id": "pokerecomp",
+      "name": "pokerecomp",
+      "kind": "port",
+      "url": "https://github.com/Decryptu/pokerecomp",
+      "repo": "Decryptu/pokerecomp",
+      "description": "Native Neuimplementierung der Game-Boy-Pokémon-Spiele (Rot, Blau, Gelb, Gold, Silber, Kristall) in Godot 4; kein Emulator, eigene ROM nötig.",
+      "games": [
+        "pokemon-red",
+        "pokemon-blue",
+        "pokemon-yellow",
+        "pokemon-gold",
+        "pokemon-silver",
+        "pokemon-crystal"
+      ],
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "id": "ryzer-os",
+      "name": "Ryzer OS",
+      "kind": "launcher",
+      "url": "https://github.com/NyteRyzer/RyzerOS",
+      "repo": "NyteRyzer/RyzerOS",
+      "description": "Konsolenartiges Frontend für Retro-Handhelds (Anbernic RG DS, AYN Thor, AYANEO Pocket DS, Retroid Dual): Menüs unten, Artwork oben; Einzelbildschirm-Spiele mit „Now Playing“-Touchfeld auf dem zweiten Bildschirm.",
+      "games": [],
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "id": "alphalemuroid",
+      "name": "AlphaLemuroid",
+      "kind": "emulator-fork",
+      "url": "https://github.com/BetterCallShiv/AlphaLemuroid",
+      "repo": "BetterCallShiv/AlphaLemuroid",
+      "description": "Erweiterter Lemuroid-Fork mit Vulkan-Renderer, RetroAchievements, Rückspulen, Shadern, Overlays und Cheats.",
+      "games": [],
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "id": "takedawn",
+      "name": "Takedawn",
+      "kind": "port",
+      "url": "https://github.com/xenophobentx/takedawn",
+      "repo": "xenophobentx/takedawn",
+      "description": "Inoffizielle statische Recompilation der Xbox-Fassung von Burnout 3: Takedown für Mac, Windows, Linux, Steam Deck und Android-Handhelds (experimentelle ARM64-APK).",
+      "games": [
+        "burnout-3-takedown"
+      ],
+      "checkedAt": "2026-12-24"
     }
   ]
 }

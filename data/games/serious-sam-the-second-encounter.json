@@ -1,0 +1,64 @@
+{
+  "id": "serious-sam-the-second-encounter",
+  "title": "Serious Sam: The Second Encounter",
+  "franchise": "Serious Sam",
+  "platforms": [
+    "PC"
+  ],
+  "genre": "Ego-Shooter",
+  "summary": "Croteams Ballerspiel – auf Android als nativer Port der offenen Serious Engine mit Controller-Profilen für Handhelds.",
+  "versions": [
+    {
+      "id": "pc",
+      "name": "PC (2002)",
+      "type": "original",
+      "year": 2002,
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "serious-android-tse",
+      "name": "SeriousAndroid",
+      "release": "pc",
+      "kind": "source-port",
+      "edition": "Serious Sam Classic: The Second Encounter (PC)",
+      "runtime": "Serious Engine (Open Source), ARM64/ARM32",
+      "projects": [
+        "serious-android"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "native-arm",
+        "controller",
+        "touch"
+      ],
+      "requires": [
+        "Eigene Spieldateien von Serious Sam Classic (PC)",
+        "Android 7+"
+      ],
+      "benefit": "Eine APK für beide Encounters; Controller-Profile mit Belegung und Totzonen, Grafik-Voreinstellungen mit eingebautem Leistungstest.",
+      "caveat": "Version 0.5 ist laut README ein Release Candidate, entwickelt auf dem Retroid Pocket 6; HD- und XBLA-Fassungen werden nicht unterstützt.",
+      "steps": [],
+      "effort": "guided",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/mnarvaezl1999/Serious-Android"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-24"
+    }
+  ],
+  "updatedAt": "2026-12-24"
+}

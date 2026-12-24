@@ -1,0 +1,67 @@
+{
+  "id": "hot-shots-tennis-get-a-grip",
+  "title": "Hot Shots Tennis: Get a Grip",
+  "franchise": "Hot Shots Tennis",
+  "platforms": [
+    "PSP"
+  ],
+  "genre": "Sport (Tennis)",
+  "summary": "PSP-Tennisspiel aus der Hot-Shots-Reihe (in Europa „Everybody's Tennis“) – auf Android als Recompilation mit bis zu 8× Auflösung.",
+  "versions": [
+    {
+      "id": "psp",
+      "name": "PSP (2010)",
+      "type": "original",
+      "year": 2010,
+      "platforms": [
+        "PSP"
+      ],
+      "note": "In Europa als „Everybody's Tennis“, in Japan als „Minna no Tennis Portable“ erschienen."
+    }
+  ],
+  "routes": [
+    {
+      "id": "everybodys-tennis-recomp",
+      "name": "Everybody's Tennis Recomp",
+      "release": "psp",
+      "kind": "recomp",
+      "edition": "PSP (Europa, UCES01420)",
+      "runtime": "Statische Recompilation (MIPS → C), Vulkan",
+      "projects": [
+        "everybodys-tennis-recomp"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "native-arm",
+        "widescreen",
+        "upscaling",
+        "controller"
+      ],
+      "requires": [
+        "Eigene europäische UMD (UCES01420) als Abbild",
+        "Windows-PC für das Setup, das die Android-App baut",
+        "Android 10+, ARM64, Vulkan"
+      ],
+      "benefit": "Bis zu 8× interne Auflösung, Bildformate 16:9 bis 19,5:9 mit erweitertem Bildausschnitt, Spielstände aus PPSSPP übernehmbar, optional Turnip-Treiber.",
+      "caveat": "Die APK entsteht erst auf dem eigenen PC (mit eigenem Signaturschlüssel); nur die europäische Fassung wird unterstützt.",
+      "steps": [],
+      "effort": "advanced",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/simonizer2409/EverybodysTennis-Recomp"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-24"
+    }
+  ],
+  "updatedAt": "2026-12-24"
+}

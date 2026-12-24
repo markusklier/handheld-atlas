@@ -105,9 +105,48 @@
       "dualScreen": "Pokégear-Startseite mit Karte, Team, Werkzeugen und Notizen; im Kampf liegen Auswahl und Dialoge unten.",
       "benefit": "Kein Emulator; die Startseite lässt sich mit Apps und Widgets frei belegen.",
       "caveat": "Inoffizielle Nachbildung, kleine Abweichungen vom Original sind möglich. Nur über GitHub laden – gen1recomp[.]com gehört laut Entwicklern nicht zum Projekt."
+    },
+    {
+      "id": "pokerecomp",
+      "name": "pokerecomp",
+      "release": "game-boy-game-boy-color",
+      "kind": "source-port",
+      "edition": "Pokémon Silver (eigene ROM)",
+      "runtime": "Godot 4 (GDScript-Neuimplementierung)",
+      "projects": [
+        "pokerecomp"
+      ],
+      "targets": [
+        "android"
+      ],
+      "features": [
+        "native-arm",
+        "controller",
+        "touch"
+      ],
+      "requires": [
+        "Eigenes Modul-Abbild (wird per SHA-1 geprüft)"
+      ],
+      "benefit": "Von Grund auf in Godot neu geschrieben, nicht emuliert; laut README vom Kinderzimmer bis zur Ruhmeshalle durchspielbar. APK für Android in den Releases.",
+      "caveat": "Junges Projekt, Android-Tauglichkeit auf Handhelds nicht im Detail belegt.",
+      "steps": [],
+      "effort": "guided",
+      "status": "experimental",
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Decryptu/pokerecomp"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-24"
     }
   ],
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-24",
   "wikidata": "Q25991443",
   "wikipedia": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Silver",
   "genre": "role-playing video game"
