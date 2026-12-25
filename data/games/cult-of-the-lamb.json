@@ -34,30 +34,6 @@
       "reports": [
         {
           "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/41b15e18-d685-4ea0-9290-53f618b1fe6f",
-          "device": "AYN Odin 2 Portal Pro",
-          "emulator": "Eden",
-          "rating": "Perfect",
-          "ratingDe": "Perfekt",
-          "rank": 1,
-          "summary": "DLC 5 not work",
-          "votes": 2,
-          "date": "2025-12-05",
-          "settings": {
-            "Emulator Version": "0.0.4-rc3",
-            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T22hf-toasted.adpkg|||turnip_mrpurple_T22hf-",
-            "Docked Mode": "True",
-            "Limit Speed": "True",
-            "Accuracy Level": "Normal",
-            "Resolution": "1",
-            "Disk shader cache": "True",
-            "Use reactive flushing": "True",
-            "VSync Mode": "FIFO (On)",
-            "Anti-aliasing method": "None"
-          }
-        },
-        {
-          "source": "EmuReady",
           "url": "https://www.emuready.com/listings/2bcd3b9b-178c-4819-abce-18548e763fcd",
           "device": "AYN Thor Pro",
           "emulator": "Eden",
@@ -78,6 +54,30 @@
             "VRAM Usage Mode": "Conservative",
             "NVDEC Emulation": "CPU",
             "ASTC Recompression Method": "Uncompressed"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/41b15e18-d685-4ea0-9290-53f618b1fe6f",
+          "device": "AYN Odin 2 Portal Pro",
+          "emulator": "Eden",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "DLC 5 not work",
+          "votes": 2,
+          "date": "2025-12-05",
+          "settings": {
+            "Emulator Version": "0.0.4-rc3",
+            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T22hf-toasted.adpkg|||turnip_mrpurple_T22hf-",
+            "Docked Mode": "True",
+            "Limit Speed": "True",
+            "Accuracy Level": "Normal",
+            "Resolution": "1",
+            "Disk shader cache": "True",
+            "Use reactive flushing": "True",
+            "VSync Mode": "FIFO (On)",
+            "Anti-aliasing method": "None"
           }
         },
         {

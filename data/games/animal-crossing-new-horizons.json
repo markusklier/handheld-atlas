@@ -21,27 +21,63 @@
       "reports": [
         {
           "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/b5415f8f-831c-4628-a458-e7213690fad3",
-          "device": "AYN Odin 2 Portal Max",
+          "url": "https://www.emuready.com/listings/67fb4923-d139-4ab7-83ef-7455729ce8f8",
+          "device": "AYN Thor Pro",
           "emulator": "Eden",
           "rating": "Perfect",
           "ratingDe": "Perfekt",
           "rank": 1,
-          "summary": "Beautiful and clean gameplay.",
-          "votes": 7,
-          "date": "2025-08-15",
+          "summary": "Everything works great. Stable 720p at 30 FPS, including in docked mode. After 25+ hours of gameplay, I experienced one freeze when entering a building. I had to restart the game and lost some progress. Didn't encounter ",
+          "votes": 2,
+          "date": "2026-10-10",
           "settings": {
-            "Emulator Version": "0.0.3-r2-Optimised",
-            "Driver Version": "[K11MCH1/AdrenoToolsDrivers] v25.3.0 - Revision 4",
+            "Emulator Version": "0.2.1",
+            "Driver Version": "[StevenMXZ] Turnip v26.3.0-R4|||Turnip_v26.3.0-R4-Oneui.zip",
+            "Limit Speed": "True",
             "Accuracy Level": "Normal",
-            "Resolution": "1080p (1.5x)",
-            "VSync Mode": "Immediate (Off)",
-            "Window adapting filter": "ScaleForce",
+            "Resolution": "1",
+            "Disk shader cache": "True",
+            "VSync Mode": "FIFO (On)",
             "Anti-aliasing method": "FXAA",
             "Anisotropic filtering": "Default",
-            "Disk shader cache": "True",
-            "Audio output engine": "Auto"
+            "Window adapting filter": "Bilinear"
           }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/210087e1-6b74-48f0-bc37-f1e21e2d906f",
+          "device": "AYN Thor Max",
+          "emulator": "Eden",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Runs perfectly",
+          "votes": 0,
+          "date": "2026-09-07",
+          "settings": {
+            "Emulator Version": "0.2.1",
+            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T30-toasted.adpkg|||turnip_mrpurple_T30-toas",
+            "Limit Speed": "True",
+            "Accuracy Level": "Normal",
+            "Resolution": "1",
+            "Disk shader cache": "True",
+            "VSync Mode": "FIFO (On)",
+            "Anti-aliasing method": "None",
+            "Anisotropic filtering": "Default",
+            "Window adapting filter": "Bilinear"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/2b3dad99-5779-49c5-9833-d870464ac0a5",
+          "device": "AYN Thor Base",
+          "emulator": "Eden",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "",
+          "votes": 1,
+          "date": "2026-05-30"
         },
         {
           "source": "EmuReady",
@@ -53,19 +89,7 @@
           "rank": 1,
           "summary": "",
           "votes": 3,
-          "date": "2026-05-30",
-          "settings": {
-            "Disk shader cache": "True",
-            "Emulator Version": "0.2.0",
-            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T28-toasted.adpkg|||turnip_mrpurple_T28-toas",
-            "Limit Speed": "True",
-            "Accuracy Level": "Normal",
-            "Resolution": "1",
-            "Use reactive flushing": "True",
-            "VSync Mode": "FIFO (On)",
-            "Anti-aliasing method": "None",
-            "Anisotropic filtering": "Auto"
-          }
+          "date": "2026-05-30"
         },
         {
           "source": "EmuReady",
@@ -93,42 +117,6 @@
         },
         {
           "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/67fb4923-d139-4ab7-83ef-7455729ce8f8",
-          "device": "AYN Thor Pro",
-          "emulator": "Eden",
-          "rating": "Perfect",
-          "ratingDe": "Perfekt",
-          "rank": 1,
-          "summary": "Everything works great. Stable 720p at 30 FPS, including in docked mode. After 25+ hours of gameplay, I experienced one freeze when entering a building. I had to restart the game and lost some progress. Didn't encounter ",
-          "votes": 2,
-          "date": "2026-10-10"
-        },
-        {
-          "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/2b3dad99-5779-49c5-9833-d870464ac0a5",
-          "device": "AYN Thor Base",
-          "emulator": "Eden",
-          "rating": "Perfect",
-          "ratingDe": "Perfekt",
-          "rank": 1,
-          "summary": "",
-          "votes": 1,
-          "date": "2026-05-30"
-        },
-        {
-          "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/210087e1-6b74-48f0-bc37-f1e21e2d906f",
-          "device": "AYN Thor Max",
-          "emulator": "Eden",
-          "rating": "Perfect",
-          "ratingDe": "Perfekt",
-          "rank": 1,
-          "summary": "Runs perfectly",
-          "votes": 0,
-          "date": "2026-09-07"
-        },
-        {
-          "source": "EmuReady",
           "url": "https://www.emuready.com/listings/6123ee31-96d6-4a2f-9671-02c44dc78a5f",
           "device": "AYN Odin 2",
           "emulator": "Eden",
@@ -141,15 +129,27 @@
         },
         {
           "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/136ceee1-1443-4c1f-99d0-8bb90179191d",
-          "device": "Samsung Galaxy S23 (SD)",
+          "url": "https://www.emuready.com/listings/b5415f8f-831c-4628-a458-e7213690fad3",
+          "device": "AYN Odin 2 Portal Max",
+          "emulator": "Eden",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Beautiful and clean gameplay.",
+          "votes": 7,
+          "date": "2025-08-15"
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/51d39235-febb-4941-8379-04cbcfaf945b",
+          "device": "Retroid Pocket 6",
           "emulator": "Eden",
           "rating": "Great",
           "ratingDe": "Sehr gut",
           "rank": 2,
-          "summary": "",
-          "votes": 5,
-          "date": "2025-07-19"
+          "summary": "Mostly smooth at 30 FPS with **docked mode off**, some rare stutters but no graphical glitches. Also pretty smooth at 30FPS with docked mode on, but more frequent stutters and hitches: some dips to 26 FPS. No graphical g",
+          "votes": 0,
+          "date": "2026-12-12"
         },
         {
           "source": "EmuReady",
@@ -165,38 +165,31 @@
         },
         {
           "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/e3d36cbf-d71b-4784-8928-0287cd28d0e4",
-          "device": "Retroid Pocket 6",
+          "url": "https://www.emuready.com/listings/136ceee1-1443-4c1f-99d0-8bb90179191d",
+          "device": "Samsung Galaxy S23 (SD)",
           "emulator": "Eden",
-          "rating": "Playable",
-          "ratingDe": "Spielbar",
-          "rank": 3,
-          "summary": "Completely stable during most scenes. FPS dipped consistently around more detailed scenes, about 24~FPS. But switching from the T23 driver to T24 seemed to smooth that out.",
-          "votes": 1,
-          "date": "2026-02-23"
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "",
+          "votes": 7,
+          "date": "2025-07-19"
         },
         {
           "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/fd89a36f-7727-430f-880f-a53b0555b001",
-          "device": "Samsung Galaxy S23 (SD)",
-          "emulator": "Citron",
+          "url": "https://www.emuready.com/listings/2de11561-77fe-4b44-bdc0-39bbac8debf3",
+          "device": "AYN Thor Pro",
+          "emulator": "NX",
           "rating": "Playable",
           "ratingDe": "Spielbar",
           "rank": 3,
-          "summary": "decent, and might even work in docked mode, but heats up after 10ish minutes and sometimes has minor drops into the 20s",
+          "summary": "On Peanuts Native 0.2.2.1 it holds the game's original 30 fps on the island: 29.85 fps with a 1% low of 29.84 in two samples taken standing still. This was with Frame rate cap set to \"Game owned\", which is not the defaul",
           "votes": 0,
-          "date": "2025-06-21",
+          "date": "2026-12-23",
           "settings": {
-            "Emulator Version": "51800e249",
-            "Driver Version": "Mesa Turnip Driver v24.3.0 R3",
-            "Accuracy Level": "Normal",
-            "Resolution": "360p",
-            "VSync Mode": "FIFO (On)",
-            "Window adapting filter": "Bilinear",
-            "Anti-aliasing method": "None",
-            "Anisotropic filtering": "Default",
-            "Audio output engine": "Auto",
-            "GPU API": "Vulkan"
+            "Emulator Version": "0.2.2.1",
+            "Average FPS": "30",
+            "Game Version": "3.0.3"
           }
         }
       ],

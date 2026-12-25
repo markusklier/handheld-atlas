@@ -24,6 +24,156 @@
         {
           "label": "PC Gamer",
           "url": "https://www.pcgamer.com/games/roguelike/mewgenics-launch-time-release-date"
+        },
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/f92f9629-6a0c-4e6f-ad53-cf4c72ae9565"
+        }
+      ],
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/624ffdfa-bf06-4274-96d0-280bec063f12",
+          "device": "AYN Thor Max",
+          "emulator": "GameNative",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Runs perfect on the Thor. Only minor framedrops when a lot is happening at once.",
+          "votes": 2,
+          "date": "2026-08-19",
+          "settings": {
+            "Emulator Version": "1.1.1",
+            "Container Variant": "bionic",
+            "Wine Version": "proton-11.0.-1-arm64ec-1",
+            "Resolution (Screen Size)": "1280x720 (16:9)",
+            "Audio Driver": "pulse",
+            "Steam Type": "normal",
+            "Graphics Driver": "Turnip (Adreno)",
+            "Dynamic Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T30-toasted.adpkg|||turnip_mrpurple_T30-toas",
+            "DX Wrapper": "DXVK",
+            "DXVK Version": "2.4.1-gplasync"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/9798f1a8-3a9b-4952-8736-661335dacb0a",
+          "device": "AYN Thor Pro",
+          "emulator": "GameHub",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "It works fine, but sometimes when you try to boot up the game it crashes, you just need to open it again (If the game keeps crashing, you can go to General > Reset Game Data). Funciona bien, a veces cuando lo abres dentr",
+          "votes": 3,
+          "date": "2026-02-27",
+          "settings": {
+            "Emulator Version": "v5.1.3",
+            "Using GameHub Lite": "True",
+            "Native Rendering+": "Disabled",
+            "Game Resolution": "1280 x 720",
+            "Compatibility Layer": "proton10.0-arm64x-2",
+            "Translation Parameters": "Game Preset",
+            "DInput Library": "Prefer Native",
+            "GPU Driver": "Turnip_v26.0.0_R8",
+            "Surface Format": "RGBA8",
+            "Audio Driver": "Pulse"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/ff421a60-db88-47e5-a798-23dd3319344e",
+          "device": "AYN Thor Max",
+          "emulator": "GameHub",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "I've played Mewgenics for nearly 20hrs only on the Ayn Thor Max, no problems at all, the controls also work well with the joysticks",
+          "votes": 7,
+          "date": "2026-02-23",
+          "settings": {
+            "Emulator Version": "5.3.3-rc2",
+            "Using GameHub Lite": "True",
+            "Native Rendering+": "Disabled",
+            "Game Resolution": "1280 x 720",
+            "Compatibility Layer": "proton10.0-arm64x-2",
+            "Translation Parameters": "Game Preset",
+            "DInput Library": "Prefer Native",
+            "GPU Driver": "turnip_25.0.0_R1",
+            "Surface Format": "BGRA8",
+            "Audio Driver": "Pulse"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/0cba3587-8e6f-48f6-96c5-602c25db071d",
+          "device": "AYN Thor Base",
+          "emulator": "GameNative",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Runs perfectly at 60fps so far. Maybe some slight stutters when theres lots of particle effects.",
+          "votes": 0,
+          "date": "2026-02-18",
+          "settings": {
+            "Emulator Version": "V.0.7.2",
+            "Graphics Driver": "Turnip (Adreno)",
+            "DX Wrapper": "DXVK",
+            "DXVK Version": "2.6.1-gplasync",
+            "DX Wrapper Config (Version, Frame Rate, Max Memory)": "Version 2.7.1,  base config",
+            "Audio Driver": "PulseAudio",
+            "Box64 Version": "0.3.6",
+            "Box64 Preset": "Intermediate",
+            "Startup Selection": "Aggressive (Stop services on startup)",
+            "Resolution (Screen Size)": "1280 x 720"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/663659bc-c1f6-47c0-bbda-216b415ef927",
+          "device": "AYN Thor Base",
+          "emulator": "GameNative",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "Almost went with 'perfect' performance rating, but I noticed some very small stutters. Very rare. But in general this works brilliantly with GameNative at 720p, almost always 60fps, Steam Cloud working perfectly. I just ",
+          "votes": 2,
+          "date": "2026-03-16"
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/25aaad66-bf7e-41da-8eb3-bde83e19524c",
+          "device": "AYN Thor Base",
+          "emulator": "GameNative",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "Runs great at 60 fps with very occasional drops to like 55.",
+          "votes": 0,
+          "date": "2026-02-15"
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/612955c1-53ec-4962-a8e9-80a9eb5c5c56",
+          "device": "AYN Thor Pro",
+          "emulator": "GameNative",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "Played for about 10 hours. Crashed once when I tried to hit a petrified enemy with the Big Stick. There is a slight FPS drop when loading in and out of battle.",
+          "votes": 2,
+          "date": "2026-02-14"
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/b6c128d5-c249-41de-afb9-dde42ec5dbf7",
+          "device": "AYN Thor Pro",
+          "emulator": "GameHub",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "works in 45fps+ but i recomend locking the game to 30fps for consistent framerate, also the game is a turn based rpg so you dont need that many frames",
+          "votes": 2,
+          "date": "2026-02-12"
         }
       ]
     },
@@ -142,5 +292,43 @@
       "checkedAt": "2026-12-24"
     }
   ],
-  "updatedAt": "2026-12-24"
+  "updatedAt": "2026-12-24",
+  "wikidata": "Q116030507",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mewgenics",
+  "cover": {
+    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/686060/library_600x900_2x.jpg",
+    "source": "https://store.steampowered.com/app/686060/"
+  },
+  "screenshots": [
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/686060/b76bf94de0b466797f9455a6da347507020a9966/ss_b76bf94de0b466797f9455a6da347507020a9966.1920x1080.jpg?t=1788661023",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/686060/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/686060/a49301637adf55a2fad26305272829a0f47b478d/ss_a49301637adf55a2fad26305272829a0f47b478d.1920x1080.jpg?t=1788661023",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/686060/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/686060/129c23d40964c3f0a7e766182179333a19f422b9/ss_129c23d40964c3f0a7e766182179333a19f422b9.1920x1080.jpg?t=1788661023",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/686060/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/686060/54d33c8cd2e23c2a278367b487449077d5f0bc49/ss_54d33c8cd2e23c2a278367b487449077d5f0bc49.1920x1080.jpg?t=1788661023",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/686060/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/686060/99ad52d7d60acd283b9c1dc361324de70ed9f8f1/ss_99ad52d7d60acd283b9c1dc361324de70ed9f8f1.1920x1080.jpg?t=1788661023",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/686060/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/686060/4277d9253ea2360418937a3250c8954e2378a510/ss_4277d9253ea2360418937a3250c8954e2378a510.1920x1080.jpg?t=1788661023",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/686060/"
+    }
+  ]
 }

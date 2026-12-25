@@ -27,6 +27,22 @@
       "year": 2006,
       "platforms": [
         "PlayStation 2"
+      ],
+      "cover": {
+        "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/FIFA%20Street%202%20%28USA%29%20%28En%2CEs%29.png",
+        "source": "https://github.com/libretro-thumbnails/Sony_-_PlayStation_2"
+      },
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/FIFA%20Street%202%20%28USA%29%20%28En%2CEs%29.png",
+          "caption": "PlayStation 2-Fassung",
+          "source": "https://github.com/libretro-thumbnails/Sony_-_PlayStation_2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Titles/FIFA%20Street%202%20%28USA%29%20%28En%2CEs%29.png",
+          "caption": "Titelbild",
+          "source": "https://github.com/libretro-thumbnails/Sony_-_PlayStation_2"
+        }
       ]
     },
     {
@@ -36,6 +52,22 @@
       "year": 2006,
       "platforms": [
         "Nintendo GameCube"
+      ],
+      "cover": {
+        "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/FIFA%20Street%202%20%28USA%29%20%28En%2CEs%29.png",
+        "source": "https://github.com/libretro-thumbnails/Nintendo_-_GameCube"
+      },
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/FIFA%20Street%202%20%28USA%29%20%28En%2CEs%29.png",
+          "caption": "Nintendo GameCube-Fassung",
+          "source": "https://github.com/libretro-thumbnails/Nintendo_-_GameCube"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Titles/FIFA%20Street%202%20%28USA%29%20%28En%2CEs%29.png",
+          "caption": "Titelbild",
+          "source": "https://github.com/libretro-thumbnails/Nintendo_-_GameCube"
+        }
       ]
     },
     {
@@ -45,6 +77,22 @@
       "year": 2006,
       "platforms": [
         "PSP"
+      ],
+      "cover": {
+        "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/FIFA%20Street%202%20%28Japan%29%20%28v1.02%29.png",
+        "source": "https://github.com/libretro-thumbnails/Sony_-_PlayStation_Portable"
+      },
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Snaps/FIFA%20Street%202%20%28USA%29.png",
+          "caption": "PSP-Fassung",
+          "source": "https://github.com/libretro-thumbnails/Sony_-_PlayStation_Portable"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Titles/FIFA%20Street%202%20%28Japan%29%20%28v1.02%29.png",
+          "caption": "Titelbild",
+          "source": "https://github.com/libretro-thumbnails/Sony_-_PlayStation_Portable"
+        }
       ]
     }
   ],
@@ -78,7 +126,36 @@
       "status": "experimental",
       "verification": "ai-unverified",
       "testedOn": [],
-      "screenshots": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/PrdnID/FS2-Android/HEAD/menu.jpg",
+          "caption": "Menu utama",
+          "source": "https://github.com/PrdnID/FS2-Android",
+          "credit": "FIFA Street 2 für Android",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/PrdnID/FS2-Android/HEAD/match.jpg",
+          "caption": "Pertandingan",
+          "source": "https://github.com/PrdnID/FS2-Android",
+          "credit": "FIFA Street 2 für Android",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/PrdnID/FS2-Android/HEAD/setting.jpg",
+          "caption": "Akses penyimpanan",
+          "source": "https://github.com/PrdnID/FS2-Android",
+          "credit": "FIFA Street 2 für Android",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/PrdnID/FS2-Android/HEAD/credit.jpg",
+          "caption": "Impor game",
+          "source": "https://github.com/PrdnID/FS2-Android",
+          "credit": "FIFA Street 2 für Android",
+          "check": "readme"
+        }
+      ],
       "links": [
         {
           "label": "GitHub",
@@ -90,5 +167,23 @@
       "checkedAt": "2026-12-24"
     }
   ],
-  "updatedAt": "2026-12-24"
+  "updatedAt": "2026-12-24",
+  "wikidata": "Q592758",
+  "wikipedia": "https://en.wikipedia.org/wiki/FIFA_Street_2",
+  "cover": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/FIFA%20Street%202%20%28USA%29%20%28En%2CEs%29.png",
+    "source": "https://github.com/libretro-thumbnails/Sony_-_PlayStation_2"
+  },
+  "screenshots": [
+    {
+      "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/FIFA%20Street%202%20%28USA%29%20%28En%2CEs%29.png",
+      "caption": "Originalspiel",
+      "source": "https://github.com/libretro-thumbnails/Sony_-_PlayStation_2"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Titles/FIFA%20Street%202%20%28USA%29%20%28En%2CEs%29.png",
+      "caption": "Titelbild",
+      "source": "https://github.com/libretro-thumbnails/Sony_-_PlayStation_2"
+    }
+  ]
 }

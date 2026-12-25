@@ -16,7 +16,18 @@
       "platforms": [
         "PSP"
       ],
-      "note": "In Europa als „Everybody's Tennis“, in Japan als „Minna no Tennis Portable“ erschienen."
+      "note": "In Europa als „Everybody's Tennis“, in Japan als „Minna no Tennis Portable“ erschienen.",
+      "cover": {
+        "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Hot%20Shots%20Tennis%20-%20Get%20a%20Grip%20%28USA%29%20%28v1.01%29.png",
+        "source": "https://github.com/libretro-thumbnails/Sony_-_PlayStation_Portable"
+      },
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Snaps/Hot%20Shots%20Tennis%20-%20Get%20a%20Grip%20%28USA%29%20%28En%2CFr%2CEs%29.png",
+          "caption": "PSP-Fassung",
+          "source": "https://github.com/libretro-thumbnails/Sony_-_PlayStation_Portable"
+        }
+      ]
     }
   ],
   "routes": [
@@ -63,5 +74,18 @@
       "checkedAt": "2026-12-24"
     }
   ],
-  "updatedAt": "2026-12-24"
+  "updatedAt": "2026-12-24",
+  "wikidata": "Q5417674",
+  "wikipedia": "https://en.wikipedia.org/wiki/Everybody%27s_Tennis_Portable",
+  "cover": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Boxarts/Hot%20Shots%20Tennis%20-%20Get%20a%20Grip%20%28USA%29%20%28v1.01%29.png",
+    "source": "https://github.com/libretro-thumbnails/Sony_-_PlayStation_Portable"
+  },
+  "screenshots": [
+    {
+      "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_Portable/master/Named_Snaps/Hot%20Shots%20Tennis%20-%20Get%20a%20Grip%20%28USA%29%20%28En%2CFr%2CEs%29.png",
+      "caption": "Originalspiel",
+      "source": "https://github.com/libretro-thumbnails/Sony_-_PlayStation_Portable"
+    }
+  ]
 }

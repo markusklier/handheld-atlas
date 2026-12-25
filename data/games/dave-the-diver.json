@@ -21,42 +21,18 @@
       "reports": [
         {
           "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/59755188-550c-43c6-9c3c-b52e9b3051f1",
-          "device": "AYN Odin 2 Portal Max",
+          "url": "https://www.emuready.com/listings/40dd5829-2c8b-42a0-9a2f-a77a546d1d81",
+          "device": "AYN Odin 2 Portal",
           "emulator": "Eden",
           "rating": "Perfect",
           "ratingDe": "Perfekt",
           "rank": 1,
-          "summary": "**Notes:** This game runs perfectly with **Mesa Turnip Driver v25.2.0-R8-Auto** **1x (720p/1080p) Handheld,** no need for *Docked Mode* game runs at **30 FPS pinned.** *When running* **AMD FidelityFX - Super Resolution**",
-          "votes": 3,
-          "date": "2025-08-24",
+          "summary": "No flaws, absolutely amazing performance",
+          "votes": 0,
+          "date": "2026-07-01",
           "settings": {
-            "Emulator Version": "0.0.3-rc2",
-            "Driver Version": "[KIMCHI Turnip] 06042025|||Turnip_v25.2.0_R8_Auto.zip",
-            "Accuracy Level": "High",
-            "Resolution": "1x (720p/1080p) Docked Mode ( Emulated via toggle switch)",
-            "VSync Mode": "FIFO (On)",
-            "Window adapting filter": "AMD FidelityFX - Super Resolution",
-            "Anti-aliasing method": "None",
-            "Anisotropic filtering": "Default",
-            "Disk shader cache": "True",
-            "Docked Mode": "True"
-          }
-        },
-        {
-          "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/fcd77565-0347-4749-adb0-f0ee5b5e7f64",
-          "device": "AYN Thor Max",
-          "emulator": "Eden",
-          "rating": "Perfect",
-          "ratingDe": "Perfekt",
-          "rank": 1,
-          "summary": "Emureadys list does not have the driver I'm using by the same name so make sure it reads Turnip Adreno Driver T23 in the emulator, it should auto recommend it for install when you first go to open the drivers menu.",
-          "votes": 1,
-          "date": "2026-03-03",
-          "settings": {
-            "Emulator Version": "v0.2.0-rc1",
-            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T23-toasted.adpkg|||turnip_mrpurple_T23-toas",
+            "Emulator Version": "0.2.1",
+            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T28-toasted.adpkg|||turnip_mrpurple_T28-toas",
             "Limit Speed": "True",
             "Accuracy Level": "Normal",
             "Resolution": "1",
@@ -69,6 +45,42 @@
         },
         {
           "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/c21a745c-22fb-4118-8bb0-f1515b2e0d9a",
+          "device": "AYN Odin 2 Pro",
+          "emulator": "Eden",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Stock standard settings. Works like a treat",
+          "votes": 0,
+          "date": "2026-05-20",
+          "settings": {
+            "Emulator Version": "0.2.0-rc1",
+            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T28-toasted.adpkg|||turnip_mrpurple_T28-toas",
+            "Docked Mode": "True",
+            "Limit Speed": "True",
+            "Accuracy Level": "Normal",
+            "Resolution": "1",
+            "Disk shader cache": "True",
+            "VSync Mode": "FIFO (On)",
+            "Anti-aliasing method": "None",
+            "Anisotropic filtering": "Default"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/fcd77565-0347-4749-adb0-f0ee5b5e7f64",
+          "device": "AYN Thor Max",
+          "emulator": "Eden",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Emureadys list does not have the driver I'm using by the same name so make sure it reads Turnip Adreno Driver T23 in the emulator, it should auto recommend it for install when you first go to open the drivers menu.",
+          "votes": 1,
+          "date": "2026-03-03"
+        },
+        {
+          "source": "EmuReady",
           "url": "https://www.emuready.com/listings/553a970f-9a84-4c2a-bff4-677e30482647",
           "device": "AYN Odin 2 Portal Pro",
           "emulator": "Eden",
@@ -78,6 +90,18 @@
           "summary": "Completed the game with no issues. 1.0.4.1039 update does not work. DLC pack does.",
           "votes": 1,
           "date": "2025-10-27"
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/59755188-550c-43c6-9c3c-b52e9b3051f1",
+          "device": "AYN Odin 2 Portal Max",
+          "emulator": "Eden",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "**Notes:** This game runs perfectly with **Mesa Turnip Driver v25.2.0-R8-Auto** **1x (720p/1080p) Handheld,** no need for *Docked Mode* game runs at **30 FPS pinned.** *When running* **AMD FidelityFX - Super Resolution**",
+          "votes": 3,
+          "date": "2025-08-24"
         },
         {
           "source": "EmuReady",
@@ -102,30 +126,6 @@
             "Disk shader cache": "True",
             "Docked Mode": "True"
           }
-        },
-        {
-          "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/40dd5829-2c8b-42a0-9a2f-a77a546d1d81",
-          "device": "AYN Odin 2 Portal",
-          "emulator": "Eden",
-          "rating": "Perfect",
-          "ratingDe": "Perfekt",
-          "rank": 1,
-          "summary": "No flaws, absolutely amazing performance",
-          "votes": 0,
-          "date": "2026-07-01"
-        },
-        {
-          "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/c21a745c-22fb-4118-8bb0-f1515b2e0d9a",
-          "device": "AYN Odin 2 Pro",
-          "emulator": "Eden",
-          "rating": "Perfect",
-          "ratingDe": "Perfekt",
-          "rank": 1,
-          "summary": "Stock standard settings. Works like a treat",
-          "votes": 0,
-          "date": "2026-05-20"
         },
         {
           "source": "EmuReady",

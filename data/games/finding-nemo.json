@@ -67,7 +67,50 @@
       "status": "experimental",
       "verification": "ai-unverified",
       "testedOn": [],
-      "screenshots": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/thebabyhippo303/Finding-Nemo-Recomp/HEAD/docs/screenshots/memory-card.png",
+          "caption": "The first picture: no save data on the card, create it?",
+          "source": "https://github.com/thebabyhippo303/Finding-Nemo-Recomp",
+          "credit": "Finding Nemo – GameCube-Recomp",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/thebabyhippo303/Finding-Nemo-Recomp/HEAD/docs/screenshots/main-menu.png",
+          "caption": "The main menu: a 3D reef, Nemo and Dory swimming by; New Game, Load Game, Play T",
+          "source": "https://github.com/thebabyhippo303/Finding-Nemo-Recomp",
+          "credit": "Finding Nemo – GameCube-Recomp",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/thebabyhippo303/Finding-Nemo-Recomp/HEAD/docs/screenshots/going-to-school.png",
+          "caption": "The first level: Going To School",
+          "source": "https://github.com/thebabyhippo303/Finding-Nemo-Recomp",
+          "credit": "Finding Nemo – GameCube-Recomp",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/thebabyhippo303/Finding-Nemo-Recomp/HEAD/docs/screenshots/film-clip.png",
+          "caption": "The level's film clip: Nemo in his anemone",
+          "source": "https://github.com/thebabyhippo303/Finding-Nemo-Recomp",
+          "credit": "Finding Nemo – GameCube-Recomp",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/thebabyhippo303/Finding-Nemo-Recomp/HEAD/docs/screenshots/marlin.png",
+          "caption": "The level's scene: Marlin calls \"Nemo!\"",
+          "source": "https://github.com/thebabyhippo303/Finding-Nemo-Recomp",
+          "credit": "Finding Nemo – GameCube-Recomp",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/thebabyhippo303/Finding-Nemo-Recomp/HEAD/docs/screenshots/rings-of-bubbles.png",
+          "caption": "The goal: \"…all those rings of bubbles on the way?\"",
+          "source": "https://github.com/thebabyhippo303/Finding-Nemo-Recomp",
+          "credit": "Finding Nemo – GameCube-Recomp",
+          "check": "readme"
+        }
+      ],
       "links": [
         {
           "label": "GitHub",
@@ -79,5 +122,11 @@
       "checkedAt": "2026-12-24"
     }
   ],
-  "updatedAt": "2026-12-24"
+  "updatedAt": "2026-12-24",
+  "wikidata": "Q2546129",
+  "wikipedia": "https://en.wikipedia.org/wiki/Finding_Nemo_%28video_game%29",
+  "cover": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/7/71/Finding_Nemo_Coverart.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/Finding_Nemo_%28video_game%29"
+  }
 }
