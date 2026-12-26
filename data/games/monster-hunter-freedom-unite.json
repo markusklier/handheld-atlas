@@ -32,18 +32,6 @@
       "reports": [
         {
           "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/1cf60270-50b4-4ad6-89dc-d1f10ac36eb3",
-          "device": "AYN Odin 2",
-          "emulator": "PPSSPP",
-          "rating": "Perfect",
-          "ratingDe": "Perfekt",
-          "rank": 1,
-          "summary": "Plays perfect on stock settings, Can definitely upscale to at least X4 - ( 1080p )",
-          "votes": 2,
-          "date": "2025-06-08"
-        },
-        {
-          "source": "EmuReady",
           "url": "https://www.emuready.com/listings/4e0e3c97-2aa6-4f4b-b9e1-3e7cb5ca4ae1",
           "device": "AYN Thor Max",
           "emulator": "PPSSPP",
@@ -65,6 +53,18 @@
             "Multithreaded (MT)": "True",
             "Fast Memory": "True"
           }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/1cf60270-50b4-4ad6-89dc-d1f10ac36eb3",
+          "device": "AYN Odin 2",
+          "emulator": "PPSSPP",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Plays perfect on stock settings, Can definitely upscale to at least X4 - ( 1080p )",
+          "votes": 2,
+          "date": "2025-06-08"
         }
       ],
       "links": [

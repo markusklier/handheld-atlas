@@ -53,50 +53,43 @@
       "reports": [
         {
           "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/0697120c-8388-4b06-b5ee-707164e76791",
-          "device": "AYN Thor Max",
+          "url": "https://www.emuready.com/listings/fcacd20e-ce5f-47f4-b91d-a8d1611f5f2d",
+          "device": "AYN Thor Pro",
           "emulator": "GameNative",
           "rating": "Perfect",
           "ratingDe": "Perfekt",
           "rank": 1,
-          "summary": "",
-          "votes": 3,
-          "date": "2025-11-07",
+          "summary": "Runs perfectly at 1080p. 8 minutes of running and jumping in a Celestial Resort room gave 59.8 to 59.9 fps in eight 20 second samples, and the 1% low never fell under 59.6. A 20 second sample in the same chapter gave 59.",
+          "votes": 0,
+          "date": "2026-12-23",
           "settings": {
-            "Emulator Version": "v0.5.1",
-            "Graphics Driver": "Turnip (Adreno)",
-            "DX Wrapper": "DXVK",
-            "DXVK Version": "2.6.1-gplasync",
-            "Audio Driver": "ALSA",
-            "Box64 Version": "0.3.6",
-            "Box64 Preset": "Intermediate",
-            "Startup Selection": "Aggressive (Stop services on startup)",
+            "Emulator Version": "1.4.0",
+            "Container Variant": "bionic",
+            "Wine Version": "proton-10.0-arm64ec",
             "Resolution (Screen Size)": "1920x1080",
-            "Average FPS": "60"
+            "Audio Driver": "pulse",
+            "Steam Type": "normal",
+            "Graphics Driver": "Turnip (Adreno)",
+            "Dynamic Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T26-toasted.adpkg|||turnip_mrpurple_T26-toas",
+            "DX Wrapper": "VKD3D",
+            "DXVK Version": "2.4.1"
           }
         },
         {
           "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/1bf835ca-bd0d-4d87-b6b9-a69b29147d6b",
-          "device": "AYN Odin 2 Portal Max",
-          "emulator": "GameNative",
+          "url": "https://www.emuready.com/listings/ce045ad9-f4b3-4cfb-8eb0-11156f6c9108",
+          "device": "AYN Thor Pro",
+          "emulator": "DroidDeck",
           "rating": "Perfect",
           "ratingDe": "Perfekt",
           "rank": 1,
-          "summary": "Portal is in Xbox input mode and Standard power mode. Use SDL API for controls. Game is capped to 60 FPS and runs perfectly. Steam cloud saves work.",
-          "votes": 3,
-          "date": "2025-08-12",
+          "summary": "Works flawlessly at 1080p, 120 FPS, I cap it to 60 for battery life at times (the game barely sips any power though).",
+          "votes": 1,
+          "date": "2026-11-09",
           "settings": {
-            "Emulator Version": "v0.3.0",
-            "Graphics Driver": "Vortek (Universal)",
-            "DX Wrapper": "DXVK",
-            "DX Wrapper Config (Version, Frame Rate, Max Memory)": "2.4-gplasync",
-            "Audio Driver": "ALSA",
-            "Box64 Version": "0.3.6",
-            "Box64 Preset": "Performance",
-            "Startup Selection": "Essential (Load only essential services)",
-            "Resolution (Screen Size)": "1920x1080 (16:9)",
-            "Average FPS": "60"
+            "Emulator Version": "0.6.9",
+            "Store": "Steam",
+            "Average FPS": "120"
           }
         },
         {
@@ -109,7 +102,43 @@
           "rank": 1,
           "summary": "Perfect compatibility when on the beta-1.3.3.0 branch. Some lighting issues (especially in the mirror level) when on the default branch.",
           "votes": 2,
-          "date": "2026-05-15"
+          "date": "2026-05-15",
+          "settings": {
+            "Emulator Version": "v0.9.1",
+            "Container Variant": "bionic",
+            "Wine Version": "proton-10.0-arm64ec",
+            "Resolution (Screen Size)": "1280x720",
+            "Audio Driver": "pulse",
+            "Steam Type": "normal",
+            "Graphics Driver": "Turnip (Adreno)",
+            "Dynamic Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T26-toasted.adpkg|||turnip_mrpurple_T26-toas",
+            "DX Wrapper": "VKD3D",
+            "DXVK Version": "2.4.1"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/c73d26f3-6ee1-49ec-a7a8-61e65e173d22",
+          "device": "AYN Thor Base",
+          "emulator": "GameNative",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "No lag at all. Works like a charm.",
+          "votes": 1,
+          "date": "2026-03-31"
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/b7e8a93f-25e3-4c79-a152-e1349a380f48",
+          "device": "AYN Odin 2 Portal Pro",
+          "emulator": "GameNative",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "VRAM: 4GB",
+          "votes": 0,
+          "date": "2025-12-23"
         },
         {
           "source": "EmuReady",
@@ -137,35 +166,6 @@
         },
         {
           "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/ce045ad9-f4b3-4cfb-8eb0-11156f6c9108",
-          "device": "AYN Thor Pro",
-          "emulator": "DroidDeck",
-          "rating": "Perfect",
-          "ratingDe": "Perfekt",
-          "rank": 1,
-          "summary": "Works flawlessly at 1080p, 120 FPS, I cap it to 60 for battery life at times (the game barely sips any power though).",
-          "votes": 1,
-          "date": "2026-11-09",
-          "settings": {
-            "Emulator Version": "0.6.9",
-            "Store": "Steam",
-            "Average FPS": "120"
-          }
-        },
-        {
-          "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/c73d26f3-6ee1-49ec-a7a8-61e65e173d22",
-          "device": "AYN Thor Base",
-          "emulator": "GameNative",
-          "rating": "Perfect",
-          "ratingDe": "Perfekt",
-          "rank": 1,
-          "summary": "No lag at all. Works like a charm.",
-          "votes": 1,
-          "date": "2026-03-31"
-        },
-        {
-          "source": "EmuReady",
           "url": "https://www.emuready.com/listings/c65669d8-8070-450d-9b40-df978f5c0f00",
           "device": "AYN Thor Max",
           "emulator": "GameHub",
@@ -190,15 +190,27 @@
         },
         {
           "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/b7e8a93f-25e3-4c79-a152-e1349a380f48",
-          "device": "AYN Odin 2 Portal Pro",
+          "url": "https://www.emuready.com/listings/0697120c-8388-4b06-b5ee-707164e76791",
+          "device": "AYN Thor Max",
           "emulator": "GameNative",
           "rating": "Perfect",
           "ratingDe": "Perfekt",
           "rank": 1,
-          "summary": "VRAM: 4GB",
-          "votes": 0,
-          "date": "2025-12-23"
+          "summary": "",
+          "votes": 3,
+          "date": "2025-11-07"
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/1bf835ca-bd0d-4d87-b6b9-a69b29147d6b",
+          "device": "AYN Odin 2 Portal Max",
+          "emulator": "GameNative",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Portal is in Xbox input mode and Standard power mode. Use SDL API for controls. Game is capped to 60 FPS and runs perfectly. Steam cloud saves work.",
+          "votes": 3,
+          "date": "2025-08-12"
         },
         {
           "source": "EmuReady",

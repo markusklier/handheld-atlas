@@ -175,7 +175,11 @@
           "votes": 2,
           "date": "2026-02-12"
         }
-      ]
+      ],
+      "cover": {
+        "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/686060/library_600x900_2x.jpg",
+        "source": "https://store.steampowered.com/app/686060/"
+      }
     },
     {
       "id": "konsolen",
@@ -227,7 +231,50 @@
       "status": "experimental",
       "verification": "ai-unverified",
       "testedOn": [],
-      "screenshots": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/ysosrsss/mewgenics-android/HEAD/docs/images/battle-fold8.jpg",
+          "caption": "Battle with move preview on a Galaxy Z Fold8, 120 fps",
+          "source": "https://github.com/ysosrsss/mewgenics-android",
+          "credit": "Mewgenics – Android-Port",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/ysosrsss/mewgenics-android/HEAD/docs/images/battle-alley.jpg",
+          "caption": "Battle in The Alley",
+          "source": "https://github.com/ysosrsss/mewgenics-android",
+          "credit": "Mewgenics – Android-Port",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/ysosrsss/mewgenics-android/HEAD/docs/images/house.jpg",
+          "caption": "The house: breeding, End Day, adventure box",
+          "source": "https://github.com/ysosrsss/mewgenics-android",
+          "credit": "Mewgenics – Android-Port",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/ysosrsss/mewgenics-android/HEAD/docs/images/map-alley.jpg",
+          "caption": "Adventure map",
+          "source": "https://github.com/ysosrsss/mewgenics-android",
+          "credit": "Mewgenics – Android-Port",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/ysosrsss/mewgenics-android/HEAD/docs/images/collars.jpg",
+          "caption": "Equipping class collars by dragging",
+          "source": "https://github.com/ysosrsss/mewgenics-android",
+          "credit": "Mewgenics – Android-Port",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/ysosrsss/mewgenics-android/HEAD/docs/images/main-menu.jpg",
+          "caption": "Main menu",
+          "source": "https://github.com/ysosrsss/mewgenics-android",
+          "credit": "Mewgenics – Android-Port",
+          "check": "readme"
+        }
+      ],
       "links": [
         {
           "label": "GitHub",

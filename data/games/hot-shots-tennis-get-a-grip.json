@@ -62,7 +62,29 @@
       "status": "experimental",
       "verification": "ai-unverified",
       "testedOn": [],
-      "screenshots": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/simonizer2409/EverybodysTennis-texture-pack/main/docs/bilder/holzplatz.jpg",
+          "caption": "Wooden court (Laguna Beach): original on the left, HD on the right",
+          "source": "https://github.com/simonizer2409/EverybodysTennis-Recomp",
+          "credit": "Everybody's Tennis Recomp",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/simonizer2409/EverybodysTennis-texture-pack/main/docs/bilder/rasenplatz.jpg",
+          "caption": "Grass court (Tianlongshan): original on the left, HD on the right",
+          "source": "https://github.com/simonizer2409/EverybodysTennis-Recomp",
+          "credit": "Everybody's Tennis Recomp",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/simonizer2409/EverybodysTennis-texture-pack/main/docs/bilder/figur.jpg",
+          "caption": "Emily's introduction: original on the left, HD on the right",
+          "source": "https://github.com/simonizer2409/EverybodysTennis-Recomp",
+          "credit": "Everybody's Tennis Recomp",
+          "check": "readme"
+        }
+      ],
       "links": [
         {
           "label": "GitHub",

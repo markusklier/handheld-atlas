@@ -52,30 +52,6 @@
       "reports": [
         {
           "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/c80bc4a6-eed1-444f-b4f2-a922305b87d7",
-          "device": "AYN Thor Pro",
-          "emulator": "GameHub",
-          "rating": "Perfect",
-          "ratingDe": "Perfekt",
-          "rank": 1,
-          "summary": "Translator Params = Extreme This gets voices back in FO4 and Skyrim: \"I had the same issue (no dialogues) in Skyrim Legendary Edition, and I fixed it with \"directx_Jun2010_redist.exe\". You'll need to install Mono, Gecko,",
-          "votes": 11,
-          "date": "2025-11-05",
-          "settings": {
-            "Emulator Version": "v5.1 (V4)",
-            "Using GameHub Lite": "True",
-            "Native Rendering+": "Disabled",
-            "Game Resolution": "1280 x 720",
-            "Compatibility Layer": "proton9.0-arm64x-3",
-            "Translation Parameters": "Other/Custom",
-            "DInput Library": "Prefer Native",
-            "GPU Driver": "turnip_v26.0.0_r2",
-            "Surface Format": "RGBA8",
-            "Audio Driver": "Pulse"
-          }
-        },
-        {
-          "source": "EmuReady",
           "url": "https://www.emuready.com/listings/763a6e75-b3ea-4069-9429-03b4de0f5301",
           "device": "AYN Odin 2",
           "emulator": "GameHub",
@@ -92,6 +68,30 @@
             "Game Resolution": "1280 x 720",
             "Compatibility Layer": "proton10.0-arm64x-2",
             "Translation Parameters": "Extreme",
+            "DInput Library": "Prefer Native",
+            "GPU Driver": "turnip_v26.0.0_r2",
+            "Surface Format": "RGBA8",
+            "Audio Driver": "Pulse"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/c80bc4a6-eed1-444f-b4f2-a922305b87d7",
+          "device": "AYN Thor Pro",
+          "emulator": "GameHub",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Translator Params = Extreme This gets voices back in FO4 and Skyrim: \"I had the same issue (no dialogues) in Skyrim Legendary Edition, and I fixed it with \"directx_Jun2010_redist.exe\". You'll need to install Mono, Gecko,",
+          "votes": 11,
+          "date": "2025-11-05",
+          "settings": {
+            "Emulator Version": "v5.1 (V4)",
+            "Using GameHub Lite": "True",
+            "Native Rendering+": "Disabled",
+            "Game Resolution": "1280 x 720",
+            "Compatibility Layer": "proton9.0-arm64x-3",
+            "Translation Parameters": "Other/Custom",
             "DInput Library": "Prefer Native",
             "GPU Driver": "turnip_v26.0.0_r2",
             "Surface Format": "RGBA8",
@@ -180,6 +180,18 @@
           "summary": "Out of the box: Performance tends to vary quite a bit. Outdoors traversing around your first settlement, I was getting 27-33fps. Some indoor areas would average anywhere between 47-60. The starting screen peaked at 80fps",
           "votes": 0,
           "date": "2025-06-28"
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/e8b28ff7-3e98-4a4f-b26a-2b5c9135cf41",
+          "device": "Samsung Galaxy S23 (SD)",
+          "emulator": "Winlator",
+          "rating": "Poor",
+          "ratingDe": "Schwach",
+          "rank": 4,
+          "summary": "Playing with glitch graphics and horrible FPS in Open World. Attention: Device is S23 FE with Exynos 2200, not S23 5G with Snapdragon 8 Gen 2, not have a option to add my device.",
+          "votes": 0,
+          "date": "2025-06-26"
         }
       ],
       "links": [

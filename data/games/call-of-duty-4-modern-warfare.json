@@ -94,6 +94,29 @@
       "reports": [
         {
           "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/870397b9-538e-4b7b-8765-f3d43b918168",
+          "device": "Retroid Pocket 6",
+          "emulator": "Winlator",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "used IW3SP mod by JerryALT for controller support",
+          "votes": 0,
+          "date": "2026-09-11",
+          "settings": {
+            "Winlator Fork": "ludashi",
+            "Emulator Version": "3.1",
+            "Controller Support": "True",
+            "Turnip Driver Version ": "[Mr. Purple Turnip] turnip_mrpurple_T30-toasted.adpkg|||turnip_mrpurple_T30-toas",
+            "DX Wrapper": "DXVK",
+            "Audio Driver": "PulseAudio",
+            "Box64 Preset": "Performance",
+            "Startup Selection": "Aggressive (Stop services on startup)",
+            "Resolution (Screen Size)": "720p"
+          }
+        },
+        {
+          "source": "EmuReady",
           "url": "https://www.emuready.com/listings/860ff4fb-9abe-42d8-8080-38c56006e479",
           "device": "AYN Thor Max",
           "emulator": "GameNative",
@@ -114,29 +137,6 @@
             "32-bit Emulator": "fex",
             "64-bit Emulator": "fex",
             "Box64 Version": "0.3.6"
-          }
-        },
-        {
-          "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/870397b9-538e-4b7b-8765-f3d43b918168",
-          "device": "Retroid Pocket 6",
-          "emulator": "Winlator",
-          "rating": "Perfect",
-          "ratingDe": "Perfekt",
-          "rank": 1,
-          "summary": "used IW3SP mod by JerryALT for controller support",
-          "votes": 0,
-          "date": "2026-09-11",
-          "settings": {
-            "Winlator Fork": "ludashi",
-            "Emulator Version": "3.1",
-            "Controller Support": "True",
-            "Turnip Driver Version ": "[Mr. Purple Turnip] turnip_mrpurple_T30-toasted.adpkg|||turnip_mrpurple_T30-toas",
-            "DX Wrapper": "DXVK",
-            "Audio Driver": "PulseAudio",
-            "Box64 Preset": "Performance",
-            "Startup Selection": "Aggressive (Stop services on startup)",
-            "Resolution (Screen Size)": "720p"
           }
         },
         {

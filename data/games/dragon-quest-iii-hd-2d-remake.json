@@ -17,30 +17,6 @@
       "reports": [
         {
           "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/0d9d9ae9-ca58-42d0-a367-54d29cbfcd8b",
-          "device": "Retroid Pocket 6",
-          "emulator": "Eden",
-          "rating": "Great",
-          "ratingDe": "Sehr gut",
-          "rank": 2,
-          "summary": "I've fixed the frame pacing mode to 30fps. Shader loading causes stuttering; I'd appreciate it if you could tell me if there are any better settings that can solve this problem.",
-          "votes": 2,
-          "date": "2026-03-18",
-          "settings": {
-            "Emulator Version": "0.2.0-rc1",
-            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple-T19-toasted.adpkg|||turnip_mrpurple-T19-toas",
-            "Limit Speed": "True",
-            "Accuracy Level": "Normal",
-            "Resolution": "1",
-            "Disk shader cache": "True",
-            "VSync Mode": "FIFO (On)",
-            "Anti-aliasing method": "None",
-            "Anisotropic filtering": "Default",
-            "Window adapting filter": "Bilinear"
-          }
-        },
-        {
-          "source": "EmuReady",
           "url": "https://www.emuready.com/listings/9ba13e0b-b0da-4160-9daf-659c30fcba1c",
           "device": "Retroid Pocket 6",
           "emulator": "Eden",
@@ -61,6 +37,30 @@
             "VSync Mode": "FIFO (On)",
             "Anti-aliasing method": "None",
             "Anisotropic filtering": "Default"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/0d9d9ae9-ca58-42d0-a367-54d29cbfcd8b",
+          "device": "Retroid Pocket 6",
+          "emulator": "Eden",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "I've fixed the frame pacing mode to 30fps. Shader loading causes stuttering; I'd appreciate it if you could tell me if there are any better settings that can solve this problem.",
+          "votes": 2,
+          "date": "2026-03-18",
+          "settings": {
+            "Emulator Version": "0.2.0-rc1",
+            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple-T19-toasted.adpkg|||turnip_mrpurple-T19-toas",
+            "Limit Speed": "True",
+            "Accuracy Level": "Normal",
+            "Resolution": "1",
+            "Disk shader cache": "True",
+            "VSync Mode": "FIFO (On)",
+            "Anti-aliasing method": "None",
+            "Anisotropic filtering": "Default",
+            "Window adapting filter": "Bilinear"
           }
         }
       ],

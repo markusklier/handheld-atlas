@@ -1,6 +1,463 @@
 {
   "entries": [
     {
+      "date": "2026-12-26",
+      "type": "route-updated",
+      "game": "fallout-4",
+      "text": "7 Community-Berichte von EmuReady für Fallout 4 (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "route-updated",
+      "game": "doom-64",
+      "text": "4 Community-Berichte von EmuReady für Doom 64 (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "route-updated",
+      "game": "crash-team-racing",
+      "text": "1 Community-Berichte von EmuReady für Crash Team Racing (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "route-updated",
+      "game": "celeste",
+      "text": "12 Community-Berichte von EmuReady für Celeste (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "route-updated",
+      "game": "castlevania-symphony-of-the-night",
+      "text": "1 Community-Berichte von EmuReady für Castlevania: Symphony of the Night (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "route-updated",
+      "game": "call-of-duty-4-modern-warfare",
+      "text": "5 Community-Berichte von EmuReady für Call of Duty 4: Modern Warfare (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "route-updated",
+      "game": "monster-hunter-freedom-unite",
+      "text": "2 Community-Berichte von EmuReady für Monster Hunter Freedom Unite (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "route-updated",
+      "game": "final-fantasy-x",
+      "text": "1 Community-Berichte von EmuReady für Final Fantasy X (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "route-updated",
+      "game": "fatal-frame",
+      "text": "1 Community-Berichte von EmuReady für Fatal Frame (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "route-updated",
+      "game": "dragon-quest-iii-hd-2d-remake",
+      "text": "2 Community-Berichte von EmuReady für Dragon Quest III HD-2D Remake (Geräte mit dem Chip des AYN Thor)"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "release",
+      "text": "Ryzer OS v4.4.0 veröffentlicht.",
+      "project": "ryzer-os",
+      "url": "https://github.com/NyteRyzer/RyzerOS/releases/tag/v4.4.0"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "release",
+      "text": "pokerecomp v0.1.92 veröffentlicht.",
+      "project": "pokerecomp",
+      "games": [
+        "pokemon-red",
+        "pokemon-blue",
+        "pokemon-yellow",
+        "pokemon-gold",
+        "pokemon-silver",
+        "pokemon-crystal"
+      ],
+      "url": "https://github.com/Decryptu/pokerecomp/releases/tag/v0.1.92"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "release",
+      "text": "Everybody's Tennis Recomp v0.9 veröffentlicht.",
+      "project": "everybodys-tennis-recomp",
+      "games": [
+        "hot-shots-tennis-get-a-grip"
+      ],
+      "url": "https://github.com/simonizer2409/EverybodysTennis-Recomp/releases/tag/v0.9"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "release",
+      "text": "MotoGP 08 – PS2 Recomp v0.1.1 veröffentlicht.",
+      "project": "motogp08-ps2recomp",
+      "games": [
+        "motogp-08"
+      ],
+      "url": "https://github.com/PotatoRecomp/MotoGP08-PS2Recomp/releases/tag/v0.1.1"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "release",
+      "text": "Teenage Mutant Ninja Turtles 3: Mutant Nightmare – GameCube-Recomp v0.1.4 veröffentlicht.",
+      "project": "tmnt3-gc-recomp",
+      "games": [
+        "teenage-mutant-ninja-turtles-3-mutant-nightmare"
+      ],
+      "url": "https://github.com/thebabyhippo303/TMNT3-GC-RECOMP/releases/tag/v0.1.4"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "release",
+      "text": "FIFA Street 2 für Android v0.3.5 veröffentlicht.",
+      "project": "fs2-android",
+      "games": [
+        "fifa-street-2"
+      ],
+      "url": "https://github.com/PrdnID/FS2-Android/releases/tag/v0.3.5"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "release",
+      "text": "Mewgenics – Android-Port v0.4.2 veröffentlicht.",
+      "project": "mewgenics-android",
+      "games": [
+        "mewgenics"
+      ],
+      "url": "https://github.com/ysosrsss/mewgenics-android/releases/tag/v0.4.2"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "release",
+      "text": "Zakuroishi android-v0.10.3 veröffentlicht.",
+      "project": "zakuroishi",
+      "url": "https://github.com/Sekyleky/Zakuroishi/releases/tag/android-v0.10.3"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "release",
+      "text": "Paper Cut v0.7.1 veröffentlicht.",
+      "project": "paper-cut",
+      "games": [
+        "paper-mario-the-thousand-year-door"
+      ],
+      "url": "https://github.com/LLCOOLT/paper-cut/releases/tag/v0.7.1"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "release",
+      "text": "Ace Combat 5 – Android-Port v0.3.1 veröffentlicht.",
+      "project": "ac5-android",
+      "games": [
+        "ace-combat-5-the-unsung-war"
+      ],
+      "url": "https://github.com/ChunMargin/aeroee-android/releases/tag/v0.3.1"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "release",
+      "text": "Orbiter Panel build-17 veröffentlicht.",
+      "project": "orbiter-panel",
+      "games": [
+        "warframe"
+      ],
+      "url": "https://github.com/cr4mb/orbiterpanel/releases/tag/build-17"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "release",
+      "text": "Batman: Arkham Origins for Android v0.3.0 veröffentlicht.",
+      "project": "arkham-origins-recomp",
+      "games": [
+        "batman-arkham-origins"
+      ],
+      "url": "https://github.com/Plastiquewind/BatmanArkhamOriginsRecomp/releases/tag/v0.3.0"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "release",
+      "text": "RACiT v1.6.1 veröffentlicht.",
+      "project": "racit",
+      "games": [
+        "ratchet-and-clank-a-crack-in-time"
+      ],
+      "url": "https://github.com/HighDrexler/RACiT/releases/tag/v1.6.1"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "release",
+      "text": "Isaac DS+ v0.2.0-test.32 (Vorabversion) veröffentlicht.",
+      "project": "isaac-ds-plus",
+      "games": [
+        "the-binding-of-isaac"
+      ],
+      "url": "https://github.com/seandettmann/isaacdsplus/releases/tag/v0.2.0-test.32"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "release",
+      "text": "FFPR Recomp 0.5.1-alpha veröffentlicht.",
+      "project": "ffpr-recomp",
+      "games": [
+        "final-fantasy",
+        "final-fantasy-ii",
+        "final-fantasy-iii",
+        "final-fantasy-iv",
+        "final-fantasy-v",
+        "final-fantasy-vi"
+      ],
+      "url": "https://github.com/ElKiro1311/ffpr-recompiled/releases/tag/0.5.1-alpha"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "release",
+      "text": "Retro Companions final-fantasy-companion-v0.9 (Vorabversion) veröffentlicht.",
+      "project": "retro-companions",
+      "url": "https://github.com/PlasmoMage/Retro-Companions/releases/tag/final-fantasy-companion-v0.9"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "release",
+      "text": "Heavenfall for Android v1.3.0 veröffentlicht.",
+      "project": "heavenfall-android",
+      "games": [
+        "monster-hunter-4-ultimate"
+      ],
+      "url": "https://github.com/popzol/Heavenfall-Ports-recomp/releases/tag/v1.3.0"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "release",
+      "text": "Secret of Mana Dual v0.65 veröffentlicht.",
+      "project": "secret-of-mana-dual",
+      "games": [
+        "secret-of-mana"
+      ],
+      "url": "https://github.com/Nihilspire/Secret-of-Mana-Dual/releases/tag/v0.65"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "release",
+      "text": "Avalon v0.9.0-beta.32 (Vorabversion) veröffentlicht.",
+      "project": "avalon-launcher",
+      "url": "https://github.com/adrigm/avalon-releases/releases/tag/v0.9.0-beta.32"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "release",
+      "text": "Pokémon Stars Deluxe v0.2.1 veröffentlicht.",
+      "project": "stars-deluxe",
+      "games": [
+        "pokemon-ultra-sun"
+      ],
+      "url": "https://github.com/bigslayerrr/stars-deluxe/releases/tag/v0.2.1"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "release",
+      "text": "Emergence Native v0.7.3 veröffentlicht.",
+      "project": "emergence-native",
+      "games": [
+        "gears-of-war",
+        "gears-of-war-2",
+        "gears-of-war-3",
+        "gears-of-war-judgment"
+      ],
+      "url": "https://github.com/Oxide-Shift/EmergenceNative/releases/tag/v0.7.3"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "release",
+      "text": "Brawl Recompiled for Android builder-v0.5.16 veröffentlicht.",
+      "project": "brawl-recompiled-android",
+      "games": [
+        "super-smash-bros-brawl"
+      ],
+      "url": "https://github.com/RenaeTheRaven/BrawlRecompiled-Android/releases/tag/builder-v0.5.16"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "release",
+      "text": "WalkThor v3.7.8 veröffentlicht.",
+      "project": "walkthor",
+      "url": "https://github.com/nerf-herder-29/WalkThor/releases/tag/v3.7.8"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "release",
+      "text": "Vanillara v0.3.4 veröffentlicht.",
+      "project": "vanillara",
+      "games": [
+        "command-and-conquer-red-alert"
+      ],
+      "url": "https://github.com/Psychoghost/Vanillara_android_port/releases/tag/v0.3.4"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "release",
+      "text": "Schoolbag v0.8.0-test.172 (Vorabversion) veröffentlicht.",
+      "project": "schoolbag",
+      "games": [
+        "the-binding-of-isaac-rebirth"
+      ],
+      "url": "https://github.com/seandettmann/schoolbag/releases/tag/v0.8.0-test.172"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "release",
+      "text": "JAIL Recompiled v0.1.5 veröffentlicht.",
+      "project": "jail-recomp",
+      "games": [
+        "tokyo-ghoul-jail"
+      ],
+      "url": "https://github.com/ch1ppyone/jail-recomp/releases/tag/v0.1.5"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "release",
+      "text": "Dark Souls II: SotFS Android (Recomp) v0.6.4-test (Vorabversion) veröffentlicht.",
+      "project": "ds2-sotfs-recomp",
+      "games": [
+        "dark-souls-ii"
+      ],
+      "url": "https://github.com/Lazaer-YZY/ds2-sotfs-recomp/releases/tag/v0.6.4-test"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "release",
+      "text": "SMZ3 Universe v0.19.2 veröffentlicht.",
+      "project": "smz3-universe",
+      "games": [
+        "super-metroid",
+        "a-link-to-the-past"
+      ],
+      "url": "https://github.com/doctor-utsugi/smz3-universe/releases/tag/v0.19.2"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "release",
+      "text": "Phantom Hourglass Recomp suite-v0.2.0 veröffentlicht.",
+      "project": "phantom-hourglass-recomp",
+      "games": [
+        "the-legend-of-zelda-phantom-hourglass"
+      ],
+      "url": "https://github.com/dguillot-gh/phantom-tracks/releases/tag/suite-v0.2.0"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "release",
+      "text": "Obtainium Recomp Pack pack-2026.12.26-1001 veröffentlicht.",
+      "project": "obtainium-recomp-pack",
+      "url": "https://github.com/kyure001/obtainium_recomp_pack/releases/tag/pack-2026.12.26-1001"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "release",
+      "text": "WoW Forever for Android v2.4.9-a850test3 (Vorabversion) veröffentlicht.",
+      "project": "wow-forever-android",
+      "games": [
+        "world-of-warcraft-forever"
+      ],
+      "url": "https://github.com/jaredgei/wow-forever-android/releases/tag/v2.4.9-a850test3"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "release",
+      "text": "SuperMetroidDecomp v2.2.0-unstable.21 (Vorabversion) veröffentlicht.",
+      "project": "supermetroiddecomp",
+      "games": [
+        "super-metroid"
+      ],
+      "url": "https://github.com/MrJackSpade/SuperMetroidDecomp/releases/tag/v2.2.0-unstable.21"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "release",
+      "text": "Rogue Squadron 64 Recompiled v1.0.6 veröffentlicht.",
+      "project": "rogue-squadron-64-recompiled",
+      "games": [
+        "star-wars-rogue-squadron"
+      ],
+      "url": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/tag/v1.0.6"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "release",
+      "text": "Free Riders Recompiled v0.10.84 veröffentlicht.",
+      "project": "free-riders-recompiled",
+      "games": [
+        "sonic-free-riders"
+      ],
+      "url": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/tag/v0.10.84"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "release",
+      "text": "DS Forever v1.0.66 veröffentlicht.",
+      "project": "ds-forever",
+      "games": [
+        "world-of-warcraft-forever"
+      ],
+      "url": "https://github.com/Jreese702/DS-Forever/releases/tag/v1.0.66"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "release",
+      "text": "idTech4A++ android_testing (Vorabversion) veröffentlicht.",
+      "project": "idtech4a",
+      "games": [
+        "doom-1993"
+      ],
+      "url": "https://github.com/glKarin/com.n0n3m4.diii4a/releases/tag/android_testing"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "release",
+      "text": "Skyrim_Android 0.70.1 veröffentlicht.",
+      "project": "skyrim-android",
+      "games": [
+        "the-elder-scrolls-v-skyrim"
+      ],
+      "url": "https://github.com/ttom795/Skyrim_Android/releases/tag/0.70.1"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "release",
+      "text": "Xash3D FWGS continuous (Vorabversion) veröffentlicht.",
+      "project": "xash3d-fwgs",
+      "games": [
+        "half-life"
+      ],
+      "url": "https://github.com/FWGS/xash3d-fwgs/releases/tag/continuous"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "release",
+      "text": "Eden Duo Companions dragon-quest-builders-2-1.0.1 veröffentlicht.",
+      "project": "eden-companions",
+      "games": [
+        "metroid-dread",
+        "persona-5-royal",
+        "mario-kart-8-deluxe",
+        "super-mario-bros-wonder",
+        "animal-crossing-new-horizons",
+        "fire-emblem-three-houses",
+        "the-binding-of-isaac-rebirth",
+        "pokemon-brilliant-diamond",
+        "pokemon-shining-pearl",
+        "crash-team-racing-nitro-fueled",
+        "dragon-quest-iii-hd-2d-remake",
+        "chained-echoes"
+      ],
+      "url": "https://github.com/igawa6/eden-duo-companions/releases/tag/dragon-quest-builders-2-1.0.1"
+    },
+    {
       "date": "2026-12-25",
       "type": "route-updated",
       "game": "dave-the-diver",
@@ -8419,415 +8876,6 @@
         "final-fantasy-vi"
       ],
       "url": "https://github.com/GeigeeTech/AtmaRecomp/releases/tag/v0.2.0"
-    },
-    {
-      "date": "2026-12-10",
-      "type": "release",
-      "text": "Joey64 v0.2.15 veröffentlicht.",
-      "project": "joey64",
-      "url": "https://github.com/JoeysRetroHandhelds/Joey64/releases/tag/v0.2.15"
-    },
-    {
-      "date": "2026-12-10",
-      "type": "release",
-      "text": "WalkThor v3.4.0 veröffentlicht.",
-      "project": "walkthor",
-      "url": "https://github.com/nerf-herder-29/WalkThor/releases/tag/v3.4.0"
-    },
-    {
-      "date": "2026-12-10",
-      "type": "release",
-      "text": "Forgotten Sands Android Recomp pcfix-v1.0.1 veröffentlicht.",
-      "project": "forgotten-sands-recomp-android",
-      "games": [
-        "prince-of-persia-the-forgotten-sands"
-      ],
-      "url": "https://github.com/retrogameworld/ForgottenSands/releases/tag/pcfix-v1.0.1"
-    },
-    {
-      "date": "2026-12-10",
-      "type": "release",
-      "text": "WhiteRecomp v0.0.37 veröffentlicht.",
-      "project": "whiterecomp",
-      "games": [
-        "final-fantasy-xiii"
-      ],
-      "url": "https://github.com/ps4star/WhiteRecomp/releases/tag/v0.0.37"
-    },
-    {
-      "date": "2026-12-10",
-      "type": "release",
-      "text": "SMRPG Recomp for Android 0.14.0-alpha veröffentlicht.",
-      "project": "smrpg-recompiled-android",
-      "games": [
-        "super-mario-rpg-2023"
-      ],
-      "url": "https://github.com/ElKiro1311/smrpg-recompiled-android/releases/tag/0.14.0-alpha"
-    },
-    {
-      "date": "2026-12-10",
-      "type": "release",
-      "text": "Phantom Hourglass Recomp st-v0.6.1 veröffentlicht.",
-      "project": "phantom-hourglass-recomp",
-      "games": [
-        "the-legend-of-zelda-phantom-hourglass"
-      ],
-      "url": "https://github.com/dguillot-gh/phantom-tracks/releases/tag/st-v0.6.1"
-    },
-    {
-      "date": "2026-12-10",
-      "type": "release",
-      "text": "Obtainium Recomp Pack pack-2026.12.10-1812 veröffentlicht.",
-      "project": "obtainium-recomp-pack",
-      "url": "https://github.com/kyure001/obtainium_recomp_pack/releases/tag/pack-2026.12.10-1812"
-    },
-    {
-      "date": "2026-12-10",
-      "type": "release",
-      "text": "DOOM Mobile v0.5.9-test (Vorabversion) veröffentlicht.",
-      "project": "doom-mobile",
-      "games": [
-        "doom-2016"
-      ],
-      "url": "https://github.com/Desm0nt/doom-port/releases/tag/v0.5.9-test"
-    },
-    {
-      "date": "2026-12-10",
-      "type": "release",
-      "text": "Ninja Gaiden Black Recomp v1.1.5 veröffentlicht.",
-      "project": "ngbrecomp",
-      "games": [
-        "ninja-gaiden-2004"
-      ],
-      "url": "https://github.com/gamboozino/ngbrecomp/releases/tag/v1.1.5"
-    },
-    {
-      "date": "2026-12-10",
-      "type": "release",
-      "text": "RA3 Native v0.4.2 veröffentlicht.",
-      "project": "ra3-native",
-      "games": [
-        "command-and-conquer-red-alert-3"
-      ],
-      "url": "https://github.com/blackorange-sketch/RA3-Native/releases/tag/v0.4.2"
-    },
-    {
-      "date": "2026-12-10",
-      "type": "release",
-      "text": "MHGU for Android (gu-native) v1.0.2.7 veröffentlicht.",
-      "project": "gu-native",
-      "games": [
-        "monster-hunter-generations"
-      ],
-      "url": "https://github.com/khorne-hub/gu-native/releases/tag/v1.0.2.7"
-    },
-    {
-      "date": "2026-12-10",
-      "type": "release",
-      "text": "FF9Recomp v1.0.31 veröffentlicht.",
-      "project": "ff9-recomp-android",
-      "games": [
-        "final-fantasy-ix"
-      ],
-      "url": "https://github.com/bhuiyah/ff9-recomp-android/releases/tag/v1.0.31"
-    },
-    {
-      "date": "2026-12-10",
-      "type": "release",
-      "text": "PrimeRecomp v0.2.1 veröffentlicht.",
-      "project": "primerecomp",
-      "games": [
-        "metroid-prime"
-      ],
-      "url": "https://github.com/gminustwo/primerecomp/releases/tag/v0.2.1"
-    },
-    {
-      "date": "2026-12-10",
-      "type": "release",
-      "text": "SuperMetroidDecomp v1.3.11 veröffentlicht.",
-      "project": "supermetroiddecomp",
-      "games": [
-        "super-metroid"
-      ],
-      "url": "https://github.com/MrJackSpade/SuperMetroidDecomp/releases/tag/v1.3.11"
-    },
-    {
-      "date": "2026-12-10",
-      "type": "release",
-      "text": "nsmbu-recomp v0.13.2 veröffentlicht.",
-      "project": "nsmbu-recomp",
-      "games": [
-        "new-super-mario-bros-u"
-      ],
-      "url": "https://github.com/nsmbu-recomp/nsmbu-recomp/releases/tag/v0.13.2"
-    },
-    {
-      "date": "2026-12-10",
-      "type": "release",
-      "text": "ZeldaWWHDRecomp v0.6.2 veröffentlicht.",
-      "project": "zeldawwhdrecomp",
-      "games": [
-        "the-legend-of-zelda-the-wind-waker"
-      ],
-      "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/releases/tag/v0.6.2"
-    },
-    {
-      "date": "2026-12-10",
-      "type": "release",
-      "text": "Silksong Android v2.3.0 veröffentlicht.",
-      "project": "silksong-android",
-      "games": [
-        "hollow-knight-silksong"
-      ],
-      "url": "https://github.com/jakobkhansen/SilksongAndroid/releases/tag/v2.3.0"
-    },
-    {
-      "date": "2026-12-10",
-      "type": "release",
-      "text": "Winlator v11.3.0 veröffentlicht.",
-      "project": "winlator",
-      "games": [
-        "the-elder-scrolls-v-skyrim",
-        "doom-1993",
-        "tomb-raider-the-last-revelation",
-        "tomb-raider-the-lost-artefact",
-        "tomb-raider-chronicles"
-      ],
-      "url": "https://github.com/brunodev85/winlator/releases/tag/v11.3.0"
-    },
-    {
-      "date": "2026-12-10",
-      "type": "release",
-      "text": "OpenMW-DS v1.5.0 veröffentlicht.",
-      "project": "openmw-ds",
-      "games": [
-        "morrowind"
-      ],
-      "url": "https://github.com/Josh-Daniels/OpenMW-DS/releases/tag/v1.5.0"
-    },
-    {
-      "date": "2026-12-10",
-      "type": "removed",
-      "by": "agent",
-      "game": "a-link-to-the-past",
-      "text": "3 falsche RetroDS-Bilder (Spieleliste, Symphony of the Night, Super Mario World) vom Zelda-Spielweg entfernt; Einrichtungs-Bilder der CoD-Recomps (CoD4, Advanced Warfare, Black Ops III) geprüft und ans Ende sortiert",
-      "url": "https://github.com/iosue-iulianus/retro-ds"
-    },
-    {
-      "date": "2026-12-10",
-      "type": "route-added",
-      "by": "agent",
-      "text": "Neuer Spielweg: Emergence Native – nativer Android-Port der Xbox-360-Fassung, auf dem AYN Thor entwickelt (KI-Fund)",
-      "url": "https://github.com/Oxide-Shift/EmergenceNative",
-      "game": "gears-of-war"
-    },
-    {
-      "date": "2026-12-10",
-      "type": "route-added",
-      "by": "agent",
-      "text": "Neuer Spielweg: Emergence Native (inkl. RAAM’s Shadow) – nativer Android-Port, auf dem AYN Thor entwickelt (KI-Fund)",
-      "url": "https://github.com/Oxide-Shift/EmergenceNative",
-      "game": "gears-of-war-3"
-    },
-    {
-      "date": "2026-12-10",
-      "type": "game-added",
-      "by": "agent",
-      "text": "Neues Spiel: Gears of War 2 mit Spielweg Emergence Native (KI-Fund)",
-      "url": "https://github.com/Oxide-Shift/EmergenceNative",
-      "game": "gears-of-war-2"
-    },
-    {
-      "date": "2026-12-10",
-      "type": "game-added",
-      "by": "agent",
-      "text": "Neues Spiel: Gears of War: Judgment mit Spielweg Emergence Native (KI-Fund)",
-      "url": "https://github.com/Oxide-Shift/EmergenceNative",
-      "game": "gears-of-war-judgment"
-    },
-    {
-      "date": "2026-12-10",
-      "type": "game-added",
-      "by": "agent",
-      "text": "Neues Spiel: Skylanders: Giants mit nativem Android-Port über Core of Light (Portal auf dem zweiten Bildschirm, KI-Fund)",
-      "url": "https://github.com/PixDel/GiantsRecomp-Android",
-      "game": "skylanders-giants"
-    },
-    {
-      "date": "2026-12-10",
-      "type": "game-added",
-      "by": "agent",
-      "text": "Neues Spiel: Skylanders: Swap Force mit nativem Android-Port über Core of Light (Portal auf dem zweiten Bildschirm, KI-Fund)",
-      "url": "https://github.com/PixDel/SwapForceRecomp-Android",
-      "game": "skylanders-swap-force"
-    },
-    {
-      "date": "2026-12-10",
-      "type": "game-added",
-      "by": "agent",
-      "text": "Neues Spiel: Skylanders: Trap Team mit nativem Android-Port über Core of Light (Portal auf dem zweiten Bildschirm, KI-Fund)",
-      "url": "https://github.com/PixDel/TrapTeamRecomp-Android",
-      "game": "skylanders-trap-team"
-    },
-    {
-      "date": "2026-12-10",
-      "type": "route-updated",
-      "by": "agent",
-      "text": "Forgotten Sands Android Recomp: Projekt in das Sammel-Repository „ForgottenSands“ umgezogen, Links aktualisiert",
-      "url": "https://github.com/retrogameworld/ForgottenSands",
-      "game": "prince-of-persia-the-forgotten-sands"
-    },
-    {
-      "date": "2026-12-10",
-      "type": "route-updated",
-      "by": "agent",
-      "text": "Fassungen korrigiert: PlayStation (1998) ist das Original, Nintendo 64 (1999) die Portierung",
-      "url": "https://en.wikipedia.org/wiki/Resident_Evil_2",
-      "game": "resident-evil-2"
-    },
-    {
-      "date": "2026-12-10",
-      "type": "route-added",
-      "by": "agent",
-      "text": "Neuer Dual-Screen-Spielweg: re2-recomp – native Rekompilierung der PC-Fassung mit Live-Tracker auf dem unteren Bildschirm (KI-Fund)",
-      "url": "https://github.com/RetroWave64/re2-recomp",
-      "game": "resident-evil-2"
-    },
-    {
-      "date": "2026-12-10",
-      "type": "game-added",
-      "by": "agent",
-      "text": "Neues Spiel: Pokémon Legends: Z-A mit Dual-Screen-Weg Peanuts Native + Legends Z-A Companion (KI-Fund)",
-      "url": "https://github.com/gbppimentel-dev/legends-za-companion",
-      "game": "pokemon-legends-z-a"
-    },
-    {
-      "date": "2026-12-10",
-      "type": "route-added",
-      "by": "agent",
-      "text": "Neuer Dual-Screen-Spielweg: Peanuts Native + Wild Companion (Live-Karte „Home Atlas“ auf dem unteren Bildschirm, KI-Fund)",
-      "url": "https://github.com/gbppimentel-dev/wild-companion",
-      "game": "the-legend-of-zelda-breath-of-the-wild"
-    },
-    {
-      "date": "2026-12-10",
-      "type": "route-added",
-      "by": "agent",
-      "text": "Neuer Spielweg: Pokémon Stars Deluxe – Ultra Sun in 16:9 mit HD-Menüs auf einem Bildschirm (KI-Fund)",
-      "url": "https://github.com/bigslayerrr/stars-deluxe",
-      "game": "pokemon-ultra-sun"
-    },
-    {
-      "date": "2026-12-10",
-      "type": "game-added",
-      "by": "agent",
-      "text": "Neues Spiel: Halo 4 mit nativem Android-Port halo4recomp (KI-Fund)",
-      "url": "https://github.com/Jauidev/halo4recomp",
-      "game": "halo-4"
-    },
-    {
-      "date": "2026-12-10",
-      "type": "game-added",
-      "by": "agent",
-      "text": "Neues Spiel: Forza Motorsport 4 mit nativem Android-Port (statische Rekompilierung, KI-Fund)",
-      "url": "https://github.com/davydovdaniil4406-prog/fm4-static-recomp-android",
-      "game": "forza-motorsport-4"
-    },
-    {
-      "date": "2026-12-10",
-      "type": "game-added",
-      "by": "agent",
-      "text": "Neues Spiel: Strategy Defense 3 mit nativem Android-Nachbau aus dem Flash-Original (KI-Fund)",
-      "url": "https://github.com/Rifat-Rashid/Strategy-Defense-3-Android-Port",
-      "game": "strategy-defense-3"
-    },
-    {
-      "date": "2026-12-09",
-      "type": "route-updated",
-      "game": "grand-theft-auto-liberty-city-stories",
-      "text": "1 Community-Berichte von EmuReady für Grand Theft Auto: Liberty City Stories (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-12-09",
-      "type": "route-updated",
-      "game": "final-fantasy-ix",
-      "text": "9 Community-Berichte von EmuReady für Final Fantasy IX (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-12-09",
-      "type": "route-updated",
-      "game": "fallout-4",
-      "text": "6 Community-Berichte von EmuReady für Fallout 4 (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-12-09",
-      "type": "route-updated",
-      "game": "doom-64",
-      "text": "4 Community-Berichte von EmuReady für Doom 64 (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-12-09",
-      "type": "route-updated",
-      "game": "crash-team-racing",
-      "text": "1 Community-Berichte von EmuReady für Crash Team Racing (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-12-09",
-      "type": "route-updated",
-      "game": "celeste",
-      "text": "11 Community-Berichte von EmuReady für Celeste (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-12-09",
-      "type": "route-updated",
-      "game": "castlevania-symphony-of-the-night",
-      "text": "1 Community-Berichte von EmuReady für Castlevania: Symphony of the Night (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-12-09",
-      "type": "route-updated",
-      "game": "call-of-duty-4-modern-warfare",
-      "text": "5 Community-Berichte von EmuReady für Call of Duty 4: Modern Warfare (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-12-09",
-      "type": "route-updated",
-      "game": "grand-theft-auto-v",
-      "text": "12 Community-Berichte von EmuReady für Grand Theft Auto V (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-12-09",
-      "type": "route-updated",
-      "game": "grand-theft-auto-san-andreas",
-      "text": "3 Community-Berichte von EmuReady für Grand Theft Auto: San Andreas (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-12-09",
-      "type": "route-updated",
-      "game": "grand-theft-auto-iv",
-      "text": "4 Community-Berichte von EmuReady für Grand Theft Auto IV (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-12-09",
-      "type": "route-updated",
-      "game": "fire-emblem-three-houses",
-      "text": "3 Community-Berichte von EmuReady für Fire Emblem: Three Houses (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-12-09",
-      "type": "route-updated",
-      "game": "fire-emblem-engage",
-      "text": "3 Community-Berichte von EmuReady für Fire Emblem Engage (Geräte mit dem Chip des AYN Thor)"
-    },
-    {
-      "date": "2026-12-09",
-      "type": "release",
-      "text": "re3-recomp v1.2.0 veröffentlicht.",
-      "project": "re3-recomp",
-      "games": [
-        "resident-evil-3-nemesis"
-      ],
-      "url": "https://github.com/RetroWave64/re3-recomp/releases/tag/v1.2.0"
     }
   ]
 }

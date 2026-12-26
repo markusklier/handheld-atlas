@@ -298,7 +298,50 @@
       "status": "experimental",
       "verification": "ai-unverified",
       "testedOn": [],
-      "screenshots": [],
+      "screenshots": [
+        {
+          "url": "https://github.com/seandettmann/schoolbag/releases/latest/download/schoolbag-hero.png",
+          "caption": "A two screen handheld. The Binding of Isaac",
+          "source": "https://github.com/seandettmann/schoolbag",
+          "credit": "Schoolbag",
+          "check": "readme"
+        },
+        {
+          "url": "https://github.com/seandettmann/schoolbag/releases/latest/download/schoolbag-run.png",
+          "caption": "Both screens in a run. On top, Eve on Dross II under the banner Petrified Poop, ",
+          "source": "https://github.com/seandettmann/schoolbag",
+          "credit": "Schoolbag",
+          "check": "readme"
+        },
+        {
+          "url": "https://github.com/seandettmann/schoolbag/releases/latest/download/schoolbag-item.png",
+          "caption": "My Stuff! with Tech X tapped, showing its name, item pool and description.",
+          "source": "https://github.com/seandettmann/schoolbag",
+          "credit": "Schoolbag",
+          "check": "readme"
+        },
+        {
+          "url": "https://github.com/seandettmann/schoolbag/releases/latest/download/schoolbag-notes.png",
+          "caption": "The Notes tab: devil, angel and Planetarium chances, six stats with tears up by ",
+          "source": "https://github.com/seandettmann/schoolbag",
+          "credit": "Schoolbag",
+          "check": "readme"
+        },
+        {
+          "url": "https://github.com/seandettmann/schoolbag/releases/latest/download/schoolbag-draw.png",
+          "caption": "The Map with a question mark circled in pencil between three rooms, and the word",
+          "source": "https://github.com/seandettmann/schoolbag",
+          "credit": "Schoolbag",
+          "check": "readme"
+        },
+        {
+          "url": "https://github.com/seandettmann/schoolbag/releases/latest/download/schoolbag-reveal.png",
+          "caption": "The Map just after the pill I can see forever!, with the secret and super secret",
+          "source": "https://github.com/seandettmann/schoolbag",
+          "credit": "Schoolbag",
+          "check": "readme"
+        }
+      ],
       "links": [],
       "reports": [],
       "performance": [],
