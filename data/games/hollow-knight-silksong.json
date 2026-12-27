@@ -17,50 +17,26 @@
       "reports": [
         {
           "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/ec4e94b7-1b43-419b-ab1c-f26c46326d5a",
-          "device": "AYN Thor Pro",
+          "url": "https://www.emuready.com/listings/18ced9b2-b05b-42a5-b81b-336d1b093bb7",
+          "device": "AYN Odin 2 Portal",
           "emulator": "GameHub",
           "rating": "Perfect",
           "ratingDe": "Perfekt",
           "rank": 1,
-          "summary": "In order for Steam Cloud syncing to work for me, need to proton layer to proton9.0-x64-3.",
-          "votes": 6,
-          "date": "2025-11-24",
+          "summary": "No issues.",
+          "votes": 0,
+          "date": "2026-08-06",
           "settings": {
-            "Emulator Version": "5.1.3",
-            "Using GameHub Lite": "True",
+            "Emulator Version": "6.1.1",
             "Native Rendering+": "Disabled",
-            "Game Resolution": "1280 x 720",
-            "Compatibility Layer": "proton9.0-x64-3",
-            "Translation Parameters": "Intermediate",
-            "DInput Library": "Prefer Native",
-            "GPU Driver": "turnip_v25.0.0_R1",
-            "Surface Format": "RGBA8",
-            "Audio Driver": "Pulse"
-          }
-        },
-        {
-          "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/0ec9db18-0486-40cf-b462-9022d66236dc",
-          "device": "AYN Thor Pro",
-          "emulator": "GameHub",
-          "rating": "Perfect",
-          "ratingDe": "Perfekt",
-          "rank": 1,
-          "summary": "Tested at 90fps, works great.",
-          "votes": 2,
-          "date": "2026-02-14",
-          "settings": {
-            "Emulator Version": "5.1.3",
-            "Using GameHub Lite": "True",
-            "Native Rendering+": "Disabled",
-            "Game Resolution": "1280 x 720",
-            "Compatibility Layer": "proton10.0-x64x-1",
+            "Game Resolution": "1920*1080",
+            "Compatibility Layer": "proton11.0-arm64x",
             "Translation Parameters": "Game Preset",
             "DInput Library": "Prefer Native",
-            "GPU Driver": "turnip_v25.0.0_R1",
+            "GPU Driver": "turnip_v26.1.0_R4",
             "Surface Format": "RGBA8",
-            "Audio Driver": "Pulse"
+            "Audio Driver": "Pulse",
+            "VKD3D Version": "vkd3d-2.12"
           }
         },
         {
@@ -113,6 +89,42 @@
         },
         {
           "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/0ec9db18-0486-40cf-b462-9022d66236dc",
+          "device": "AYN Thor Pro",
+          "emulator": "GameHub",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Tested at 90fps, works great.",
+          "votes": 2,
+          "date": "2026-02-14",
+          "settings": {
+            "Emulator Version": "5.1.3",
+            "Using GameHub Lite": "True",
+            "Native Rendering+": "Disabled",
+            "Game Resolution": "1280 x 720",
+            "Compatibility Layer": "proton10.0-x64x-1",
+            "Translation Parameters": "Game Preset",
+            "DInput Library": "Prefer Native",
+            "GPU Driver": "turnip_v25.0.0_R1",
+            "Surface Format": "RGBA8",
+            "Audio Driver": "Pulse"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/ec4e94b7-1b43-419b-ab1c-f26c46326d5a",
+          "device": "AYN Thor Pro",
+          "emulator": "GameHub",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "In order for Steam Cloud syncing to work for me, need to proton layer to proton9.0-x64-3.",
+          "votes": 6,
+          "date": "2025-11-24"
+        },
+        {
+          "source": "EmuReady",
           "url": "https://www.emuready.com/listings/df85331c-9da6-4bf9-bd69-b08b95d1d5dd",
           "device": "AYN Odin 2 Portal Pro",
           "emulator": "GameHub",
@@ -125,27 +137,15 @@
         },
         {
           "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/18ced9b2-b05b-42a5-b81b-336d1b093bb7",
-          "device": "AYN Odin 2 Portal",
-          "emulator": "GameHub",
-          "rating": "Perfect",
-          "ratingDe": "Perfekt",
-          "rank": 1,
-          "summary": "No issues.",
-          "votes": 0,
-          "date": "2026-08-06"
-        },
-        {
-          "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/f9b2c65d-f843-4efd-bf42-46e5b5b0e09e",
+          "url": "https://www.emuready.com/listings/8b1a6996-f45f-4825-8039-2970a94decbb",
           "device": "AYN Thor Pro",
           "emulator": "GameNative",
           "rating": "Great",
           "ratingDe": "Sehr gut",
           "rank": 2,
-          "summary": "Used *Bionic container* instead of the default *glibc container*. Plays mostly well if turning all settings to low. It might soft-lock itself if a cutscene plays.",
-          "votes": 3,
-          "date": "2025-11-11"
+          "summary": "If the game only shows a black screen, set Wine Version to proton-9.0-x86_64. With that one change the GOG version went from never drawing a frame to 59.7 fps in Moss Grotto, with an 8-minute gameplay run averaging 59.67",
+          "votes": 0,
+          "date": "2026-12-23"
         },
         {
           "source": "EmuReady",
@@ -158,6 +158,18 @@
           "summary": "The game works perfect outside of an initial stutter when you first load the game. I had consistant crashes at the Citadel Gatekeeper fight after trying every 3 times. And Gamenative WILL NOT do any cutscenes. Find for t",
           "votes": 2,
           "date": "2026-05-18"
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/f9b2c65d-f843-4efd-bf42-46e5b5b0e09e",
+          "device": "AYN Thor Pro",
+          "emulator": "GameNative",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "Used *Bionic container* instead of the default *glibc container*. Plays mostly well if turning all settings to low. It might soft-lock itself if a cutscene plays.",
+          "votes": 3,
+          "date": "2025-11-11"
         }
       ],
       "links": [
@@ -178,7 +190,183 @@
       "platforms": [
         "Nintendo Switch"
       ],
-      "year": 2025
+      "year": 2025,
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/07c76a80-4c12-4fdd-b9df-315f2afe9824",
+          "device": "RedMagic 8 Pro",
+          "emulator": "Eden",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Run at 60 fps",
+          "votes": 0,
+          "date": "2026-07-24",
+          "settings": {
+            "Game Version": "1.0.27776",
+            "Average FPS": "59",
+            "Docked Mode": "True",
+            "Limit Speed": "True",
+            "GPU API": "Vulkan",
+            "CPU accuracy": "Auto",
+            "CPU backend": "Native code execution (NCE)",
+            "Enhanced Frame Pacing": "True",
+            "VRAM Usage Mode": "Conservative",
+            "NVDEC Emulation": "GPU"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/c0c0c775-1157-4760-8f8c-f5a342dcec65",
+          "device": "AYN Thor Max",
+          "emulator": "Eden",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "",
+          "votes": 1,
+          "date": "2026-02-14",
+          "settings": {
+            "Emulator Version": "Optimized v0.1.1",
+            "Driver Version": "[KIMCHI Turnip] v26.0.0 - Revision 8 + super beta 8xx support|||turnip_a8xx.zip",
+            "Docked Mode": "True",
+            "Limit Speed": "True",
+            "Accuracy Level": "Normal",
+            "Resolution": "1",
+            "Disk shader cache": "True",
+            "Use reactive flushing": "True",
+            "VSync Mode": "FIFO (On)",
+            "Anti-aliasing method": "None"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/c0a4c282-1fd5-46eb-8432-faea90ce8789",
+          "device": "AYN Odin 2 Max",
+          "emulator": "Citron",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Screenshots available.",
+          "votes": 3,
+          "date": "2026-01-10",
+          "settings": {
+            "Emulator Version": "0.12.25",
+            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T22hf-toasted.adpkg|||turnip_mrpurple_T22hf-",
+            "Accuracy Level": "Normal",
+            "Resolution": "1080p",
+            "VSync Mode": "FIFO (On)",
+            "Window adapting filter": "Bilinear",
+            "Anti-aliasing method": "None",
+            "Anisotropic filtering": "Default",
+            "Disk shader cache": "True",
+            "Use async shaders": "True"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/307b60a0-5da7-49d3-84c1-31b7b0845d8c",
+          "device": "AYN Odin 2 Mini Pro",
+          "emulator": "Eden",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "",
+          "votes": 0,
+          "date": "2026-01-09"
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/5e5bacd6-dd64-4aac-a446-8ebdb38ce287",
+          "device": "Samsung Galaxy S23 Ultra (SD)",
+          "emulator": "Eden",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Using firmware 20+ and GameSir control",
+          "votes": 2,
+          "date": "2025-12-25"
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/56687e35-a232-4a64-be0c-974ae411b064",
+          "device": "AYN Odin 2 Mini Pro",
+          "emulator": "Citron",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "TBH, I have only played a bout 30 minutes into the starting area. Having said that, from what I've seen so far, the game runs great! There's the usual lag at first when it's a new game and the Textures are being cached, ",
+          "votes": 2,
+          "date": "2025-11-29",
+          "settings": {
+            "Emulator Version": "v0.11.0",
+            "Driver Version": "[KIMCHI Turnip] Mesa Turnip driver v25.0.0 - Revision 3|||turnip_v25.0.0_R3.zip",
+            "Accuracy Level": "Normal",
+            "Resolution": "1x (720p/1080p)",
+            "VSync Mode": "FIFO Relaxed",
+            "Window adapting filter": "AMD FidelityFX - Super Resolution",
+            "Anti-aliasing method": "None",
+            "Anisotropic filtering": "Default",
+            "Disk shader cache": "True",
+            "Use async shaders": "True"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/9770a2f9-cd60-47e8-a55a-84c5e6a642a8",
+          "device": "AYN Odin 2 Pro",
+          "emulator": "Eden",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "",
+          "votes": 0,
+          "date": "2025-10-11"
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/470b3249-4cb0-4ab5-a657-6b6be4d10eeb",
+          "device": "AYN Odin 2 Max",
+          "emulator": "Eden",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "",
+          "votes": 1,
+          "date": "2025-09-07"
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/1be6eb5e-bafa-4894-81bd-cdb0618e4599",
+          "device": "AYN Odin 2 Max",
+          "emulator": "Kenji-NX",
+          "rating": "Nothing",
+          "ratingDe": "Läuft nicht",
+          "rank": 8,
+          "summary": "Instant Crash.",
+          "votes": 1,
+          "date": "2026-01-10",
+          "settings": {
+            "Emulator Version": "2.05",
+            "Game Version": "1.0.0 (Kenji-NX 2.05 and less does not support Upd/Dlc in .XCI)",
+            "Docked Mode": "True",
+            "Driver Version": "1080p",
+            "VSync": "Switch",
+            "DRAM Size": "4GiB",
+            "Ignore Missing Services": "True",
+            "Performance Mode": "True",
+            "NCE (Native Code Execution)": "True",
+            "PPTC (Profiled Persistent Translation Cache)": "True"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/f4d43d62-8a39-481b-a55d-cea85a3d94a8"
+        }
+      ]
     }
   ],
   "routes": [

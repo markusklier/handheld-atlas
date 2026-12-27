@@ -21,26 +21,26 @@
       "reports": [
         {
           "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/5dcbf7f0-baa5-472d-9506-311fbdc38efe",
-          "device": "AYN Thor Max",
+          "url": "https://www.emuready.com/listings/cf213784-62d4-4b98-8d4c-695de859f629",
+          "device": "AYN Thor Pro",
           "emulator": "Eden",
           "rating": "Perfect",
           "ratingDe": "Perfekt",
           "rank": 1,
           "summary": "",
-          "votes": 3,
-          "date": "2026-04-12",
+          "votes": 0,
+          "date": "2026-10-11",
           "settings": {
-            "Emulator Version": "Nightly (1991bd18ef)",
-            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T26-toasted.adpkg|||turnip_mrpurple_T26-toas",
-            "Docked Mode": "True",
-            "Accuracy Level": "Normal",
-            "Resolution": "1",
-            "Disk shader cache": "True",
-            "VSync Mode": "FIFO (On)",
-            "Anti-aliasing method": "None",
-            "Anisotropic filtering": "Default",
-            "Window adapting filter": "Bilinear"
+            "Limit Speed": "True",
+            "GPU API": "Vulkan",
+            "CPU accuracy": "Auto",
+            "CPU backend": "Native code execution (NCE)",
+            "VRAM Usage Mode": "Aggressive",
+            "NVDEC Emulation": "GPU",
+            "ASTC Recompression Method": "Uncompressed",
+            "Optimize SPIRV output": "Never",
+            "Enable LRU Cache": "True",
+            "Audio output engine": "Auto"
           }
         },
         {
@@ -69,15 +69,15 @@
         },
         {
           "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/cf213784-62d4-4b98-8d4c-695de859f629",
-          "device": "AYN Thor Pro",
+          "url": "https://www.emuready.com/listings/5dcbf7f0-baa5-472d-9506-311fbdc38efe",
+          "device": "AYN Thor Max",
           "emulator": "Eden",
           "rating": "Perfect",
           "ratingDe": "Perfekt",
           "rank": 1,
           "summary": "",
-          "votes": 0,
-          "date": "2026-10-11"
+          "votes": 3,
+          "date": "2026-04-12"
         }
       ],
       "links": [

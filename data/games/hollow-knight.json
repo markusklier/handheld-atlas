@@ -202,66 +202,6 @@
       "reports": [
         {
           "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/030b953d-3048-4b60-84d2-5ed416f7a3b9",
-          "device": "AYN Thor Max",
-          "emulator": "GameHub",
-          "rating": "Perfect",
-          "ratingDe": "Perfekt",
-          "rank": 1,
-          "summary": "",
-          "votes": 3,
-          "date": "2026-02-10",
-          "settings": {
-            "Emulator Version": "5.3.5",
-            "Native Rendering+": "Disabled",
-            "Game Resolution": "1280 x 720",
-            "Compatibility Layer": "proton10.0-arm64x-2",
-            "Translation Parameters": "Extreme",
-            "DInput Library": "Prefer Native",
-            "GPU Driver": "turnip_v26.0.0_R8",
-            "Surface Format": "RGBA8",
-            "Audio Driver": "Pulse",
-            "VKD3D Version": "vkd3d-proton-3.0b"
-          }
-        },
-        {
-          "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/44cd4603-a475-4d84-a2ba-e07c2304a26a",
-          "device": "Retroid Pocket 6",
-          "emulator": "GameHub",
-          "rating": "Perfect",
-          "ratingDe": "Perfekt",
-          "rank": 1,
-          "summary": "",
-          "votes": 2,
-          "date": "2026-07-05",
-          "settings": {
-            "Emulator Version": "v5.1.8",
-            "Using GameHub Lite": "True",
-            "Native Rendering+": "Disabled",
-            "Game Resolution": "1280 x 720",
-            "Compatibility Layer": "proton10.0-x64x-1",
-            "Translation Parameters": "Game Preset",
-            "DInput Library": "Prefer Native",
-            "GPU Driver": "turnip_v25.0.0_R1",
-            "Surface Format": "RGBA8",
-            "Audio Driver": "Pulse"
-          }
-        },
-        {
-          "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/4fddfafa-339b-461b-a2ac-be0ee44f8180",
-          "device": "Samsung Galaxy S23 Ultra (SD)",
-          "emulator": "GameHub",
-          "rating": "Perfect",
-          "ratingDe": "Perfekt",
-          "rank": 1,
-          "summary": "Loads of different compatibility options work for this game, I am sure there are better ones. This one works perfectly on my S23 Ultra in the early game (didn't get too far into the game)",
-          "votes": 1,
-          "date": "2025-11-04"
-        },
-        {
-          "source": "EmuReady",
           "url": "https://www.emuready.com/listings/b246eb52-f9c5-43e2-9808-d39b0583dc22",
           "device": "AYN Odin 2 Mini Pro",
           "emulator": "GameNative",
@@ -310,6 +250,30 @@
         },
         {
           "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/44cd4603-a475-4d84-a2ba-e07c2304a26a",
+          "device": "Retroid Pocket 6",
+          "emulator": "GameHub",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "",
+          "votes": 2,
+          "date": "2026-07-05",
+          "settings": {
+            "Emulator Version": "v5.1.8",
+            "Using GameHub Lite": "True",
+            "Native Rendering+": "Disabled",
+            "Game Resolution": "1280 x 720",
+            "Compatibility Layer": "proton10.0-x64x-1",
+            "Translation Parameters": "Game Preset",
+            "DInput Library": "Prefer Native",
+            "GPU Driver": "turnip_v25.0.0_R1",
+            "Surface Format": "RGBA8",
+            "Audio Driver": "Pulse"
+          }
+        },
+        {
+          "source": "EmuReady",
           "url": "https://www.emuready.com/listings/169b3646-097f-44a9-b5d1-7181b177b1b4",
           "device": "AYN Thor Max",
           "emulator": "GameNative",
@@ -331,6 +295,42 @@
           "summary": "",
           "votes": 0,
           "date": "2026-05-08"
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/030b953d-3048-4b60-84d2-5ed416f7a3b9",
+          "device": "AYN Thor Max",
+          "emulator": "GameHub",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "",
+          "votes": 3,
+          "date": "2026-02-10",
+          "settings": {
+            "Emulator Version": "5.3.5",
+            "Native Rendering+": "Disabled",
+            "Game Resolution": "1280 x 720",
+            "Compatibility Layer": "proton10.0-arm64x-2",
+            "Translation Parameters": "Extreme",
+            "DInput Library": "Prefer Native",
+            "GPU Driver": "turnip_v26.0.0_R8",
+            "Surface Format": "RGBA8",
+            "Audio Driver": "Pulse",
+            "VKD3D Version": "vkd3d-proton-3.0b"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/4fddfafa-339b-461b-a2ac-be0ee44f8180",
+          "device": "Samsung Galaxy S23 Ultra (SD)",
+          "emulator": "GameHub",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Loads of different compatibility options work for this game, I am sure there are better ones. This one works perfectly on my S23 Ultra in the early game (didn't get too far into the game)",
+          "votes": 1,
+          "date": "2025-11-04"
         },
         {
           "source": "EmuReady",

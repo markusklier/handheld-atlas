@@ -24,30 +24,6 @@
       "reports": [
         {
           "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/39b0617a-a026-426d-b74c-c0a8a035d630",
-          "device": "AYN Odin 2 Portal Max",
-          "emulator": "GameHub",
-          "rating": "Perfect",
-          "ratingDe": "Perfekt",
-          "rank": 1,
-          "summary": "Important, read before proceeding To get the best possible performance, set the Translation Params to “Extreme” (this is VERY IMPORTANT). To launch the game, simply open it through GTAVLauncher.exe. To avoid thermal thro",
-          "votes": 7,
-          "date": "2025-11-09",
-          "settings": {
-            "Emulator Version": "v5.1.0",
-            "Using GameHub Lite": "True",
-            "Native Rendering+": "Force Enabled",
-            "Game Resolution": "1280 x 720",
-            "Compatibility Layer": "proton10.0-arm64x-2",
-            "Translation Parameters": "Other/Custom",
-            "DInput Library": "Prefer Native",
-            "GPU Driver": "turnip_v26.0.0_R2",
-            "Surface Format": "RGBA8",
-            "Audio Driver": "Pulse"
-          }
-        },
-        {
-          "source": "EmuReady",
           "url": "https://www.emuready.com/listings/5092125c-fc75-4e65-a792-c3c6fb149e36",
           "device": "Retroid Pocket 6",
           "emulator": "GameHub",
@@ -68,6 +44,53 @@
             "GPU Driver": "Turnip_v26.1.0_R3",
             "Surface Format": "RGBA8",
             "Audio Driver": "Pulse"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/ec62f264-a12e-4d78-a8e9-b0c36bbd95bf",
+          "device": "Samsung Galaxy S23+ (SD)",
+          "emulator": "GameHub",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "",
+          "votes": 0,
+          "date": "2026-03-20",
+          "settings": {
+            "Emulator Version": "v5.3.5",
+            "Native Rendering+": "Disabled",
+            "Game Resolution": "1280 x 720",
+            "Compatibility Layer": "proton10.0-x64x-1",
+            "Translation Parameters": "Game Preset",
+            "DInput Library": "Prefer Native",
+            "GPU Driver": "Adreno (TM) 740",
+            "Surface Format": "RGBA8",
+            "Audio Driver": "Pulse",
+            "VKD3D Version": "vkd3d-2.12"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/d6afcf13-f257-41bd-98eb-a8a17e27480f",
+          "device": "Samsung Galaxy S23+ (SD)",
+          "emulator": "Winlator",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "",
+          "votes": 0,
+          "date": "2026-03-12",
+          "settings": {
+            "Winlator Fork": "ludashi",
+            "Emulator Version": "2.8.2",
+            "Controller Support": "True",
+            "DX Wrapper": "DXVK",
+            "Audio Driver": "ALSA",
+            "Box64 Preset": "Intermediate",
+            "Startup Selection": "Aggressive (Stop services on startup)",
+            "Resolution (Screen Size)": "720p",
+            "Average FPS": "Locked to 30fps"
           }
         },
         {
@@ -120,15 +143,15 @@
         },
         {
           "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/f3e013e2-d8ee-4558-b833-a058dbb2ce01",
-          "device": "AYN Thor Pro",
+          "url": "https://www.emuready.com/listings/2d8df39d-1ac9-4c07-8835-401735ff60c8",
+          "device": "Samsung Galaxy S23 (SD)",
           "emulator": "GameHub",
           "rating": "Perfect",
           "ratingDe": "Perfekt",
           "rank": 1,
-          "summary": "Runs stable 40fps Translation params Extreme In game settings DirectX 11 Fullscreen 1280x720 120Hz FXAA on VSync off Soft shadows Softer Antisotropic filtering X8 Gamehub in game settings Enable frame limit 40fps HDR on ",
-          "votes": 3,
-          "date": "2025-11-22"
+          "summary": "",
+          "votes": 0,
+          "date": "2026-01-12"
         },
         {
           "source": "EmuReady",
@@ -144,6 +167,29 @@
         },
         {
           "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/27f5da9d-55df-472e-a800-ef5c0d0a519c",
+          "device": "AYN Odin 2",
+          "emulator": "Winlator",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "",
+          "votes": 0,
+          "date": "2025-12-12",
+          "settings": {
+            "Winlator Fork": "official",
+            "Emulator Version": "1.0",
+            "Controller Support": "True",
+            "DX Wrapper": "DXVK",
+            "Audio Driver": "ALSA",
+            "Box64 Preset": "Intermediate",
+            "Startup Selection": "Aggressive (Stop services on startup)",
+            "Resolution (Screen Size)": "820",
+            "Average FPS": "60fps"
+          }
+        },
+        {
+          "source": "EmuReady",
           "url": "https://www.emuready.com/listings/62bd7bc4-3a4f-4d32-8513-299171831d22",
           "device": "Motorola Edge+ (2023)",
           "emulator": "Winlator",
@@ -152,76 +198,43 @@
           "rank": 1,
           "summary": "",
           "votes": 2,
-          "date": "2025-12-04",
+          "date": "2025-12-04"
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/6df9d5f1-4636-4ac7-8f62-8b3cf736ea52",
+          "device": "AYN Thor Base",
+          "emulator": "MiceWine",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "99 Es muy bueno",
+          "votes": 0,
+          "date": "2025-11-23",
           "settings": {
-            "Winlator Fork": "official",
-            "Emulator Version": "2.0",
-            "Controller Support": "True",
+            "Emulator Version": "1.2.3.",
+            "Wine Version": "1.2.3.",
+            "Graphics Driver": "Adrián ",
+            "Resolution": "1234+123",
             "DX Wrapper": "DXVK",
+            "DX Wrapper Config (Version, Frame Rate, Max Memory)": "1.2.3.",
             "Audio Driver": "ALSA",
             "Box64 Preset": "Intermediate",
-            "Startup Selection": "Aggressive (Stop services on startup)",
-            "Resolution (Screen Size)": "729p"
+            "Startup Selection": "Essential (Load only essential services)",
+            "Box64 Version": "1.2.3."
           }
         },
         {
           "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/67f8baf7-43a9-4060-999d-74c915e60e16",
-          "device": "Sony Xperia 1 V",
+          "url": "https://www.emuready.com/listings/f3e013e2-d8ee-4558-b833-a058dbb2ce01",
+          "device": "AYN Thor Pro",
           "emulator": "GameHub",
           "rating": "Perfect",
           "ratingDe": "Perfekt",
           "rank": 1,
-          "summary": "",
-          "votes": 2,
-          "date": "2025-10-22"
-        },
-        {
-          "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/ec62f264-a12e-4d78-a8e9-b0c36bbd95bf",
-          "device": "Samsung Galaxy S23+ (SD)",
-          "emulator": "GameHub",
-          "rating": "Perfect",
-          "ratingDe": "Perfekt",
-          "rank": 1,
-          "summary": "",
-          "votes": 0,
-          "date": "2026-03-20"
-        },
-        {
-          "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/d6afcf13-f257-41bd-98eb-a8a17e27480f",
-          "device": "Samsung Galaxy S23+ (SD)",
-          "emulator": "Winlator",
-          "rating": "Perfect",
-          "ratingDe": "Perfekt",
-          "rank": 1,
-          "summary": "",
-          "votes": 0,
-          "date": "2026-03-12",
-          "settings": {
-            "Winlator Fork": "ludashi",
-            "Emulator Version": "2.8.2",
-            "Controller Support": "True",
-            "DX Wrapper": "DXVK",
-            "Audio Driver": "ALSA",
-            "Box64 Preset": "Intermediate",
-            "Startup Selection": "Aggressive (Stop services on startup)",
-            "Resolution (Screen Size)": "720p",
-            "Average FPS": "Locked to 30fps"
-          }
-        },
-        {
-          "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/2d8df39d-1ac9-4c07-8835-401735ff60c8",
-          "device": "Samsung Galaxy S23 (SD)",
-          "emulator": "GameHub",
-          "rating": "Perfect",
-          "ratingDe": "Perfekt",
-          "rank": 1,
-          "summary": "",
-          "votes": 0,
-          "date": "2026-01-12"
+          "summary": "Runs stable 40fps Translation params Extreme In game settings DirectX 11 Fullscreen 1280x720 120Hz FXAA on VSync off Soft shadows Softer Antisotropic filtering X8 Gamehub in game settings Enable frame limit 40fps HDR on ",
+          "votes": 3,
+          "date": "2025-11-22"
         }
       ],
       "links": [

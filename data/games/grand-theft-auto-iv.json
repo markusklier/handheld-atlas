@@ -79,30 +79,6 @@
         },
         {
           "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/690c5968-dcd4-4fd6-92a9-7b8cb6821bb9",
-          "device": "Sony Xperia 1 V",
-          "emulator": "Winlator",
-          "rating": "Playable",
-          "ratingDe": "Spielbar",
-          "rank": 3,
-          "summary": "Indoors it runs at 60fps. Outdoors, looking at the Liberty city skyline during the day, I had around 25-29ish FPS. Driving around the City in heavier traffic is around 30-35FPS. * Texture Quality = High * Reflection Reso",
-          "votes": 3,
-          "date": "2025-06-28",
-          "settings": {
-            "Winlator Fork": "frost_glibc",
-            "Emulator Version": "10.0 Final v4.1",
-            "Graphics Driver": "Turnip v25.2.0",
-            "DX Wrapper": "DXVK",
-            "DX Wrapper Config (Version, Frame Rate, Max Memory)": "v2.4.1-1-gplasync / 4096MB",
-            "Audio Driver": "ALSA",
-            "Box64 Preset": "Performance",
-            "Startup Selection": "Aggressive (Stop services on startup)",
-            "Box64 Version": "0.3.6",
-            "Resolution (Screen Size)": "1280x720"
-          }
-        },
-        {
-          "source": "EmuReady",
           "url": "https://www.emuready.com/listings/07f4458d-4c9c-4e1e-ad85-2fbe0850e9a1",
           "device": "Samsung Galaxy S23 (SD)",
           "emulator": "GameHub",
@@ -123,6 +99,30 @@
             "Audio Driver": "Pulse",
             "DXVK Version": "dxvk-2.3.1",
             "VKD3D Version": "vkd3d-2.12"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/690c5968-dcd4-4fd6-92a9-7b8cb6821bb9",
+          "device": "Sony Xperia 1 V",
+          "emulator": "Winlator",
+          "rating": "Playable",
+          "ratingDe": "Spielbar",
+          "rank": 3,
+          "summary": "Indoors it runs at 60fps. Outdoors, looking at the Liberty city skyline during the day, I had around 25-29ish FPS. Driving around the City in heavier traffic is around 30-35FPS. * Texture Quality = High * Reflection Reso",
+          "votes": 3,
+          "date": "2025-06-28",
+          "settings": {
+            "Winlator Fork": "frost_glibc",
+            "Emulator Version": "10.0 Final v4.1",
+            "Graphics Driver": "Turnip v25.2.0",
+            "DX Wrapper": "DXVK",
+            "DX Wrapper Config (Version, Frame Rate, Max Memory)": "v2.4.1-1-gplasync / 4096MB",
+            "Audio Driver": "ALSA",
+            "Box64 Preset": "Performance",
+            "Startup Selection": "Aggressive (Stop services on startup)",
+            "Box64 Version": "0.3.6",
+            "Resolution (Screen Size)": "1280x720"
           }
         }
       ],
