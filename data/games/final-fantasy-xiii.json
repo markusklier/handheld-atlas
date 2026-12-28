@@ -127,18 +127,6 @@
         },
         {
           "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/5b46f8d5-b2d1-4278-9884-3b16f84935f3",
-          "device": "AYN Thor Max",
-          "emulator": "GameHub",
-          "rating": "Playable",
-          "ratingDe": "Spielbar",
-          "rank": 3,
-          "summary": "Make sure to install gecko and mono. If you wait long enough, (up to 10mn) on the initial black screen with just a mouse cursor, the launcher should show up eventually. Testing was done with unmodified legit steam versio",
-          "votes": 3,
-          "date": "2026-01-22"
-        },
-        {
-          "source": "EmuReady",
           "url": "https://www.emuready.com/listings/a54acc70-bf3e-4fd7-867a-55f2f01a5e09",
           "device": "AYN Thor Pro",
           "emulator": "GameHub",
@@ -148,6 +136,18 @@
           "summary": "MAKE SURE TO INSTALL GECKO AND MONO COMPONENTS Everything worked great, even got the settings screen that normally opens with FFXIII on steam. You can use fullscreen!",
           "votes": 1,
           "date": "2026-03-04"
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/5b46f8d5-b2d1-4278-9884-3b16f84935f3",
+          "device": "AYN Thor Max",
+          "emulator": "GameHub",
+          "rating": "Playable",
+          "ratingDe": "Spielbar",
+          "rank": 3,
+          "summary": "Make sure to install gecko and mono. If you wait long enough, (up to 10mn) on the initial black screen with just a mouse cursor, the launcher should show up eventually. Testing was done with unmodified legit steam versio",
+          "votes": 3,
+          "date": "2026-01-22"
         }
       ]
     },

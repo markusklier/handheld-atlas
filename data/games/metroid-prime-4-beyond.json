@@ -80,18 +80,6 @@
         },
         {
           "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/eb8f5544-89fb-4bfb-a620-9410ca0f662e",
-          "device": "AYN Odin 2 Max",
-          "emulator": "Eden",
-          "rating": "Playable",
-          "ratingDe": "Spielbar",
-          "rank": 3,
-          "summary": "Playable but with issues: choppy sound, slowdown, occasional GFX problems, shadow bugs, and firmware 20.0.1 + 20.0.5 keys are mandatory, otherwise the game crashes. screenshots available.",
-          "votes": 1,
-          "date": "2025-12-29"
-        },
-        {
-          "source": "EmuReady",
           "url": "https://www.emuready.com/listings/b978a42f-a340-4b07-9f69-5bc47e711861",
           "device": "AYN Thor Max",
           "emulator": "Eden",
@@ -101,6 +89,18 @@
           "summary": "Crash at certain cutscenes",
           "votes": 0,
           "date": "2026-02-04"
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/eb8f5544-89fb-4bfb-a620-9410ca0f662e",
+          "device": "AYN Odin 2 Max",
+          "emulator": "Eden",
+          "rating": "Playable",
+          "ratingDe": "Spielbar",
+          "rank": 3,
+          "summary": "Playable but with issues: choppy sound, slowdown, occasional GFX problems, shadow bugs, and firmware 20.0.1 + 20.0.5 keys are mandatory, otherwise the game crashes. screenshots available.",
+          "votes": 1,
+          "date": "2025-12-29"
         },
         {
           "source": "EmuReady",

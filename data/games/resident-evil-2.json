@@ -151,26 +151,26 @@
       "reports": [
         {
           "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/c9bddfbb-1c99-498f-a49e-7f30fd392503",
-          "device": "AYN Thor Max",
-          "emulator": "GameHub",
+          "url": "https://www.emuready.com/listings/efe56ae9-f7c0-4334-bc55-363ae89e02ae",
+          "device": "Retroid Pocket 6",
+          "emulator": "DroidDeck",
           "rating": "Great",
           "ratingDe": "Sehr gut",
           "rank": 2,
-          "summary": "Please note that this is referring to the original game, via GOG. Loaded via the provided RE2 Launcher. If you launch the game and get no audio after the initial intro, for some reason my audio was set to 0 in-game by de",
-          "votes": 4,
-          "date": "2026-03-02",
+          "summary": "A little bit of stuttering moving between areas for the first time. Over time, the stuttering goes away and fps becomes stable. 55-60 FPS in big open areas.",
+          "votes": 0,
+          "date": "2026-12-15",
           "settings": {
-            "Emulator Version": "v5.3.3 RC-2",
-            "Using GameHub Lite": "True",
-            "Native Rendering+": "Disabled",
-            "Game Resolution": "1280 x 720",
-            "Compatibility Layer": "proton10.0-arm64x-2",
-            "Translation Parameters": "Game Preset",
-            "DInput Library": "Prefer Native",
-            "GPU Driver": "Turnip_v26.0.0_R8",
-            "Surface Format": "RGBA8",
-            "Audio Driver": "Pulse"
+            "Emulator Version": "0.8.0",
+            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T31-toasted.adpkg|||turnip_mrpurple_T31-toas",
+            "Store": "Steam",
+            "Average FPS": "58.1",
+            "Game resolution": "1280x720",
+            "Steam Input": "1",
+            "FEX preset": "PERFORMANCE_TSO",
+            "Wine sync": "ntsync",
+            "In-game upscaler": "off",
+            "Upscaler": "fsr4_1_lite_gpu"
           }
         },
         {
@@ -195,6 +195,30 @@
             "Surface Format": "BGRA8",
             "Audio Driver": "Pulse",
             "DXVK Version": "dxvk-2.3.1-async"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/c9bddfbb-1c99-498f-a49e-7f30fd392503",
+          "device": "AYN Thor Max",
+          "emulator": "GameHub",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "Please note that this is referring to the original game, via GOG. Loaded via the provided RE2 Launcher. If you launch the game and get no audio after the initial intro, for some reason my audio was set to 0 in-game by de",
+          "votes": 4,
+          "date": "2026-03-02",
+          "settings": {
+            "Emulator Version": "v5.3.3 RC-2",
+            "Using GameHub Lite": "True",
+            "Native Rendering+": "Disabled",
+            "Game Resolution": "1280 x 720",
+            "Compatibility Layer": "proton10.0-arm64x-2",
+            "Translation Parameters": "Game Preset",
+            "DInput Library": "Prefer Native",
+            "GPU Driver": "Turnip_v26.0.0_R8",
+            "Surface Format": "RGBA8",
+            "Audio Driver": "Pulse"
           }
         },
         {
