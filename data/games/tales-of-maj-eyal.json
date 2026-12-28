@@ -1,0 +1,63 @@
+{
+  "id": "tales-of-maj-eyal",
+  "title": "Tales of Maj'Eyal",
+  "franchise": "Tales of Maj'Eyal",
+  "platforms": [
+    "PC"
+  ],
+  "genre": "Roguelike",
+  "summary": "Rundenbasiertes Roguelike-RPG auf der Open-Source-T-Engine 4 – auf Android als inoffizieller Port mit Touch-Oberfläche.",
+  "versions": [
+    {
+      "id": "pc",
+      "name": "PC (2012)",
+      "type": "original",
+      "platforms": [
+        "PC"
+      ],
+      "year": 2012
+    }
+  ],
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-28",
+      "status": "experimental",
+      "effort": "guided",
+      "id": "tome4-android",
+      "name": "ToME4 Android",
+      "release": "pc",
+      "kind": "source-port",
+      "edition": "ToME 1.7.6 (offizielles Archiv von te4.org)",
+      "runtime": "T-Engine 4, nativ ARM64, OpenGL ES 2.0",
+      "projects": [
+        "tome4-android"
+      ],
+      "features": [
+        "native-arm",
+        "touch"
+      ],
+      "requires": [
+        "Android 7.0+, ARM64",
+        "Rund 1 GB frei; die App lädt die offiziellen Spieldateien (ca. 500 MB) von te4.org oder nimmt das Archiv von Hand"
+      ],
+      "benefit": "Querformat-Oberfläche mit Touch-Bedienung für Inventar und Talente; Menü auf Englisch, Japanisch und Chinesisch.",
+      "caveat": "Inoffiziell; Online-Funktionen bleiben aus, DLC und Add-ons sind nicht enthalten. Controller-Unterstützung laut README nicht belegt.",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/xqz42/ToME4-Android"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-28"
+}

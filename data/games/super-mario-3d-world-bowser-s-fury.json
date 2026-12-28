@@ -232,9 +232,68 @@
       "reports": [],
       "performance": [],
       "checkedAt": "2026-12-21"
+    },
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/Borealising/Sprixie-Companion/HEAD/docs/screenshots/thor-items.png",
+          "caption": "Aktuelles und Reserve-Power-up auf dem unteren Bildschirm",
+          "source": "https://github.com/Borealising/Sprixie-Companion",
+          "credit": "Sprixie",
+          "check": "source-verified",
+          "dual": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Borealising/Sprixie-Companion/HEAD/docs/screenshots/thor-worlds.png",
+          "caption": "Weltkarte mit Live-Summen",
+          "source": "https://github.com/Borealising/Sprixie-Companion",
+          "credit": "Sprixie",
+          "check": "readme",
+          "dual": true
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-28",
+      "status": "experimental",
+      "effort": "guided",
+      "id": "sprixie-companion",
+      "name": "Sprixie (Begleiter)",
+      "release": "nintendo-switch",
+      "kind": "companion",
+      "edition": "Switch (Title-ID 010028600EBDA000)",
+      "runtime": "Peanuts Native (.dsmod)",
+      "projects": [
+        "sprixie-companion",
+        "peanuts-native"
+      ],
+      "features": [
+        "dual-screen",
+        "touch-inventory"
+      ],
+      "dualScreen": "Welten und Kurse mit Abzeichen, Live-Zeile der fehlenden Sammelobjekte, aktuelles und Reserve-Power-up (antippen zum Einsetzen).",
+      "dualScreenType": "integrated",
+      "requires": [
+        "Eigenes Super Mario 3D World + Bowser’s Fury (Switch)",
+        "Peanuts Native"
+      ],
+      "benefit": "Bilder im README stammen vom AYN Thor; Grafiken werden zur Laufzeit aus der eigenen Spielkopie gelesen.",
+      "caveat": "Frühe Version (0.3.1); Eden Duo nicht erwähnt.",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Borealising/Sprixie-Companion"
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-28",
   "cover": {
     "url": "https://upload.wikimedia.org/wikipedia/en/5/5e/Super_Mario_3D_World_box_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "source": "https://en.wikipedia.org/wiki/Super_Mario_3D_World"

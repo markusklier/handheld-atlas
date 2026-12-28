@@ -1,0 +1,84 @@
+{
+  "id": "batman-arkham-asylum",
+  "title": "Batman: Arkham Asylum",
+  "franchise": "Batman: Arkham",
+  "platforms": [
+    "PC",
+    "PlayStation 3",
+    "Xbox 360"
+  ],
+  "genre": "Action-Adventure",
+  "summary": "Erster Teil der Arkham-Reihe – die Steam-Fassung läuft statisch rekompiliert als native Android-App.",
+  "versions": [
+    {
+      "id": "pc",
+      "name": "PC (2009)",
+      "type": "original",
+      "platforms": [
+        "PC"
+      ],
+      "year": 2009
+    },
+    {
+      "id": "playstation-3",
+      "name": "PlayStation 3 (2009)",
+      "type": "original",
+      "platforms": [
+        "PlayStation 3"
+      ],
+      "year": 2009
+    },
+    {
+      "id": "xbox-360",
+      "name": "Xbox 360 (2009)",
+      "type": "original",
+      "platforms": [
+        "Xbox 360"
+      ],
+      "year": 2009
+    }
+  ],
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-28",
+      "status": "experimental",
+      "effort": "guided",
+      "id": "arkham-asylum-recomp",
+      "name": "Batman: Arkham Asylum for Android",
+      "release": "pc",
+      "kind": "recomp",
+      "edition": "PC (Steam-Fassung, per SHA-256 geprüft)",
+      "runtime": "Statische Rekompilierung, DXVK auf Turnip/System-Vulkan oder OpenGL ES",
+      "projects": [
+        "arkham-asylum-recomp"
+      ],
+      "features": [
+        "native-arm",
+        "controller",
+        "touch"
+      ],
+      "requires": [
+        "Eigene Steam-Fassung von Batman: Arkham Asylum",
+        "Android-Gerät mit Adreno-GPU empfohlen (Mali experimentell)"
+      ],
+      "benefit": "Kein x86-Emulator: der Spielcode läuft nativ. Ausgelegt auf Handhelds mit Lüfter und Adreno-GPU (Turnip).",
+      "caveat": "Früher Entwicklungsstand, Fehler erwartet. Passiv gekühlte Handys drosseln laut README. Vom selben Autor wie der Arkham-Origins-Port.",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Plastiquewind/BatmanArkhamAsylumRecomp"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-28"
+}

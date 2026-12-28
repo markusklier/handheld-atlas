@@ -1,81 +1,9 @@
 {
   "leads": [
     {
-      "url": "https://github.com/AINOnoko/openmw-AINOnoko-fork",
-      "title": "AINOnoko/openmw-AINOnoko-fork (Fork von OpenMW/openmw)",
-      "excerpt": "OpenMW is an open-source open-world RPG game engine that supports playing Morrowind. Main repo and issue tracker can be found here: https://gitlab.com/OpenMW/openmw/",
-      "game": null,
-      "source": "github-fork",
-      "foundAt": "2026-12-28"
-    },
-    {
-      "url": "https://github.com/xboxlivebailey18-boop/melonDS-fold",
-      "title": "xboxlivebailey18-boop/melonDS-fold (Fork von rafaelvcaetano/melonDS-android)",
-      "excerpt": "Android port of melonDS",
-      "game": null,
-      "source": "github-fork",
-      "foundAt": "2026-12-28"
-    },
-    {
-      "url": "https://github.com/gpressutto5/thumbDS-android",
-      "title": "gpressutto5/thumbDS-android (Fork von rafaelvcaetano/melonDS-android)",
-      "excerpt": "A fork of melonDS designed to replace doomscrolling with quick, one-handed gaming sessions.",
-      "game": null,
-      "source": "github-fork",
-      "foundAt": "2026-12-28"
-    },
-    {
-      "url": "https://github.com/RE4LeonMeow/latsoP-Redux",
-      "title": "RE4LeonMeow/latsoP-Redux",
-      "excerpt": "Unofficial native Android port of Postal Redux with touch controls, controller support and a launcher in the style of the game. ",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-28"
-    },
-    {
-      "url": "https://github.com/RE4LeonMeow/Signalles",
-      "title": "RE4LeonMeow/Signalles",
-      "excerpt": "Unofficial native Android port of SIGNALIS with touch controls, controller support and a launcher in the style of the game.",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-28"
-    },
-    {
-      "url": "https://github.com/xqz42/ToME4-Android",
-      "title": "xqz42/ToME4-Android",
-      "excerpt": "Unofficial ToME4 Android port for ARM64 · Touch controls, inventory and talent UI · English / 日本語 / 中文 · Game files required separately",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-28"
-    },
-    {
-      "url": "https://github.com/gregjava/ojiuro",
-      "title": "gregjava/ojiuro",
-      "excerpt": "Native Android port of Ojiuro — ancient African Mancala strategy game (Java, Android SDK 36, 7 languages, online play)",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-28"
-    },
-    {
       "url": "https://github.com/hollyshitter/K-Rally",
       "title": "hollyshitter/K-Rally",
       "excerpt": "K-Rally Android port (Symbian classic racing game) - 0.3.14 source, docs and verification evidence",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-28"
-    },
-    {
-      "url": "https://github.com/syah96-my/RBO-Vita",
-      "title": "syah96-my/RBO-Vita",
-      "excerpt": "Unofficial AI-generated PS Vita port of Ragnarok Battle Offline EX3. Requires your own game files. Based on nightmoon-kill/RBO-Android-Ports.",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-28"
-    },
-    {
-      "url": "https://github.com/Expanivers/Skylanders-Trap-Team-Android-Port",
-      "title": "Expanivers/Skylanders-Trap-Team-Android-Port",
-      "excerpt": "Native Android and Windows port of Skylanders Trap Team (Wii U). No game files included.",
       "game": null,
       "source": "github-search",
       "foundAt": "2026-12-28"
@@ -89,14 +17,6 @@
       "foundAt": "2026-12-28"
     },
     {
-      "url": "https://github.com/phys-winner/pc_decomp_cdre",
-      "title": "phys-winner/pc_decomp_cdre",
-      "excerpt": "Unofficial ARM64 Android port of Crashday Redline Edition using static recompilation.",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-28"
-    },
-    {
       "url": "https://github.com/wootbeer/bulkslashdecomp",
       "title": "wootbeer/bulkslashdecomp",
       "excerpt": "Bulk Slash Decomp and PC / Android Port",
@@ -105,49 +25,9 @@
       "foundAt": "2026-12-28"
     },
     {
-      "url": "https://github.com/heyalmoo/Obtainium-Android-Recomps",
-      "title": "heyalmoo/Obtainium-Android-Recomps",
-      "excerpt": "Obtainium import pack for native Android ports, decompilations and recompilations of classic games (N64, GameCube, Wii, Xbox). One import, automatic updates.",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-28"
-    },
-    {
-      "url": "https://github.com/DevZer0D4Y/MegaMan64Recompiled-Mobile",
-      "title": "DevZer0D4Y/MegaMan64Recompiled-Mobile",
-      "excerpt": "Unofficial Mega Man 64 Recompiled mobile port for Android and iOS, with editable touch controls and controller support. Bring your own USA ROM.",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-28"
-    },
-    {
-      "url": "https://github.com/dalves408/mvsc2-recomp",
-      "title": "dalves408/mvsc2-recomp",
-      "excerpt": "Marvel vs. Capcom 2 (Original Xbox) as a native game for Windows, Linux and Android: rollback online play, a public server and rooms you can host, spectators, bots, controllers and touch controls. A static recompilation, not an emulator. Bring your own disc.",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-28"
-    },
-    {
-      "url": "https://github.com/Plastiquewind/BatmanArkhamAsylumRecomp",
-      "title": "Plastiquewind/BatmanArkhamAsylumRecomp",
-      "excerpt": "Native Android ARM64 port of Batman: Arkham Asylum (Steam PC build): static recompilation, Win32/D3D9 host, DXVK on Turnip. Bring your own game.",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-28"
-    },
-    {
       "url": "https://github.com/PotatoRecomp/UltramanNexus-PS2Recomp",
       "title": "PotatoRecomp/UltramanNexus-PS2Recomp",
       "excerpt": "An unofficial native PC (Windows x64) and Android (ARM64) port of Ultraman Nexus (PS2) via static recompilation. Bring your own game files.",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-28"
-    },
-    {
-      "url": "https://github.com/teclilla18/sonic-riders-recomp",
-      "title": "teclilla18/sonic-riders-recomp",
-      "excerpt": "Riders Rebuilt: Sonic Riders (GameCube) running natively on Windows, Linux / Steam Deck, Mac, Android, iPhone / iPad and Switch, plus Switch 2 and PS5 alphas. 8-player online crossplay (beta), widescreen, high FPS, HD textures, mods, custom music, new gear and time leaderboards. Bring your own disc image; no game data included.",
       "game": null,
       "source": "github-search",
       "foundAt": "2026-12-28"
@@ -169,78 +49,6 @@
       "foundAt": "2026-12-28"
     },
     {
-      "url": "https://github.com/mostazaniikkkk/Re-FrenchBlood",
-      "title": "mostazaniikkkk/Re-FrenchBlood",
-      "excerpt": "Melty Blood Actress Again Current Code static recomp for Android and Linux",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-28"
-    },
-    {
-      "url": "https://github.com/id-mozart/obiimy-landing",
-      "title": "id-mozart/obiimy-landing",
-      "excerpt": "Premium landing page versions for Obiimy silk scarves",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-28"
-    },
-    {
-      "url": "https://github.com/rafyvitto/LauncherMaterialPlus",
-      "title": "rafyvitto/LauncherMaterialPlus",
-      "excerpt": "My first android app, beta stage, report any bugs, thank you!",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-28"
-    },
-    {
-      "url": "https://github.com/Akashijk/DroidBridge",
-      "title": "Akashijk/DroidBridge",
-      "excerpt": "A fast, native macOS two-pane file manager for Android over USB ADB — no MTP, no companion app, no cloud.",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-28"
-    },
-    {
-      "url": "https://github.com/elmermckinn-collab/droidbridge-android12-updates",
-      "title": "elmermckinn-collab/droidbridge-android12-updates",
-      "excerpt": "Signed DroidBridge Android 12 release binaries and verification manifests only.",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-28"
-    },
-    {
-      "url": "https://github.com/Railence/Static",
-      "title": "Railence/Static",
-      "excerpt": "",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-28"
-    },
-    {
-      "url": "https://github.com/13954nb-hub/ai-status-bar",
-      "title": "13954nb-hub/ai-status-bar",
-      "excerpt": "Android 顶部 AI 状态条：显示 DSH 的思考/工具/确认/完成状态；前台操作时以蓝色渐变形光环和「AI 操作前台中」提示；手动启动，划掉即关。",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-28"
-    },
-    {
-      "url": "https://github.com/altafpasha/droidbridge",
-      "title": "altafpasha/droidbridge",
-      "excerpt": "Your Android storage, connected to your Mac — macOS USB MTP browser, RPC daemon, and RustyFiles add-on.",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-28"
-    },
-    {
-      "url": "https://github.com/rahul-masal/droidbridge",
-      "title": "rahul-masal/droidbridge",
-      "excerpt": "Cross-platform ADB + scrcpy toolkit for your own Android test devices (CLI + web panel).",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-28"
-    },
-    {
       "url": "https://github.com/alpha-minus/game-twin",
       "title": "alpha-minus/game-twin",
       "excerpt": "",
@@ -257,49 +65,9 @@
       "foundAt": "2026-12-28"
     },
     {
-      "url": "https://github.com/AwsomeFox/unicorn-overlord-dsmod-companion",
-      "title": "AwsomeFox/unicorn-overlord-dsmod-companion",
-      "excerpt": "Live second-screen companion (.dsmod.zip) for Unicorn Overlord (Western v1.05) on Peanuts Native / Eden Duo",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-28"
-    },
-    {
       "url": "https://github.com/Tekkra-Pi/awesome-rgdsports",
       "title": "Tekkra-Pi/awesome-rgdsports",
       "excerpt": "an awesome list of ports for rgds running bananaos",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-28"
-    },
-    {
-      "url": "https://github.com/dspmax/SurgeLab",
-      "title": "dspmax/SurgeLab",
-      "excerpt": "SurgeLab by trigasurge · Tools for musicians, starting with a Wi-Fi companion for Native Instruments Maschine+ (Maschine Plus). Find projects, search presets, audition samples and download files from your browser. Leave the SD card in and USB Storage off.",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-28"
-    },
-    {
-      "url": "https://github.com/denissteinhorst/thor-player",
-      "title": "denissteinhorst/thor-player",
-      "excerpt": "Music player for the two screens of the AYN Thor: internet radio and local files",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-28"
-    },
-    {
-      "url": "https://github.com/MrJPlayGround/DroidDeckCompanions",
-      "title": "MrJPlayGround/DroidDeckCompanions",
-      "excerpt": "Second-screen companions for PC games in DroidDeck, for dual-screen handhelds like the AYN Thor",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-28"
-    },
-    {
-      "url": "https://github.com/Huyuka-Online/MoonlightHK",
-      "title": "Huyuka-Online/MoonlightHK",
-      "excerpt": "An unofficial personal streaming client based on Moonlight Qt, incorporating Artemis features with ChatGPT-assisted development.",
       "game": null,
       "source": "github-search",
       "foundAt": "2026-12-28"
@@ -316,46 +84,6 @@
       "url": "https://github.com/aaron4567891-prog/armsx1-libretro",
       "title": "aaron4567891-prog/armsx1-libretro",
       "excerpt": "ArmSX1 PlayStation core for RetroArch (libretro)",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-28"
-    },
-    {
-      "url": "https://github.com/denissteinhorst/thor-rustdesk-input",
-      "title": "denissteinhorst/thor-rustdesk-input",
-      "excerpt": "Touchpad and keyboard for RustDesk on the bottom screen of the AYN Thor",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-28"
-    },
-    {
-      "url": "https://github.com/Ali-F-Harandi/PD-BP",
-      "title": "Ali-F-Harandi/PD-BP",
-      "excerpt": "WatermelonDS (melonDS Android fork) with Softcore-Act-as-Hardcore RetroAchievements - WDS-BP",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-28"
-    },
-    {
-      "url": "https://github.com/martin-t-t/vn-patch-radar",
-      "title": "martin-t-t/vn-patch-radar",
-      "excerpt": "Find patches for visual novels installed on Steam Deck, Ayn Thor and PC",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-28"
-    },
-    {
-      "url": "https://github.com/Lisichkinoff/Karina",
-      "title": "Lisichkinoff/Karina",
-      "excerpt": "Karina — stream your Android or iPhone to Windows, use it as a second screen, and transfer files via USB or Wi-Fi",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-28"
-    },
-    {
-      "url": "https://github.com/sreevarshan-xenoz/Pocketdesk",
-      "title": "sreevarshan-xenoz/Pocketdesk",
-      "excerpt": "Pocketdesk — your desktop from your phone. Low-latency remote desktop for Linux (Wayland-native) and Windows, with KDE Connect features, over LAN, Tailscale or iroh. Pure Rust server + native Android app; no port forwarding.",
       "game": null,
       "source": "github-search",
       "foundAt": "2026-12-28"
@@ -7652,11 +7380,33 @@
     "https://github.com/ElvanParthasarathy/bsnl-voice",
     "https://github.com/dsidxavekko/duress-vault",
     "https://github.com/asticore/app-examples",
-    "https://github.com/nagarjunavenkatesan/kurinji-war"
+    "https://github.com/nagarjunavenkatesan/kurinji-war",
+    "https://github.com/AINOnoko/openmw-AINOnoko-fork",
+    "https://github.com/xboxlivebailey18-boop/melonDS-fold",
+    "https://github.com/gpressutto5/thumbDS-android",
+    "https://github.com/gregjava/ojiuro",
+    "https://github.com/syah96-my/RBO-Vita",
+    "https://github.com/phys-winner/pc_decomp_cdre",
+    "https://github.com/id-mozart/obiimy-landing",
+    "https://github.com/rafyvitto/LauncherMaterialPlus",
+    "https://github.com/Akashijk/DroidBridge",
+    "https://github.com/elmermckinn-collab/droidbridge-android12-updates",
+    "https://github.com/Railence/Static",
+    "https://github.com/13954nb-hub/ai-status-bar",
+    "https://github.com/altafpasha/droidbridge",
+    "https://github.com/rahul-masal/droidbridge",
+    "https://github.com/dspmax/SurgeLab",
+    "https://github.com/denissteinhorst/thor-player",
+    "https://github.com/Huyuka-Online/MoonlightHK",
+    "https://github.com/denissteinhorst/thor-rustdesk-input",
+    "https://github.com/Ali-F-Harandi/PD-BP",
+    "https://github.com/martin-t-t/vn-patch-radar",
+    "https://github.com/Lisichkinoff/Karina",
+    "https://github.com/sreevarshan-xenoz/Pocketdesk"
   ],
   "agent": {
-    "lastRun": "2026-12-24T20:30Z",
-    "summary": "Keine offenen Abo-Anfragen, Warteschlange leer. 48 der neuesten Leads (22.–24.12.) gesichtet: 12 neue Spiele und 22 neue Spielwege, u. a. Rogue Squadron als nativer Thor-Port mit Flug-HUD unten (nur Selbstbau), ZeroRanger (Twinport, HUD auf dem zweiten Bildschirm), Snatcher (Project Junker, Dialogprotokoll unten, Dual Screen ungetestet), Burnout 3 Xbox (zwei Recomps), FIFA Street 1/2, MotoGP 08, drei GameCube-Recomps (Finding Nemo, TMNT 3, Samurai Jack), Serious Sam TFE/TSE, Mewgenics (nativer Port + GameNative mit Thor-Bericht von RPG Site), pokerecomp für sechs Pokémon-Spiele; Launcher Ryzer OS und AlphaLemuroid als Projekte. 32 Funde verworfen (fachfremd, PC-only, Forks ohne eigenen Inhalt). Offen gelassen: Spore Creatures/World of Goo (iOS-IPA-Recomps), Waterballoon Drop, Gladiator Kricket. Bildprüfung: 10 README-Bilder bestätigt, OpenFF3-Bilder lagen in Git LFS (Raw-URL lieferte nur Zeiger) und wurden auf media.githubusercontent.com umgestellt. Alles nur anhand der READMEs geprüft. Dual-Screen-Suchlauf nicht fällig (17.12.)."
+    "lastRun": "2026-12-28T20:15Z",
+    "summary": "Keine offenen Abo-Anfragen, Warteschlange leer. 34 der neuesten Leads (28.12.) entschieden: 12 übernommen, 22 verworfen (Datei-/Remote-Tools, reine Forks, PS-Vita-Port, leeres Repo). Dual-Screen-Suchlauf (GitHub, seit 10.12.): neue Wege u. a. FFX/X-2 HD Remaster als Thor-Recomp und Begleiter Spira, 3comp (früher EmblemDS) für Fire Emblem Awakening/Fates/Echoes, Ship of Harkinian mit Dual Screen (OoT hatte bisher keinen Spielweg), Begleiter für Terraria, Super Mario 3D World, Hollow Knight/Silksong (DroidDeck), Unicorn Overlord, DBZ Kakarot und Tomodachi Life: Living the Dream. 10 neue Spiele (u. a. POSTAL Redux, SIGNALIS, Batman: Arkham Asylum, Sonic Riders, Mega Man Legends/MM64, Melty Blood AACC), FFX/X-2-HD-Dublette in Final Fantasy X zusammengeführt. 11 neue README-Bilder angesehen und bestätigt (weitere als „readme“ markiert). Offen gelassen: Bulk Slash, NFS Hot Pursuit 2, Forza Horizon 2, Ultraman Nexus, OpenBF2, The Killing Antidote, K-Rally, PlayToLearn, Game Twin, awesome-rgdsports sowie weitere Dual-Screen-Funde (vcmi_thor, tboidroid-duo, AlpineBuilds, chinesische Peanuts-Companions). Alles nur anhand der READMEs geprüft."
   },
   "watcher": {
     "lastRun": "2026-12-28T14:25:49Z",
@@ -7791,8 +7541,8 @@
     "https://github.com/HiramRG/Delphis"
   ],
   "dualScan": {
-    "lastRun": "2026-12-17",
-    "found": 80,
+    "lastRun": "2026-12-28",
+    "found": 13,
     "by": "agent"
   },
   "franchiseScan": {

@@ -1,0 +1,107 @@
+{
+  "id": "dragon-ball-z-kakarot",
+  "title": "Dragon Ball Z: Kakarot",
+  "franchise": "Dragon Ball",
+  "platforms": [
+    "PC",
+    "PlayStation 4",
+    "Xbox One",
+    "Nintendo Switch"
+  ],
+  "genre": "Action-Rollenspiel",
+  "summary": "Action-RPG zur Dragon-Ball-Z-Geschichte – auf dem Thor mit Live-Karte und Menüs auf dem zweiten Bildschirm (Peanuts Native/Eden Duo).",
+  "versions": [
+    {
+      "id": "pc",
+      "name": "PC (2020)",
+      "type": "original",
+      "platforms": [
+        "PC"
+      ],
+      "year": 2020
+    },
+    {
+      "id": "playstation-4",
+      "name": "PlayStation 4 / Xbox One (2020)",
+      "type": "original",
+      "platforms": [
+        "PlayStation 4",
+        "Xbox One"
+      ],
+      "year": 2020
+    },
+    {
+      "id": "nintendo-switch",
+      "name": "Nintendo Switch (2021)",
+      "type": "original",
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "year": 2021
+    }
+  ],
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/bitesnake3/kakarot-thor-companion/HEAD/screenshots/map.jpg",
+          "caption": "Spiel oben, Live-Karte mit Quest-Zutaten unten",
+          "source": "https://github.com/bitesnake3/kakarot-thor-companion",
+          "credit": "Kakarot Thor Companion",
+          "check": "source-verified",
+          "dual": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/bitesnake3/kakarot-thor-companion/HEAD/screenshots/battle.jpg",
+          "caption": "Kampfanzeige auf dem unteren Bildschirm",
+          "source": "https://github.com/bitesnake3/kakarot-thor-companion",
+          "credit": "Kakarot Thor Companion",
+          "check": "readme",
+          "dual": true
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-28",
+      "status": "experimental",
+      "effort": "guided",
+      "id": "kakarot-thor-companion",
+      "name": "Kakarot Thor Companion",
+      "release": "nintendo-switch",
+      "kind": "companion",
+      "edition": "Switch",
+      "runtime": "Peanuts Native oder Eden Duo (.dsmod)",
+      "projects": [
+        "kakarot-thor-companion",
+        "peanuts-native",
+        "eden"
+      ],
+      "features": [
+        "dual-screen",
+        "live-map",
+        "touch-inventory"
+      ],
+      "dualScreen": "Live-Karte mit Quests und Sammelobjekten, Items, Angriffe und Skill-Tree, Story, Community-Tafeln; Kampfanzeige öffnet sich selbst.",
+      "dualScreenType": "integrated",
+      "requires": [
+        "Eigenes DRAGON BALL Z: KAKAROT (Switch)",
+        "Peanuts Native oder Eden Duo"
+      ],
+      "benefit": "Für den AYN Thor gemacht; vom Autor des Sparking! ZERO Thor Companion.",
+      "caveat": "Inoffizielles Fanprojekt; unterstützte Spielversion vor der Installation im README prüfen.",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/bitesnake3/kakarot-thor-companion"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-28"
+}

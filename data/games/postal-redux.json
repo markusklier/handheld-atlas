@@ -1,0 +1,73 @@
+{
+  "id": "postal-redux",
+  "title": "POSTAL Redux",
+  "franchise": "Postal",
+  "platforms": [
+    "PC",
+    "Nintendo Switch"
+  ],
+  "genre": "Shooter",
+  "summary": "Neuauflage des Top-down-Shooters POSTAL – auf Android als nativer Port der Switch-Fassung (latsoP Redux).",
+  "versions": [
+    {
+      "id": "pc",
+      "name": "PC (2016)",
+      "type": "original",
+      "platforms": [
+        "PC"
+      ],
+      "year": 2016
+    },
+    {
+      "id": "nintendo-switch",
+      "name": "Nintendo Switch",
+      "type": "original",
+      "platforms": [
+        "Nintendo Switch"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-28",
+      "status": "experimental",
+      "effort": "guided",
+      "id": "latsop-redux",
+      "name": "latsoP Redux",
+      "release": "nintendo-switch",
+      "kind": "native",
+      "edition": "Switch, Version 1.0.2 (Basisspiel + Update v131072)",
+      "runtime": "Nativer ARM64-Port (Switch-Code), Vulkan",
+      "projects": [
+        "latsop-redux"
+      ],
+      "features": [
+        "native-arm",
+        "controller",
+        "touch"
+      ],
+      "requires": [
+        "Eigenes POSTAL Redux (Switch) mit Update 1.0.2 und eigenen prod.keys",
+        "Android 10+, ARM64 mit Vulkan, rund 1,7 GB frei"
+      ],
+      "benefit": "Kein Switch-Emulator nötig; Grafik-Voreinstellungen (Standard 720p/30 FPS), Treiberwahl, Spielstände bleiben bei Updates erhalten.",
+      "caveat": "Laut README vor allem auf einem Realme 10 getestet; große Gefechte können unter 30 FPS fallen, 60 FPS ist experimentell. Inoffizielles Einzelprojekt.",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/RE4LeonMeow/latsoP-Redux"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-28"
+}

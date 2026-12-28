@@ -882,9 +882,61 @@
       "checkedAt": "2026-12-21",
       "dualScreenType": "integrated",
       "dualScreen": "Status mit Leben, Seele und Geo, Amulette, Inventar, Checkliste und Karte von Hallownest; im Bosskampf mit Lebensbalken. Liest nur mit."
+    },
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/MrJPlayGround/DroidDeckCompanions/HEAD/docs/screenshots/hollow-knight-ds/map.png",
+          "caption": "Live-Karte auf dem unteren Bildschirm (AYN Thor)",
+          "source": "https://github.com/MrJPlayGround/DroidDeckCompanions",
+          "credit": "DroidDeckCompanions",
+          "check": "source-verified",
+          "dual": true
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-28",
+      "status": "experimental",
+      "effort": "guided",
+      "id": "droiddeck-companion-mrj",
+      "name": "Hollow Knight – DroidDeck Companion",
+      "release": "pc",
+      "kind": "companion",
+      "edition": "PC (Steam), Version 1.5.12620",
+      "runtime": "DroidDeck (.ddcompanion, BepInEx)",
+      "projects": [
+        "droiddeck-companions-mrj",
+        "droiddeck"
+      ],
+      "features": [
+        "dual-screen",
+        "live-map",
+        "touch-inventory"
+      ],
+      "dualScreen": "Live-Karte, Amulette, Inventar und Jägertagebuch; Masken, Seele und Geo immer sichtbar.",
+      "dualScreenType": "companion",
+      "requires": [
+        "Eigene Steam-Fassung von Hollow Knight (1.5.12620)",
+        "DroidDeck"
+      ],
+      "benefit": "In DroidDeck importieren und für das Spiel einschalten; der Begleiter wird aus der eigenen Spielkopie gezeichnet.",
+      "caveat": "Version 0.1.0; beim ersten Start wird BepInEx aus dem Internet geladen. Andere Spielversionen nicht belegt.",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/MrJPlayGround/DroidDeckCompanions"
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-28",
   "mods": [
     {
       "id": "customknight-skins",

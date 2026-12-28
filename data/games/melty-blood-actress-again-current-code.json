@@ -1,0 +1,77 @@
+{
+  "id": "melty-blood-actress-again-current-code",
+  "title": "Melty Blood: Actress Again Current Code",
+  "franchise": "Melty Blood",
+  "platforms": [
+    "PC"
+  ],
+  "genre": "Kampfspiel",
+  "summary": "2D-Kampfspiel von French-Bread – als statischer Recomp nativ auf Android; auf dem RG DS mit Zugliste auf dem zweiten Bildschirm.",
+  "versions": [
+    {
+      "id": "pc",
+      "name": "PC (2011)",
+      "type": "original",
+      "platforms": [
+        "PC"
+      ],
+      "year": 2011,
+      "note": "Grundlage des Recomps ist die Steam-Fassung (MBAA.exe)."
+    }
+  ],
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/mostazaniikkkk/Re-FrenchBlood/HEAD/docs/img/rgds_combate.png",
+          "caption": "Kampf oben, Porträts und Zuglisten auf dem unteren Bildschirm (RG DS)",
+          "source": "https://github.com/mostazaniikkkk/Re-FrenchBlood",
+          "credit": "Re-FB",
+          "check": "source-verified",
+          "dual": true
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-28",
+      "status": "experimental",
+      "effort": "guided",
+      "id": "re-frenchblood",
+      "name": "Re-FB",
+      "release": "pc",
+      "kind": "recomp",
+      "edition": "PC (Steam, MBAA.exe)",
+      "runtime": "Statische Rekompilierung, nativ ARM64",
+      "projects": [
+        "re-frenchblood"
+      ],
+      "features": [
+        "native-arm",
+        "dual-screen",
+        "controller",
+        "touch",
+        "widescreen"
+      ],
+      "dualScreen": "Porträts und Zuglisten beider Figuren sowie Hinweise; oben das Spiel in 4:3.",
+      "dualScreenType": "integrated",
+      "requires": [
+        "Eigene Steam-Fassung von MELTY BLOOD Actress Again Current Code"
+      ],
+      "benefit": "Laut README auf dem RG DS mit 60 FPS gemessen, Bild für Bild mit der Windows-Fassung verglichen; Touch-Steuerung für Spieler 1.",
+      "caveat": "Den zweiten Bildschirm schaltet die App nur auf dem Anbernic RG DS automatisch ein; ob das auf dem AYN Thor geht, ist nicht belegt.",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/mostazaniikkkk/Re-FrenchBlood"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-28"
+}

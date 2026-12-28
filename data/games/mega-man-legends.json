@@ -1,0 +1,74 @@
+{
+  "id": "mega-man-legends",
+  "title": "Mega Man Legends",
+  "franchise": "Mega Man",
+  "platforms": [
+    "PlayStation",
+    "Nintendo 64"
+  ],
+  "genre": "Action-Adventure",
+  "summary": "3D-Ableger der Mega-Man-Reihe – die N64-Fassung „Mega Man 64“ läuft als Recomp nativ auf Android.",
+  "versions": [
+    {
+      "id": "playstation",
+      "name": "PlayStation (1997)",
+      "type": "original",
+      "platforms": [
+        "PlayStation"
+      ],
+      "year": 1997
+    },
+    {
+      "id": "nintendo-64",
+      "name": "Nintendo 64 – Mega Man 64",
+      "type": "port",
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "note": "Portierung der PlayStation-Fassung; Grundlage von MegaMan64Recompiled."
+    }
+  ],
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-28",
+      "status": "experimental",
+      "effort": "guided",
+      "id": "megaman64-recompiled-mobile",
+      "name": "Mega Man 64: Recompiled (Mobile)",
+      "release": "nintendo-64",
+      "kind": "recomp",
+      "edition": "Mega Man 64, US-ROM",
+      "runtime": "N64Recomp (N64ModernRuntime + RT64), Vulkan",
+      "projects": [
+        "megaman64-recompiled-mobile"
+      ],
+      "features": [
+        "native-arm",
+        "controller",
+        "touch"
+      ],
+      "requires": [
+        "Eigene US-ROM von Mega Man 64",
+        "Android 8.0+, ARM64 mit Vulkan"
+      ],
+      "benefit": "Recomp statt Emulator; Touch-Layouts frei anpassbar, Spielstände bleiben erhalten.",
+      "caveat": "Inoffizielles Community-Projekt; keine Angaben zu getesteten Handhelds.",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/DevZer0D4Y/MegaMan64Recompiled-Mobile"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-28"
+}

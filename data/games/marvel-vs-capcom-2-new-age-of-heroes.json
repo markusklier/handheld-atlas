@@ -3,7 +3,8 @@
   "title": "Marvel vs. Capcom 2: New Age of Heroes",
   "franchise": "Marvel vs. Capcom",
   "platforms": [
-    "Dreamcast"
+    "Dreamcast",
+    "Xbox"
   ],
   "cover": {
     "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Dreamcast/master/Named_Boxarts/Marvel%20vs.%20Capcom%202%20-%20New%20Age%20of%20Heroes%20%28Europe%29.png",
@@ -45,10 +46,69 @@
           "source": "https://github.com/libretro-thumbnails/Sega_-_Dreamcast"
         }
       ]
+    },
+    {
+      "id": "xbox",
+      "name": "Xbox (2002)",
+      "type": "original",
+      "platforms": [
+        "Xbox"
+      ],
+      "year": 2002
     }
   ],
-  "routes": [],
-  "updatedAt": "2026-11-08",
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/dalves408/mvsc2-recomp/HEAD/resources/readme/fight-ryu-wolverine.jpg",
+          "caption": "Ryu gegen Wolverine auf der Jahrmarkt-Bühne",
+          "source": "https://github.com/dalves408/mvsc2-recomp",
+          "credit": "MvC2 Recomp",
+          "check": "source-verified"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-28",
+      "status": "active",
+      "effort": "guided",
+      "id": "mvc2-recomp",
+      "name": "MvC2 Recomp",
+      "release": "xbox",
+      "kind": "recomp",
+      "edition": "Xbox, NTSC-U",
+      "runtime": "Statische Rekompilierung, nativ ARM64",
+      "projects": [
+        "mvc2-recomp"
+      ],
+      "features": [
+        "native-arm",
+        "online",
+        "crossplay",
+        "controller",
+        "touch"
+      ],
+      "requires": [
+        "Eigene Xbox-Fassung (NTSC-U) von Marvel vs. Capcom 2"
+      ],
+      "benefit": "Rollback-Online-Spiel mit öffentlicher Lobby (Windows, Linux, Android gemeinsam); Touch-Menü auf Android.",
+      "caveat": "Inoffizielles Fanprojekt; keine Angaben zu getesteten Handhelds.",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/dalves408/mvsc2-recomp"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-28",
   "wikidata": "Q383700",
   "wikipedia": "https://en.wikipedia.org/wiki/Marvel_vs._Capcom_2%3A_New_Age_of_Heroes",
   "genre": "fighting game"

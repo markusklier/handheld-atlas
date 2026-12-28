@@ -103,8 +103,59 @@
       ]
     }
   ],
-  "routes": [],
-  "updatedAt": "2026-11-11",
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-28",
+      "status": "active",
+      "effort": "guided",
+      "id": "shipwright-android-dual-screen",
+      "name": "Ship of Harkinian (Android Dual Screen)",
+      "release": "nintendo-64",
+      "kind": "decomp",
+      "edition": "N64-ROM (unterstützte Hashes laut ship.equipment)",
+      "runtime": "Shipwright 9.3.0 (Decomp/PC-Port), Android ARM64",
+      "projects": [
+        "shipwright-android-dual-screen"
+      ],
+      "features": [
+        "native-arm",
+        "dual-screen",
+        "widescreen",
+        "high-fps",
+        "mods",
+        "controller",
+        "touch"
+      ],
+      "dualScreen": "Auf dem AYN Thor bleiben Spiel und Menüs oben, HUD und Touch-Steuerung liegen auf dem unteren Bildschirm.",
+      "dualScreenType": "integrated",
+      "requires": [
+        "Eigene, unterstützte Ocarina-of-Time-ROM (.z64)",
+        "Android ARM64"
+      ],
+      "benefit": "Folgt der jeweils neuesten stabilen Shipwright-Version; signierte APK, Updates ohne Neuinstallation.",
+      "caveat": "Inoffizieller Port, nicht von HarbourMasters; Shipwright selbst bietet keine offizielle Android-Fassung.",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Darkaxt/Shipwright-Android-Dual-Screen-Bleeding-Edge"
+        },
+        {
+          "label": "Shipwright (Original)",
+          "url": "https://github.com/HarbourMasters/Shipwright"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-28",
   "wikidata": "Q213911",
   "wikipedia": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Ocarina_of_Time",
   "genre": "action-adventure game",

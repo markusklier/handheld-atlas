@@ -1,0 +1,99 @@
+{
+  "id": "unicorn-overlord",
+  "title": "Unicorn Overlord",
+  "franchise": "Unicorn Overlord",
+  "platforms": [
+    "Nintendo Switch",
+    "PlayStation 4",
+    "PlayStation 5",
+    "Xbox Series"
+  ],
+  "genre": "Taktik-Rollenspiel",
+  "summary": "Taktik-RPG von Vanillaware – auf dem Thor mit Live-Begleiter auf dem zweiten Bildschirm (Peanuts Native/Eden Duo).",
+  "versions": [
+    {
+      "id": "nintendo-switch",
+      "name": "Nintendo Switch (2024)",
+      "type": "original",
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "year": 2024
+    },
+    {
+      "id": "playstation-5",
+      "name": "PlayStation 4/5, Xbox Series (2024)",
+      "type": "original",
+      "platforms": [
+        "PlayStation 4",
+        "PlayStation 5",
+        "Xbox Series"
+      ],
+      "year": 2024
+    }
+  ],
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/AwsomeFox/unicorn-overlord-dsmod-companion/HEAD/screenshots/02-battle.png",
+          "caption": "Kampf-HUD mit taktischer Minikarte auf dem unteren Bildschirm",
+          "source": "https://github.com/AwsomeFox/unicorn-overlord-dsmod-companion",
+          "credit": "Unicorn Overlord Companion",
+          "check": "source-verified",
+          "dual": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/AwsomeFox/unicorn-overlord-dsmod-companion/HEAD/screenshots/01-map.png",
+          "caption": "Überweltkarte auf dem unteren Bildschirm",
+          "source": "https://github.com/AwsomeFox/unicorn-overlord-dsmod-companion",
+          "credit": "Unicorn Overlord Companion",
+          "check": "readme",
+          "dual": true
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-28",
+      "status": "experimental",
+      "effort": "guided",
+      "id": "unicorn-overlord-companion",
+      "name": "Unicorn Overlord Companion",
+      "release": "nintendo-switch",
+      "kind": "companion",
+      "edition": "Switch, Western v1.05 (Title-ID 010069401ADB8000)",
+      "runtime": "Peanuts Native oder Eden Duo (.dsmod)",
+      "projects": [
+        "unicorn-overlord-companion",
+        "peanuts-native",
+        "eden"
+      ],
+      "features": [
+        "dual-screen",
+        "live-map",
+        "touch-inventory"
+      ],
+      "dualScreen": "Live-Karte mit Ebenenfiltern, Kampf-HUD mit taktischer Minikarte, Trupps, Verbündete, Rapport-Tracker, Quests (antippen zum Anheften).",
+      "dualScreenType": "integrated",
+      "requires": [
+        "Eigenes Unicorn Overlord (Switch) in Version 1.05 (westlich)",
+        "Peanuts Native oder Eden Duo"
+      ],
+      "benefit": "Laut README auf einem AYN Thor mit Peanuts Native getestet; Porträts und Karte werden zur Laufzeit aus der eigenen Spielkopie gelesen, Spoiler-Schutz einstellbar.",
+      "caveat": "Beta (v0.2.0-beta.1); andere Spielversionen werden nicht unterstützt.",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/AwsomeFox/unicorn-overlord-dsmod-companion"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-28"
+}

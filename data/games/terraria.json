@@ -331,9 +331,72 @@
       "reports": [],
       "performance": [],
       "dualScreenType": "companion"
+    },
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/Skifchara/terraria-dualscreen-companion/HEAD/docs/screenshots/04_map_en.png",
+          "caption": "Karte und Schnellleiste auf dem unteren Bildschirm",
+          "source": "https://github.com/Skifchara/terraria-dualscreen-companion",
+          "credit": "Terraria Dual Screen Companion",
+          "check": "source-verified",
+          "dual": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Skifchara/terraria-dualscreen-companion/HEAD/docs/screenshots/01_inventory_en.png",
+          "caption": "Inventar auf dem unteren Bildschirm",
+          "source": "https://github.com/Skifchara/terraria-dualscreen-companion",
+          "credit": "Terraria Dual Screen Companion",
+          "check": "readme",
+          "dual": true
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-28",
+      "status": "experimental",
+      "effort": "guided",
+      "id": "terraria-dualscreen-companion",
+      "name": "Terraria Dual Screen Companion",
+      "release": "android-2013",
+      "kind": "companion",
+      "edition": "Offizielle Android-Fassung",
+      "runtime": "TL Pro (Terraria-Launcher)",
+      "projects": [
+        "terraria-dualscreen-companion"
+      ],
+      "features": [
+        "dual-screen",
+        "touch-inventory",
+        "live-map"
+      ],
+      "dualScreen": "Inventar (Ziehen zum Verschieben), Ausrüstung, Crafting, Truhen, Buffs, Karte, Bewohner – aus dem echten Spielzustand.",
+      "dualScreenType": "integrated",
+      "requires": [
+        "Offizielles Terraria für Android",
+        "TL Pro (Google Play)"
+      ],
+      "benefit": "Auf dem AYN Thor gebaut und getestet (laut README); oben läuft das Spiel normal weiter.",
+      "caveat": "Früh, aber nutzbar; nur Einzelspieler.",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Skifchara/terraria-dualscreen-companion"
+        },
+        {
+          "label": "TL Pro (Google Play)",
+          "url": "https://play.google.com/store/apps/details?id=com.pixelcurves.terlauncher"
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-11-19",
+  "updatedAt": "2026-12-28",
   "wikidata": "Q332697",
   "wikipedia": "https://en.wikipedia.org/wiki/Terraria",
   "website": "https://terraria.org/",

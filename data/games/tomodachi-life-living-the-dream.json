@@ -1,0 +1,75 @@
+{
+  "id": "tomodachi-life-living-the-dream",
+  "title": "Tomodachi Life: Living the Dream",
+  "franchise": "Tomodachi Life",
+  "platforms": [
+    "Nintendo Switch"
+  ],
+  "genre": "Lebenssimulation",
+  "summary": "Switch-Nachfolger von Tomodachi Life – auf dem Thor mit Inselkarte und Bewohnerkarten auf dem zweiten Bildschirm (Eden Duo).",
+  "versions": [
+    {
+      "id": "nintendo-switch",
+      "name": "Nintendo Switch (2026)",
+      "type": "original",
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "year": 2026
+    }
+  ],
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/atzski/tomodachi-life-companion/HEAD/images/hero.png",
+          "caption": "Spiel oben, Inselkarte mit denselben Miis unten",
+          "source": "https://github.com/atzski/tomodachi-life-companion",
+          "credit": "Tomodachi Life Dual Screens",
+          "check": "source-verified",
+          "dual": true
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-28",
+      "status": "experimental",
+      "effort": "guided",
+      "id": "tomodachi-life-companion",
+      "name": "Tomodachi Life Dual Screens",
+      "release": "nintendo-switch",
+      "kind": "companion",
+      "edition": "Switch",
+      "runtime": "Eden Duo (.dsmod)",
+      "projects": [
+        "tomodachi-life-companion",
+        "eden"
+      ],
+      "features": [
+        "dual-screen",
+        "live-map"
+      ],
+      "dualScreen": "Live-Karte der Insel mit allen Miis (mit den Modellen des Spiels), Bewohnerkarten, Laden-Seiten mit Vorlieben.",
+      "dualScreenType": "integrated",
+      "requires": [
+        "Eigenes Tomodachi Life: Living the Dream (Switch)",
+        "Eden Duo"
+      ],
+      "benefit": "Ein Tipp auf einen Bewohner lässt das Spiel zu ihm wechseln; Miis erscheinen, nachdem man die Bewohnerliste im Spiel einmal geöffnet hat.",
+      "caveat": "Inoffiziell; laut README für Eden Duo gebaut, Peanuts Native nicht erwähnt.",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/atzski/tomodachi-life-companion"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-28"
+}

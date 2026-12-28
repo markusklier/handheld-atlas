@@ -45,10 +45,128 @@
           "source": "https://github.com/libretro-thumbnails/Sony_-_PlayStation_2"
         }
       ]
+    },
+    {
+      "id": "hd-remaster-pc",
+      "name": "HD Remaster – PC (2016)",
+      "type": "remaster",
+      "platforms": [
+        "PC"
+      ],
+      "year": 2016
+    },
+    {
+      "id": "hd-remaster-switch",
+      "name": "HD Remaster – Nintendo Switch (2019)",
+      "type": "remaster",
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "year": 2019
     }
   ],
-  "routes": [],
-  "updatedAt": "2026-11-08",
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/RetroWave64/Final-Fantasy-X-X-2-HD-Remaster-Recomp/HEAD/docs/images/ffx2-battle.jpg",
+          "caption": "Kampf in FFX-2, unten ATB-Leisten und Gegner",
+          "source": "https://github.com/RetroWave64/Final-Fantasy-X-X-2-HD-Remaster-Recomp",
+          "credit": "FFX/X-2 HD Recomp",
+          "check": "readme",
+          "dual": true
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-28",
+      "status": "experimental",
+      "effort": "guided",
+      "id": "ffx-x2-hd-recomp",
+      "name": "FFX/X-2 HD Remaster Recomp",
+      "release": "hd-remaster-pc",
+      "kind": "recomp",
+      "edition": "HD Remaster, PC (Steam; GOG ungetestet)",
+      "runtime": "Statische Rekompilierung auf dem Gerät, nativ ARM64, Vulkan 1.3",
+      "projects": [
+        "ffx-x2-hd-recomp"
+      ],
+      "features": [
+        "native-arm",
+        "dual-screen",
+        "controller"
+      ],
+      "dualScreen": "Party, Gegner mit Schwächen und Beute, Zugreihenfolge, Karte mit Truhen, Sphärobrett bzw. Kleidungsgitter – live aus dem Spiel.",
+      "dualScreenType": "integrated",
+      "requires": [
+        "Eigene PC-Fassung von Final Fantasy X/X-2 HD Remaster (Steam)",
+        "Android 11+, ARM64, Vulkan 1.3"
+      ],
+      "benefit": "Für den AYN Thor gebaut; die App baut das Spiel einmalig auf dem Gerät (laut README 4–8 Minuten je Spiel auf dem Thor). Erfolge in der App.",
+      "caveat": "Frühe Testversion (v0.2.0); andere Geräte als der Thor und GOG-Dateien ungetestet.",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/RetroWave64/Final-Fantasy-X-X-2-HD-Remaster-Recomp"
+        }
+      ]
+    },
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-28",
+      "status": "experimental",
+      "effort": "guided",
+      "id": "spira-companion",
+      "name": "Spira (Begleiter)",
+      "release": "hd-remaster-switch",
+      "kind": "companion",
+      "edition": "HD Remaster, Switch (Title-ID 0100BC300CB48000)",
+      "runtime": "Peanuts Native oder Eden Duo (.dsmod)",
+      "projects": [
+        "spira-companion",
+        "peanuts-native",
+        "eden",
+        "eden-companions"
+      ],
+      "features": [
+        "dual-screen",
+        "live-map"
+      ],
+      "dualScreen": "Party-Werte und Ausrüstung, lokale Karten, letzte Gespräche und ein spoilerarmes Tagebuch.",
+      "dualScreenType": "integrated",
+      "requires": [
+        "Eigenes Final Fantasy X/X-2 HD Remaster (Switch)",
+        "Peanuts Native oder Eden Duo"
+      ],
+      "benefit": "Laut README auf dem unteren Bildschirm eines AYN Thor mit Eden Duo 1.4.2 aufgenommen; auch im Eden-Duo-Companion-Katalog.",
+      "caveat": "Inoffiziell; liest Porträts und Schrift aus der eigenen Spielkopie.",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Borealising/Spira-Companion"
+        },
+        {
+          "label": "Eden Duo Companions",
+          "url": "https://github.com/igawa6/eden-duo-companions/releases/tag/final-fantasy-x-x-2-hd-remaster-1.1.0"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-28",
   "wikidata": "Q633011",
   "wikipedia": "https://en.wikipedia.org/wiki/Final_Fantasy_X-2",
   "genre": "role-playing video game"

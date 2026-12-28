@@ -1,0 +1,86 @@
+{
+  "id": "signalis",
+  "title": "SIGNALIS",
+  "franchise": "SIGNALIS",
+  "platforms": [
+    "PC",
+    "Nintendo Switch",
+    "PlayStation 4",
+    "Xbox One"
+  ],
+  "genre": "Survival-Horror",
+  "summary": "Survival-Horror von rose-engine – auf Android als nativer Port der Switch-Fassung (Signalles).",
+  "versions": [
+    {
+      "id": "pc",
+      "name": "PC (2022)",
+      "type": "original",
+      "platforms": [
+        "PC"
+      ],
+      "year": 2022
+    },
+    {
+      "id": "nintendo-switch",
+      "name": "Nintendo Switch (2022)",
+      "type": "original",
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "year": 2022
+    },
+    {
+      "id": "playstation-4",
+      "name": "PlayStation 4 / Xbox One (2022)",
+      "type": "original",
+      "platforms": [
+        "PlayStation 4",
+        "Xbox One"
+      ],
+      "year": 2022
+    }
+  ],
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-28",
+      "status": "experimental",
+      "effort": "guided",
+      "id": "signalles",
+      "name": "Signalles",
+      "release": "nintendo-switch",
+      "kind": "native",
+      "edition": "Switch, Version 1.4 (Basisspiel + Update)",
+      "runtime": "Nativer ARM64-Port (Switch-Code), Vulkan",
+      "projects": [
+        "signalles"
+      ],
+      "features": [
+        "native-arm",
+        "controller",
+        "touch"
+      ],
+      "requires": [
+        "Eigenes SIGNALIS (Switch) mit Update 1.4 und eigenen prod.keys",
+        "Android 10+, ARM64 mit Vulkan, rund 5,5 GB frei"
+      ],
+      "benefit": "Kein Switch-Emulator nötig; Voreinstellung „Auto“ wählt Einstellungen passend zum Gerät, 720p wie im Handheld-Modus oder 1080p (Docked).",
+      "caveat": "Inoffizielles Einzelprojekt (Version 1.01); keine Angaben zu getesteten Handhelds.",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/RE4LeonMeow/Signalles"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-28"
+}

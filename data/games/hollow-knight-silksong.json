@@ -455,10 +455,62 @@
       "reports": [],
       "performance": [],
       "checkedAt": "2026-12-21"
+    },
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/MrJPlayGround/DroidDeckCompanions/HEAD/docs/screenshots/silksong-ds/tools.jpg",
+          "caption": "Werkzeuge und Wappen auf dem unteren Bildschirm",
+          "source": "https://github.com/MrJPlayGround/DroidDeckCompanions",
+          "credit": "DroidDeckCompanions",
+          "check": "readme",
+          "dual": true
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-28",
+      "status": "experimental",
+      "effort": "guided",
+      "id": "droiddeck-companion-mrj",
+      "name": "Hollow Knight: Silksong – DroidDeck Companion",
+      "release": "pc",
+      "kind": "companion",
+      "edition": "PC (Steam), Version 1.1.33502",
+      "runtime": "DroidDeck (.ddcompanion, BepInEx)",
+      "projects": [
+        "droiddeck-companions-mrj",
+        "droiddeck"
+      ],
+      "features": [
+        "dual-screen",
+        "live-map",
+        "touch-inventory"
+      ],
+      "dualScreen": "Live-Karte, Werkzeuge und Wappen, Aufgaben, Inventar und Tagebuch; Leben, Seide und Rosenkränze immer sichtbar.",
+      "dualScreenType": "companion",
+      "requires": [
+        "Eigene Steam-Fassung von Hollow Knight: Silksong (1.1.33502)",
+        "DroidDeck"
+      ],
+      "benefit": "In DroidDeck importieren und für das Spiel einschalten; der Begleiter wird aus der eigenen Spielkopie gezeichnet.",
+      "caveat": "Version 0.1.0; beim ersten Start wird BepInEx aus dem Internet geladen. Andere Spielversionen nicht belegt.",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/MrJPlayGround/DroidDeckCompanions"
+        }
+      ]
     }
   ],
   "mods": [],
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-28",
   "cover": {
     "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030300/library_600x900_2x.jpg",
     "source": "https://store.steampowered.com/app/1030300/"

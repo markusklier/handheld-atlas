@@ -79,8 +79,66 @@
       ]
     }
   ],
-  "routes": [],
-  "updatedAt": "2026-11-08",
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/teton-dev/3comp/HEAD/docs/screenshots/3comp-picker.jpg",
+          "caption": "Spielauswahl auf beiden Bildschirmen des AYN Thor",
+          "source": "https://github.com/teton-dev/3comp",
+          "credit": "3comp",
+          "check": "source-verified",
+          "dual": true
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-28",
+      "status": "experimental",
+      "effort": "guided",
+      "id": "3comp",
+      "name": "3comp (EmblemDS)",
+      "release": "nintendo-3ds",
+      "kind": "recomp",
+      "edition": "3DS, US-Fassung (entschlüsselt)",
+      "runtime": "Statische Rekompilierung nach ARM64",
+      "projects": [
+        "3comp"
+      ],
+      "features": [
+        "native-arm",
+        "two-screens",
+        "upscaling",
+        "widescreen",
+        "high-fps",
+        "mods"
+      ],
+      "dualScreen": "Beide 3DS-Bildschirme nativ auf den zwei Displays.",
+      "dualScreenType": "native",
+      "requires": [
+        "Eigene, entschlüsselte 3DS-Kopie von Fire Emblem Shadows of Valentia"
+      ],
+      "benefit": "Kein 3DS-Emulator: bis 4× Auflösung, 16:9, 60 FPS in Kämpfen, HD-Texturen. Auf AYN Thor und Retroid Pocket Duo mit US-Fassungen getestet (laut README).",
+      "caveat": "Früher Stand; laut README nur die ersten Kapitel gespielt, später sind Fehler möglich. EmblemDS heißt jetzt 3comp.",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/teton-dev/3comp"
+        },
+        {
+          "label": "EmblemDS (alt)",
+          "url": "https://github.com/teton-dev/EmblemDS"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-28",
   "wikidata": "Q28450801",
   "wikipedia": "https://en.wikipedia.org/wiki/Fire_Emblem_Echoes%3A_Shadows_of_Valentia",
   "genre": "tactical role-playing game",

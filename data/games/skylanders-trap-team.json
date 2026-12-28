@@ -3,7 +3,8 @@
   "title": "Skylanders: Trap Team",
   "franchise": "Skylanders",
   "platforms": [
-    "Xbox 360"
+    "Xbox 360",
+    "Wii U"
   ],
   "genre": "Action-Adventure",
   "summary": "Skylanders: Trap Team läuft auf Android nativ als Rekompilierung der Xbox-360-Fassung, installiert über den Launcher Core of Light – das Portal-Menü liegt auf dem Thor auf dem zweiten Bildschirm.",
@@ -16,6 +17,15 @@
       "platforms": [
         "Xbox 360"
       ]
+    },
+    {
+      "id": "wii-u",
+      "name": "Wii U (2014)",
+      "type": "original",
+      "platforms": [
+        "Wii U"
+      ],
+      "year": 2014
     }
   ],
   "routes": [
@@ -110,10 +120,49 @@
           "url": "https://github.com/PixDel/SkylandersCoreOfLight-Android"
         }
       ]
+    },
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-28",
+      "status": "experimental",
+      "effort": "advanced",
+      "id": "trap-team-android-expanivers",
+      "name": "Skylanders Trap Team (Wii-U-Recomp)",
+      "release": "wii-u",
+      "kind": "recomp",
+      "edition": "Wii U, EU v16",
+      "runtime": "Statische Rekompilierung (Basis: ZeldaWWHDRecomp), Vulkan",
+      "projects": [
+        "trap-team-android-expanivers"
+      ],
+      "features": [
+        "native-arm",
+        "controller"
+      ],
+      "requires": [
+        "Eigene Wii-U-Fassung von Skylanders Trap Team (EU, v16)",
+        "APK selbst bauen (das Repository enthält keine APK)"
+      ],
+      "benefit": "Emuliertes Traptanium-Portal mit Bildermenü (Figur, Falle, Item), Schurken bleiben gefangen, Figuren-Editor, Speicherstände und Import von Cemu-Spielständen.",
+      "caveat": "Keine fertige APK: alles aus der eigenen Spielkopie Erzeugte muss man selbst bauen. Schwesterprojekt des SWAP-Force-Ports.",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Expanivers/Skylanders-Trap-Team-Android-Port"
+        }
+      ]
     }
   ],
   "mods": [],
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-28",
   "wikidata": "Q16743202",
   "wikipedia": "https://en.wikipedia.org/wiki/Skylanders%3A_Trap_Team",
   "cover": {

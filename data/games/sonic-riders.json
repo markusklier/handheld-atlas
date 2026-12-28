@@ -1,0 +1,97 @@
+{
+  "id": "sonic-riders",
+  "title": "Sonic Riders",
+  "franchise": "Sonic the Hedgehog",
+  "platforms": [
+    "Nintendo GameCube",
+    "PlayStation 2",
+    "Xbox",
+    "PC"
+  ],
+  "genre": "Rennspiel",
+  "summary": "Hoverboard-Rennspiel von Sonic Team – als Recomp „Riders Rebuilt“ nativ auf Android, mit Online-Rennen.",
+  "versions": [
+    {
+      "id": "nintendo-gamecube",
+      "name": "Nintendo GameCube (2006)",
+      "type": "original",
+      "platforms": [
+        "Nintendo GameCube"
+      ],
+      "year": 2006
+    },
+    {
+      "id": "playstation-2",
+      "name": "PlayStation 2 (2006)",
+      "type": "original",
+      "platforms": [
+        "PlayStation 2"
+      ],
+      "year": 2006
+    },
+    {
+      "id": "xbox",
+      "name": "Xbox (2006)",
+      "type": "original",
+      "platforms": [
+        "Xbox"
+      ],
+      "year": 2006
+    },
+    {
+      "id": "pc",
+      "name": "PC (2006)",
+      "type": "original",
+      "platforms": [
+        "PC"
+      ],
+      "year": 2006
+    }
+  ],
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-28",
+      "status": "active",
+      "effort": "guided",
+      "id": "riders-rebuilt",
+      "name": "Riders Rebuilt",
+      "release": "nintendo-gamecube",
+      "kind": "recomp",
+      "edition": "GameCube-Disc (eigenes Abbild)",
+      "runtime": "Statische Rekompilierung, nativ ARM64",
+      "projects": [
+        "riders-rebuilt"
+      ],
+      "features": [
+        "native-arm",
+        "controller",
+        "touch",
+        "online",
+        "crossplay",
+        "high-fps"
+      ],
+      "requires": [
+        "Eigenes Disc-Abbild von Sonic Riders (GameCube)",
+        "Android 11+, 64-Bit"
+      ],
+      "benefit": "Online-Rennen plattformübergreifend (PC, Linux, Android, Mac, iOS), Installer ohne PC (Beta). Laut README 60 FPS auf einem Galaxy S23 Ultra.",
+      "caveat": "Noch vor Version 1.0; Silver und Blaze brauchen zusätzlich ein eigenes Sonic Riders: Zero Gravity.",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/teclilla18/sonic-riders-recomp"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-28"
+}

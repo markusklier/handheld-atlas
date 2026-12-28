@@ -7430,6 +7430,249 @@
         "url": "https://github.com/xenophobentx/takedawn/releases/tag/v0.3.1",
         "date": "2026-11-06"
       }
+    },
+    {
+      "id": "latsop-redux",
+      "name": "latsoP Redux",
+      "kind": "port",
+      "url": "https://github.com/RE4LeonMeow/latsoP-Redux",
+      "repo": "RE4LeonMeow/latsoP-Redux",
+      "description": "Inoffizieller nativer Android-Port von POSTAL Redux: führt den Code der Switch-Fassung direkt aus, mit Touch-Steuerung, Controller-Unterstützung und eigenem Launcher.",
+      "games": [
+        "postal-redux"
+      ],
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "signalles",
+      "name": "Signalles",
+      "kind": "port",
+      "url": "https://github.com/RE4LeonMeow/Signalles",
+      "repo": "RE4LeonMeow/Signalles",
+      "description": "Inoffizieller nativer Android-Port von SIGNALIS (Switch-Fassung 1.4) mit Touch-Steuerung, Controller-Unterstützung und eigenem Launcher.",
+      "games": [
+        "signalis"
+      ],
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "tome4-android",
+      "name": "ToME4 Android",
+      "kind": "port",
+      "url": "https://github.com/xqz42/ToME4-Android",
+      "repo": "xqz42/ToME4-Android",
+      "description": "Inoffizieller ARM64-Android-Port von Tales of Maj'Eyal (T-Engine 4, Version 1.7.6) mit Touch-Steuerung, Inventar- und Talent-Oberfläche; die offiziellen Spieldateien lädt die App von te4.org.",
+      "games": [
+        "tales-of-maj-eyal"
+      ],
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "arkham-asylum-recomp",
+      "name": "Batman: Arkham Asylum for Android",
+      "kind": "port",
+      "url": "https://github.com/Plastiquewind/BatmanArkhamAsylumRecomp",
+      "repo": "Plastiquewind/BatmanArkhamAsylumRecomp",
+      "description": "Nativer ARM64-Android-Port der Steam-Fassung von Batman: Arkham Asylum per statischer Rekompilierung, mit Win32/Direct3D-9-Host (DXVK auf Turnip oder OpenGL ES).",
+      "games": [
+        "batman-arkham-asylum"
+      ],
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "riders-rebuilt",
+      "name": "Riders Rebuilt (Sonic Riders Recomp)",
+      "kind": "port",
+      "url": "https://github.com/teclilla18/sonic-riders-recomp",
+      "repo": "teclilla18/sonic-riders-recomp",
+      "description": "Statische Rekompilierung der GameCube-Fassung von Sonic Riders für Windows, Linux, Mac, Android, iOS und Switch-Homebrew, mit Online-Rennen bis acht Spieler.",
+      "games": [
+        "sonic-riders"
+      ],
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "re-frenchblood",
+      "name": "Re-FB (Melty Blood Recomp)",
+      "kind": "port",
+      "url": "https://github.com/mostazaniikkkk/Re-FrenchBlood",
+      "repo": "mostazaniikkkk/Re-FrenchBlood",
+      "description": "Statische Rekompilierung von MELTY BLOOD Actress Again Current Code (Steam) für Windows, Android (ARM64) und Batocera; auf dem Anbernic RG DS mit Zusatzanzeige auf dem unteren Bildschirm.",
+      "games": [
+        "melty-blood-actress-again-current-code"
+      ],
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "unicorn-overlord-companion",
+      "name": "Unicorn Overlord Second-Screen Companion",
+      "kind": "companion",
+      "url": "https://github.com/AwsomeFox/unicorn-overlord-dsmod-companion",
+      "repo": "AwsomeFox/unicorn-overlord-dsmod-companion",
+      "description": "Live-Begleiter (.dsmod) für Unicorn Overlord (Switch, Western v1.05) in Peanuts Native und Eden Duo: Karte, Kampf-HUD, Trupps, Verbündete, Rapport und Quests auf dem zweiten Bildschirm.",
+      "games": [
+        "unicorn-overlord"
+      ],
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "megaman64-recompiled-mobile",
+      "name": "Mega Man 64: Recompiled – Mobile",
+      "kind": "port",
+      "url": "https://github.com/DevZer0D4Y/MegaMan64Recompiled-Mobile",
+      "repo": "DevZer0D4Y/MegaMan64Recompiled-Mobile",
+      "description": "Android- und iOS-Port von MegaMan64Recompiled (N64ModernRuntime, RT64) mit anpassbarer Touch-Steuerung, Controller-Unterstützung und ROM-Import.",
+      "games": [
+        "mega-man-legends"
+      ],
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "kakarot-thor-companion",
+      "name": "Kakarot Thor Companion",
+      "kind": "companion",
+      "url": "https://github.com/bitesnake3/kakarot-thor-companion",
+      "repo": "bitesnake3/kakarot-thor-companion",
+      "description": "Begleiter für den zweiten Bildschirm zu DRAGON BALL Z: KAKAROT (Switch) in Peanuts Native und Eden Duo: Live-Karte, Items, Charaktere, Story, Community-Tafeln und Kampfanzeige.",
+      "games": [
+        "dragon-ball-z-kakarot"
+      ],
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "tomodachi-life-companion",
+      "name": "Tomodachi Life Dual Screens",
+      "kind": "companion",
+      "url": "https://github.com/atzski/tomodachi-life-companion",
+      "repo": "atzski/tomodachi-life-companion",
+      "description": "Kostenloses Modul für Eden Duo auf dem AYN Thor: Live-Inselkarte mit allen Miis, Bewohnerkarten (Antippen führt das Spiel hin), Laden-Infos zu Tomodachi Life: Living the Dream.",
+      "games": [
+        "tomodachi-life-living-the-dream"
+      ],
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "trap-team-android-expanivers",
+      "name": "Skylanders Trap Team – Android port (Expanivers)",
+      "kind": "port",
+      "url": "https://github.com/Expanivers/Skylanders-Trap-Team-Android-Port",
+      "repo": "Expanivers/Skylanders-Trap-Team-Android-Port",
+      "description": "Nativer Android- (ARM64, Vulkan) und Windows-Port der Wii-U-Fassung von Skylanders Trap Team (EU, v16) per statischer Rekompilierung, mit emuliertem Traptanium-Portal und Figuren-Editor.",
+      "games": [
+        "skylanders-trap-team"
+      ],
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "mvc2-recomp",
+      "name": "MvC2 Recomp",
+      "kind": "port",
+      "url": "https://github.com/dalves408/mvsc2-recomp",
+      "repo": "dalves408/mvsc2-recomp",
+      "description": "Marvel vs. Capcom 2 (Xbox, NTSC-U) statisch rekompiliert als natives Programm für Windows, Linux und Android, mit Rollback-Netcode und öffentlichem Server.",
+      "games": [
+        "marvel-vs-capcom-2-new-age-of-heroes"
+      ],
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "ffx-x2-hd-recomp",
+      "name": "Final Fantasy X/X-2 HD Remaster Recomp",
+      "kind": "port",
+      "url": "https://github.com/RetroWave64/Final-Fantasy-X-X-2-HD-Remaster-Recomp",
+      "repo": "RetroWave64/Final-Fantasy-X-X-2-HD-Remaster-Recomp",
+      "description": "Die PC-Fassung von Final Fantasy X/X-2 HD Remaster (Steam/GOG) als native ARM64-Android-App für den AYN Thor: Spiel oben, Party, Gegner, Sphärobrett und Kleidungsgitter live unten.",
+      "games": [
+        "final-fantasy-x",
+        "final-fantasy-x-2"
+      ],
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "spira-companion",
+      "name": "Spira",
+      "kind": "companion",
+      "url": "https://github.com/Borealising/Spira-Companion",
+      "repo": "Borealising/Spira-Companion",
+      "description": "Touch-Begleiter für Final Fantasy X/X-2 HD Remaster (Switch) in Peanuts Native und Eden Duo: Party-Werte, Karten, Ausrüstung, Dialogverlauf und spoilerarmes Tagebuch.",
+      "games": [
+        "final-fantasy-x",
+        "final-fantasy-x-2"
+      ],
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "sprixie-companion",
+      "name": "Sprixie",
+      "kind": "companion",
+      "url": "https://github.com/Borealising/Sprixie-Companion",
+      "repo": "Borealising/Sprixie-Companion",
+      "description": "Touch-Begleiter für Super Mario 3D World + Bowser’s Fury in Peanuts Native: Kurse, Sammelobjekte, Live-Ansicht und Reserve-Item per Tipp.",
+      "games": [
+        "super-mario-3d-world-bowser-s-fury"
+      ],
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "terraria-dualscreen-companion",
+      "name": "Terraria Dual Screen Companion",
+      "kind": "companion",
+      "url": "https://github.com/Skifchara/terraria-dualscreen-companion",
+      "repo": "Skifchara/terraria-dualscreen-companion",
+      "description": "Begleiter für den zweiten Bildschirm zur Android-Fassung von Terraria (über TL Pro): Inventar, Ausrüstung, Crafting, Truhen, Buffs und Karte live und per Touch. Auf dem AYN Thor entwickelt.",
+      "games": [
+        "terraria"
+      ],
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "shipwright-android-dual-screen",
+      "name": "Shipwright Android Dual Screen – Bleeding Edge",
+      "kind": "port",
+      "url": "https://github.com/Darkaxt/Shipwright-Android-Dual-Screen-Bleeding-Edge",
+      "repo": "Darkaxt/Shipwright-Android-Dual-Screen-Bleeding-Edge",
+      "description": "Inoffizieller Android-Port von Ship of Harkinian (Shipwright 9.3.0) mit Dual-Screen-Unterstützung aus chilhaps/Shipwright-Android-Dual-Screen; auf dem AYN Thor HUD und Touch-Steuerung unten.",
+      "games": [
+        "the-legend-of-zelda-ocarina-of-time"
+      ],
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "3comp",
+      "name": "3comp (früher EmblemDS)",
+      "kind": "port",
+      "url": "https://github.com/teton-dev/3comp",
+      "repo": "teton-dev/3comp",
+      "description": "3DS-Spiele statisch nach ARM64 rekompiliert für Android-Handhelds, zuerst für AYN Thor und Retroid Pocket Duo; getestet vor allem mit Fire Emblem Awakening, Fates und Echoes. Früher EmblemDS/ExaltDS.",
+      "games": [
+        "fire-emblem-awakening",
+        "fire-emblem-fates",
+        "fire-emblem-echoes-shadows-of-valentia"
+      ],
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "droiddeck-companions-mrj",
+      "name": "DroidDeckCompanions (MrJPlayGround)",
+      "kind": "companion",
+      "url": "https://github.com/MrJPlayGround/DroidDeckCompanions",
+      "repo": "MrJPlayGround/DroidDeckCompanions",
+      "description": "Begleiter für den zweiten Bildschirm zu PC-Spielen in DroidDeck: Hollow Knight und Hollow Knight: Silksong (Live-Karte, Amulette/Werkzeuge, Inventar, Jägertagebuch).",
+      "games": [
+        "hollow-knight",
+        "hollow-knight-silksong"
+      ],
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "obtainium-android-recomps",
+      "name": "Obtainium Android Recomps",
+      "kind": "directory",
+      "url": "https://github.com/heyalmoo/Obtainium-Android-Recomps",
+      "repo": "heyalmoo/Obtainium-Android-Recomps",
+      "description": "Obtainium-Importpaket für native Android-Ports, Decomps und Recomps klassischer Spiele (N64, GameCube, Wii, Xbox); Quelle für weitere Funde.",
+      "games": [],
+      "checkedAt": "2026-12-28"
     }
   ]
 }
