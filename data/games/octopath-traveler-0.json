@@ -21,26 +21,26 @@
       "reports": [
         {
           "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/98eccf32-1a6e-4d96-8c94-993c40811de8",
+          "url": "https://www.emuready.com/listings/3a9feb75-47c9-47e3-949f-9e06e58b9586",
           "device": "AYN Thor Pro",
           "emulator": "Eden",
           "rating": "Great",
           "ratingDe": "Sehr gut",
           "rank": 2,
-          "summary": "At first I thought it was just \"OK\" performance. But I remembered I was only testing the base 1.0 game to see if it would run. Make sure to update the game version and get the latest product keys and firmware. Performanc",
-          "votes": 4,
-          "date": "2025-12-07",
+          "summary": "Runs at a steady 30fps Ive only tested to the first fight where I would get a red screen during the fight but after some tweaks it seems I got rid of it I have emulate bgr565 enabled also use asynchronous shaders turn of",
+          "votes": 0,
+          "date": "2026-09-21",
           "settings": {
-            "Emulator Version": "0.0.4-rc1-standard",
-            "Driver Version": "[KIMCHI Turnip] v26.0.0 - Revision 5|||Turnip_v26.0.0_R5.zip",
+            "Game Version": "1.0.5",
+            "Average FPS": "30",
+            "Docked Mode": "True",
             "Limit Speed": "True",
-            "Accuracy Level": "Normal",
-            "Resolution": "1",
-            "Disk shader cache": "True",
-            "VSync Mode": "FIFO (On)",
-            "Anti-aliasing method": "None",
-            "Anisotropic filtering": "Default",
-            "Window adapting filter": "Bilinear"
+            "GPU API": "Vulkan",
+            "CPU accuracy": "Accurate",
+            "CPU backend": "Native code execution (NCE)",
+            "Enhanced Frame Pacing": "True",
+            "VRAM Usage Mode": "Conservative",
+            "NVDEC Emulation": "CPU"
           }
         },
         {
@@ -93,6 +93,18 @@
         },
         {
           "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/98eccf32-1a6e-4d96-8c94-993c40811de8",
+          "device": "AYN Thor Pro",
+          "emulator": "Eden",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "At first I thought it was just \"OK\" performance. But I remembered I was only testing the base 1.0 game to see if it would run. Make sure to update the game version and get the latest product keys and firmware. Performanc",
+          "votes": 4,
+          "date": "2025-12-07"
+        },
+        {
+          "source": "EmuReady",
           "url": "https://www.emuready.com/listings/8e97df5d-a8a6-4f31-8049-4ff9fcd4418f",
           "device": "AYN Thor Max",
           "emulator": "Citron",
@@ -126,18 +138,6 @@
           "summary": "Make sure you're using Citron 0.11.0 and that you've set the \"Software Keyboard Applet mode\" option in Citron's \"Applets on Android\" settings to HLE. Otherwise, you won't have access to the virtual keyboard to enter info",
           "votes": 1,
           "date": "2025-12-04"
-        },
-        {
-          "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/3a9feb75-47c9-47e3-949f-9e06e58b9586",
-          "device": "AYN Thor Pro",
-          "emulator": "Eden",
-          "rating": "Great",
-          "ratingDe": "Sehr gut",
-          "rank": 2,
-          "summary": "Runs at a steady 30fps Ive only tested to the first fight where I would get a red screen during the fight but after some tweaks it seems I got rid of it I have emulate bgr565 enabled also use asynchronous shaders turn of",
-          "votes": 0,
-          "date": "2026-09-21"
         },
         {
           "source": "EmuReady",

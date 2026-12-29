@@ -15,7 +15,18 @@
       "platforms": [
         "Nintendo Switch"
       ],
-      "year": 2026
+      "year": 2026,
+      "reports": [],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/253f0193-f490-4413-a8e5-75ca803c0b9a"
+        },
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/851fc3e5-bf18-4549-9ff5-6edc96a6e2c2"
+        }
+      ]
     }
   ],
   "routes": [
@@ -34,6 +45,41 @@
           "credit": "Tomodachi Life Dual Screens",
           "check": "source-verified",
           "dual": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/atzski/tomodachi-life-companion/HEAD/images/visite.png",
+          "caption": "Below, Tim",
+          "source": "https://github.com/atzski/tomodachi-life-companion",
+          "credit": "Tomodachi Life Dual Screens",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/atzski/tomodachi-life-companion/HEAD/images/magasins.png",
+          "caption": "The food shop is open on top. Below, a dish is selected: a question mark shows w",
+          "source": "https://github.com/atzski/tomodachi-life-companion",
+          "credit": "Tomodachi Life Dual Screens",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/atzski/tomodachi-life-companion/HEAD/images/suit_vetements.png",
+          "caption": "The clothes shop on top, the residents",
+          "source": "https://github.com/atzski/tomodachi-life-companion",
+          "credit": "Tomodachi Life Dual Screens",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/atzski/tomodachi-life-companion/HEAD/images/suit_deco.png",
+          "caption": "The interior shop on top, the houses and interiors below",
+          "source": "https://github.com/atzski/tomodachi-life-companion",
+          "credit": "Tomodachi Life Dual Screens",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/atzski/tomodachi-life-companion/HEAD/images/construire.png",
+          "caption": "The island builder is open on top, with a tree in hand. Below, a round pad and b",
+          "source": "https://github.com/atzski/tomodachi-life-companion",
+          "credit": "Tomodachi Life Dual Screens",
+          "check": "readme"
         }
       ],
       "reports": [],
@@ -71,5 +117,12 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-28"
+  "updatedAt": "2026-12-28",
+  "wikidata": "Q133567959",
+  "website": "https://www.nintendo.com/jp/switch/blfga/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tomodachi_Life%3A_Living_the_Dream",
+  "cover": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/d/d7/Tomodachi_Life_-_Living_The_Dream.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/Tomodachi_Life%3A_Living_the_Dream"
+  }
 }

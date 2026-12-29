@@ -18,7 +18,23 @@
       "platforms": [
         "Nintendo GameCube"
       ],
-      "year": 2006
+      "year": 2006,
+      "cover": {
+        "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Sonic%20Riders%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%29.png",
+        "source": "https://github.com/libretro-thumbnails/Nintendo_-_GameCube"
+      },
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Sonic%20Riders%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%29.png",
+          "caption": "Nintendo GameCube-Fassung",
+          "source": "https://github.com/libretro-thumbnails/Nintendo_-_GameCube"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Titles/Sonic%20Riders%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%29.png",
+          "caption": "Titelbild",
+          "source": "https://github.com/libretro-thumbnails/Nintendo_-_GameCube"
+        }
+      ]
     },
     {
       "id": "playstation-2",
@@ -27,7 +43,23 @@
       "platforms": [
         "PlayStation 2"
       ],
-      "year": 2006
+      "year": 2006,
+      "cover": {
+        "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Boxarts/Sonic%20Riders%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%29.png",
+        "source": "https://github.com/libretro-thumbnails/Sony_-_PlayStation_2"
+      },
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Snaps/Sonic%20Riders%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%29.png",
+          "caption": "PlayStation 2-Fassung",
+          "source": "https://github.com/libretro-thumbnails/Sony_-_PlayStation_2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation_2/master/Named_Titles/Sonic%20Riders%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%29.png",
+          "caption": "Titelbild",
+          "source": "https://github.com/libretro-thumbnails/Sony_-_PlayStation_2"
+        }
+      ]
     },
     {
       "id": "xbox",
@@ -56,7 +88,50 @@
       "steps": [],
       "verification": "ai-unverified",
       "testedOn": [],
-      "screenshots": [],
+      "screenshots": [
+        {
+          "url": "https://github.com/user-attachments/assets/03c0c04d-b4b9-4850-964c-cbb636541a58",
+          "caption": "Riders Rebuilt Banner",
+          "source": "https://github.com/teclilla18/sonic-riders-recomp",
+          "credit": "Riders Rebuilt (Sonic Riders Recomp)",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/teclilla18/sonic-riders-recomp/HEAD/docs/images/v0.16.0/two-new-racers.jpg",
+          "caption": "New in v0.16.0: Silver and Blaze on a new third row of Player Entry",
+          "source": "https://github.com/teclilla18/sonic-riders-recomp",
+          "credit": "Riders Rebuilt (Sonic Riders Recomp)",
+          "check": "readme"
+        },
+        {
+          "url": "https://i.redd.it/20rt6qvlpr1e1.gif",
+          "caption": "Sonic wearing green racing goggles",
+          "source": "https://github.com/teclilla18/sonic-riders-recomp",
+          "credit": "Riders Rebuilt (Sonic Riders Recomp)",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/teclilla18/sonic-riders-recomp/HEAD/docs/images/riders-plus/lv5-level-up.jpg",
+          "caption": "LEVEL UP!! to Lv. 5, Metal City",
+          "source": "https://github.com/teclilla18/sonic-riders-recomp",
+          "credit": "Riders Rebuilt (Sonic Riders Recomp)",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/teclilla18/sonic-riders-recomp/HEAD/docs/images/riders-plus/gold-capsule-298.jpg",
+          "caption": "1st place at Lv. 5 with 402 rings, 298 km/h, a gold 100 ring capsule beside the ",
+          "source": "https://github.com/teclilla18/sonic-riders-recomp",
+          "credit": "Riders Rebuilt (Sonic Riders Recomp)",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/teclilla18/sonic-riders-recomp/HEAD/docs/images/riders-plus/lv5-boost.jpg",
+          "caption": "Boosting at Lv. 5 with 433 rings, 293 km/h",
+          "source": "https://github.com/teclilla18/sonic-riders-recomp",
+          "credit": "Riders Rebuilt (Sonic Riders Recomp)",
+          "check": "readme"
+        }
+      ],
       "reports": [],
       "performance": [],
       "checkedAt": "2026-12-28",
@@ -93,5 +168,23 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-28"
+  "updatedAt": "2026-12-28",
+  "wikidata": "Q683373",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sonic_Riders",
+  "cover": {
+    "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Boxarts/Sonic%20Riders%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%29.png",
+    "source": "https://github.com/libretro-thumbnails/Nintendo_-_GameCube"
+  },
+  "screenshots": [
+    {
+      "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Snaps/Sonic%20Riders%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%29.png",
+      "caption": "Originalspiel",
+      "source": "https://github.com/libretro-thumbnails/Nintendo_-_GameCube"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_GameCube/master/Named_Titles/Sonic%20Riders%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%29.png",
+      "caption": "Titelbild",
+      "source": "https://github.com/libretro-thumbnails/Nintendo_-_GameCube"
+    }
+  ]
 }

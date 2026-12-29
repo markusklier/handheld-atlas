@@ -18,7 +18,39 @@
       "platforms": [
         "PC"
       ],
-      "year": 2022
+      "year": 2022,
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/5f636881-82fc-428a-9f19-b150d6d514a6",
+          "device": "Samsung Galaxy S23 Ultra (SD)",
+          "emulator": "GameNative",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "",
+          "votes": 0,
+          "date": "2026-06-04",
+          "settings": {
+            "Emulator Version": "v1.0.0-prerelease",
+            "Container Variant": "bionic",
+            "Wine Version": "proton-11.0.-1-arm64ec-1",
+            "Resolution (Screen Size)": "1280x720",
+            "Audio Driver": "pulse",
+            "Steam Type": "normal",
+            "Startup Selection": "Essential (Load only essential services)",
+            "32-bit Emulator": "fex",
+            "64-bit Emulator": "fex",
+            "Box64 Version": "0.4.2"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/075764f2-f472-4e6b-91c0-6280d1c35908"
+        }
+      ]
     },
     {
       "id": "nintendo-switch",
@@ -27,7 +59,14 @@
       "platforms": [
         "Nintendo Switch"
       ],
-      "year": 2022
+      "year": 2022,
+      "reports": [],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/3f897c83-30a3-48e0-ac3d-d7bb820b8d2a"
+        }
+      ]
     },
     {
       "id": "playstation-4",
@@ -82,5 +121,44 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-28"
+  "updatedAt": "2026-12-28",
+  "wikidata": "Q109828410",
+  "website": "https://rose-engine.org/signalis/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Signalis",
+  "cover": {
+    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1262350/library_600x900_2x.jpg",
+    "source": "https://store.steampowered.com/app/1262350/"
+  },
+  "screenshots": [
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1262350/ss_a2603694154878b8260c1dd498a06168cad012a4.1920x1080.jpg?t=1773697315",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1262350/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1262350/ss_9d602346170b19121e4baec94f5fab54cc43637c.1920x1080.jpg?t=1773697315",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1262350/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1262350/ss_dc87789ecfa2f83dd58ac778866fbf7fdc1ec99a.1920x1080.jpg?t=1773697315",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1262350/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1262350/ss_bb676746c44db01c2bd7ca78616032984f958106.1920x1080.jpg?t=1773697315",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1262350/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1262350/ss_4ec0c13288054a99bc3987680a914ccda834e7f6.1920x1080.jpg?t=1773697315",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1262350/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1262350/ss_f7eb1a1944c4c9d3142bedb800ad3a43a6f82a60.1920x1080.jpg?t=1773697315",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/1262350/"
+    }
+  ]
 }

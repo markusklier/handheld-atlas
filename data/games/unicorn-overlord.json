@@ -18,7 +18,111 @@
       "platforms": [
         "Nintendo Switch"
       ],
-      "year": 2024
+      "year": 2024,
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/f9b5427a-0a66-4407-af80-81e6118582cf",
+          "device": "AYN Odin 2 Portal Max",
+          "emulator": "Eden",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "",
+          "votes": 1,
+          "date": "2026-05-02",
+          "settings": {
+            "Emulator Version": "Nightly (1991bd18ef)",
+            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T26-toasted.adpkg|||turnip_mrpurple_T26-toas",
+            "Docked Mode": "True",
+            "Accuracy Level": "Normal",
+            "Resolution": "1",
+            "Disk shader cache": "True",
+            "VSync Mode": "FIFO (On)",
+            "Anti-aliasing method": "None",
+            "Anisotropic filtering": "Default",
+            "Window adapting filter": "Bilinear"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/6db266bb-054a-424f-b7f8-65f1306468ca",
+          "device": "AYN Thor Max",
+          "emulator": "Eden",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "",
+          "votes": 2,
+          "date": "2026-05-02",
+          "settings": {
+            "Emulator Version": "Nightly (1991bd18ef)",
+            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T26-toasted.adpkg|||turnip_mrpurple_T26-toas",
+            "Docked Mode": "True",
+            "Accuracy Level": "Normal",
+            "Resolution": "1",
+            "Disk shader cache": "True",
+            "VSync Mode": "FIFO (On)",
+            "Anti-aliasing method": "None",
+            "Anisotropic filtering": "Default",
+            "Window adapting filter": "Bilinear"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/4507edf7-e9e5-4686-9e9f-0a3cb1d6881f",
+          "device": "AYN Odin 2 Portal Pro",
+          "emulator": "Eden",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Consistent 60 fps without graphical glitches in docked mode",
+          "votes": 2,
+          "date": "2025-11-02"
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/ea21f02a-6c04-4e92-a902-da4764474cc3",
+          "device": "AYN Odin 2",
+          "emulator": "Citron",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "60 to 50fps",
+          "votes": 1,
+          "date": "2025-06-19",
+          "settings": {
+            "Emulator Version": "latest version of citron",
+            "Driver Version": "Mesa Turnip driver v25.2.0 - Revision 7",
+            "Accuracy Level": "Normal",
+            "Resolution": "native resolution",
+            "VSync Mode": "FIFO (On)",
+            "Window adapting filter": "Bilinear",
+            "Anti-aliasing method": "None",
+            "Anisotropic filtering": "Default",
+            "Audio output engine": "Auto",
+            "GPU API": "Vulkan"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/3926f196-3a50-47dc-9f85-c77f3adf5b98",
+          "device": "Retroid Pocket 6",
+          "emulator": "Eden",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "Occasional slow downs",
+          "votes": 0,
+          "date": "2026-10-25"
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/ca741a0c-fa78-4e1b-b9ce-bfa24fa12496"
+        }
+      ]
     },
     {
       "id": "playstation-5",
@@ -56,6 +160,20 @@
           "credit": "Unicorn Overlord Companion",
           "check": "readme",
           "dual": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/AwsomeFox/unicorn-overlord-dsmod-companion/HEAD/screenshots/03-squads.png",
+          "caption": "Squads & Synergy",
+          "source": "https://github.com/AwsomeFox/unicorn-overlord-dsmod-companion",
+          "credit": "Unicorn Overlord Second-Screen Companion",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/AwsomeFox/unicorn-overlord-dsmod-companion/HEAD/screenshots/05-quests.png",
+          "caption": "Quests & Pinning",
+          "source": "https://github.com/AwsomeFox/unicorn-overlord-dsmod-companion",
+          "credit": "Unicorn Overlord Second-Screen Companion",
+          "check": "readme"
         }
       ],
       "reports": [],
@@ -95,5 +213,12 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-28"
+  "updatedAt": "2026-12-28",
+  "wikidata": "Q122561024",
+  "website": "https://unicorn-overlord.com",
+  "wikipedia": "https://en.wikipedia.org/wiki/Unicorn_Overlord",
+  "cover": {
+    "url": "https://upload.wikimedia.org/wikipedia/en/a/a1/Unicorn_Overlord_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source": "https://en.wikipedia.org/wiki/Unicorn_Overlord"
+  }
 }

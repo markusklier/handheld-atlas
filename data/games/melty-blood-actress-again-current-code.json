@@ -35,6 +35,41 @@
           "credit": "Re-FB",
           "check": "source-verified",
           "dual": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mostazaniikkkk/Re-FrenchBlood/HEAD/docs/img/win_combate.png",
+          "caption": "A match on Windows, in 16:9",
+          "source": "https://github.com/mostazaniikkkk/Re-FrenchBlood",
+          "credit": "Re-FB (Melty Blood Recomp)",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mostazaniikkkk/Re-FrenchBlood/HEAD/docs/img/win_menu.png",
+          "caption": "Main menu",
+          "source": "https://github.com/mostazaniikkkk/Re-FrenchBlood",
+          "credit": "Re-FB (Melty Blood Recomp)",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mostazaniikkkk/Re-FrenchBlood/HEAD/docs/img/win_seleccion.png",
+          "caption": "Character select",
+          "source": "https://github.com/mostazaniikkkk/Re-FrenchBlood",
+          "credit": "Re-FB (Melty Blood Recomp)",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mostazaniikkkk/Re-FrenchBlood/HEAD/docs/img/win_arcade.png",
+          "caption": "Arcade",
+          "source": "https://github.com/mostazaniikkkk/Re-FrenchBlood",
+          "credit": "Re-FB (Melty Blood Recomp)",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mostazaniikkkk/Re-FrenchBlood/HEAD/docs/img/win_salto.png",
+          "caption": "Versus",
+          "source": "https://github.com/mostazaniikkkk/Re-FrenchBlood",
+          "credit": "Re-FB (Melty Blood Recomp)",
+          "check": "readme"
         }
       ],
       "reports": [],
@@ -73,5 +108,41 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-28"
+  "updatedAt": "2026-12-28",
+  "cover": {
+    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/411370/library_600x900_2x.jpg",
+    "source": "https://store.steampowered.com/app/411370/"
+  },
+  "screenshots": [
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/411370/ss_9b0cd8830203f5cf9960de66bca13f41bdd8df55.1920x1080.jpg?t=1671010910",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/411370/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/411370/ss_613b9e50b4931f380ea2607565a43c815d4b8e5b.1920x1080.jpg?t=1671010910",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/411370/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/411370/ss_ffad21561843047c110825128497d0af81b0bfc6.1920x1080.jpg?t=1671010910",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/411370/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/411370/ss_a94428f1cda92250ce21dae53e0354c3b5313258.1920x1080.jpg?t=1671010910",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/411370/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/411370/ss_bc6ed3decb782031574ef0c5521b98c85cbf3151.1920x1080.jpg?t=1671010910",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/411370/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/411370/ss_0d36a0cf2315a0000a2cf7ba53767afdfe16aa46.1920x1080.jpg?t=1671010910",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/411370/"
+    }
+  ]
 }

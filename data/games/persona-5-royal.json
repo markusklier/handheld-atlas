@@ -17,6 +17,30 @@
       "reports": [
         {
           "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/653176ee-712d-4576-bf8c-b3043a429c7d",
+          "device": "AYN Thor Max",
+          "emulator": "Eden",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "game runs perfectly fine",
+          "votes": 2,
+          "date": "2026-09-12",
+          "settings": {
+            "Emulator Version": "0.2.1",
+            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T26-toasted.adpkg|||turnip_mrpurple_T26-toas",
+            "Docked Mode": "True",
+            "Accuracy Level": "Normal",
+            "Resolution": "1",
+            "Disk shader cache": "True",
+            "VSync Mode": "FIFO (On)",
+            "Anti-aliasing method": "None",
+            "Anisotropic filtering": "Default",
+            "Window adapting filter": "Bilinear"
+          }
+        },
+        {
+          "source": "EmuReady",
           "url": "https://www.emuready.com/listings/1cec68b1-6956-475c-b81b-7bf2ed35439a",
           "device": "AYN Thor Base",
           "emulator": "Eden",
@@ -41,42 +65,6 @@
         },
         {
           "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/f2468440-f35f-498c-8cc8-fd384f79d7a2",
-          "device": "AYN Thor Max",
-          "emulator": "Eden",
-          "rating": "Perfect",
-          "ratingDe": "Perfekt",
-          "rank": 1,
-          "summary": "",
-          "votes": 4,
-          "date": "2026-05-02",
-          "settings": {
-            "Emulator Version": "Nightly (1991bd18ef)",
-            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T26-toasted.adpkg|||turnip_mrpurple_T26-toas",
-            "Docked Mode": "True",
-            "Accuracy Level": "Normal",
-            "Resolution": "1",
-            "Disk shader cache": "True",
-            "VSync Mode": "FIFO (On)",
-            "Anti-aliasing method": "None",
-            "Anisotropic filtering": "Default",
-            "Window adapting filter": "Bilinear"
-          }
-        },
-        {
-          "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/653176ee-712d-4576-bf8c-b3043a429c7d",
-          "device": "AYN Thor Max",
-          "emulator": "Eden",
-          "rating": "Perfect",
-          "ratingDe": "Perfekt",
-          "rank": 1,
-          "summary": "game runs perfectly fine",
-          "votes": 2,
-          "date": "2026-09-12"
-        },
-        {
-          "source": "EmuReady",
           "url": "https://www.emuready.com/listings/8dcf6cec-2e3c-4324-a31e-1c3d2970b075",
           "device": "AYN Odin 2 Portal Max",
           "emulator": "Eden",
@@ -86,6 +74,30 @@
           "summary": "",
           "votes": 2,
           "date": "2026-05-02"
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/f2468440-f35f-498c-8cc8-fd384f79d7a2",
+          "device": "AYN Thor Max",
+          "emulator": "Eden",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "",
+          "votes": 4,
+          "date": "2026-05-02"
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/34898eb8-bf2a-42f1-89fa-c743f933222d",
+          "device": "Xiaomi Poco F6 Pro",
+          "emulator": "Eden",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "No graphics glitches. Just set the CPU Backend to Dynamic. Dont use any 60 FPS mod if you dint want to have graphical glitches",
+          "votes": 0,
+          "date": "2026-01-15"
         },
         {
           "source": "EmuReady",
@@ -110,18 +122,6 @@
           "summary": "Latest version and drivers let me play this perfectly without adjusting any other settings.",
           "votes": 2,
           "date": "2025-12-17"
-        },
-        {
-          "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/34898eb8-bf2a-42f1-89fa-c743f933222d",
-          "device": "Xiaomi Poco F6 Pro",
-          "emulator": "Eden",
-          "rating": "Perfect",
-          "ratingDe": "Perfekt",
-          "rank": 1,
-          "summary": "No graphics glitches. Just set the CPU Backend to Dynamic. Dont use any 60 FPS mod if you dint want to have graphical glitches",
-          "votes": 0,
-          "date": "2026-01-15"
         },
         {
           "source": "EmuReady",
@@ -161,6 +161,18 @@
         },
         {
           "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/2254e686-88ab-4f2f-8ca4-d9180114ec36",
+          "device": "Samsung Galaxy S23 (SD)",
+          "emulator": "Eden",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "40-60 FPS with uncapped Mod Slight flickering, if it bothers you can up accuracy level to high while sacrificing high framerates",
+          "votes": 1,
+          "date": "2025-12-17"
+        },
+        {
+          "source": "EmuReady",
           "url": "https://www.emuready.com/listings/1d138e53-ea67-4ae6-be2e-401d0f6e3c27",
           "device": "AYN Odin 2 Portal Pro",
           "emulator": "Skyline",
@@ -182,18 +194,6 @@
             "Multicore CPU Emulation": "True",
             "Docked Mode": "True"
           }
-        },
-        {
-          "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/2254e686-88ab-4f2f-8ca4-d9180114ec36",
-          "device": "Samsung Galaxy S23 (SD)",
-          "emulator": "Eden",
-          "rating": "Great",
-          "ratingDe": "Sehr gut",
-          "rank": 2,
-          "summary": "40-60 FPS with uncapped Mod Slight flickering, if it bothers you can up accuracy level to high while sacrificing high framerates",
-          "votes": 1,
-          "date": "2025-12-17"
         }
       ],
       "links": [

@@ -26,7 +26,50 @@
       "steps": [],
       "verification": "ai-unverified",
       "testedOn": [],
-      "screenshots": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/xqz42/ToME4-Android/HEAD/Docs/images/import.png",
+          "caption": "Import game files",
+          "source": "https://github.com/xqz42/ToME4-Android",
+          "credit": "ToME4 Android",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/xqz42/ToME4-Android/HEAD/Docs/images/import-ja.png",
+          "caption": "ゲームファイルのインポート",
+          "source": "https://github.com/xqz42/ToME4-Android",
+          "credit": "ToME4 Android",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/xqz42/ToME4-Android/HEAD/Docs/images/en-bag.png",
+          "caption": "Inventory",
+          "source": "https://github.com/xqz42/ToME4-Android",
+          "credit": "ToME4 Android",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/xqz42/ToME4-Android/HEAD/Docs/images/ja-bag.png",
+          "caption": "所持品",
+          "source": "https://github.com/xqz42/ToME4-Android",
+          "credit": "ToME4 Android",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/xqz42/ToME4-Android/HEAD/Docs/images/en-skill.png",
+          "caption": "Talent tree",
+          "source": "https://github.com/xqz42/ToME4-Android",
+          "credit": "ToME4 Android",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/xqz42/ToME4-Android/HEAD/Docs/images/ja-skill.png",
+          "caption": "スキル",
+          "source": "https://github.com/xqz42/ToME4-Android",
+          "credit": "ToME4 Android",
+          "check": "readme"
+        }
+      ],
       "reports": [],
       "performance": [],
       "checkedAt": "2026-12-28",
@@ -59,5 +102,44 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-28"
+  "updatedAt": "2026-12-28",
+  "wikidata": "Q3530074",
+  "website": "https://te4.org/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tales_of_Maj%27Eyal",
+  "cover": {
+    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/259680/library_600x900_2x.jpg",
+    "source": "https://store.steampowered.com/app/259680/"
+  },
+  "screenshots": [
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/259680/ss_f746ac830cfcb018993cee5ce12d88a773851d68.1920x1080.jpg?t=1790200302",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/259680/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/259680/ss_a7162ecd300a44063ea1e75c9a84e37c08954298.1920x1080.jpg?t=1790200302",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/259680/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/259680/ss_c5f348875bed7e2c720bd745b77244b76a4e660a.1920x1080.jpg?t=1790200302",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/259680/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/259680/ss_bbd7da3fd0df59f7c3024fec92ecc89573bb2097.1920x1080.jpg?t=1790200302",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/259680/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/259680/ss_0f70e1ec5ad6a6854f4810ca259d5e7d8bddcb9e.1920x1080.jpg?t=1790200302",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/259680/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/259680/ss_625defdc8595ccd1f455d469e8b3eff6aa76cbd4.1920x1080.jpg?t=1790200302",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/259680/"
+    }
+  ]
 }

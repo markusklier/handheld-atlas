@@ -18,7 +18,14 @@
       "platforms": [
         "PC"
       ],
-      "year": 2020
+      "year": 2020,
+      "reports": [],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/a9cb8955-078b-4f16-ae9c-86e349a1b17e"
+        }
+      ]
     },
     {
       "id": "playstation-4",
@@ -37,7 +44,39 @@
       "platforms": [
         "Nintendo Switch"
       ],
-      "year": 2021
+      "year": 2021,
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/5232352b-76ab-44b1-ac5e-5aa750d74dde",
+          "device": "Retroid Pocket 6",
+          "emulator": "Eden",
+          "rating": "Playable",
+          "ratingDe": "Spielbar",
+          "rank": 3,
+          "summary": "I enabled the \"Force Maximum Clock Speed\" option in the graphics settings. Shader loading causes stuttering. Occasionally, it freezes almost completely, then resumes. Changing drivers or other settings didn't seem to mak",
+          "votes": 0,
+          "date": "2026-04-16",
+          "settings": {
+            "Emulator Version": "0.2.0-rc2",
+            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T26-toasted.adpkg|||turnip_mrpurple_T26-toas",
+            "Limit Speed": "True",
+            "Accuracy Level": "Normal",
+            "Resolution": "1",
+            "Disk shader cache": "True",
+            "VSync Mode": "FIFO (On)",
+            "Anti-aliasing method": "None",
+            "Anisotropic filtering": "Default",
+            "Window adapting filter": "Bilinear"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/2b438162-9965-4942-8367-1d7046a4d366"
+        }
+      ]
     }
   ],
   "routes": [
@@ -64,6 +103,34 @@
           "credit": "Kakarot Thor Companion",
           "check": "readme",
           "dual": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/bitesnake3/kakarot-thor-companion/HEAD/screenshots/world-map.jpg",
+          "caption": "World Map",
+          "source": "https://github.com/bitesnake3/kakarot-thor-companion",
+          "credit": "Kakarot Thor Companion",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/bitesnake3/kakarot-thor-companion/HEAD/screenshots/fast-travel.jpg",
+          "caption": "Fast Travel in DAIMA",
+          "source": "https://github.com/bitesnake3/kakarot-thor-companion",
+          "credit": "Kakarot Thor Companion",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/bitesnake3/kakarot-thor-companion/HEAD/screenshots/z-combo.jpg",
+          "caption": "Z Combo button",
+          "source": "https://github.com/bitesnake3/kakarot-thor-companion",
+          "credit": "Kakarot Thor Companion",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/bitesnake3/kakarot-thor-companion/HEAD/screenshots/scene.jpg",
+          "caption": "While a scene plays",
+          "source": "https://github.com/bitesnake3/kakarot-thor-companion",
+          "credit": "Kakarot Thor Companion",
+          "check": "readme"
         }
       ],
       "reports": [],
@@ -103,5 +170,44 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-28"
+  "updatedAt": "2026-12-28",
+  "wikidata": "Q67387574",
+  "website": "https://dbar.bn-ent.net/",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dragon_Ball_Z%3A_Kakarot",
+  "cover": {
+    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/851850/library_600x900_2x.jpg",
+    "source": "https://store.steampowered.com/app/851850/"
+  },
+  "screenshots": [
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/851850/ss_bfda57d08727dd5281892e13b594121b897ea407.1920x1080.jpg?t=1769139697",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/851850/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/851850/ss_04e44a1a23446c5ab3fa2a32320ae7abde77ff6a.1920x1080.jpg?t=1769139697",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/851850/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/851850/ss_98935e58c3a3fcbe51b09c64cf2945427132ff2d.1920x1080.jpg?t=1769139697",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/851850/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/851850/ss_f6f995f4dab00ab33dae1b7a0c05cc0ab8e7d62e.1920x1080.jpg?t=1769139697",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/851850/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/851850/ss_7e67328c91605dca4f905d66b8259c3c2a6450d0.1920x1080.jpg?t=1769139697",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/851850/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/851850/ss_654f59aa78b9a2c6192a3a63b752eff6c1b78d48.1920x1080.jpg?t=1769139697",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/851850/"
+    }
+  ]
 }

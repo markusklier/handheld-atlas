@@ -81,6 +81,41 @@
           "credit": "FFX/X-2 HD Recomp",
           "check": "readme",
           "dual": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/RetroWave64/Final-Fantasy-X-X-2-HD-Remaster-Recomp/HEAD/docs/images/ffx-battle.jpg",
+          "caption": "A battle in FFX with the top screen",
+          "source": "https://github.com/RetroWave64/Final-Fantasy-X-X-2-HD-Remaster-Recomp",
+          "credit": "Final Fantasy X/X-2 HD Remaster Recomp",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/RetroWave64/Final-Fantasy-X-X-2-HD-Remaster-Recomp/HEAD/docs/images/ffx-map.jpg",
+          "caption": "Kilika Woods in FFX; the bottom screen shows the map and its treasure chests",
+          "source": "https://github.com/RetroWave64/Final-Fantasy-X-X-2-HD-Remaster-Recomp",
+          "credit": "Final Fantasy X/X-2 HD Remaster Recomp",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/RetroWave64/Final-Fantasy-X-X-2-HD-Remaster-Recomp/HEAD/docs/images/ffx-sphere-grid.jpg",
+          "caption": "FFX",
+          "source": "https://github.com/RetroWave64/Final-Fantasy-X-X-2-HD-Remaster-Recomp",
+          "credit": "Final Fantasy X/X-2 HD Remaster Recomp",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/RetroWave64/Final-Fantasy-X-X-2-HD-Remaster-Recomp/HEAD/docs/images/ffx2-garment-grid.jpg",
+          "caption": "FFX 2",
+          "source": "https://github.com/RetroWave64/Final-Fantasy-X-X-2-HD-Remaster-Recomp",
+          "credit": "Final Fantasy X/X-2 HD Remaster Recomp",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/RetroWave64/Final-Fantasy-X-X-2-HD-Remaster-Recomp/HEAD/docs/images/ffx-layouts.jpg",
+          "caption": "The options for FFX",
+          "source": "https://github.com/RetroWave64/Final-Fantasy-X-X-2-HD-Remaster-Recomp",
+          "credit": "Final Fantasy X/X-2 HD Remaster Recomp",
+          "check": "readme"
         }
       ],
       "reports": [],
@@ -124,7 +159,50 @@
       "steps": [],
       "verification": "ai-unverified",
       "testedOn": [],
-      "screenshots": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/Borealising/Spira-Companion/HEAD/docs/screenshots/launch-121.png",
+          "caption": "The two guides over a sunlit lagoon",
+          "source": "https://github.com/Borealising/Spira-Companion",
+          "credit": "Spira",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Borealising/Spira-Companion/HEAD/docs/screenshots/growth-121.png",
+          "caption": "Tidus's eight field stats and AP to the next Sphere Level",
+          "source": "https://github.com/Borealising/Spira-Companion",
+          "credit": "Spira",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Borealising/Spira-Companion/HEAD/docs/screenshots/battle-121.png",
+          "caption": "Rikku and Paine in battle with the field layout and a recent HP change",
+          "source": "https://github.com/Borealising/Spira-Companion",
+          "credit": "Spira",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Borealising/Spira-Companion/HEAD/docs/screenshots/roadway-121.png",
+          "caption": "Tidus’s heading and nearby markers on the main roadway",
+          "source": "https://github.com/Borealising/Spira-Companion",
+          "credit": "Spira",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Borealising/Spira-Companion/HEAD/docs/screenshots/arena-121.png",
+          "caption": "All 13 hunting areas with their names hidden on an early save",
+          "source": "https://github.com/Borealising/Spira-Companion",
+          "credit": "Spira",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Borealising/Spira-Companion/HEAD/docs/screenshots/home-x2-121.png",
+          "caption": "Rikku and Paine with the Home shortcuts and their dresspheres",
+          "source": "https://github.com/Borealising/Spira-Companion",
+          "credit": "Spira",
+          "check": "readme"
+        }
+      ],
       "reports": [],
       "performance": [],
       "checkedAt": "2026-12-28",
