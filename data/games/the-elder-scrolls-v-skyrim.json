@@ -87,36 +87,12 @@
           "ratingDe": "Perfekt",
           "rank": 1,
           "summary": "Runs perfect on low settings. 120fps in the open, 55 fps minimum in Whiterun.",
-          "votes": 0,
+          "votes": 1,
           "date": "2026-11-18",
           "settings": {
             "Emulator Version": "0.7.1",
             "Store": "Steam",
             "Game Version": "1.9.32.0.8"
-          }
-        },
-        {
-          "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/b2463977-fa8c-4e8d-b986-6fab53a0824c",
-          "device": "AYN Thor Max",
-          "emulator": "GameHub",
-          "rating": "Great",
-          "ratingDe": "Sehr gut",
-          "rank": 2,
-          "summary": "Follow the below steps to get sound (particularly music and voices) fully working! 1. In General tab of Skyrim's settings, go to \"Enter Container Desktop.\" 2. Navigate to My Computer -> Drive X -> DirectX10, and find DXS",
-          "votes": 1,
-          "date": "2026-01-26",
-          "settings": {
-            "Emulator Version": "v5.1.3",
-            "Using GameHub Lite": "True",
-            "Native Rendering+": "Disabled",
-            "Game Resolution": "1280 x 720",
-            "Compatibility Layer": "proton10.0-x64x-1",
-            "Translation Parameters": "Game Preset",
-            "DInput Library": "Prefer Native",
-            "GPU Driver": "turnip_v.26.0.0_R1",
-            "Surface Format": "BGRA8",
-            "Audio Driver": "Pulse"
           }
         },
         {
@@ -141,6 +117,30 @@
             "Dynamic Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T26-toasted.adpkg|||turnip_mrpurple_T26-toas",
             "DX Wrapper": "DXVK",
             "DXVK Version": "2.7.1"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/b2463977-fa8c-4e8d-b986-6fab53a0824c",
+          "device": "AYN Thor Max",
+          "emulator": "GameHub",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "Follow the below steps to get sound (particularly music and voices) fully working! 1. In General tab of Skyrim's settings, go to \"Enter Container Desktop.\" 2. Navigate to My Computer -> Drive X -> DirectX10, and find DXS",
+          "votes": 1,
+          "date": "2026-01-26",
+          "settings": {
+            "Emulator Version": "v5.1.3",
+            "Using GameHub Lite": "True",
+            "Native Rendering+": "Disabled",
+            "Game Resolution": "1280 x 720",
+            "Compatibility Layer": "proton10.0-x64x-1",
+            "Translation Parameters": "Game Preset",
+            "DInput Library": "Prefer Native",
+            "GPU Driver": "turnip_v.26.0.0_R1",
+            "Surface Format": "BGRA8",
+            "Audio Driver": "Pulse"
           }
         }
       ]

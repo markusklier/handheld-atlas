@@ -20,6 +20,36 @@
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Saints_Row_(2006_video_game)"
+        },
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/181f2f41-161a-44ea-a4a6-e43098220ae2"
+        }
+      ],
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/02584c58-6c69-4475-9fe7-3f0a7752a916",
+          "device": "Retroid Pocket 6",
+          "emulator": "Xendroid+",
+          "rating": "Playable",
+          "ratingDe": "Spielbar",
+          "rank": 3,
+          "summary": "",
+          "votes": 0,
+          "date": "2026-12-27",
+          "settings": {
+            "Emulator Version": "0.6.0",
+            "Driver Version": "[KIMCHI Turnip] Qualcomm Driver v840|||Qualcomm_840_adpkg.zip",
+            "Frame generation (ZeroFG)": "off",
+            "Frame generation multiplier": "2",
+            "Scaling & sharpening": "bilinear",
+            "Resolution scale, width (real)": "1",
+            "Resolution scale, height (real)": "1",
+            "Anisotropic filtering": "-1",
+            "Antialiasing": "none",
+            "Reduce color banding": "True"
+          }
         }
       ]
     }

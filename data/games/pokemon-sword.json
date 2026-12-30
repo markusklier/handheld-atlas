@@ -45,30 +45,6 @@
         },
         {
           "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/892a86e0-b020-4d6b-89e2-4890f4b9dbd0",
-          "device": "AYN Thor Pro",
-          "emulator": "Eden",
-          "rating": "Perfect",
-          "ratingDe": "Perfekt",
-          "rank": 1,
-          "summary": "Game runs at a steady 30FPS with occasional small dips and rare graphical glitches. Tried increasing resolution to 1080p/1620p and framerate dipped to 25FPS. I haven't tested in larger areas to see if there's any dips, b",
-          "votes": 3,
-          "date": "2026-03-15",
-          "settings": {
-            "Emulator Version": "0.2.0-rc1",
-            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T23-toasted.adpkg|||turnip_mrpurple_T23-toas",
-            "Docked Mode": "True",
-            "Limit Speed": "True",
-            "Accuracy Level": "Normal",
-            "Resolution": "1",
-            "Disk shader cache": "True",
-            "Use reactive flushing": "True",
-            "VSync Mode": "FIFO (On)",
-            "Anti-aliasing method": "None"
-          }
-        },
-        {
-          "source": "EmuReady",
           "url": "https://www.emuready.com/listings/8baf4f83-7d5f-40ec-901c-1fb496b4f26a",
           "device": "AYN Thor Max",
           "emulator": "Eden",
@@ -77,7 +53,19 @@
           "rank": 1,
           "summary": "",
           "votes": 2,
-          "date": "2026-05-02"
+          "date": "2026-05-02",
+          "settings": {
+            "Emulator Version": "Nightly (1991bd18ef)",
+            "Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T26-toasted.adpkg|||turnip_mrpurple_T26-toas",
+            "Docked Mode": "True",
+            "Accuracy Level": "Normal",
+            "Resolution": "1",
+            "Disk shader cache": "True",
+            "VSync Mode": "FIFO (On)",
+            "Anti-aliasing method": "None",
+            "Anisotropic filtering": "Default",
+            "Window adapting filter": "Bilinear"
+          }
         },
         {
           "source": "EmuReady",
@@ -90,6 +78,18 @@
           "summary": "Runs perfectly on base game Divine Sword works perfectly too",
           "votes": 0,
           "date": "2026-04-19"
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/892a86e0-b020-4d6b-89e2-4890f4b9dbd0",
+          "device": "AYN Thor Pro",
+          "emulator": "Eden",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Game runs at a steady 30FPS with occasional small dips and rare graphical glitches. Tried increasing resolution to 1080p/1620p and framerate dipped to 25FPS. I haven't tested in larger areas to see if there's any dips, b",
+          "votes": 3,
+          "date": "2026-03-15"
         },
         {
           "source": "EmuReady",

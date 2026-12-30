@@ -119,114 +119,6 @@
       "reports": [
         {
           "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/e1d0721b-3d45-4919-9c8b-86f5697bbe7a",
-          "device": "AYN Thor Pro",
-          "emulator": "GameNative",
-          "rating": "Perfect",
-          "ratingDe": "Perfekt",
-          "rank": 1,
-          "summary": "The config settings don't seem to matter much, what needs to work for the game to boot are 3 things: Wine Mono installed Test DirectX works (in open container start menu under ) Override for the icu library is applied. W",
-          "votes": 18,
-          "date": "2026-01-02",
-          "settings": {
-            "Emulator Version": "0.6.1",
-            "Graphics Driver": "Turnip (Adreno)",
-            "DX Wrapper": "DXVK",
-            "DXVK Version": "2.6.1-gplasync",
-            "Audio Driver": "PulseAudio",
-            "Box64 Version": "0.3.6",
-            "Box64 Preset": "Performance",
-            "Startup Selection": "Normal (Load all services)",
-            "Resolution (Screen Size)": "1920*1080",
-            "Average FPS": "60"
-          }
-        },
-        {
-          "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/bb02c091-2ac3-4f12-82e9-87d6d2b288e0",
-          "device": "Retroid Pocket 6",
-          "emulator": "GameNative",
-          "rating": "Perfect",
-          "ratingDe": "Perfekt",
-          "rank": 1,
-          "summary": "**The game need configuration. ** 1. Click 3 dots -> Open Container -> start -> System Tools -> Instal Wine Mono (wait for it to download and instal) 2. start -> System Tools -> Wine Configuration -> Libraries tab -> cli",
-          "votes": 7,
-          "date": "2026-02-21",
-          "settings": {
-            "Emulator Version": "v0.7.2",
-            "Graphics Driver": "Turnip (Adreno)",
-            "DX Wrapper": "DXVK",
-            "DXVK Version": "2.4-gplasync",
-            "DX Wrapper Config (Version, Frame Rate, Max Memory)": "DXVK Version -> 2.4.1-gplasync -> Max Device memory 4096MB",
-            "Audio Driver": "PulseAudio",
-            "Environment Variables": "Graphics driver: turnip26.0.0_R8\nProton-10.0-arm64ec-2",
-            "Box64 Version": "0.3.6",
-            "Box64 Preset": "Performance",
-            "Resolution (Screen Size)": "1920x1080"
-          }
-        },
-        {
-          "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/bea412f7-0186-4de0-a733-01bdc44323ba",
-          "device": "AYN Thor Max",
-          "emulator": "GameHub",
-          "rating": "Perfect",
-          "ratingDe": "Perfekt",
-          "rank": 1,
-          "summary": "",
-          "votes": 5,
-          "date": "2025-11-07",
-          "settings": {
-            "Emulator Version": "v5.0.4",
-            "Using GameHub Lite": "True",
-            "Native Rendering+": "Disabled",
-            "Game Resolution": "1280 x 720",
-            "Compatibility Layer": "wine10.0-x64-2",
-            "Translation Parameters": "Intermediate",
-            "DInput Library": "Prefer Native",
-            "GPU Driver": "turnip",
-            "Surface Format": "RGBA8",
-            "Audio Driver": "Pulse"
-          }
-        },
-        {
-          "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/f41511c5-d1fd-4b97-b223-0051a2e3b49f",
-          "device": "AYN Thor Max",
-          "emulator": "GameNative",
-          "rating": "Perfect",
-          "ratingDe": "Perfekt",
-          "rank": 1,
-          "summary": "",
-          "votes": 3,
-          "date": "2026-05-07"
-        },
-        {
-          "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/99ea4f75-fcea-4b7c-92ce-150608bea874",
-          "device": "AYN Thor Max",
-          "emulator": "GameNative",
-          "rating": "Perfect",
-          "ratingDe": "Perfekt",
-          "rank": 1,
-          "summary": "Set video memory size to 4096MB. Vanilla runs fine and easily at 1080p. To run with mods, run the game inside GameNative once, then download [SMAPI](https://www.nexusmods.com/stardewvalley/mods/2400) for Windows. Unzip t",
-          "votes": 3,
-          "date": "2025-11-22"
-        },
-        {
-          "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/1ed8d9c1-8e75-4f37-bfc0-a3f100065a0e",
-          "device": "AYN Thor Max",
-          "emulator": "GameNative",
-          "rating": "Perfect",
-          "ratingDe": "Perfekt",
-          "rank": 1,
-          "summary": "Runs good no issues. Default settings once changed to Vortek (Universal) driver",
-          "votes": 3,
-          "date": "2025-11-04"
-        },
-        {
-          "source": "EmuReady",
           "url": "https://www.emuready.com/listings/5d33ed2e-a501-4f4b-9067-8e13fc89076b",
           "device": "Samsung Galaxy S23 (SD)",
           "emulator": "DroidDeck",
@@ -240,18 +132,6 @@
             "Emulator Version": "0.7.11",
             "Store": "Steam"
           }
-        },
-        {
-          "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/084f2c93-b9e4-43dd-a281-ae90621c34de",
-          "device": "Nubia Z50 Ultra",
-          "emulator": "GameNative",
-          "rating": "Perfect",
-          "ratingDe": "Perfekt",
-          "rank": 1,
-          "summary": "Actually used the Nubia Z70 Ultra but it wouldn't show in the dropdown. Click 3 dots -> Open Container -> start -> System Tools -> Install Wine Mono (wait for it to download and install) start -> System Tools -> Wine Con",
-          "votes": 1,
-          "date": "2026-03-28"
         },
         {
           "source": "EmuReady",
@@ -287,7 +167,127 @@
           "rank": 1,
           "summary": "",
           "votes": 0,
-          "date": "2026-05-10"
+          "date": "2026-05-10",
+          "settings": {
+            "Emulator Version": "v_6.0.2_Overseas",
+            "Native Rendering+": "Disabled",
+            "Game Resolution": "1280 x 720",
+            "Compatibility Layer": "proton10.0-x64x-1",
+            "Translation Parameters": "Game Preset",
+            "DInput Library": "Prefer Native",
+            "GPU Driver": "turnip_v26.1.0_R4",
+            "Surface Format": "RGBA8",
+            "Audio Driver": "Pulse",
+            "VKD3D Version": "vkd3d-2.12"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/f41511c5-d1fd-4b97-b223-0051a2e3b49f",
+          "device": "AYN Thor Max",
+          "emulator": "GameNative",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "",
+          "votes": 3,
+          "date": "2026-05-07",
+          "settings": {
+            "Emulator Version": "0.9.1",
+            "Container Variant": "bionic",
+            "Wine Version": "proton-9.0-arm64ec",
+            "Resolution (Screen Size)": "1920x1080 (16:9)",
+            "Audio Driver": "pulse",
+            "Steam Type": "normal",
+            "Graphics Driver": "Turnip (Adreno)",
+            "Dynamic Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T26-toasted.adpkg|||turnip_mrpurple_T26-toas",
+            "DX Wrapper": "DXVK",
+            "DXVK Version": "2.4.1-gplasync"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/084f2c93-b9e4-43dd-a281-ae90621c34de",
+          "device": "Nubia Z50 Ultra",
+          "emulator": "GameNative",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Actually used the Nubia Z70 Ultra but it wouldn't show in the dropdown. Click 3 dots -> Open Container -> start -> System Tools -> Install Wine Mono (wait for it to download and install) start -> System Tools -> Wine Con",
+          "votes": 1,
+          "date": "2026-03-28",
+          "settings": {
+            "Emulator Version": "0.8.1",
+            "Container Variant": "bionic",
+            "Wine Version": "proton-9.0-x86_64",
+            "Resolution (Screen Size)": "1920x1080 (16:9)",
+            "Audio Driver": "alsa",
+            "Steam Type": "normal",
+            "Graphics Driver": "Turnip (Adreno)",
+            "Dynamic Driver Version": "[StevenMXZ] Turnip Gen8 V25|||Turnip_Gen8_V25.zip",
+            "DX Wrapper": "DXVK",
+            "DXVK Version": "1.10.9-sarek"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/bb02c091-2ac3-4f12-82e9-87d6d2b288e0",
+          "device": "Retroid Pocket 6",
+          "emulator": "GameNative",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "**The game need configuration. ** 1. Click 3 dots -> Open Container -> start -> System Tools -> Instal Wine Mono (wait for it to download and instal) 2. start -> System Tools -> Wine Configuration -> Libraries tab -> cli",
+          "votes": 7,
+          "date": "2026-02-21"
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/e1d0721b-3d45-4919-9c8b-86f5697bbe7a",
+          "device": "AYN Thor Pro",
+          "emulator": "GameNative",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "The config settings don't seem to matter much, what needs to work for the game to boot are 3 things: Wine Mono installed Test DirectX works (in open container start menu under ) Override for the icu library is applied. W",
+          "votes": 18,
+          "date": "2026-01-02"
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/99ea4f75-fcea-4b7c-92ce-150608bea874",
+          "device": "AYN Thor Max",
+          "emulator": "GameNative",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Set video memory size to 4096MB. Vanilla runs fine and easily at 1080p. To run with mods, run the game inside GameNative once, then download [SMAPI](https://www.nexusmods.com/stardewvalley/mods/2400) for Windows. Unzip t",
+          "votes": 3,
+          "date": "2025-11-22"
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/bea412f7-0186-4de0-a733-01bdc44323ba",
+          "device": "AYN Thor Max",
+          "emulator": "GameHub",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "",
+          "votes": 5,
+          "date": "2025-11-07"
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/1ed8d9c1-8e75-4f37-bfc0-a3f100065a0e",
+          "device": "AYN Thor Max",
+          "emulator": "GameNative",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Runs good no issues. Default settings once changed to Vortek (Universal) driver",
+          "votes": 3,
+          "date": "2025-11-04"
         }
       ],
       "links": [
