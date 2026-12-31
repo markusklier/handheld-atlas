@@ -51,7 +51,22 @@
       "status": "experimental",
       "verification": "ai-unverified",
       "testedOn": [],
-      "screenshots": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/seandettmann/isaacdsplus/HEAD/docs/images/isaac-ds-plus.jpg",
+          "caption": "The Binding of Isaac DS+ — The original Isaac on two screens, for AYN Thor",
+          "source": "https://github.com/seandettmann/isaacdsplus",
+          "credit": "Isaac DS+",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/seandettmann/isaacdsplus/HEAD/docs/images/hud.jpg",
+          "caption": "Lower HUD with five red hearts, one soul heart, pickups and items",
+          "source": "https://github.com/seandettmann/isaacdsplus",
+          "credit": "Isaac DS+",
+          "check": "readme"
+        }
+      ],
       "links": [
         {
           "label": "GitHub",
