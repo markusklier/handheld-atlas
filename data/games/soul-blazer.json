@@ -48,8 +48,48 @@
       ]
     }
   ],
-  "routes": [],
-  "updatedAt": "2026-11-08",
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-31",
+      "status": "experimental",
+      "effort": "experimental",
+      "id": "quintet-recomp",
+      "name": "Quintet Recomp",
+      "release": "snes",
+      "kind": "recomp",
+      "edition": "SNES (USA)",
+      "version": "1.2.0-rc30",
+      "runtime": "snesrecomp (führt den Spielcode aus der eigenen ROM aus)",
+      "projects": [
+        "quintet-recomp"
+      ],
+      "features": [
+        "native-arm",
+        "widescreen"
+      ],
+      "requires": [
+        "Eigene ROM (USA)"
+      ],
+      "benefit": "Pixelgrafik bleibt erhalten; Breitbild, Speicherstände, Zurückspulen.",
+      "caveat": "Release-Kandidat; laut README sind die Android-Apps noch auf keinem echten Gerät gelaufen. Mit KI geschrieben.",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ucraneo83/Quintet-Recomp"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-31",
   "wikidata": "Q162562",
   "wikipedia": "https://en.wikipedia.org/wiki/Soul_Blazer",
   "genre": "role-playing video game"

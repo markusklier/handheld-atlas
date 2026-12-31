@@ -1,0 +1,72 @@
+{
+  "id": "westward-iv-all-aboard",
+  "title": "Westward IV: All Aboard!",
+  "franchise": "Westward",
+  "platforms": [
+    "PC"
+  ],
+  "genre": "Aufbaustrategie",
+  "summary": "Wildwest-Aufbauspiel von Sandlot Games; auf Android als nativer Recomp mit Touch-Steuerung.",
+  "versions": [
+    {
+      "id": "pc",
+      "name": "PC (2009)",
+      "type": "original",
+      "year": 2009,
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/samperez10/westward-4-recomp/HEAD/docs/screenshots/gameplay.jpg",
+          "caption": "Stadt mit Touch-Steuerung",
+          "source": "https://github.com/samperez10/westward-4-recomp",
+          "credit": "westward-4-recomp",
+          "check": "source-verified"
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-31",
+      "status": "experimental",
+      "effort": "guided",
+      "id": "westward-4-recomp",
+      "name": "Westward IV for Android",
+      "release": "pc",
+      "kind": "recomp",
+      "edition": "PC",
+      "version": "v1.0.1",
+      "runtime": "Statische Recompilation (x86 → C11), ARM64",
+      "projects": [
+        "westward-4-recomp"
+      ],
+      "features": [
+        "native-arm",
+        "widescreen",
+        "touch"
+      ],
+      "requires": [
+        "Eigene PC-Fassung von Westward IV"
+      ],
+      "benefit": "Laut README vollständig spielbar: Kampagne, drei Sandbox-Karten, 3D-Grafik in 4:3/16:9, Ton, Touch-Steuerung; Maus und Tastatur experimentell.",
+      "caveat": "Einzelprojekt; keine Berichte von Handhelds.",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/samperez10/westward-4-recomp"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-31"
+}

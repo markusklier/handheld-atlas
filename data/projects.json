@@ -7783,6 +7783,160 @@
         "url": "https://github.com/heyalmoo/Obtainium-Android-Recomps/releases/tag/v1.2.2",
         "date": "2026-12-28"
       }
+    },
+    {
+      "id": "ff7-recomp-android",
+      "name": "FF7Recomp",
+      "kind": "port",
+      "url": "https://github.com/bhuiyah/ff7-recomp-android",
+      "repo": "bhuiyah/ff7-recomp-android",
+      "description": "Final Fantasy VII (PC/Steam) statisch nach ARM64-Android recompiliert, mit FFNx-Renderer, Mod-Launcher im Stil von 7th Heaven und Begleitbildschirm für den AYN Thor.",
+      "games": [
+        "final-fantasy-vii"
+      ],
+      "checkedAt": "2026-12-31"
+    },
+    {
+      "id": "mgs2-hd-recomp-android",
+      "name": "MGS2 HD Recomp",
+      "kind": "port",
+      "url": "https://github.com/MTV2223/mgs2-hd-recomp-android",
+      "repo": "MTV2223/mgs2-hd-recomp-android",
+      "description": "Inoffizieller nativer Android-Port der Xbox-360-Fassung (HD Collection (Xbox 360)), mit dem ReXGlue-Recompiler aus der eigenen Disc auf dem Gerät gebaut.",
+      "games": [
+        "metal-gear-solid-2-sons-of-liberty"
+      ],
+      "checkedAt": "2026-12-31"
+    },
+    {
+      "id": "mgs3-hd-recomp-android",
+      "name": "MGS3 HD Recomp",
+      "kind": "port",
+      "url": "https://github.com/MTV2223/mgs3-hd-recomp-android",
+      "repo": "MTV2223/mgs3-hd-recomp-android",
+      "description": "Inoffizieller nativer Android-Port der Xbox-360-Fassung (HD Collection (Xbox 360)), mit dem ReXGlue-Recompiler aus der eigenen Disc auf dem Gerät gebaut.",
+      "games": [
+        "metal-gear-solid-3-snake-eater"
+      ],
+      "checkedAt": "2026-12-31"
+    },
+    {
+      "id": "mgspw-hd-recomp-android",
+      "name": "MGS Peace Walker HD Recomp",
+      "kind": "port",
+      "url": "https://github.com/MTV2223/mgspw-hd-recomp-android",
+      "repo": "MTV2223/mgspw-hd-recomp-android",
+      "description": "Inoffizieller nativer Android-Port der Xbox-360-Fassung (HD Collection (Xbox 360)), mit dem ReXGlue-Recompiler aus der eigenen Disc auf dem Gerät gebaut.",
+      "games": [
+        "metal-gear-solid-peace-walker"
+      ],
+      "checkedAt": "2026-12-31"
+    },
+    {
+      "id": "mgsgz-recomp-android",
+      "name": "MGS V: Ground Zeroes Recomp",
+      "kind": "port",
+      "url": "https://github.com/MTV2223/mgsgz-recomp-android",
+      "repo": "MTV2223/mgsgz-recomp-android",
+      "description": "Inoffizieller nativer Android-Port der Xbox-360-Fassung (Xbox 360), mit dem ReXGlue-Recompiler aus der eigenen Disc auf dem Gerät gebaut.",
+      "games": [
+        "metal-gear-solid-v-ground-zeroes"
+      ],
+      "checkedAt": "2026-12-31"
+    },
+    {
+      "id": "quintet-recomp",
+      "name": "Quintet Recomp",
+      "kind": "port",
+      "url": "https://github.com/ucraneo83/Quintet-Recomp",
+      "repo": "ucraneo83/Quintet-Recomp",
+      "description": "Soul Blazer, Illusion of Gaia und Terranigma als Programme für Windows, Linux, Steam Deck und Android (snesrecomp), mit Breitbild, Speicherständen und Zurückspulen.",
+      "games": [
+        "soul-blazer",
+        "illusion-of-gaia",
+        "terranigma"
+      ],
+      "checkedAt": "2026-12-31"
+    },
+    {
+      "id": "project-alice-mobile",
+      "name": "Project Alice mobile",
+      "kind": "port",
+      "url": "https://github.com/Vitorio-Kuroski/Project-Alice-mobile",
+      "repo": "Vitorio-Kuroski/Project-Alice-mobile",
+      "description": "Android-Fassung von Project Alice, der quelloffenen Engine für Victoria 2 (nativer C++-Code, ARM64, OpenGL ES 3.2, Touch-Steuerung).",
+      "games": [
+        "victoria-ii"
+      ],
+      "checkedAt": "2026-12-31"
+    },
+    {
+      "id": "motogp13-android",
+      "name": "MotoGP 13 Android",
+      "kind": "port",
+      "url": "https://github.com/xyraport/MotoGP13-Android",
+      "repo": "xyraport/MotoGP13-Android",
+      "description": "Experimenteller Android-Port von MotoGP 13 per statischer Recompilation der Xbox-360-Fassung, mit nativem Launcher.",
+      "games": [
+        "motogp-13"
+      ],
+      "checkedAt": "2026-12-31"
+    },
+    {
+      "id": "westward-4-recomp",
+      "name": "Westward IV for Android",
+      "kind": "port",
+      "url": "https://github.com/samperez10/westward-4-recomp",
+      "repo": "samperez10/westward-4-recomp",
+      "description": "Statische x86-nach-C11-Recompilation und nativer ARM64-Android-Port von Westward IV: All Aboard! (Torque Engine).",
+      "games": [
+        "westward-iv-all-aboard"
+      ],
+      "checkedAt": "2026-12-31"
+    },
+    {
+      "id": "well-dweller-ds",
+      "name": "Well Dweller Map (DroidDeck)",
+      "kind": "companion",
+      "url": "https://github.com/andreyvelsk/Well-Dweller-DS",
+      "repo": "andreyvelsk/Well-Dweller-DS",
+      "description": "Begleiter für Well Dweller (Steam) auf dem unteren Bildschirm: erkundete Karte mit Spielerposition und Markern, für DroidDeck.",
+      "games": [
+        "well-dweller"
+      ],
+      "checkedAt": "2026-12-31"
+    },
+    {
+      "id": "wideds",
+      "name": "WideDS",
+      "kind": "emulator-fork",
+      "url": "https://github.com/Gaalpos/WideDS",
+      "repo": "Gaalpos/WideDS",
+      "description": "melonDS-Fork (Libretro-Core und Windows), der DS-Spiele auf einem Bildschirm in echtem 16:9 ohne Strecken zeigt; der zweite Bildschirm wird zum Overlay.",
+      "games": [],
+      "checkedAt": "2026-12-31"
+    },
+    {
+      "id": "thunderclap",
+      "name": "Thunderclap",
+      "kind": "launcher",
+      "url": "https://github.com/Gerruhtz/thunderclap",
+      "repo": "Gerruhtz/thunderclap",
+      "description": "Emulations-Launcher für den AYN Thor: findet Spiele in ROM-Ordnern, startet sie in installierten Emulatoren; der zweite Bildschirm bleibt frei für Zwei-Bildschirm-Apps oder eine zweite App.",
+      "games": [],
+      "checkedAt": "2026-12-31"
+    },
+    {
+      "id": "bionicle-gc-recomp",
+      "name": "BIONICLE GC Recomp (Nimbus)",
+      "kind": "port",
+      "url": "https://github.com/thebabyhippo303/Bionicle-GC-Recomp",
+      "repo": "thebabyhippo303/Bionicle-GC-Recomp",
+      "description": "Nativer Port von BIONICLE (GameCube, USA) per statischer Recompilation (Nimbus Lifter, Kami-No-Shinden, Eye of Providence) für Linux, Windows und Android arm64.",
+      "games": [
+        "bionicle-the-game"
+      ],
+      "checkedAt": "2026-12-31"
     }
   ]
 }

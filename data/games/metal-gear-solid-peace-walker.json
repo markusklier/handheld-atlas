@@ -182,8 +182,56 @@
       ]
     }
   ],
-  "routes": [],
-  "updatedAt": "2026-11-19",
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "reports": [],
+      "performance": [
+        {
+          "device": "Retroid Pocket 6",
+          "result": "60 FPS in 1080p auf dem Schießstand und in der ersten Mission",
+          "source": "https://github.com/MTV2223/mgspw-hd-recomp-android",
+          "date": "2026-12-31"
+        }
+      ],
+      "checkedAt": "2026-12-31",
+      "status": "experimental",
+      "effort": "guided",
+      "id": "mgspw-hd-recomp-android",
+      "name": "MGS Peace Walker HD Recomp",
+      "release": "hd-collection-xbox-360",
+      "kind": "recomp",
+      "edition": "HD Collection (Xbox 360)",
+      "runtime": "Statische Recompilation (ReXGlue) + Turnip-Treiber",
+      "projects": [
+        "mgspw-hd-recomp-android"
+      ],
+      "features": [
+        "native-arm",
+        "controller",
+        "touch"
+      ],
+      "requires": [
+        "Eigene Xbox-360-Disc der HD Collection (Xbox 360)",
+        "Android 11+, 64 Bit; empfohlen Snapdragon mit Adreno 6xx/7xx"
+      ],
+      "benefit": "Kein Xbox-360-Emulator: Die App liest die eigene Disc und baut das Spiel einmal auf dem Gerät. Versus Ops online und im WLAN, bisher nur mit zwei Spielern getestet.",
+      "caveat": "Frühe Testversion, laut README nur auf einem Retroid Pocket 6 (Snapdragon 8 Gen 2) getestet; der Rest des Spiels ist ungetestet.",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/MTV2223/mgspw-hd-recomp-android"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-31",
   "wikidata": "Q2005935",
   "wikipedia": "https://en.wikipedia.org/wiki/Metal_Gear_Solid%3A_Peace_Walker",
   "genre": "action-adventure game",

@@ -76,32 +76,35 @@
       "screenshots": [
         {
           "url": "https://raw.githubusercontent.com/RetroWave64/Final-Fantasy-X-X-2-HD-Remaster-Recomp/HEAD/docs/images/ffx2-battle.jpg",
-          "caption": "Kampf in FFX-2, unten ATB-Leisten und Gegner",
+          "caption": "Kampf in FFX-2, unten Party-HP und Gegner",
           "source": "https://github.com/RetroWave64/Final-Fantasy-X-X-2-HD-Remaster-Recomp",
           "credit": "FFX/X-2 HD Recomp",
-          "check": "readme",
+          "check": "source-verified",
           "dual": true
         },
         {
           "url": "https://raw.githubusercontent.com/RetroWave64/Final-Fantasy-X-X-2-HD-Remaster-Recomp/HEAD/docs/images/ffx-battle.jpg",
-          "caption": "A battle in FFX with the top screen",
+          "caption": "Kampf in FFX, unten Party, Zugreihenfolge und Gegnerinfos",
           "source": "https://github.com/RetroWave64/Final-Fantasy-X-X-2-HD-Remaster-Recomp",
           "credit": "Final Fantasy X/X-2 HD Remaster Recomp",
-          "check": "readme"
+          "check": "source-verified",
+          "dual": true
         },
         {
           "url": "https://raw.githubusercontent.com/RetroWave64/Final-Fantasy-X-X-2-HD-Remaster-Recomp/HEAD/docs/images/ffx-map.jpg",
-          "caption": "Kilika Woods in FFX; the bottom screen shows the map and its treasure chests",
+          "caption": "Kilika-Wald in FFX, unten Karte mit Schatztruhen",
           "source": "https://github.com/RetroWave64/Final-Fantasy-X-X-2-HD-Remaster-Recomp",
           "credit": "Final Fantasy X/X-2 HD Remaster Recomp",
-          "check": "readme"
+          "check": "source-verified",
+          "dual": true
         },
         {
           "url": "https://raw.githubusercontent.com/RetroWave64/Final-Fantasy-X-X-2-HD-Remaster-Recomp/HEAD/docs/images/ffx-sphere-grid.jpg",
-          "caption": "FFX",
+          "caption": "Sphärobrett in FFX, unten Knoten- und Charakterwerte",
           "source": "https://github.com/RetroWave64/Final-Fantasy-X-X-2-HD-Remaster-Recomp",
           "credit": "Final Fantasy X/X-2 HD Remaster Recomp",
-          "check": "readme"
+          "check": "source-verified",
+          "dual": true
         },
         {
           "url": "https://raw.githubusercontent.com/RetroWave64/Final-Fantasy-X-X-2-HD-Remaster-Recomp/HEAD/docs/images/ffx2-garment-grid.jpg",

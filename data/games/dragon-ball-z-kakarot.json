@@ -102,39 +102,43 @@
         },
         {
           "url": "https://raw.githubusercontent.com/bitesnake3/kakarot-thor-companion/HEAD/screenshots/battle.jpg",
-          "caption": "Kampfanzeige auf dem unteren Bildschirm",
+          "caption": "Kampf oben, Gegner, Verwandlungen und Spezialangriffe auf dem unteren Bildschirm",
           "source": "https://github.com/bitesnake3/kakarot-thor-companion",
           "credit": "Kakarot Thor Companion",
-          "check": "readme",
+          "check": "source-verified",
           "dual": true
         },
         {
           "url": "https://raw.githubusercontent.com/bitesnake3/kakarot-thor-companion/HEAD/screenshots/world-map.jpg",
-          "caption": "World Map",
+          "caption": "Weltkarte oben, Gebietskarte mit Markern unten",
           "source": "https://github.com/bitesnake3/kakarot-thor-companion",
           "credit": "Kakarot Thor Companion",
-          "check": "readme"
+          "check": "source-verified",
+          "dual": true
         },
         {
           "url": "https://raw.githubusercontent.com/bitesnake3/kakarot-thor-companion/HEAD/screenshots/fast-travel.jpg",
-          "caption": "Fast Travel in DAIMA",
+          "caption": "Schnellreise in DAIMA, Gebietskarte unten",
           "source": "https://github.com/bitesnake3/kakarot-thor-companion",
           "credit": "Kakarot Thor Companion",
-          "check": "readme"
+          "check": "source-verified",
+          "dual": true
         },
         {
           "url": "https://raw.githubusercontent.com/bitesnake3/kakarot-thor-companion/HEAD/screenshots/z-combo.jpg",
-          "caption": "Z Combo button",
+          "caption": "Z-Combo-Knopf auf dem unteren Bildschirm",
           "source": "https://github.com/bitesnake3/kakarot-thor-companion",
           "credit": "Kakarot Thor Companion",
-          "check": "readme"
+          "check": "source-verified",
+          "dual": true
         },
         {
           "url": "https://raw.githubusercontent.com/bitesnake3/kakarot-thor-companion/HEAD/screenshots/scene.jpg",
-          "caption": "While a scene plays",
+          "caption": "Während einer Szene wartet der untere Bildschirm",
           "source": "https://github.com/bitesnake3/kakarot-thor-companion",
           "credit": "Kakarot Thor Companion",
-          "check": "readme"
+          "check": "source-verified",
+          "dual": true
         }
       ],
       "reports": [],

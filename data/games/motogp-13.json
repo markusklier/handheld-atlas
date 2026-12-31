@@ -1,0 +1,91 @@
+{
+  "id": "motogp-13",
+  "title": "MotoGP 13",
+  "franchise": "MotoGP",
+  "platforms": [
+    "PlayStation 3",
+    "Xbox 360",
+    "PC",
+    "PlayStation Vita"
+  ],
+  "genre": "Rennspiel",
+  "summary": "Offizielles MotoGP-Spiel der Saison 2013; auf Android als experimenteller Recomp der Xbox-360-Fassung.",
+  "versions": [
+    {
+      "id": "xbox-360",
+      "name": "Xbox 360 (2013)",
+      "type": "original",
+      "year": 2013,
+      "platforms": [
+        "Xbox 360"
+      ]
+    },
+    {
+      "id": "playstation-3",
+      "name": "PlayStation 3 (2013)",
+      "type": "original",
+      "year": 2013,
+      "platforms": [
+        "PlayStation 3"
+      ]
+    },
+    {
+      "id": "pc",
+      "name": "PC (2013)",
+      "type": "original",
+      "year": 2013,
+      "platforms": [
+        "PC"
+      ]
+    },
+    {
+      "id": "playstation-vita",
+      "name": "PlayStation Vita (2013)",
+      "type": "original",
+      "year": 2013,
+      "platforms": [
+        "PlayStation Vita"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-31",
+      "status": "experimental",
+      "effort": "experimental",
+      "id": "motogp13-android",
+      "name": "MotoGP 13 Android",
+      "release": "xbox-360",
+      "kind": "recomp",
+      "edition": "Xbox 360",
+      "runtime": "Statische Recompilation + nativer Launcher",
+      "projects": [
+        "motogp13-android"
+      ],
+      "features": [
+        "native-arm"
+      ],
+      "requires": [
+        "Eigene Xbox-360-Fassung von MotoGP 13"
+      ],
+      "benefit": "Kein Xbox-360-Emulator nötig; laut README u. a. schwarze Bildschirme, Ton-Knacksen und Karriere-Spielstände behoben.",
+      "caveat": "In aktiver Entwicklung; Launcher-APKs sollen über die Releases erscheinen. Keine Geräteberichte.",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/xyraport/MotoGP13-Android"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-31"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "victoria-ii",
+  "title": "Victoria II",
+  "franchise": "Victoria",
+  "platforms": [
+    "PC"
+  ],
+  "genre": "Strategie",
+  "summary": "Grand-Strategy-Spiel von Paradox; auf Android über die quelloffene Engine Project Alice nativ spielbar.",
+  "versions": [
+    {
+      "id": "pc",
+      "name": "PC (2010)",
+      "type": "original",
+      "year": 2010,
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-31",
+      "status": "experimental",
+      "effort": "experimental",
+      "id": "project-alice-mobile",
+      "name": "Project Alice mobile",
+      "release": "pc",
+      "kind": "source-port",
+      "edition": "PC mit Erweiterungen",
+      "runtime": "Project Alice (C++, OpenGL ES 3.2)",
+      "projects": [
+        "project-alice-mobile"
+      ],
+      "features": [
+        "native-arm",
+        "touch"
+      ],
+      "requires": [
+        "Eigene Victoria-2-Dateien mit Erweiterungen",
+        "Android 11+, ARM64, OpenGL ES 3.2"
+      ],
+      "benefit": "Natives APK mit Touch-Gesten (Tippen = Linksklick, Halten = Rechtsklick); beim ersten Start wird das Szenario gebaut.",
+      "caveat": "Testversion, laut README nur auf einem Moto One Hyper getestet. Gefunden über die englische Kopie shahzadp/Project-Alice-Android-by-Alex.",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Vitorio-Kuroski/Project-Alice-mobile"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-31"
+}

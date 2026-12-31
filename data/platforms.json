@@ -44,6 +44,15 @@
           "android"
         ],
         "note": "Nintendo-DS-Emulation mit mehreren Bildschirmlayouts. Physische Verteilung auf beide Displays des Thor ist damit nicht belegt."
+      },
+      {
+        "name": "WideDS (Libretro-Core)",
+        "kind": "emulation",
+        "project": "wideds",
+        "targets": [
+          "android"
+        ],
+        "note": "melonDS-Fork für echtes 16:9 auf einem Bildschirm, der zweite DS-Bildschirm wird zum Overlay – Alternative zur Zwei-Bildschirm-Aufteilung. Spielprofile in COMPATIBILITY.md."
       }
     ],
     "Nintendo 64": [

@@ -48,8 +48,48 @@
       ]
     }
   ],
-  "routes": [],
-  "updatedAt": "2026-11-08",
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-31",
+      "status": "experimental",
+      "effort": "experimental",
+      "id": "quintet-recomp",
+      "name": "Quintet Recomp",
+      "release": "snes",
+      "kind": "recomp",
+      "edition": "SNES (Europa, Englisch)",
+      "version": "0.2.0-rc25",
+      "runtime": "snesrecomp (führt den Spielcode aus der eigenen ROM aus)",
+      "projects": [
+        "quintet-recomp"
+      ],
+      "features": [
+        "native-arm",
+        "widescreen"
+      ],
+      "requires": [
+        "Eigene ROM (Europa, Englisch)"
+      ],
+      "benefit": "Pixelgrafik bleibt erhalten; Breitbild, Speicherstände, Zurückspulen. 60 Bilder/s (50 optional).",
+      "caveat": "Release-Kandidat; laut README sind die Android-Apps noch auf keinem echten Gerät gelaufen. Mit KI geschrieben.",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ucraneo83/Quintet-Recomp"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-31",
   "wikidata": "Q1197149",
   "wikipedia": "https://en.wikipedia.org/wiki/Terranigma",
   "genre": "role-playing video game"

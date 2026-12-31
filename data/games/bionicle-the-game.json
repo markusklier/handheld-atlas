@@ -1,0 +1,69 @@
+{
+  "id": "bionicle-the-game",
+  "title": "Bionicle: The Game",
+  "franchise": "Bionicle",
+  "platforms": [
+    "Nintendo GameCube"
+  ],
+  "genre": "Action-Adventure",
+  "summary": "Lizenzspiel zur LEGO-Reihe (2003, im Launcher „BIONICLE“); die GameCube-Fassung läuft auf Android als nativer Recomp.",
+  "versions": [
+    {
+      "id": "nintendo-gamecube",
+      "name": "Nintendo GameCube (2003)",
+      "type": "original",
+      "year": 2003,
+      "platforms": [
+        "Nintendo GameCube"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-31",
+      "status": "experimental",
+      "effort": "guided",
+      "id": "bionicle-gc-recomp",
+      "name": "BIONICLE GC Recomp",
+      "release": "nintendo-gamecube",
+      "kind": "recomp",
+      "edition": "GameCube (USA, GVOE69)",
+      "version": "v0.1.3",
+      "runtime": "Nimbus Lifter + Kami-No-Shinden, Vulkan (Eye of Providence)",
+      "projects": [
+        "bionicle-gc-recomp"
+      ],
+      "features": [
+        "native-arm",
+        "upscaling",
+        "controller",
+        "touch"
+      ],
+      "requires": [
+        "Eigene US-Disc (GVOE69) als Abbild"
+      ],
+      "benefit": "Kein GameCube-Emulator: eigenständiges APK, 1×–6× interne Auflösung, Speicherstände, HD-Texturpakete, Vibration, Touch-Steuerung.",
+      "caveat": "Laut README „größtenteils spielbar“, ein vollständiger Durchlauf fehlt noch. Für die EU-Disc gibt es den inoffiziellen Fork kalasyan/bionicle-gc-recomp-eu.",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/thebabyhippo303/Bionicle-GC-Recomp"
+        },
+        {
+          "label": "Nimbus Recomp Project",
+          "url": "https://nimbusrecomp.org"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-31"
+}

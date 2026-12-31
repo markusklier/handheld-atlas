@@ -1,145 +1,9 @@
 {
   "leads": [
     {
-      "url": "https://github.com/mae46044/openmw",
-      "title": "mae46044/openmw (Fork von OpenMW/openmw)",
-      "excerpt": "OpenMW is an open-source open-world RPG game engine that supports playing Morrowind. Main repo and issue tracker can be found here: https://gitlab.com/OpenMW/openmw/",
-      "game": null,
-      "source": "github-fork",
-      "foundAt": "2026-12-31"
-    },
-    {
-      "url": "https://github.com/chaewonyluv/melonDS-android",
-      "title": "chaewonyluv/melonDS-android (Fork von rafaelvcaetano/melonDS-android)",
-      "excerpt": "Android port of melonDS",
-      "game": null,
-      "source": "github-fork",
-      "foundAt": "2026-12-31"
-    },
-    {
-      "url": "https://github.com/TanJunKiat/eden-duo",
-      "title": "TanJunKiat/eden-duo (Fork von igawa6/eden-duo)",
-      "excerpt": "",
-      "game": null,
-      "source": "github-fork",
-      "foundAt": "2026-12-31"
-    },
-    {
-      "url": "https://github.com/shahzadp/Project-Alice-Android-by-Alex",
-      "title": "shahzadp/Project-Alice-Android-by-Alex",
-      "excerpt": "Android port of Project Alice - the open-source engine for playing Victoria 2. Requires a copy of Victoria 2; game assets are NOT included.",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-31"
-    },
-    {
-      "url": "https://github.com/xyraport/MotoGP13-Android",
-      "title": "xyraport/MotoGP13-Android",
-      "excerpt": "Experimental Android port of MotoGP 13 via Xbox 360 static recompilation, with a native launcher. Game files not included.",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-31"
-    },
-    {
-      "url": "https://github.com/Rayan-XOO/horizon",
-      "title": "Rayan-XOO/horizon",
-      "excerpt": "Unofficial Android port of Horizon: Minecraft Java Edition 26.3 rewritten in Rust. Native APK with Vulkan, touch controls and in-app game file download.",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-31"
-    },
-    {
-      "url": "https://github.com/jjzBruce/pc-game-android-porting-skills",
-      "title": "jjzBruce/pc-game-android-porting-skills",
-      "excerpt": "AI agent skill (SKILL.md format): port Windows PC games into single self-contained Android APKs — Winlator (Wine+Box64+Turnip+DXVK) for Unity IL2CPP/DirectX, native WebView wrapper for RPG Maker MV/NW.js. Auto provisioning, touch/gamepad overlay, key-mapping UI, adb debugging.",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-31"
-    },
-    {
-      "url": "https://github.com/longzhiyi123456/PoseMod-Android",
-      "title": "longzhiyi123456/PoseMod-Android",
-      "excerpt": "PoseMod layer for the Android port of Yandere Simulator: scripting, posing, external OC/PMX import, R17 scene editor. Source only; no game assets.",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-31"
-    },
-    {
-      "url": "https://github.com/ucraneo83/Quintet-Recomp",
-      "title": "ucraneo83/Quintet-Recomp",
-      "excerpt": "Soul Blazer, Illusion of Gaia and Terranigma for PC, Steam Deck and Android: patches to the fan ports, tests and notes. No ROMs, no game data. Estimated completion: about 85% (31 Dec 2026).",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-31"
-    },
-    {
-      "url": "https://github.com/MTV2223/mgs2-hd-recomp-android",
-      "title": "MTV2223/mgs2-hd-recomp-android",
-      "excerpt": "",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-31"
-    },
-    {
-      "url": "https://github.com/MTV2223/mgs3-hd-recomp-android",
-      "title": "MTV2223/mgs3-hd-recomp-android",
-      "excerpt": "",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-31"
-    },
-    {
-      "url": "https://github.com/MTV2223/mgspw-hd-recomp-android",
-      "title": "MTV2223/mgspw-hd-recomp-android",
-      "excerpt": "",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-31"
-    },
-    {
-      "url": "https://github.com/bhuiyah/ff7-recomp-android",
-      "title": "bhuiyah/ff7-recomp-android",
-      "excerpt": "FINAL FANTASY VII (PC) statically recompiled to native ARM64 Android, with an FFNx renderer and a 7th Heaven-style mod launcher. No game files included.",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-31"
-    },
-    {
-      "url": "https://github.com/samperez10/westward-4-recomp",
-      "title": "samperez10/westward-4-recomp",
-      "excerpt": "Static x86-to-C11 recompilation and native Android ARM64 port of Westward IV: All Aboard! (Sandlot Games / Torque Engine)",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-31"
-    },
-    {
       "url": "https://github.com/ZazimaVenom/NSD3Recomp-Akuma",
       "title": "ZazimaVenom/NSD3Recomp-Akuma",
       "excerpt": "Diablo III: Eternal Collection, running natively on Windows, Linux, the Steam Deck and Apple silicon Macs, at its last update (2.7.7), with Android and iPhone/iPad builds in beta. It is rebuilt from the game's decompiled source code (NSDiablo3Decomp), and you play it from your own PS4 or Switch copy. Higher resolutions and frame rates ect",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-31"
-    },
-    {
-      "url": "https://github.com/sweard/BananaNative",
-      "title": "sweard/BananaNative",
-      "excerpt": "Unofficial Banana Native fork for Android with FSR 4 upscaling and 2× NPU frame generation from Vela (https://github.com/zrprod9-cmyk/vela). Forgejo upstream: https://git.eden-emu.dev/Wick3dPhant0m/BananaNative",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-31"
-    },
-    {
-      "url": "https://github.com/Hacker123488/DroidBridge",
-      "title": "Hacker123488/DroidBridge",
-      "excerpt": "",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-31"
-    },
-    {
-      "url": "https://github.com/DARKNESSZZ7/forkpojavrush",
-      "title": "DARKNESSZZ7/forkpojavrush",
-      "excerpt": "k",
       "game": null,
       "source": "github-search",
       "foundAt": "2026-12-31"
@@ -153,94 +17,6 @@
       "foundAt": "2026-12-31"
     },
     {
-      "url": "https://github.com/andreyvelsk/Well-Dweller-DS",
-      "title": "andreyvelsk/Well-Dweller-DS",
-      "excerpt": "",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-31"
-    },
-    {
-      "url": "https://github.com/wufulin/karto-engine",
-      "title": "wufulin/karto-engine",
-      "excerpt": "Four-platform native execution and packaging engine for Karto (MIT)",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-31"
-    },
-    {
-      "url": "https://github.com/Kaush10/kaush10",
-      "title": "Kaush10/kaush10",
-      "excerpt": "",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-31"
-    },
-    {
-      "url": "https://github.com/kalasyan/bionicle-gc-recomp-eu",
-      "title": "kalasyan/bionicle-gc-recomp-eu",
-      "excerpt": "",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-31"
-    },
-    {
-      "url": "https://github.com/kalasyan/bionicle-heroes-gc-recomp-es",
-      "title": "kalasyan/bionicle-heroes-gc-recomp-es",
-      "excerpt": "",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-31"
-    },
-    {
-      "url": "https://github.com/ZarteHM/spin",
-      "title": "ZarteHM/spin",
-      "excerpt": "Lecteur de musique Android en forme de bobine : dossiers, fichiers partagés, Jellyfin. Le petit frère de Spool.",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-31"
-    },
-    {
-      "url": "https://github.com/Gerruhtz/thunderclap",
-      "title": "Gerruhtz/thunderclap",
-      "excerpt": "",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-31"
-    },
-    {
-      "url": "https://github.com/DarkLucario/Rom-2-Rust",
-      "title": "DarkLucario/Rom-2-Rust",
-      "excerpt": "",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-31"
-    },
-    {
-      "url": "https://github.com/KajaLabs/PKForge-Desktop",
-      "title": "KajaLabs/PKForge-Desktop",
-      "excerpt": "Unofficial PC port of PKForge, the Pokémon save editor and bank. Windows, macOS and Linux, with ROM hack support.",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-31"
-    },
-    {
-      "url": "https://github.com/Gaalpos/WideDS",
-      "title": "Gaalpos/WideDS",
-      "excerpt": "Nintendo DS games on one screen in true 16:9, without stretching. Unofficial melonDS fork.",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-31"
-    },
-    {
-      "url": "https://github.com/paulosincos/flex-dice-roller",
-      "title": "paulosincos/flex-dice-roller",
-      "excerpt": "Roll dice in your Obsidian notes: inline rolls, a dice tray with buttons for your game, 3D dice, random tables and a history you can edit.",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-31"
-    },
-    {
       "url": "https://github.com/Krystovirus/Triforge-Trilogy",
       "title": "Krystovirus/Triforge-Trilogy",
       "excerpt": "",
@@ -249,73 +25,9 @@
       "foundAt": "2026-12-31"
     },
     {
-      "url": "https://github.com/CrazyBio/Pkmn_Amnesia",
-      "title": "CrazyBio/Pkmn_Amnesia",
-      "excerpt": "Hollowkin: an original dual-screen creature-befriending dungeon crawler for the AYN Thor, made in Godot",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-31"
-    },
-    {
-      "url": "https://github.com/N4EAC/ragtime-data2g",
-      "title": "N4EAC/ragtime-data2g",
-      "excerpt": "Ragtime with the built-in Data2G modem for macOS",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-31"
-    },
-    {
-      "url": "https://github.com/joyeechuah/white-isle-drive",
-      "title": "joyeechuah/white-isle-drive",
-      "excerpt": "🏝️ Open-world driving game on a sunny Mediterranean island, playable right in your browser. Cruise coast roads and hill villages in 24 cars from hatchbacks to hypercars, race AI rivals, chase speed-radar records and drive through moonlit nights under street lamps. Built with three.js: every road, tree and wave is generated in code. No install.",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-31"
-    },
-    {
-      "url": "https://github.com/munkeykungfu/ga-squads",
-      "title": "munkeykungfu/ga-squads",
-      "excerpt": "Creating squads and tracking games for Gundam Assemble",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-31"
-    },
-    {
       "url": "https://github.com/bee-san/LearnFromGames",
       "title": "bee-san/LearnFromGames",
       "excerpt": "GameSentenceMiner for Android handhelds: tap a word in a game, read the entry, one press for an Anki card.",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-31"
-    },
-    {
-      "url": "https://github.com/iskrmv/krmv_setup",
-      "title": "iskrmv/krmv_setup",
-      "excerpt": "this is a hyprland setup from krmv, for simplify installing theme",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-31"
-    },
-    {
-      "url": "https://github.com/Mikasway/floppy",
-      "title": "Mikasway/floppy",
-      "excerpt": "Floppy: a cart-shelf frontend for 3:2 handhelds, built on slot. Game Boy, GBA, NES, SNES, Mega Drive, Master System, Game Gear, PS1 and PSP.",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-31"
-    },
-    {
-      "url": "https://github.com/venomcoeg/dSignal",
-      "title": "venomcoeg/dSignal",
-      "excerpt": "",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-12-31"
-    },
-    {
-      "url": "https://github.com/Arelius-D/LucID",
-      "title": "Arelius-D/LucID",
-      "excerpt": "Ultra-lightweight Self-Hosted & Open-Source Note Application featuring Client-Side AES-256-GCM End-to-End Encryption (E2EE), Native Markdown Formatting, and Zero Subscriptions.",
       "game": null,
       "source": "github-search",
       "foundAt": "2026-12-31"
@@ -7674,11 +7386,36 @@
     "https://github.com/Ali-F-Harandi/PD-BP",
     "https://github.com/martin-t-t/vn-patch-radar",
     "https://github.com/Lisichkinoff/Karina",
-    "https://github.com/sreevarshan-xenoz/Pocketdesk"
+    "https://github.com/sreevarshan-xenoz/Pocketdesk",
+    "https://github.com/mae46044/openmw",
+    "https://github.com/chaewonyluv/melonDS-android",
+    "https://github.com/TanJunKiat/eden-duo",
+    "https://github.com/Rayan-XOO/horizon",
+    "https://github.com/jjzBruce/pc-game-android-porting-skills",
+    "https://github.com/longzhiyi123456/PoseMod-Android",
+    "https://github.com/sweard/BananaNative",
+    "https://github.com/Hacker123488/DroidBridge",
+    "https://github.com/DARKNESSZZ7/forkpojavrush",
+    "https://github.com/wufulin/karto-engine",
+    "https://github.com/Kaush10/kaush10",
+    "https://github.com/kalasyan/bionicle-gc-recomp-eu",
+    "https://github.com/kalasyan/bionicle-heroes-gc-recomp-es",
+    "https://github.com/ZarteHM/spin",
+    "https://github.com/DarkLucario/Rom-2-Rust",
+    "https://github.com/KajaLabs/PKForge-Desktop",
+    "https://github.com/paulosincos/flex-dice-roller",
+    "https://github.com/CrazyBio/Pkmn_Amnesia",
+    "https://github.com/N4EAC/ragtime-data2g",
+    "https://github.com/joyeechuah/white-isle-drive",
+    "https://github.com/munkeykungfu/ga-squads",
+    "https://github.com/iskrmv/krmv_setup",
+    "https://github.com/Mikasway/floppy",
+    "https://github.com/venomcoeg/dSignal",
+    "https://github.com/Arelius-D/LucID"
   ],
   "agent": {
-    "lastRun": "2026-12-28T20:15Z",
-    "summary": "Keine offenen Abo-Anfragen, Warteschlange leer. 34 der neuesten Leads (28.12.) entschieden: 12 übernommen, 22 verworfen (Datei-/Remote-Tools, reine Forks, PS-Vita-Port, leeres Repo). Dual-Screen-Suchlauf (GitHub, seit 10.12.): neue Wege u. a. FFX/X-2 HD Remaster als Thor-Recomp und Begleiter Spira, 3comp (früher EmblemDS) für Fire Emblem Awakening/Fates/Echoes, Ship of Harkinian mit Dual Screen (OoT hatte bisher keinen Spielweg), Begleiter für Terraria, Super Mario 3D World, Hollow Knight/Silksong (DroidDeck), Unicorn Overlord, DBZ Kakarot und Tomodachi Life: Living the Dream. 10 neue Spiele (u. a. POSTAL Redux, SIGNALIS, Batman: Arkham Asylum, Sonic Riders, Mega Man Legends/MM64, Melty Blood AACC), FFX/X-2-HD-Dublette in Final Fantasy X zusammengeführt. 11 neue README-Bilder angesehen und bestätigt (weitere als „readme“ markiert). Offen gelassen: Bulk Slash, NFS Hot Pursuit 2, Forza Horizon 2, Ultraman Nexus, OpenBF2, The Killing Antidote, K-Rally, PlayToLearn, Game Twin, awesome-rgdsports sowie weitere Dual-Screen-Funde (vcmi_thor, tboidroid-duo, AlpineBuilds, chinesische Peanuts-Companions). Alles nur anhand der READMEs geprüft."
+    "lastRun": "2026-12-31T20:10Z",
+    "summary": "Keine offenen Abo-Anfragen, Warteschlange leer. 36 der neuesten Leads (31.12.) entschieden: 11 übernommen, 25 verworfen. Neu: FF7Recomp (natives FF7 mit Thor-Begleitbildschirm), Xbox-360-Recomps für MGS2, MGS3, Peace Walker und MGS V: Ground Zeroes, Quintet Recomp für Soul Blazer/Illusion of Gaia/Terranigma; neue Spiele Victoria II (Project Alice), MotoGP 13, Westward IV, Well Dweller (DroidDeck-Begleiter) und Bionicle: The Game (Nimbus-GameCube-Recomp); Projekte WideDS (auch in platforms.json, Nintendo DS) und Thunderclap. 10 README-Bilder angesehen und bestätigt (Kakarot-Begleiter, FFX/X-2-Recomp, FF7Recomp). Die 25 ai-unclear-Bilder liegen auf Reddit/Google Play/YouTube/TouchArcade und waren aus der Sitzung nicht abrufbar. Offen gelassen: Multi-Duo-Begleiter (Player-App ohne belegtes Repo), NSD3Recomp-Akuma (Mod-Fork, Original-Decomp fehlt), Triforge Trilogy (Zelda 1/II nicht im Katalog), weitere Nimbus-GameCube-Ports (Beyblade VForce, Darkened Skye, Finding Nemo). Alles nur anhand der READMEs geprüft."
   },
   "watcher": {
     "lastRun": "2026-12-31T13:13:40Z",

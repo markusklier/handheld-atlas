@@ -153,8 +153,82 @@
       ]
     }
   ],
-  "routes": [],
-  "updatedAt": "2026-11-08",
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/bhuiyah/ff7-recomp-android/HEAD/docs/images/dual-screen-field.jpg",
+          "caption": "Feld oben, Party und Inventar auf dem unteren Bildschirm",
+          "source": "https://github.com/bhuiyah/ff7-recomp-android",
+          "credit": "FF7Recomp",
+          "check": "source-verified",
+          "dual": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/bhuiyah/ff7-recomp-android/HEAD/docs/images/dual-screen-battle.jpg",
+          "caption": "Kampf oben, Gegner-HP und Touch-Leiste unten",
+          "source": "https://github.com/bhuiyah/ff7-recomp-android",
+          "credit": "FF7Recomp",
+          "check": "source-verified",
+          "dual": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/bhuiyah/ff7-recomp-android/HEAD/docs/images/dual-screen-world-map.jpg",
+          "caption": "Weltkarte auf dem unteren Bildschirm, mit Party und Touch-Leiste",
+          "source": "https://github.com/bhuiyah/ff7-recomp-android",
+          "credit": "FF7Recomp",
+          "check": "source-verified",
+          "dual": true
+        }
+      ],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-31",
+      "status": "experimental",
+      "effort": "guided",
+      "id": "ff7recomp",
+      "name": "FF7Recomp",
+      "release": "pc-1998",
+      "kind": "recomp",
+      "edition": "PC, Steam-Fassung (ff7_en.exe)",
+      "runtime": "Statische Recompilation (pcrecomp) + FFNx (Vulkan/OpenGL ES)",
+      "projects": [
+        "ff7-recomp-android"
+      ],
+      "features": [
+        "dual-screen",
+        "live-map",
+        "touch-inventory",
+        "native-arm",
+        "widescreen",
+        "mods",
+        "controller",
+        "touch",
+        "high-fps"
+      ],
+      "dualScreenType": "integrated",
+      "dualScreen": "Unterer Bildschirm: Party-Status, Ort, Gegner-HP im Kampf, Feldkarte mit Ausgängen, Items und Speicherpunkten, Weltkarte, Touch-Leiste (Menü, Speicherstände, Tempo, Zufallskämpfe).",
+      "requires": [
+        "Eigene Steam-Fassung von Final Fantasy VII (ff7_en.exe)",
+        "Android-Gerät mit ARM64"
+      ],
+      "benefit": "Kein Emulator und kein Wine: Die App recompiliert die eigene ff7_en.exe einmal auf dem Gerät. 16:9, 30/60/120 FPS, Mods aus den 7th-Heaven-Katalogen, RetroArch-Shader, CRT-Filter.",
+      "caveat": "Laut Autor vollständig mit KI geschrieben und nicht von einem erfahrenen Entwickler geprüft; auf dem Thor des Autors lauffähig, Fehler zu erwarten.",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/bhuiyah/ff7-recomp-android"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-31",
   "wikidata": "Q214232",
   "wikipedia": "https://en.wikipedia.org/wiki/Final_Fantasy_VII",
   "genre": "role-playing video game",

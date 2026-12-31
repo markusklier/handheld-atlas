@@ -1,0 +1,70 @@
+{
+  "id": "well-dweller",
+  "title": "Well Dweller",
+  "franchise": "Well Dweller",
+  "platforms": [
+    "PC"
+  ],
+  "summary": "PC-Spiel (Steam); auf dem Thor über DroidDeck mit Live-Karte auf dem zweiten Bildschirm.",
+  "versions": [
+    {
+      "id": "pc",
+      "name": "PC",
+      "type": "original",
+      "platforms": [
+        "PC"
+      ],
+      "links": [
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/3699590/"
+        }
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "targets": [
+        "android"
+      ],
+      "steps": [],
+      "verification": "ai-unverified",
+      "testedOn": [],
+      "screenshots": [],
+      "reports": [],
+      "performance": [],
+      "checkedAt": "2026-12-31",
+      "status": "experimental",
+      "effort": "advanced",
+      "id": "well-dweller-ds",
+      "name": "Well Dweller – DroidDeck Companion",
+      "release": "pc",
+      "kind": "companion",
+      "edition": "PC (Steam), Version 1.0",
+      "runtime": "DroidDeck (.ddcompanion, WINMM.dll-Proxy)",
+      "projects": [
+        "well-dweller-ds",
+        "droiddeck"
+      ],
+      "features": [
+        "dual-screen",
+        "live-map"
+      ],
+      "dualScreenType": "companion",
+      "dualScreen": "Live-Karte des erkundeten Gebiets (Raster oder gemalt) mit Spielerposition und Markern, Zoom und Folgen-Knopf.",
+      "requires": [
+        "Eigene Steam-Fassung von Well Dweller",
+        "DroidDeck"
+      ],
+      "benefit": "Karten-Grafik wird zur Laufzeit aus der eigenen Spielkopie (data.win) gelesen.",
+      "caveat": "Nur mit Version 1.0 getestet; Paket muss laut README selbst gebaut werden.",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/andreyvelsk/Well-Dweller-DS"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-31"
+}
