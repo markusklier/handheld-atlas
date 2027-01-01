@@ -61,30 +61,6 @@
         },
         {
           "source": "EmuReady",
-          "url": "https://www.emuready.com/listings/b03c5b46-b563-4091-a350-978b29cab563",
-          "device": "AYN Odin 2",
-          "emulator": "GameHub",
-          "rating": "Great",
-          "ratingDe": "Sehr gut",
-          "rank": 2,
-          "summary": "Runs between 40-50fps without any tweaking.",
-          "votes": 1,
-          "date": "2025-11-13",
-          "settings": {
-            "Emulator Version": "v4",
-            "Using GameHub Lite": "True",
-            "Native Rendering+": "Auto",
-            "Game Resolution": "1280 x 720",
-            "Compatibility Layer": "proton10.0-x64x-1",
-            "Translation Parameters": "Performance",
-            "DInput Library": "Prefer Native",
-            "GPU Driver": "Turnip v25",
-            "Surface Format": "RGBA8",
-            "Audio Driver": "Pulse"
-          }
-        },
-        {
-          "source": "EmuReady",
           "url": "https://www.emuready.com/listings/9cd73911-af44-462d-ba38-0867c8ed4711",
           "device": "AYN Odin 2",
           "emulator": "GameHub",
@@ -93,7 +69,31 @@
           "rank": 2,
           "summary": "plays great, can experience slight fps drops in heavier scenes to 50, ayn high performance recommended, lowest settings",
           "votes": 0,
-          "date": "2026-01-01"
+          "date": "2026-01-01",
+          "settings": {
+            "Emulator Version": "5.3.5",
+            "Game Resolution": "1280 x 720",
+            "Compatibility Layer": "proton10.0-x64x-1",
+            "Translation Parameters": "Game Preset",
+            "DInput Library": "Prefer Native",
+            "GPU Driver": "turnip_25.3.0_R8",
+            "Surface Format": "BGRA8",
+            "Audio Driver": "Pulse",
+            "VKD3D Version": "vkd3d-2.12",
+            "DXVK Version": "dxvk-2.3.1-async"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/b03c5b46-b563-4091-a350-978b29cab563",
+          "device": "AYN Odin 2",
+          "emulator": "GameHub",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "Runs between 40-50fps without any tweaking.",
+          "votes": 1,
+          "date": "2025-11-13"
         }
       ]
     },

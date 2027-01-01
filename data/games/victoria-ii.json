@@ -3,7 +3,8 @@
   "title": "Victoria II",
   "franchise": "Victoria",
   "platforms": [
-    "PC"
+    "PC",
+    "Macintosh"
   ],
   "genre": "Strategie",
   "summary": "Grand-Strategy-Spiel von Paradox; auf Android über die quelloffene Engine Project Alice nativ spielbar.",
@@ -15,6 +16,21 @@
       "year": 2010,
       "platforms": [
         "PC"
+      ]
+    },
+    {
+      "id": "macintosh-2010",
+      "name": "Macintosh (2010)",
+      "type": "original",
+      "year": 2010,
+      "platforms": [
+        "Macintosh"
+      ],
+      "links": [
+        {
+          "label": "Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1366277"
+        }
       ]
     }
   ],
@@ -59,5 +75,43 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-31"
+  "updatedAt": "2026-12-31",
+  "wikidata": "Q1366277",
+  "wikipedia": "https://en.wikipedia.org/wiki/Victoria_II",
+  "cover": {
+    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/42960/library_600x900_2x.jpg",
+    "source": "https://store.steampowered.com/app/42960/"
+  },
+  "screenshots": [
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/42960/ss_c4007ee83093940572c97522e172d1b450bc2576.1920x1080.jpg?t=1622805098",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/42960/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/42960/ss_b64323202cb7a4d3ba732eac5f804efbf87e2ab9.1920x1080.jpg?t=1622805098",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/42960/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/42960/ss_afd7cd3bb4ddce0ac85790efb944887e52ea834e.1920x1080.jpg?t=1622805098",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/42960/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/42960/ss_ccd1f126ef9777a926c51caf5e05530b4da60d95.1920x1080.jpg?t=1622805098",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/42960/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/42960/ss_087f94b9c4d125259710f06a322d08c776217633.1920x1080.jpg?t=1622805098",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/42960/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/42960/ss_54ed38037e656ae8ea4da74a62cc79d2881cc0ba.1920x1080.jpg?t=1622805098",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/42960/"
+    }
+  ]
 }

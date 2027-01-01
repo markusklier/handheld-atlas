@@ -185,6 +185,27 @@
           "credit": "FF7Recomp",
           "check": "source-verified",
           "dual": true
+        },
+        {
+          "url": "https://raw.githubusercontent.com/bhuiyah/ff7-recomp-android/HEAD/docs/images/crt-filter.jpg",
+          "caption": "Cosmo Canyon with the CRT filter: scanlines and a phosphor mask",
+          "source": "https://github.com/bhuiyah/ff7-recomp-android",
+          "credit": "FF7Recomp",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/bhuiyah/ff7-recomp-android/HEAD/docs/images/launcher-get-mods.jpg",
+          "caption": "Get mods: the 7th Heaven catalogs by category, with search",
+          "source": "https://github.com/bhuiyah/ff7-recomp-android",
+          "credit": "FF7Recomp",
+          "check": "readme"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/bhuiyah/ff7-recomp-android/HEAD/docs/images/launcher-mods.jpg",
+          "caption": "Mods: enable, order, options; the options one mod sets for another are shown",
+          "source": "https://github.com/bhuiyah/ff7-recomp-android",
+          "credit": "FF7Recomp",
+          "check": "readme"
         }
       ],
       "reports": [],

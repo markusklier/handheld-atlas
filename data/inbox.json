@@ -1,6 +1,446 @@
 {
   "leads": [
     {
+      "url": "https://github.com/missessofiachan/openmwSofia",
+      "title": "missessofiachan/openmwSofia (Fork von OpenMW/openmw)",
+      "excerpt": "Sofia Fork of OpenMW is an open-source open-world RPG game engine that supports playing Morrowind. Main repo and issue tracker can be found here: https://gitlab.com/OpenMW/openmw/",
+      "game": null,
+      "source": "github-fork",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/julen-insaurrale/openmw",
+      "title": "julen-insaurrale/openmw (Fork von OpenMW/openmw)",
+      "excerpt": "OpenMW is an open-source open-world RPG game engine that supports playing Morrowind. Main repo and issue tracker can be found here: https://gitlab.com/OpenMW/openmw/",
+      "game": null,
+      "source": "github-fork",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/mhkul/OpenTES",
+      "title": "mhkul/OpenTES (Fork von OpenMW/openmw)",
+      "excerpt": "Plays The Elder Scrolls IV: Oblivion natively. An experimental fork of OpenMW.",
+      "game": null,
+      "source": "github-fork",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/dacec354/isle-of-reveries-android",
+      "title": "dacec354/isle-of-reveries-android",
+      "excerpt": "Unofficial Android port of Isle of Reveries (Steam/PC copy required): launcher, WebView host, web shim, touch controls, save transfer, Chinese/English UI — no game files included.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/kalasyan/millennium-deck",
+      "title": "kalasyan/millennium-deck",
+      "excerpt": "Eleven Yu-Gi-Oh! games for Game Boy Advance as native Android ports, in one app. Unofficial, free, no ROMs included.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/greedzzy/Doom64Ex-Android-Port",
+      "title": "greedzzy/Doom64Ex-Android-Port",
+      "excerpt": "Unofficial Android ARM64 port of Doom64EX+ 4.0.0.3 (SDL2 + GLES1) with customizable mobile touch controls, TinySoundFont MIDI audio, gamepad auto-hide, and SAF data import (no game data included).",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/Psychoghost/sauerbraten_assets",
+      "title": "Psychoghost/sauerbraten_assets",
+      "excerpt": "Game assets for the Sauerbraten Android port",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/wrathmont313/Blake-Stone-Nova",
+      "title": "wrathmont313/Blake-Stone-Nova",
+      "excerpt": "A no frills native Android port of Blake Stone: Aliens of Gold specifically made for Retroid Pocket Nova. Just provide the game files and play.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/gabrielbskk/killlakill-android-port",
+      "title": "gabrielbskk/killlakill-android-port",
+      "excerpt": "Experimental Android port of Kill la Kill The Game - IF (nx2android profile, launcher sources, docs)",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/Grevigh/Resident-Evil-1-Remake-Recomp",
+      "title": "Grevigh/Resident-Evil-1-Remake-Recomp",
+      "excerpt": "Proyecto experimental de investigación y port por recompilación de GameCube a Android.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/RetroPortingToolKit/recomp-platform-core",
+      "title": "RetroPortingToolKit/recomp-platform-core",
+      "excerpt": "Shared Android and Nintendo Switch homebrew platform support for native recompiler engines",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/guptaadarsh034-ui/Cybertron-Recomp-Labs",
+      "title": "guptaadarsh034-ui/Cybertron-Recomp-Labs",
+      "excerpt": "Research into static recompilation of Transformers: War for Cybertron for native Android ARM64.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/YousefAshraf4/ARM64Recomp",
+      "title": "YousefAshraf4/ARM64Recomp",
+      "excerpt": "Toolkit to inspect Android APK games (manifest, DEX, ARM64 libraries) and recompile ARM64 code into portable C++ for a native PC port.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/ZahakJ/tandem",
+      "title": "ZahakJ/tandem",
+      "excerpt": "The last frontend you'll install: nine layouts, each its own world, themes and packs, and a bottom screen that keeps working while you play. Android, free and open source.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/rmndjsdz/AtrioLauncher",
+      "title": "rmndjsdz/AtrioLauncher",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/geisusu/muse-phone-control",
+      "title": "geisusu/muse-phone-control",
+      "excerpt": "让 AI agent 操控安卓手机 / 平板与 Windows 电脑：反向 SSH + adb / Intent 代码级直控，视觉识别只作兜底，附 agent 技能与安装器",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/mmody111222/DroidBridge",
+      "title": "mmody111222/DroidBridge",
+      "excerpt": "All-in-one Android remote control & AI-agent MCP bridge for browser, Muse, Instinct, and Antigravity",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/qeifry/qove",
+      "title": "qeifry/qove",
+      "excerpt": "Lightweight Windows 11 + Android companion super-app (Deck, ClipDrop, Monitor, Guard, Phone Webcam, 2nd Monitor)",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/Nolar-Hack/MultiEmuRust",
+      "title": "Nolar-Hack/MultiEmuRust",
+      "excerpt": "Multi-console emulator in Rust with a second-screen companion (map, inventory, team). Android and Windows. Game Boy to PSP.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/nightmoon-kill/FF6-HighDefTwoDimension-Android-Ver",
+      "title": "nightmoon-kill/FF6-HighDefTwoDimension-Android-Ver",
+      "excerpt": "Unofficial FF6 HD-2D Android player mod • APK releases only • Mod by นักป้ายยา",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/enhansome/enhansome-shizuku",
+      "title": "enhansome/enhansome-shizuku",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/enhansome/enhansome-uno-platform",
+      "title": "enhansome/enhansome-uno-platform",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/Gh107/peanuts-native-ounce2nx",
+      "title": "Gh107/peanuts-native-ounce2nx",
+      "excerpt": "Experimental Peanuts Native core-v2 port for Ounce2NX Switch 1 backports on Android. Early bring-up, no playable game scene yet.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/brad19457416-maker/antigravity-projects",
+      "title": "brad19457416-maker/antigravity-projects",
+      "excerpt": "Antigravity Agent Multi-Project Repository (First Project: StrataOS for AYN Thor Max)",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/DrRetroMod/ClipRelay",
+      "title": "DrRetroMod/ClipRelay",
+      "excerpt": "Retired: succeeded by DropRelay (github.com/DrRetroMod/DropRelay). Clipboard sync between Mac, iPhone, iPad and Android",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/stagfoo/tankobon",
+      "title": "stagfoo/tankobon",
+      "excerpt": "Book-style manga reader for two-screen Android handhelds (AYN Thor): page on the big screen, controls on the small one",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/ievy3/Peel",
+      "title": "ievy3/Peel",
+      "excerpt": "A standalone Nintendo 3DS emulator for the Anbernic RG DS series and, in beta, the Retroid Pocket Duo Lite and Android phones and dual-screen handhelds.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/ElvieBlooms/recomp_achievements",
+      "title": "ElvieBlooms/recomp_achievements",
+      "excerpt": "A local achievement framework for Gen1Recomp",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/basvroegop/holmcross",
+      "title": "basvroegop/holmcross",
+      "excerpt": "Native port of Wild Arms (PS1) for Windows, macOS, Linux, Steam Deck and Android.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/Bibedibabedibuh/LANcade",
+      "title": "Bibedibabedibuh/LANcade",
+      "excerpt": "21 Minispiele für eure LAN-Party mit bis zu 12 Spielern. Ein Windows-PC hostet die Lobby, Gäste spielen per QR-Code am Handy oder im Browser mit. Einzelrunden oder Party-Sessions mit gemeinsamer Wertung. Deutsch und Englisch.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/SomeComputerGuy/SuperPaperFlip",
+      "title": "SomeComputerGuy/SuperPaperFlip",
+      "excerpt": "Native port of Super Paper Mario for Android, Windows, Linux and Mac. No game files included: bring your own disc.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/cmr648/farplay",
+      "title": "cmr648/farplay",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/enhansome/fucking-enhansome-privacy",
+      "title": "enhansome/fucking-enhansome-privacy",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/DrRetroMod/Beep-and-Watch",
+      "title": "DrRetroMod/Beep-and-Watch",
+      "excerpt": "Game & Watch emulator for Android, iPhone, iPad, Mac, Windows and Linux. One screen or two, with touch buttons made from your own artwork. No games included.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/pjwalton1972/VitaminK",
+      "title": "pjwalton1972/VitaminK",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/xoey0814/OneUI9-Lenovo-Unofficial",
+      "title": "xoey0814/OneUI9-Lenovo-Unofficial",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/da3z/Mednafen-Android-Vulkan",
+      "title": "da3z/Mednafen-Android-Vulkan",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/Yarden-zamir/florb-launcher",
+      "title": "Yarden-zamir/florb-launcher",
+      "excerpt": "Florb Launcher: an Android home screen with app grids, resizable folders and websites as pages",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/DakshIOT/visual-intelligence-motion",
+      "title": "DakshIOT/visual-intelligence-motion",
+      "excerpt": "Visual intelligence motion research memory - seeing video like a human",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/Jerry-Hang/steel-front",
+      "title": "Jerry-Hang/steel-front",
+      "excerpt": "Rust + Vulkan 3D game engine & FPS demo, std-only",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/anamolkumar7061/jarvis",
+      "title": "anamolkumar7061/jarvis",
+      "excerpt": "Jarvis is an open-source Android AI voice assistant that controls your apps hands-free using natural language, offline speech recognition, and cloud or local LLMs.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/abhat07/ilo-study",
+      "title": "abhat07/ilo-study",
+      "excerpt": "Personal retrieval-practice study app built from lecture materials (PWA, data stays on device)",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/build-on-blood/awesome-blood",
+      "title": "build-on-blood/awesome-blood",
+      "excerpt": "Curated list of Blood programming language tools, libraries, cages, benchmarks, and learning resources.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/mferi87/vl3x-mobile",
+      "title": "mferi87/vl3x-mobile",
+      "excerpt": "Native Android companion workstation for TC-Helicon VoiceLive 3 / VoiceLive 3 Extreme over USB-OTG & BLE MIDI",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/ahmaddxb/Scrcpy-Studio",
+      "title": "ahmaddxb/Scrcpy-Studio",
+      "excerpt": "A modern, high-performance GUI manager for Scrcpy & ADB on Windows. Features independent virtual displays, favorite apps dock with live icon scraping, system tray quick-launch, and automated Scrcpy updates.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/Deeptanil/TextGrabber",
+      "title": "Deeptanil/TextGrabber",
+      "excerpt": "Lightweight Google-Assistant-style on-screen text grabber for Android using VoiceInteractionService + offline ML Kit OCR (no AccessibilityService).",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/ChimeraGaming/BreathOfFireKnowledgeBase",
+      "title": "ChimeraGaming/BreathOfFireKnowledgeBase",
+      "excerpt": "Consolidating Information",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/BareNative/WebFront",
+      "title": "BareNative/WebFront",
+      "excerpt": "C++’s missing standard GUI. One reactive TypeScript UI for every C++23 target: a native window on the desktop, any browser for headless and embedded devices. Header-only, no Node.js or npm. Scriptable by humans and LLM agents.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/adri6412/osmium-sound-x86",
+      "title": "adri6412/osmium-sound-x86",
+      "excerpt": "Osmium Sound",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/PocketPCX/PocketPCX",
+      "title": "PocketPCX/PocketPCX",
+      "excerpt": "",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/Scempyyy/Scempyyy",
+      "title": "Scempyyy/Scempyyy",
+      "excerpt": "Special repository powering Scempyyy's GitHub profile showcase",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/Aitherium/Aitherium.github.io",
+      "title": "Aitherium/Aitherium.github.io",
+      "excerpt": "The Aither World — an operating system for agents. Every brick, every stack, generated from one registry.",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/Sagargupta16/awesome-mcp-servers",
+      "title": "Sagargupta16/awesome-mcp-servers",
+      "excerpt": "A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/Atabey27/MiBand10-Watchfaces",
+      "title": "Atabey27/MiBand10-Watchfaces",
+      "excerpt": "Xiaomi Smart Band 10 Watchface Manager / Tema Yöneticisi (Android) — SPPv2 & BLE, auto AuthKey, .bin/.face preview & installer",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/athul7744/iris-sms",
+      "title": "athul7744/iris-sms",
+      "excerpt": "Offline SMS app for Android that sorts your inbox, tracks spending and shows what's due",
+      "game": null,
+      "source": "github-search",
+      "foundAt": "2027-01-01"
+    },
+    {
       "url": "https://github.com/ZazimaVenom/NSD3Recomp-Akuma",
       "title": "ZazimaVenom/NSD3Recomp-Akuma",
       "excerpt": "Diablo III: Eternal Collection, running natively on Windows, Linux, the Steam Deck and Apple silicon Macs, at its last update (2.7.7), with Android and iPhone/iPad builds in beta. It is rebuilt from the game's decompiled source code (NSDiablo3Decomp), and you play it from your own PS4 or Switch copy. Higher resolutions and frame rates ect",
@@ -5959,158 +6399,6 @@
       "game": null,
       "source": "github-search",
       "foundAt": "2026-11-27"
-    },
-    {
-      "url": "https://github.com/Bastiengry/bg-cyber-ot",
-      "title": "Bastiengry/bg-cyber-ot",
-      "excerpt": "",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-27"
-    },
-    {
-      "url": "https://github.com/tszszszszszsz/flit",
-      "title": "tszszszszszsz/flit",
-      "excerpt": "",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-26"
-    },
-    {
-      "url": "https://github.com/Irham-Najib-Azimul-Qowi/Hime",
-      "title": "Irham-Najib-Azimul-Qowi/Hime",
-      "excerpt": "",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-26"
-    },
-    {
-      "url": "https://github.com/dean-plude/freemac",
-      "title": "dean-plude/freemac",
-      "excerpt": "",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-26"
-    },
-    {
-      "url": "https://github.com/hackerstudent29/Zenify",
-      "title": "hackerstudent29/Zenify",
-      "excerpt": "High-fidelity open-source Android music & video streaming app built with Flutter & Media3 ExoPlayer. 320kbps Akamai CDN audio, 20-style DJ crossfade, syllable-synced lyrics, Studio FX DSP, Room Together voice sync, offline downloads, and strictly zero ads.",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-25"
-    },
-    {
-      "url": "https://github.com/zypherianastrid/Geovanta",
-      "title": "zypherianastrid/Geovanta",
-      "excerpt": "Geovanta Vector Editor - 100% Offline Precision Vector Design Studio (Rust + Tauri v2 + React 18 + Skia CanvasKit WASM + 17 MCP AI Tools)",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-25"
-    },
-    {
-      "url": "https://github.com/edwin-ma26/krypto-card-game",
-      "title": "edwin-ma26/krypto-card-game",
-      "excerpt": "Arithmetic card game for iOS with ranked real-time multiplayer. SwiftUI + Firebase (TypeScript Cloud Functions) + Kotlin/Compose Android port.",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-24"
-    },
-    {
-      "url": "https://github.com/Yurgil/RecompVR",
-      "title": "Yurgil/RecompVR",
-      "excerpt": "Lightweight OpenXR helpers for native standalone VR game ports on Meta Quest. Written in C, with Android and Vulkan support.",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-24"
-    },
-    {
-      "url": "https://github.com/biliboobrian/romcloud-android",
-      "title": "biliboobrian/romcloud-android",
-      "excerpt": "",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-24"
-    },
-    {
-      "url": "https://github.com/mesudal/android-mirroring",
-      "title": "mesudal/android-mirroring",
-      "excerpt": "제로소프트 안드로이드 화면 미러링용",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-24"
-    },
-    {
-      "url": "https://github.com/alifconstantine/tsukuyomi",
-      "title": "alifconstantine/tsukuyomi",
-      "excerpt": "",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-24"
-    },
-    {
-      "url": "https://github.com/IsaMasih-Kryptonite/diamond-controls-converter",
-      "title": "IsaMasih-Kryptonite/diamond-controls-converter",
-      "excerpt": "Convert Zalith 1, Zalith 2, MojoLauncher (MJ), and DroidBridge touch controls to Diamond Launcher Schema v3",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-24"
-    },
-    {
-      "url": "https://github.com/paritoshpky5/agy-droidbridge",
-      "title": "paritoshpky5/agy-droidbridge",
-      "excerpt": "Use your Antigravity allowance in BYOK apps and tools through a custom localhost endpoint on Android.",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-24"
-    },
-    {
-      "url": "https://github.com/eugene-sew/droidbridge",
-      "title": "eugene-sew/droidbridge",
-      "excerpt": "iPhone Mirroring-style Android ↔ macOS bridge: screen mirroring, remote control and notification sync. No ADB, no root, end-to-end encrypted.",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-24"
-    },
-    {
-      "url": "https://github.com/Alzeros/DroidBridge",
-      "title": "Alzeros/DroidBridge",
-      "excerpt": "",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-24"
-    },
-    {
-      "url": "https://github.com/Todd0042/letsvibe-engine",
-      "title": "Todd0042/letsvibe-engine",
-      "excerpt": "",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-24"
-    },
-    {
-      "url": "https://github.com/Jdiller-86/Jellyfin3DS",
-      "title": "Jdiller-86/Jellyfin3DS",
-      "excerpt": "",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-24"
-    },
-    {
-      "url": "https://github.com/intercontinentalmassacre/Gameplay",
-      "title": "intercontinentalmassacre/Gameplay",
-      "excerpt": "Play your PC games on Android",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-24"
-    },
-    {
-      "url": "https://github.com/visorcraft/GhostGalleon",
-      "title": "visorcraft/GhostGalleon",
-      "excerpt": "Ghost Galleon Dual Screen Launcher - dual-screen Android game launcher for the One X Sugar and other dual-display handhelds: curated 3DS-style grid + card carousel, ROM library with artwork, per-emulator direct launching",
-      "game": null,
-      "source": "github-search",
-      "foundAt": "2026-11-24"
     }
   ],
   "rejected": [
@@ -7418,9 +7706,9 @@
     "summary": "Keine offenen Abo-Anfragen, Warteschlange leer. 36 der neuesten Leads (31.12.) entschieden: 11 übernommen, 25 verworfen. Neu: FF7Recomp (natives FF7 mit Thor-Begleitbildschirm), Xbox-360-Recomps für MGS2, MGS3, Peace Walker und MGS V: Ground Zeroes, Quintet Recomp für Soul Blazer/Illusion of Gaia/Terranigma; neue Spiele Victoria II (Project Alice), MotoGP 13, Westward IV, Well Dweller (DroidDeck-Begleiter) und Bionicle: The Game (Nimbus-GameCube-Recomp); Projekte WideDS (auch in platforms.json, Nintendo DS) und Thunderclap. 10 README-Bilder angesehen und bestätigt (Kakarot-Begleiter, FFX/X-2-Recomp, FF7Recomp). Die 25 ai-unclear-Bilder liegen auf Reddit/Google Play/YouTube/TouchArcade und waren aus der Sitzung nicht abrufbar. Offen gelassen: Multi-Duo-Begleiter (Player-App ohne belegtes Repo), NSD3Recomp-Akuma (Mod-Fork, Original-Decomp fehlt), Triforge Trilogy (Zelda 1/II nicht im Katalog), weitere Nimbus-GameCube-Ports (Beyblade VForce, Darkened Skye, Finding Nemo). Alles nur anhand der READMEs geprüft."
   },
   "watcher": {
-    "lastRun": "2026-12-31T13:13:40Z",
+    "lastRun": "2027-01-01T13:45:03Z",
     "newLeads": 55,
-    "newEvents": 41
+    "newEvents": 50
   },
   "aiResearch": {
     "tomb-raider": "2026-11-08",

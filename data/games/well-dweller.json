@@ -18,6 +18,60 @@
         {
           "label": "Steam",
           "url": "https://store.steampowered.com/app/3699590/"
+        },
+        {
+          "label": "EmuReady",
+          "url": "https://www.emuready.com/games/dbc64882-6ae5-4afc-af10-5182c1c314c4"
+        }
+      ],
+      "reports": [
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/877787af-5ce1-40ca-95c5-62155206f227",
+          "device": "Retroid Pocket 6",
+          "emulator": "GameNative",
+          "rating": "Perfect",
+          "ratingDe": "Perfekt",
+          "rank": 1,
+          "summary": "Works great at 60fps no stutters! Works perfectly fine on Gamenative and Gamehub Lite! Also works on gamehub, but I had cloud save problems there with this specific game.",
+          "votes": 0,
+          "date": "2026-09-25",
+          "settings": {
+            "Emulator Version": "1.2.1",
+            "Container Variant": "bionic",
+            "Wine Version": "proton-10.0-arm64ec",
+            "Resolution (Screen Size)": "1280x720",
+            "Audio Driver": "pulse",
+            "Steam Type": "normal",
+            "Graphics Driver": "Turnip (Adreno)",
+            "Dynamic Driver Version": "[Mr. Purple Turnip] turnip_mrpurple_T30-toasted.adpkg|||turnip_mrpurple_T30-toas",
+            "DX Wrapper": "DXVK",
+            "DXVK Version": "2.4.1-gplasync"
+          }
+        },
+        {
+          "source": "EmuReady",
+          "url": "https://www.emuready.com/listings/3a69fe19-780d-4901-9b3c-af4df6cc002d",
+          "device": "AYN Thor Pro",
+          "emulator": "DroidDeck",
+          "rating": "Great",
+          "ratingDe": "Sehr gut",
+          "rank": 2,
+          "summary": "Close to a locked 60 in the first well area: 59.6 fps average with a 53.8 1% low, from four 20-second samples over two launches with the character standing still. Moving left and right in the water for 5 minutes gave 59.",
+          "votes": 0,
+          "date": "2026-12-23",
+          "settings": {
+            "Emulator Version": "0.8.0085",
+            "Driver Version": "DD-Turnip 1.6.0",
+            "Store": "Steam",
+            "Game Version": "build 25633433",
+            "Average FPS": "59.6",
+            "Steam Input": "1",
+            "FEX preset": "PERFORMANCE_TSO",
+            "Wine sync": "ntsync",
+            "In-game upscaler": "off",
+            "Upscaler": "fsr4_1_lite_gpu"
+          }
         }
       ]
     }
@@ -66,5 +120,44 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-31"
+  "updatedAt": "2026-12-31",
+  "wikidata": "Q135672201",
+  "wikipedia": "https://en.wikipedia.org/wiki/Well_Dweller",
+  "genre": "Metroidvania",
+  "cover": {
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3699590/49dd898fc6800fb34e599e23b7a015447f8209d5/header.jpg?t=1796317644",
+    "source": "https://store.steampowered.com/app/3699590/"
+  },
+  "screenshots": [
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3699590/7fae3603699d80c3ac1a568e85674d4d4f28e1aa/ss_7fae3603699d80c3ac1a568e85674d4d4f28e1aa.1920x1080.jpg?t=1796317644",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/3699590/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3699590/f9c683ed4476d37d4c23e16e0706a1514e00828d/ss_f9c683ed4476d37d4c23e16e0706a1514e00828d.1920x1080.jpg?t=1796317644",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/3699590/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3699590/aed9afbfa49cc3d171b59566bcc2861e545f9631/ss_aed9afbfa49cc3d171b59566bcc2861e545f9631.1920x1080.jpg?t=1796317644",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/3699590/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3699590/c5d4ef9c6caf090f45ce0ee22f8b2f1b6adf6118/ss_c5d4ef9c6caf090f45ce0ee22f8b2f1b6adf6118.1920x1080.jpg?t=1796317644",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/3699590/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3699590/72a7e3e03289e1b94cbde5faad659ad2f60f6e09/ss_72a7e3e03289e1b94cbde5faad659ad2f60f6e09.1920x1080.jpg?t=1796317644",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/3699590/"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3699590/5355fb6c27dcc601fa6ec06c8fd9567d9c57d623/ss_5355fb6c27dcc601fa6ec06c8fd9567d9c57d623.1920x1080.jpg?t=1796317644",
+      "caption": "Originalspiel",
+      "source": "https://store.steampowered.com/app/3699590/"
+    }
+  ]
 }
